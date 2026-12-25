@@ -32,8 +32,177 @@ const SAMPLE_VOTES = [
   { officialId: 'atx3', issueId: 'issue2', position: 1 },
 ]
 
+const NetworkDiagram = ({ officials, agreementMatrix }: any) => {
+  const width = 600
+  const height = 400
+  const radius = 150
+
+  const positions = officials.map((o: any, i: number) => {
+    const angle = (i / officials.length) * Math.PI * 2
+    return {
+      id: o.id,
+      x: width / 2 + radius * Math.cos(angle),
+      y: height / 2 + radius * Math.sin(angle),
+      name: o.name.split(' ')[0],
+      party: o.party
+    }
+  })
+
+  return (
+    <svg width="100%" height="400" viewBox={`0 0 ${width} ${height}`} style={{ backgroundColor: '#fafafa', border: '1px solid #ddd', borderRadius: '8px' }}>
+      {/* Draw connections */}
+      {positions.map((p1: any, i: number) =>
+        positions.slice(i + 1).map((p2: any) => {
+          const agreement = agreementMatrix[p1.id]?.[p2.id] || 0
+          return agreement > 0.5 ? (
+            <line
+              key={`${p1.id}-${p2.id}`}
+              x1={p1.x}
+              y1={p1.y}
+              x2={p2.x}
+              y2={p2.y}
+              stroke={agreement > 0.7 ? '#4caf50' : '#ff9800'}
+              strokeWidth={agreement * 2}
+              opacity="0.4"
+            />
+          ) : null
+        })
+      )}
+
+      {/* Draw nodes */}
+      {positions.map((p: any) => (
+        <circle
+          key={p.id}
+          cx={p.x}
+          cy={p.y}
+          r="20"
+          fill={p.party === 'progressive' ? '#0d47a1' : '#b71c1c'}
+          stroke="#fff"
+          strokeWidth="2"
+        />
+      ))}
+
+      {/* Draw labels */}
+      {positions.map((p: any) => (
+        <text
+          key={`${p.id}-label`}
+          x={p.x}
+          y={p.y + 35}
+          textAnchor="middle"
+          fontSize="12"
+          fill="#333"
+        >
+          {p.name}
+        </text>
+      ))}
+
+      {/* Legend */}
+      <circle cx="30" cy="30" r="6" fill="#0d47a1" />
+      <text x="45" y="35" fontSize="12">Progressive</text>
+      <circle cx="30" cy="55" r="6" fill="#b71c1c" />
+      <text x="45" y="60" fontSize="12">Conservative</text>
+    </svg>
+  )
+}
+
+const InfluenceChart = ({ officials, getTopInfluencers }: any) => {
+  const topInfluencers = getTopInfluencers
+  const maxScore = Math.max(...topInfluencers.map((o: any) => o.influence))
+
+  return (
+    <div>
+      {topInfluencers.map((official: any) => (
+        <div key={official.id} style={{ marginBottom: '15px' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '5px' }}>
+            <span style={{ fontWeight: 'bold', fontSize: '14px' }}>{official.name}</span>
+            <span style={{ fontSize: '14px' }}>{(official.influence * 100).toFixed(1)}%</span>
+          </div>
+          <div style={{ width: '100%', height: '20px', backgroundColor: '#e0e0e0', borderRadius: '4px', overflow: 'hidden' }}>
+            <div
+              style={{
+                width: `${(official.influence / maxScore) * 100}%`,
+                height: '100%',
+                backgroundColor: '#0d47a1',
+                transition: 'width 0.3s'
+              }}
+            />
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}
+
+const AgreementHeatmap = ({ filteredOfficials, agreementMatrix }: any) => {
+  const officials = filteredOfficials.slice(0, 8)
+  const cellSize = 50
+
+  return (
+    <div style={{ overflowX: 'auto', marginTop: '10px' }}>
+      <svg width={cellSize * (officials.length + 1)} height={cellSize * (officials.length + 1)}>
+        {/* Headers */}
+        {officials.map((o: any, i: number) => (
+          <text
+            key={`header-${i}`}
+            x={cellSize * (i + 1) + cellSize / 2}
+            y="20"
+            textAnchor="middle"
+            fontSize="10"
+            fill="#333"
+            transform={`rotate(-45 ${cellSize * (i + 1) + cellSize / 2} 20)`}
+          >
+            {o.name.split(' ')[0]}
+          </text>
+        ))}
+
+        {officials.map((o1: any, i: number) => (
+          <g key={`row-${i}`}>
+            <text x="20" y={cellSize * (i + 1) + cellSize / 2 + 3} fontSize="10" fill="#333">
+              {o1.name.split(' ')[0]}
+            </text>
+
+            {officials.map((o2: any, j: number) => {
+              const agreement = agreementMatrix[o1.id]?.[o2.id] || 0
+              const color = agreement > 0.7 ? '#c8e6c9' : agreement > 0.5 ? '#fff9c4' : '#ffccbc'
+
+              return (
+                <rect
+                  key={`cell-${i}-${j}`}
+                  x={cellSize * (j + 1)}
+                  y={cellSize * (i + 1)}
+                  width={cellSize}
+                  height={cellSize}
+                  fill={color}
+                  stroke="#ddd"
+                  strokeWidth="1"
+                />
+              )
+            })}
+
+            {officials.map((o2: any, j: number) => {
+              const agreement = agreementMatrix[o1.id]?.[o2.id] || 0
+              return (
+                <text
+                  key={`text-${i}-${j}`}
+                  x={cellSize * (j + 1) + cellSize / 2}
+                  y={cellSize * (i + 1) + cellSize / 2 + 5}
+                  textAnchor="middle"
+                  fontSize="10"
+                  fill="#333"
+                >
+                  {(agreement * 100).toFixed(0)}%
+                </text>
+              )
+            })}
+          </g>
+        ))}
+      </svg>
+    </div>
+  )
+}
+
 export default function Home() {
-  const [view, setView] = useState<'network' | 'analytics' | 'data'>('data')
+  const [view, setView] = useState<'network' | 'analytics' | 'data'>('network')
   const [city, setCity] = useState<'both' | 'San Antonio' | 'Austin'>('both')
 
   const filteredOfficials = useMemo(() => {
@@ -59,6 +228,17 @@ export default function Home() {
     return agreements / commonIssues.length
   }
 
+  const agreementMatrix = useMemo(() => {
+    const matrix: { [key: string]: { [key: string]: number } } = {}
+    filteredOfficials.forEach(o1 => {
+      matrix[o1.id] = {}
+      filteredOfficials.forEach(o2 => {
+        matrix[o1.id][o2.id] = calculateAgreement(o1.id, o2.id)
+      })
+    })
+    return matrix
+  }, [filteredOfficials, filteredVotes])
+
   const getTopInfluencers = useMemo(() => {
     return filteredOfficials
       .map(official => ({
@@ -69,17 +249,6 @@ export default function Home() {
       }))
       .sort((a, b) => b.influence - a.influence)
       .slice(0, 5)
-  }, [filteredOfficials, filteredVotes])
-
-  const agreementMatrix = useMemo(() => {
-    const matrix: { [key: string]: { [key: string]: number } } = {}
-    filteredOfficials.forEach(o1 => {
-      matrix[o1.id] = {}
-      filteredOfficials.forEach(o2 => {
-        matrix[o1.id][o2.id] = calculateAgreement(o1.id, o2.id)
-      })
-    })
-    return matrix
   }, [filteredOfficials, filteredVotes])
 
   return (
@@ -99,27 +268,47 @@ export default function Home() {
       </div>
 
       <div style={{ marginBottom: '20px' }}>
-        <button onClick={() => setView('data')} style={{ marginRight: '10px', padding: '8px 16px', backgroundColor: view === 'data' ? '#0d47a1' : '#ccc', color: 'white', border: 'none', borderRadius: '4px', cursor: 'pointer' }}>
-          Officials
+        <button onClick={() => setView('network')} style={{ marginRight: '10px', padding: '8px 16px', backgroundColor: view === 'network' ? '#0d47a1' : '#ccc', color: 'white', border: 'none', borderRadius: '4px', cursor: 'pointer' }}>
+          Network
         </button>
         <button onClick={() => setView('analytics')} style={{ marginRight: '10px', padding: '8px 16px', backgroundColor: view === 'analytics' ? '#0d47a1' : '#ccc', color: 'white', border: 'none', borderRadius: '4px', cursor: 'pointer' }}>
           Analytics
         </button>
-        <button onClick={() => setView('network')} style={{ padding: '8px 16px', backgroundColor: view === 'network' ? '#0d47a1' : '#ccc', color: 'white', border: 'none', borderRadius: '4px', cursor: 'pointer' }}>
-          Network
+        <button onClick={() => setView('data')} style={{ padding: '8px 16px', backgroundColor: view === 'data' ? '#0d47a1' : '#ccc', color: 'white', border: 'none', borderRadius: '4px', cursor: 'pointer' }}>
+          Data
         </button>
       </div>
 
+      {view === 'network' && (
+        <div style={{ backgroundColor: '#fff', padding: '20px', borderRadius: '8px', marginBottom: '20px' }}>
+          <h2>Network Visualization</h2>
+          <p style={{ color: '#666', marginBottom: '20px' }}>Officials as nodes. Green edges: high agreement (70%+). Orange: medium (50-70%). Node color: Blue=Progressive, Red=Conservative</p>
+          <NetworkDiagram officials={filteredOfficials} agreementMatrix={agreementMatrix} />
+        </div>
+      )}
+
+      {view === 'analytics' && (
+        <div style={{ backgroundColor: '#fff', padding: '20px', borderRadius: '8px' }}>
+          <h2>Top Influencers</h2>
+          <div style={{ marginBottom: '30px', backgroundColor: '#f9f9f9', padding: '15px', borderRadius: '8px' }}>
+            <InfluenceChart officials={filteredOfficials} getTopInfluencers={getTopInfluencers} />
+          </div>
+
+          <h2>Voting Agreement Matrix</h2>
+          <p style={{ color: '#666', marginBottom: '15px' }}>Green (70%+): Strong alignment | Yellow (50-70%): Moderate | Orange (&lt;50%): Disagreement</p>
+          <AgreementHeatmap filteredOfficials={filteredOfficials} agreementMatrix={agreementMatrix} />
+        </div>
+      )}
+
       {view === 'data' && (
-        <div style={{ backgroundColor: '#f5f5f5', padding: '20px', borderRadius: '8px' }}>
+        <div style={{ backgroundColor: '#fff', padding: '20px', borderRadius: '8px' }}>
           <h2>Officials ({filteredOfficials.length})</h2>
-          <table style={{ width: '100%', borderCollapse: 'collapse', marginBottom: '20px' }}>
+          <table style={{ width: '100%', borderCollapse: 'collapse', marginBottom: '30px' }}>
             <thead>
               <tr style={{ backgroundColor: '#e0e0e0' }}>
                 <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Name</th>
                 <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>City</th>
                 <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Party</th>
-                <th style={{ padding: '10px', textAlign: 'left', border: '1px solid #ddd' }}>Ideology</th>
               </tr>
             </thead>
             <tbody>
@@ -128,7 +317,6 @@ export default function Home() {
                   <td style={{ padding: '10px' }}>{official.name}</td>
                   <td style={{ padding: '10px' }}>{official.city}</td>
                   <td style={{ padding: '10px' }}>{official.party}</td>
-                  <td style={{ padding: '10px' }}>{official.ideology.toFixed(2)}</td>
                 </tr>
               ))}
             </tbody>
@@ -153,57 +341,6 @@ export default function Home() {
               ))}
             </tbody>
           </table>
-        </div>
-      )}
-
-      {view === 'analytics' && (
-        <div style={{ backgroundColor: '#f5f5f5', padding: '20px', borderRadius: '8px' }}>
-          <h2>Top Influencers</h2>
-          {getTopInfluencers.map((official, i) => (
-            <div key={official.id} style={{ padding: '10px', marginBottom: '10px', backgroundColor: '#fff', borderRadius: '4px', border: '1px solid #ddd' }}>
-              <p><strong>{i + 1}. {official.name}</strong></p>
-              <p>Influence Score: {(official.influence * 100).toFixed(1)}%</p>
-              <p>City: {official.city} | Party: {official.party}</p>
-            </div>
-          ))}
-
-          <h2 style={{ marginTop: '20px' }}>Agreement Matrix (Sample)</h2>
-          <div style={{ overflowX: 'auto', marginTop: '10px' }}>
-            <table style={{ borderCollapse: 'collapse', backgroundColor: '#fff' }}>
-              <thead>
-                <tr>
-                  <th style={{ padding: '8px', border: '1px solid #ddd', backgroundColor: '#f5f5f5' }}>Officials</th>
-                  {filteredOfficials.slice(0, 5).map(o => (
-                    <th key={o.id} style={{ padding: '8px', border: '1px solid #ddd', backgroundColor: '#f5f5f5', fontSize: '12px' }}>{o.name.split(' ')[0]}</th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {filteredOfficials.slice(0, 5).map(o1 => (
-                  <tr key={o1.id}>
-                    <td style={{ padding: '8px', border: '1px solid #ddd', backgroundColor: '#f5f5f5', fontWeight: 'bold', fontSize: '12px' }}>{o1.name.split(' ')[0]}</td>
-                    {filteredOfficials.slice(0, 5).map(o2 => (
-                      <td key={o2.id} style={{ padding: '8px', border: '1px solid #ddd', textAlign: 'center', backgroundColor: agreementMatrix[o1.id][o2.id] > 0.7 ? '#c8e6c9' : '#ffccbc' }}>
-                        {(agreementMatrix[o1.id][o2.id] * 100).toFixed(0)}%
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      )}
-
-      {view === 'network' && (
-        <div style={{ backgroundColor: '#f5f5f5', padding: '20px', borderRadius: '8px', textAlign: 'center' }}>
-          <h2>Network Visualization</h2>
-          <p>D3.js network graph showing voting relationships and power dynamics</p>
-          <p style={{ color: '#666', fontSize: '14px' }}>Nodes: Officials | Edges: Voting agreement strength</p>
-          <p style={{ color: '#666', fontSize: '14px' }}>View: Force-Directed, Hierarchical, Circular layouts</p>
-          <div style={{ marginTop: '20px', padding: '20px', backgroundColor: '#fff', borderRadius: '4px', minHeight: '300px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-            <p style={{ color: '#999' }}>Interactive D3 visualization (component integration)</p>
-          </div>
         </div>
       )}
     </div>
