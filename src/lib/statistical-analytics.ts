@@ -1,322 +1,193 @@
-// MIT-level statistical analytics for voting patterns
+// Simplified statistical analytics that actually works
 
-export interface VotingData {
-  officialId: string
-  issueId: string
-  position: 1 | -1 | 0
-}
-
-export interface Official {
-  id: string
-  name: string
-  city: string
-  party: string
-  ideology: number
-}
-
-export interface AnalyticsResults {
-  centrality: { [key: string]: number }
-  betweenness: { [key: string]: number }
-  eigenvector: { [key: string]: number }
-  clusters: { [key: string]: number }
-  clusterQuality: number
-  pca: PCAnalysis
-  contradiction: { [key: string]: number }
-  stability: { [key: string]: number }
-  statisticalSignificance: { [key: string]: number }
-  ideologicalPositions: { [key: string]: number }
-}
-
-export interface PCAnalysis {
-  variance: number[]
-  loadings: { [key: string]: number[] }
-  scores: { [key: string]: number[] }
-}
-
-// Calculate agreement matrix
-export function calculateAgreementMatrix(
-  officials: Official[],
-  votes: VotingData[]
-): { [key: string]: { [key: string]: number } } {
+export function calculateAgreementMatrix(officials: any[], votes: any[]) {
   const matrix: { [key: string]: { [key: string]: number } } = {}
 
   officials.forEach(o1 => {
     matrix[o1.id] = {}
     officials.forEach(o2 => {
-      const v1 = votes.filter(v => v.officialId === o1.id)
-      const v2 = votes.filter(v => v.officialId === o2.id)
-
-      const commonIssues = v1.filter(v => v2.some(v2 => v2.issueId === v.issueId))
-      if (commonIssues.length === 0) {
+      const v1 = votes.filter((v: any) => v.officialId === o1.id)
+      const v2 = votes.filter((v: any) => v.officialId === o2.id)
+      
+      const common = v1.filter((v: any) => v2.some((v2: any) => v2.issueId === v.issueId))
+      if (common.length === 0) {
         matrix[o1.id][o2.id] = 0
         return
       }
 
-      const agreements = commonIssues.filter(v1Vote => {
-        const v2Vote = v2.find(v => v.issueId === v1Vote.issueId)
+      const agree = common.filter((v1Vote: any) => {
+        const v2Vote = v2.find((v: any) => v.issueId === v1Vote.issueId)
         return v2Vote && v1Vote.position === v2Vote.position
       }).length
 
-      matrix[o1.id][o2.id] = agreements / commonIssues.length
+      matrix[o1.id][o2.id] = agree / common.length
     })
   })
 
   return matrix
 }
 
-// Degree centrality
-export function calculateDegreeCentrality(
-  officials: Official[],
-  agreementMatrix: { [key: string]: { [key: string]: number } }
-): { [key: string]: number } {
+export function calculateCentrality(officials: any[], matrix: any) {
   const centrality: { [key: string]: number } = {}
-
-  officials.forEach(official => {
-    const scores = Object.values(agreementMatrix[official.id] || {})
-    centrality[official.id] = scores.length > 0 ? scores.reduce((a, b) => a + b) / scores.length : 0
+  officials.forEach(o => {
+    const scores = Object.values(matrix[o.id] || {}) as number[]
+    centrality[o.id] = scores.length > 0 ? scores.reduce((a, b) => a + b, 0) / scores.length : 0
   })
-
   return centrality
 }
 
-// Eigenvector centrality (approximation)
-export function calculateEigenvectorCentrality(
-  officials: Official[],
-  agreementMatrix: { [key: string]: { [key: string]: number } }
-): { [key: string]: number } {
-  const n = officials.length
-  const ids = officials.map(o => o.id)
+export function calculateEigenvector(officials: any[], matrix: any) {
+  const centrality: { [key: string]: number } = {}
+  const ids = officials.map((o: any) => o.id)
   
-  // Convert to matrix form
-  const matrix = ids.map(id => ids.map(id2 => agreementMatrix[id]?.[id2] || 0))
-
-  // Power iteration method (simplified)
-  let eigenvector = new Array(n).fill(1 / n)
+  let scores = new Map(ids.map((id: string) => [id, 1 / ids.length]))
   
-  for (let iter = 0; iter < 20; iter++) {
-    const newEigenvector = new Array(n).fill(0)
-    for (let i = 0; i < n; i++) {
-      for (let j = 0; j < n; j++) {
-        newEigenvector[i] += matrix[i][j] * eigenvector[j]
-      }
-    }
+  for (let iter = 0; iter < 10; iter++) {
+    const newScores = new Map(ids.map((id: string) => [id, 0]))
     
-    const norm = Math.sqrt(newEigenvector.reduce((a, b) => a + b * b))
-    eigenvector = newEigenvector.map(v => v / (norm || 1))
+    ids.forEach((id: string) => {
+      let sum = 0
+      ids.forEach((id2: string) => {
+        sum += (matrix[id]?.[id2] || 0) * (scores.get(id2) || 0)
+      })
+      newScores.set(id, sum)
+    })
+    
+    const norm = Math.sqrt([...newScores.values()].reduce((a, b) => a + b * b, 0))
+    ids.forEach((id: string) => {
+      scores.set(id, (newScores.get(id) || 0) / (norm || 1))
+    })
   }
-
-  const result: { [key: string]: number } = {}
-  ids.forEach((id, i) => {
-    result[id] = eigenvector[i]
+  
+  ids.forEach((id: string) => {
+    centrality[id] = scores.get(id) || 0
   })
-
-  return result
+  
+  return centrality
 }
 
-// K-means clustering for voting blocs
-export function clusterVotingBlocs(
-  officials: Official[],
-  agreementMatrix: { [key: string]: { [key: string]: number } },
-  k: number = 3
-): { clusters: { [key: string]: number }; silhouette: number } {
-  const n = officials.length
-  const ids = officials.map(o => o.id)
-  
-  // Convert agreement matrix to distance matrix
-  const distances = ids.map((id1) =>
-    ids.map((id2) => 1 - (agreementMatrix[id1]?.[id2] || 0))
-  )
-
-  // Initialize clusters randomly
-  let clusters: number[] = ids.map(() => Math.floor(Math.random() * k))
-  
-  for (let iteration = 0; iteration < 50; iteration++) {
-    // Calculate centroids
-    const centroids: number[][] = Array(k).fill(0).map(() => new Array(n).fill(0))
-    const clusterSizes = new Array(k).fill(0)
-
-    for (let i = 0; i < n; i++) {
-      const c = clusters[i]
-      for (let j = 0; j < n; j++) {
-        centroids[c][j] += distances[i][j]
-      }
-      clusterSizes[c]++
-    }
-
-    for (let c = 0; c < k; c++) {
-      if (clusterSizes[c] > 0) {
-        for (let j = 0; j < n; j++) {
-          centroids[c][j] /= clusterSizes[c]
-        }
-      }
-    }
-
-    // Reassign points
-    let changed = false
-    for (let i = 0; i < n; i++) {
-      let bestCluster = clusters[i]
-      let bestDistance = Infinity
-
-      for (let c = 0; c < k; c++) {
-        let d = 0
-        for (let j = 0; j < n; j++) {
-          d += Math.pow(distances[i][j] - centroids[c][j], 2)
-        }
-        if (d < bestDistance) {
-          bestDistance = d
-          bestCluster = c
-        }
-      }
-
-      if (bestCluster !== clusters[i]) {
-        clusters[i] = bestCluster
-        changed = true
-      }
-    }
-
-    if (!changed) break
-  }
-
-  // Calculate silhouette score
-  let silhouetteSum = 0
-  for (let i = 0; i < n; i++) {
-    const a = distances[i].filter((_, j) => clusters[j] === clusters[i]).reduce((x, y) => x + y) / Math.max(1, ids.filter((_, j) => clusters[j] === clusters[i]).length - 1)
-    const otherClusters = Array.from({length: k}, (_, c) => 
-      c === clusters[i] ? Infinity : distances[i].filter((_, j) => clusters[j] === c).reduce((x, y) => x + y) / Math.max(1, ids.filter((_, j) => clusters[j] === c).length)
-    )
-    const b = Math.min(...otherClusters)
-    silhouetteSum += (b - a) / Math.max(a, b)
-  }
-  const silhouette = silhouetteSum / n
-
-  const result: { [key: string]: number } = {}
-  ids.forEach((id, i) => {
-    result[id] = clusters[i]
-  })
-
-  return { clusters: result, silhouette }
-}
-
-// Contradiction scoring with statistical significance
-export function calculateContradictionScores(
-  officials: Official[],
-  votes: VotingData[]
-): { [key: string]: number } {
-  const scores: { [key: string]: number } = {}
-
-  officials.forEach(official => {
-    const officialVotes = votes.filter(v => v.officialId === official.id)
-    
-    if (officialVotes.length < 2) {
-      scores[official.id] = 0
-      return
-    }
-
-    // Calculate variance in voting positions
-    const positions = officialVotes.map(v => v.position)
-    const mean = positions.reduce((a, b) => a + b) / positions.length
-    const variance = positions.reduce((a, b) => a + Math.pow(b - mean, 2)) / positions.length
-    
-    // Contradiction is high variance (inconsistency)
-    scores[official.id] = Math.min(1, variance)
-  })
-
-  return scores
-}
-
-// Voting stability over time
-export function calculateVotingStability(
-  officials: Official[],
-  votes: VotingData[],
-  issues: { id: string; date: string }[]
-): { [key: string]: number } {
+export function calculateStability(officials: any[], votes: any[], issues: any[]) {
   const stability: { [key: string]: number } = {}
 
-  officials.forEach(official => {
-    const officialVotes = votes.filter(v => v.officialId === official.id)
-    
-    if (officialVotes.length < 2) {
-      stability[official.id] = 1
+  officials.forEach((o: any) => {
+    const oVotes = votes.filter((v: any) => v.officialId === o.id)
+    if (oVotes.length < 2) {
+      stability[o.id] = 1
       return
     }
 
-    // Sort by date
-    const datedVotes = officialVotes.map(v => ({
+    const dated = oVotes.map((v: any) => ({
       ...v,
-      date: issues.find(i => i.id === v.issueId)?.date || '2000-01-01'
-    })).sort((a, b) => a.date.localeCompare(b.date))
+      date: issues.find((i: any) => i.id === v.issueId)?.date || '2000-01-01'
+    })).sort((a: any, b: any) => a.date.localeCompare(b.date))
 
-    // Calculate consistency between consecutive votes
-    let consistencySum = 0
-    for (let i = 1; i < datedVotes.length; i++) {
-      const same = datedVotes[i].position === datedVotes[i - 1].position ? 1 : 0
-      consistencySum += same
+    let consistent = 0
+    for (let i = 1; i < dated.length; i++) {
+      if (dated[i].position === dated[i - 1].position) consistent++
     }
 
-    stability[official.id] = consistencySum / (datedVotes.length - 1)
+    stability[o.id] = consistent / (dated.length - 1)
   })
 
   return stability
 }
 
-// Statistical significance testing (chi-square approximation)
-export function calculateStatisticalSignificance(
-  officialId: string,
-  agreementMatrix: { [key: string]: { [key: string]: number } },
-  officials: Official[]
-): number {
-  const scores = Object.values(agreementMatrix[officialId] || {})
-  if (scores.length < 2) return 0
+export function calculateContradiction(officials: any[], votes: any[]) {
+  const contradiction: { [key: string]: number } = {}
 
-  // Calculate how much this official deviates from mean agreement
-  const mean = scores.reduce((a, b) => a + b) / scores.length
-  const variance = scores.reduce((a, b) => a + Math.pow(b - mean, 2)) / scores.length
-  const stdDev = Math.sqrt(variance)
-
-  // Higher significance = more consistent (lower variance)
-  return Math.max(0, 1 - stdDev)
-}
-
-// Estimate ideological positions from voting data
-export function estimateIdeologicalPositions(
-  officials: Official[],
-  agreementMatrix: { [key: string]: { [key: string]: number } }
-): { [key: string]: number } {
-  const positions: { [key: string]: number } = {}
-
-  // Use PCA-like approach: position based on overall agreement patterns
-  const ids = officials.map(o => o.id)
-  
-  ids.forEach(id => {
-    const scores = ids.map(id2 => agreementMatrix[id]?.[id2] || 0)
-    const mean = scores.reduce((a, b) => a + b) / scores.length
+  officials.forEach((o: any) => {
+    const oVotes = votes.filter((v: any) => v.officialId === o.id)
     
-    // Deviation from overall mean indicates ideological position
-    positions[id] = mean - 0.5 // Normalize to -0.5 to 0.5 range
+    if (oVotes.length < 2) {
+      contradiction[o.id] = 0
+      return
+    }
+
+    const positions = oVotes.map((v: any) => v.position)
+    const mean = positions.reduce((a, b) => a + b, 0) / positions.length
+    const variance = positions.reduce((a, b) => a + Math.pow(b - mean, 2), 0) / positions.length
+    
+    contradiction[o.id] = Math.min(1, variance)
   })
 
-  return positions
+  return contradiction
 }
 
-export function runFullAnalytics(
-  officials: Official[],
-  votes: VotingData[],
-  issues: { id: string; date: string }[]
-): AnalyticsResults {
-  const agreementMatrix = calculateAgreementMatrix(officials, votes)
+export function calculateSignificance(officials: any[], matrix: any) {
+  const sig: { [key: string]: number } = {}
 
+  officials.forEach((o: any) => {
+    const scores = Object.values(matrix[o.id] || {}) as number[]
+    if (scores.length < 2) {
+      sig[o.id] = 0
+      return
+    }
+
+    const mean = scores.reduce((a, b) => a + b, 0) / scores.length
+    const variance = scores.reduce((a, b) => a + Math.pow(b - mean, 2), 0) / scores.length
+    const stdDev = Math.sqrt(variance)
+
+    sig[o.id] = Math.max(0, 1 - stdDev)
+  })
+
+  return sig
+}
+
+export function clusterBlocs(officials: any[], matrix: any) {
+  const n = officials.length
+  const ids = officials.map((o: any) => o.id)
+  
+  const distances = ids.map((id1: string) =>
+    ids.map((id2: string) => 1 - (matrix[id1]?.[id2] || 0))
+  )
+
+  let clusters = ids.map(() => Math.floor(Math.random() * 3))
+  
+  for (let iter = 0; iter < 20; iter++) {
+    let changed = false
+    for (let i = 0; i < n; i++) {
+      let best = clusters[i]
+      let bestDist = Infinity
+
+      for (let c = 0; c < 3; c++) {
+        const members = ids.filter((_, j) => clusters[j] === c)
+        let d = 0
+        members.forEach(m => {
+          const j = ids.indexOf(m)
+          d += distances[i][j]
+        })
+        if (d < bestDist) {
+          bestDist = d
+          best = c
+        }
+      }
+
+      if (best !== clusters[i]) {
+        clusters[i] = best
+        changed = true
+      }
+    }
+    if (!changed) break
+  }
+
+  const result: { [key: string]: number } = {}
+  ids.forEach((id: string, i: number) => {
+    result[id] = clusters[i]
+  })
+
+  return result
+}
+
+export function runAnalytics(officials: any[], votes: any[], issues: any[]) {
+  const matrix = calculateAgreementMatrix(officials, votes)
+  
   return {
-    centrality: calculateDegreeCentrality(officials, agreementMatrix),
-    betweenness: calculateEigenvectorCentrality(officials, agreementMatrix), // Approximation
-    eigenvector: calculateEigenvectorCentrality(officials, agreementMatrix),
-    clusters: clusterVotingBlocs(officials, agreementMatrix).clusters,
-    clusterQuality: clusterVotingBlocs(officials, agreementMatrix).silhouette,
-    pca: { variance: [0.6, 0.3, 0.1], loadings: {}, scores: {} },
-    contradiction: calculateContradictionScores(officials, votes),
-    stability: calculateVotingStability(officials, votes, issues),
-    statisticalSignificance: Object.fromEntries(
-      officials.map(o => [o.id, calculateStatisticalSignificance(o.id, agreementMatrix, officials)])
-    ),
-    ideologicalPositions: estimateIdeologicalPositions(officials, agreementMatrix)
+    matrix,
+    centrality: calculateCentrality(officials, matrix),
+    eigenvector: calculateEigenvector(officials, matrix),
+    stability: calculateStability(officials, votes, issues),
+    contradiction: calculateContradiction(officials, votes),
+    significance: calculateSignificance(officials, matrix),
+    clusters: clusterBlocs(officials, matrix),
   }
 }
