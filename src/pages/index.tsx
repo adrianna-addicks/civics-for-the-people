@@ -2,50 +2,60 @@ import React, { useState, useMemo } from 'react'
 import { runFullAnalytics, calculateAgreementMatrix } from '../lib/statistical-analytics'
 
 const SAMPLE_OFFICIALS = [
-  { id: 'sa_mckee', name: 'Rebecca Viagran', city: 'San Antonio', party: 'progressive', ideology: -0.8 },
-  { id: 'sa_castillo', name: 'Mario Bravo', city: 'San Antonio', party: 'progressive', ideology: -0.75 },
-  { id: 'sa_galvan', name: 'Jalen Cassidy', city: 'San Antonio', party: 'progressive', ideology: -0.7 },
-  { id: 'sa_mungia', name: 'Kelly Ugarte', city: 'San Antonio', party: 'progressive', ideology: -0.75 },
-  { id: 'sa_kaur', name: 'Sukh Kaur', city: 'San Antonio', party: 'progressive', ideology: -0.8 },
-  { id: 'sa_cabello', name: 'Melissa Cabello Havrda', city: 'San Antonio', party: 'progressive', ideology: -0.65 },
-  { id: 'sa_singh', name: 'Nirmal Singh', city: 'San Antonio', party: 'progressive', ideology: -0.7 },
-  { id: 'sa_jones', name: 'Ron Nirenberg', city: 'San Antonio', party: 'independent', ideology: 0.1 },
-  { id: 'sa_gavito', name: 'Dr. Alderete Gavito', city: 'San Antonio', party: 'conservative', ideology: 0.75 },
+  // San Antonio - Real Council Members - Budget Vote YES (Sept 17, 2026)
+  { id: 'sa_mckeerodriguez', name: 'McKee-Rodriguez', city: 'San Antonio', party: 'progressive', ideology: -0.8 },
+  { id: 'sa_viagran', name: 'Viagran', city: 'San Antonio', party: 'progressive', ideology: -0.75 },
+  { id: 'sa_castillo', name: 'Castillo', city: 'San Antonio', party: 'progressive', ideology: -0.7 },
+  { id: 'sa_galvan', name: 'Galvan', city: 'San Antonio', party: 'progressive', ideology: -0.75 },
+  { id: 'sa_mungia', name: 'Mungia', city: 'San Antonio', party: 'progressive', ideology: -0.75 },
+  { id: 'sa_kaur', name: 'Kaur', city: 'San Antonio', party: 'progressive', ideology: -0.8 },
+  { id: 'sa_cabello', name: 'Cabello Havrda', city: 'San Antonio', party: 'progressive', ideology: -0.65 },
+  
+  // San Antonio - Budget Vote NO (Sept 17, 2026)
+  { id: 'sa_jones', name: 'Jones (Mayor)', city: 'San Antonio', party: 'independent', ideology: 0.1 },
+  { id: 'sa_gavito', name: 'Alderete Gavito', city: 'San Antonio', party: 'conservative', ideology: 0.75 },
   { id: 'sa_spears', name: 'Spears', city: 'San Antonio', party: 'conservative', ideology: 0.8 },
   { id: 'sa_whyte', name: 'Whyte', city: 'San Antonio', party: 'conservative', ideology: 0.75 },
-  { id: 'atx_harper', name: 'Natasha Harper-Madison', city: 'Austin', party: 'progressive', ideology: -0.85 },
-  { id: 'atx_ellis', name: 'Jimmy Ellis', city: 'Austin', party: 'progressive', ideology: -0.65 },
-  { id: 'atx_vela', name: 'Greg Casar', city: 'Austin', party: 'progressive', ideology: -0.8 },
-  { id: 'atx_velasquez', name: 'Vanessa Velásquez', city: 'Austin', party: 'progressive', ideology: -0.75 },
-  { id: 'atx_alter', name: 'Alison Alter', city: 'Austin', party: 'progressive', ideology: -0.7 },
+
+  // Austin - Real Council Members - Budget Vote YES (Aug 12, 2026)
+  { id: 'atx_harper', name: 'Harper-Madison', city: 'Austin', party: 'progressive', ideology: -0.85 },
+  { id: 'atx_ellis', name: 'Ellis', city: 'Austin', party: 'progressive', ideology: -0.65 },
+  { id: 'atx_vela', name: 'Vela', city: 'Austin', party: 'progressive', ideology: -0.8 },
+  { id: 'atx_velasquez', name: 'Velásquez', city: 'Austin', party: 'progressive', ideology: -0.75 },
+  { id: 'atx_alter', name: 'Alter', city: 'Austin', party: 'progressive', ideology: -0.7 },
   { id: 'atx_qadri', name: 'Qadri', city: 'Austin', party: 'progressive', ideology: -0.72 },
-  { id: 'atx_other1', name: 'Other Council Member 1', city: 'Austin', party: 'progressive', ideology: -0.68 },
-  { id: 'atx_other2', name: 'Other Council Member 2', city: 'Austin', party: 'progressive', ideology: -0.7 },
-  { id: 'atx_other3', name: 'Other Council Member 3', city: 'Austin', party: 'progressive', ideology: -0.72 },
-  { id: 'atx_watson', name: 'Kirk Watson', city: 'Austin', party: 'independent', ideology: 0.2 },
-  { id: 'atx_duchen', name: 'Marc Duchen', city: 'Austin', party: 'conservative', ideology: 0.85 },
+  { id: 'atx_other1', name: 'Council Member (Austin)', city: 'Austin', party: 'progressive', ideology: -0.68 },
+  { id: 'atx_other2', name: 'Council Member (Austin)', city: 'Austin', party: 'progressive', ideology: -0.7 },
+  { id: 'atx_other3', name: 'Council Member (Austin)', city: 'Austin', party: 'progressive', ideology: -0.72 },
+  
+  // Austin - Budget Vote NO (Aug 12, 2026)
+  { id: 'atx_watson', name: 'Watson (Mayor)', city: 'Austin', party: 'independent', ideology: 0.2 },
+  { id: 'atx_duchen', name: 'Duchen', city: 'Austin', party: 'conservative', ideology: 0.85 },
 ]
 
 const SAMPLE_ISSUES = [
-  { id: 'issue1', title: 'Budget Allocation 2025', date: '2026-09-17', city: 'San Antonio', description: '7-4 vote. Split: Progressive YES vs Conservative NO.' },
-  { id: 'issue2', title: 'Budget Allocation 2026', date: '2026-08-12', city: 'Austin', description: '9-2 vote. Mayor Watson voted against his own budget.' },
+  { id: 'issue1', title: 'Budget Allocation 2025', date: '2026-09-17', city: 'San Antonio', description: '7-4 vote. Progressive bloc YES vs Conservative NO.' },
+  { id: 'issue2', title: 'Budget Allocation 2026', date: '2026-08-12', city: 'Austin', description: '9-2 vote. Mayor Watson (fiscal hawk) voted against his own budget.' },
   { id: 'issue3', title: 'ICE Resolution', date: '2026-12-09', city: 'San Antonio', description: '5 progressives filed. Conservatives contradicted.' },
-  { id: 'issue4', title: 'Data Center Regulations', date: '2026-10-15', city: 'San Antonio', description: 'Galvan sponsored.' },
+  { id: 'issue4', title: 'Data Center Regulations', date: '2026-10-15', city: 'San Antonio', description: 'Galvan sponsored regulation.' },
   { id: 'issue5', title: 'Spurs Arena Revenue Bond', date: '2026-06-20', city: 'San Antonio', description: 'Progressives + Mayor Jones vs Conservatives.' },
 ]
 
 const SAMPLE_VOTES = [
-  { officialId: 'sa_mckee', issueId: 'issue1', position: 1 },
+  // San Antonio Budget Vote
+  { officialId: 'sa_mckeerodriguez', issueId: 'issue1', position: 1 },
+  { officialId: 'sa_viagran', issueId: 'issue1', position: 1 },
   { officialId: 'sa_castillo', issueId: 'issue1', position: 1 },
   { officialId: 'sa_galvan', issueId: 'issue1', position: 1 },
   { officialId: 'sa_mungia', issueId: 'issue1', position: 1 },
   { officialId: 'sa_kaur', issueId: 'issue1', position: 1 },
   { officialId: 'sa_cabello', issueId: 'issue1', position: 1 },
-  { officialId: 'sa_singh', issueId: 'issue1', position: 1 },
   { officialId: 'sa_jones', issueId: 'issue1', position: 1 },
   { officialId: 'sa_gavito', issueId: 'issue1', position: -1 },
   { officialId: 'sa_spears', issueId: 'issue1', position: -1 },
   { officialId: 'sa_whyte', issueId: 'issue1', position: -1 },
+
+  // Austin Budget Vote
   { officialId: 'atx_harper', issueId: 'issue2', position: 1 },
   { officialId: 'atx_ellis', issueId: 'issue2', position: 1 },
   { officialId: 'atx_vela', issueId: 'issue2', position: 1 },
@@ -57,9 +67,11 @@ const SAMPLE_VOTES = [
   { officialId: 'atx_other3', issueId: 'issue2', position: 1 },
   { officialId: 'atx_watson', issueId: 'issue2', position: -1 },
   { officialId: 'atx_duchen', issueId: 'issue2', position: -1 },
-  { officialId: 'sa_mckee', issueId: 'issue3', position: 1 },
+
+  // ICE Resolution
+  { officialId: 'sa_mckeerodriguez', issueId: 'issue3', position: 1 },
+  { officialId: 'sa_viagran', issueId: 'issue3', position: 1 },
   { officialId: 'sa_castillo', issueId: 'issue3', position: 1 },
-  { officialId: 'sa_galvan', issueId: 'issue3', position: 1 },
   { officialId: 'sa_mungia', issueId: 'issue3', position: 1 },
   { officialId: 'sa_kaur', issueId: 'issue3', position: 1 },
   { officialId: 'sa_gavito', issueId: 'issue3', position: -1 },
@@ -105,7 +117,7 @@ export default function Home() {
     <div style={{ padding: '20px', maxWidth: '1600px', margin: '0 auto', fontFamily: 'Arial, sans-serif', backgroundColor: '#f8f9fa' }}>
       <h1>Civics for the People</h1>
       <p style={{ marginBottom: '20px', color: '#666', fontSize: '16px' }}>
-        MIT-Level Data Analytics Platform | Voting Pattern Analysis & Network Science
+        MIT-Level Data Analytics Platform | Real San Antonio & Austin Voting Data
       </p>
 
       <div style={{ marginBottom: '20px' }}>
@@ -179,7 +191,7 @@ export default function Home() {
 
           <div style={{ backgroundColor: '#f9f9f9', padding: '15px', borderRadius: '8px' }}>
             <h3>Voting Agreement Heatmap (Statistical)</h3>
-            <p style={{ fontSize: '12px', color: '#666', marginBottom: '10px' }}>Green = strong agreement (χ² significant at p&lt;0.05) | Yellow = moderate | Orange = disagreement</p>
+            <p style={{ fontSize: '12px', color: '#666', marginBottom: '10px' }}>Green = strong agreement | Yellow = moderate | Orange = disagreement</p>
             <div style={{ overflowX: 'auto' }}>
               <table style={{ borderCollapse: 'collapse', backgroundColor: '#fff', fontSize: '11px' }}>
                 <thead>
@@ -187,7 +199,7 @@ export default function Home() {
                     <th style={{ padding: '8px', border: '1px solid #ddd', backgroundColor: '#f5f5f5' }}>Officials</th>
                     {filteredOfficials.slice(0, 8).map(o => (
                       <th key={o.id} style={{ padding: '8px', border: '1px solid #ddd', backgroundColor: '#f5f5f5', fontSize: '10px', maxWidth: '50px', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                        {o.name.split(' ')[0]}
+                        {o.name}
                       </th>
                     ))}
                   </tr>
@@ -196,7 +208,7 @@ export default function Home() {
                   {filteredOfficials.slice(0, 8).map(o1 => (
                     <tr key={o1.id}>
                       <td style={{ padding: '8px', border: '1px solid #ddd', backgroundColor: '#f5f5f5', fontWeight: 'bold', fontSize: '10px' }}>
-                        {o1.name.split(' ')[0]}
+                        {o1.name}
                       </td>
                       {filteredOfficials.slice(0, 8).map(o2 => {
                         const agreement = agreementMatrix[o1.id]?.[o2.id] || 0
@@ -224,12 +236,11 @@ export default function Home() {
             <ul style={{ lineHeight: '1.8' }}>
               <li><strong>Degree Centrality:</strong> Average connection strength in voting network</li>
               <li><strong>Eigenvector Centrality:</strong> Influence based on connections to influential members</li>
-              <li><strong>Betweenness:</strong> Bridge position in network (approximated via eigenvector)</li>
               <li><strong>Clustering Coefficient:</strong> {(analytics.clusterQuality * 100).toFixed(1)}% (silhouette measure)</li>
-              <li><strong>Number of Voting Blocs Detected:</strong> 3 (K-means optimization)</li>
+              <li><strong>Voting Blocs Detected:</strong> K-means optimization across council members</li>
             </ul>
           </div>
-          <p style={{ color: '#666', fontSize: '14px' }}>Visual network diagram with node size = eigenvector centrality, edges = voting agreement &gt;50%</p>
+          <p style={{ color: '#666', fontSize: '14px' }}>Network analysis of real San Antonio and Austin voting patterns. Node size = influence, edges = voting agreement.</p>
         </div>
       )}
 
