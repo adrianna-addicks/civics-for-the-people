@@ -1,15 +1,15 @@
 import Link from 'next/link'
 import { formatDate, result, type Vote } from '../lib/council'
 import { Badge } from './Badge'
-import { outcomeSeal, Seal } from './Seal'
+import { Medal, outcomeMedal } from './Medal'
 
 export function DecisionRow({ vote }: { vote: Vote }) {
-  const seal = outcomeSeal(vote)
+  const medal = outcomeMedal(vote)
   return (
-    <li className={`coupon ${seal.tone}`}>
+    <li className={`card ${medal.tone}`}>
       <div className="stub">
         <p className="sr">{result(vote)}</p>
-        <div aria-hidden="true"><Seal {...seal} /></div>
+        <div aria-hidden="true"><Medal {...medal} /></div>
       </div>
       <div className="face">
         <p className="date">{formatDate(vote.date)}</p>

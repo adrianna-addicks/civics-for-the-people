@@ -3,8 +3,8 @@ import Link from 'next/link'
 import { Badge } from '../../components/Badge'
 import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
+import { Medal, outcomeMedal } from '../../components/Medal'
 import { Reasons } from '../../components/Reasons'
-import { outcomeSeal, Seal } from '../../components/Seal'
 import { SixLine } from '../../components/SixLine'
 import { Sources } from '../../components/Sources'
 import { called, data, EVIDENCE, evidenceOf, formatDate, membersOf, result, slug, type Vote } from '../../lib/council'
@@ -27,13 +27,13 @@ export default function Decision({ id }: { id: string }) {
   return (
     <Layout title={vote.title} path={`/decisions/${id}`} description={`${vote.description} ${result(vote)}, ${formatDate(vote.date)}. Who voted for it, why, and what happened next.`}>
       <p className="crumb"><Link href="/decisions">Decisions</Link> <span>{vote.city}, {formatDate(vote.date)}</span></p>
-      <div className="certificate plate">
+      <div className="sheet plate">
         <div>
           <h1>{vote.title}</h1>
           <p className="intro">{vote.description}</p>
           <p className="verdict"><strong className="sr">{result(vote)}</strong>{vote.tally.abstain > 0 && <span>{vote.tally.abstain} abstained</span>}<Badge vote={vote} /></p>
         </div>
-        <div aria-hidden="true"><Seal size="large" {...outcomeSeal(vote)} /></div>
+        <div aria-hidden="true"><Medal size="large" {...outcomeMedal(vote)} /></div>
       </div>
 
       <div className="facts">

@@ -9,7 +9,7 @@
     "build": "node scripts/check-data.mjs && next build && node scripts/sitemap.mjs"
   },
   "dependencies": {
-    "@fontsource/bodoni-moda": "^6.0.0",
+    "@fontsource/lilita-one": "^6.0.0",
     "@fontsource/overpass": "^5.0.0",
     "next": "^14.2.0",
     "react": "^18.2.0",

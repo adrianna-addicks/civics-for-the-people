@@ -28,7 +28,7 @@ export function Members({ members, votes, open, onOpen }: Props) {
                 <div className="profile">
                   {m.status && <div><p>{m.status}</p>{m.statusSource && <Sources items={[m.statusSource]} />}</div>}
                   {said.length > 0 ? (
-                    <ul className="coupons">
+                    <ul className="cards-list">
                       {said.map((v) => <MemberVote key={v.id} vote={v} id={m.id} />)}
                     </ul>
                   ) : <p>No statements on these votes have been added yet.</p>}

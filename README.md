@@ -49,6 +49,6 @@ Pushing `main` deploys to Vercel. Pushing any other branch makes a separate prev
 
 MIT
 
-## Engraved artwork
+## Cut-paper artwork
 
-The borders, seals and wheels in `public/ornament` are drawn by `python3 scripts/ornament.py`. They are original decoration, not copies of a real certificate or a city seal.
+The banners, flowers, medals and frames in `public/papel` are drawn by `python3 scripts/papel.py`. Cobalt and lemon mean yes and no and nothing else. Passed and failed have their own medals.

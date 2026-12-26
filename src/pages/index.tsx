@@ -66,7 +66,7 @@ export default function Home() {
 
       <section aria-labelledby="recent">
         <h2 id="recent">Recent split decisions</h2>
-        <ul className="coupons">{votes.slice(0, 5).map((v) => <DecisionRow key={v.id} vote={v} />)}</ul>
+        <ul className="cards-list">{votes.slice(0, 5).map((v) => <DecisionRow key={v.id} vote={v} />)}</ul>
         <p><Link href="/decisions">See every decision on file</Link></p>
       </section>
 
