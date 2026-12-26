@@ -91,6 +91,7 @@ export default function Home() {
             </p>
             <p>Two members agree when both vote yes, both vote no or both abstain. Absences do not count. Voting alike does not show that members worked together.</p>
             <p>Votes come from city minutes and vote sheets.{sa && ' The December 17, 2026 votes come from news coverage until the city posts its minutes.'} Statements are paraphrased; follow the source for the full record.</p>
+            <p>Civics for the People is run by Adrianna Addicks, a San Antonio resident.</p>
             <p>Updated {formatDate(data.asOf)}. <a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
           </div>
         </section>
