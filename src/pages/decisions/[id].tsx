@@ -1,13 +1,12 @@
 import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
-import { Badge } from '../../components/Badge'
 import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
-import { Medal, outcomeMedal } from '../../components/Medal'
+import { Paddles } from '../../components/Paddles'
 import { Reasons } from '../../components/Reasons'
-import { SixLine } from '../../components/SixLine'
+import { Receipt } from '../../components/Receipt'
 import { Sources } from '../../components/Sources'
-import { called, data, EVIDENCE, evidenceOf, formatDate, membersOf, result, slug, type Vote } from '../../lib/council'
+import { called, data, EVIDENCE, evidenceOf, formatDate, headline, membersOf, result, slug, type Vote } from '../../lib/council'
 
 const KIND: Record<string, string> = {
   Motion: 'A motion is a request for council to act. If it fails, nothing changes.',
@@ -25,27 +24,21 @@ export default function Decision({ id }: { id: string }) {
   const away = members.filter((m) => !['yes', 'no', 'abstain'].includes(vote.votes[m.id]) && vote.temporary?.holds !== m.id)
   const e = evidenceOf(vote)
   return (
-    <Layout title={vote.title} path={`/decisions/${id}`} description={`${vote.description} ${result(vote)}, ${formatDate(vote.date)}. Who voted for it, why, and what happened next.`}>
-      <p className="crumb"><Link href="/decisions">Decisions</Link> <span>{vote.city}, {formatDate(vote.date)}</span></p>
-      <div className="sheet plate">
+    <Layout title={headline(vote) === vote.title ? vote.title : `${headline(vote)}: ${vote.title}`} path={`/decisions/${id}`} description={`${vote.description} ${result(vote)}, ${formatDate(vote.date)}. Who voted for it, why, and what happened next.`}>
+      <div className="band story-top">
         <div>
-          <h1>{vote.title}</h1>
+          <p className="crumb"><Link href="/decisions">Decisions</Link> <span>{vote.city}, {formatDate(vote.date)}</span></p>
+          <h1>{headline(vote)}</h1>
+          <p className="plainly">{vote.title}</p>
           <p className="intro">{vote.description}</p>
-          <p className="verdict"><strong className="sr">{result(vote)}</strong>{vote.tally.abstain > 0 && <span>{vote.tally.abstain} abstained</span>}<Badge vote={vote} /></p>
+          {vote.instrument && <p className="note">{KIND[vote.instrument]}{vote.number && ` City number ${vote.number}.`}</p>}
         </div>
-        <div aria-hidden="true"><Medal size="large" {...outcomeMedal(vote)} /></div>
-      </div>
-
-      <div className="facts">
-        {vote.instrument && <div><h2>What kind of vote was it?</h2><p>{KIND[vote.instrument]}{vote.number && ` City number ${vote.number}.`}</p></div>}
-        <div><h2>What did it do?</h2><p>{vote.outcome}</p></div>
-        {vote.didNot && <div><h2>What did it not do?</h2><p>{vote.didNot}</p></div>}
-        <div><h2>What happened next?</h2><p>{vote.next ?? 'Not tracked yet. This page does not know whether the decision has been carried out.'}</p></div>
+        <Receipt vote={vote} />
       </div>
 
       <section aria-labelledby="who">
         <h2 id="who">Who voted for it, and why</h2>
-        <SixLine vote={vote} members={members} />
+        <div className="stage"><Paddles vote={vote} members={members} /></div>
         {vote.temporary && <p>{vote.temporary.seat} was held that day by a temporary member, {vote.temporary.name}.</p>}
         {away.length > 0 && <p>Did not vote: {away.map((m) => `${called(m.id)} (${vote.votes[m.id] === 'recused' ? 'stepped aside' : vote.votes[m.id]})`).join(', ')}. That is not a no vote.</p>}
         {vote.note && <p>{vote.note}</p>}
@@ -56,7 +49,7 @@ export default function Decision({ id }: { id: string }) {
         <section aria-labelledby="same">
           <h2 id="same">Part of the same debate</h2>
           <p>These votes happened the same day on the same subject. They are linked, so they are not separate proof of a pattern.</p>
-          <ul className="plain">{same.map((v) => <li key={v.id}><Link href={`/decisions/${v.id}`}>{v.title}</Link>, {result(v).toLowerCase()}</li>)}</ul>
+          <ul className="plain">{same.map((v) => <li key={v.id}><Link href={`/decisions/${v.id}`}>{headline(v)}</Link> ({v.title}), {result(v).toLowerCase()}</li>)}</ul>
         </section>
       )}
 

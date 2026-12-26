@@ -13,9 +13,9 @@ export default function District({ n }: { n: number }) {
   const { box, districts } = MAPS['San Antonio']
   return (
     <Layout title={`District ${n}`} path={`/districts/${n}`} description={`How San Antonio’s District ${n} seat voted when the council split, and who holds it.`}>
-      <p className="crumb"><Link href="/districts">Districts</Link> <span>San Antonio</span></p>
-      <div className="sheet district-head">
+      <div className="band district-head">
         <div>
+          <p className="crumb"><Link href="/districts">Districts</Link> <span>San Antonio</span></p>
           <h1>District {n}</h1>
           <p className="intro">Represented by <Link href={`/members/${slug(member.id)}`}>{fullName(member)}</Link> on the 2025–2029 council.</p>
           <p>Not your district? <a href={LOOKUP['San Antonio']} target="_blank" rel="noreferrer">Look up your address on the city’s site</a></p>
@@ -29,7 +29,7 @@ export default function District({ n }: { n: number }) {
       <section aria-labelledby="seat">
         <h2 id="seat">How this seat voted</h2>
         <p className="lede">{votes.length} votes that split the council, from {meetings(votes)} meetings. They were picked because they divided members, so they are not the seat’s full record.</p>
-        <ul className="cards-list">
+        <ul className="entries">
           {votes.map((v) => <MemberVote key={v.id} vote={v} id={member.id} seat={seatVote(v, member.id)} />)}
         </ul>
       </section>

@@ -12,7 +12,7 @@ const ORDER = { before: 'Before the 2025 vote', after: 'After the 2025 vote', mi
 export default function Arena() {
   return (
     <Layout title="The Spurs arena case file" path="/arena" image="/share-arena.png" description="A $1.3 billion arena at Hemisfair: what has been proposed, approved, signed and paid, with every source.">
-      <div className="sheet">
+      <div className="band">
         <p className="crumb"><span>Case file</span> <span>Checked {formatDate(VERIFIED)}</span></p>
         <h1>The Spurs arena</h1>
         <p className="intro">A $1.3 billion arena planned for Hemisfair. Council approved the outline in 2025. The contracts that would make it binding still need a vote.</p>

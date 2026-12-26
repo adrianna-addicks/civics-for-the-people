@@ -49,6 +49,8 @@ Pushing `main` deploys to Vercel. Pushing any other branch makes a separate prev
 
 MIT
 
-## Cut-paper artwork
+## Look
 
-The banners, flowers, medals and frames in `public/papel` are drawn by `python3 scripts/papel.py`. Cobalt and lemon mean yes and no and nothing else. Passed and failed have their own medals.
+Receipts and paddles. `Receipt.tsx` sums up each decision, `Paddles.tsx` shows the vote, and `Tab.tsx` is the cover art. Solid navy means yes and outlined white means no.
+
+Headlines are in `src/data/headlines.json`. Change one there and it changes everywhere. A vote with no headline uses its plain title.

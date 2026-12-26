@@ -1,4 +1,5 @@
 import raw from '../data/council.json'
+import headlines from '../data/headlines.json'
 
 export type City = 'San Antonio' | 'Austin'
 export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave'
@@ -49,6 +50,9 @@ export const seatVote = (v: Vote, id: string): Position => (v.temporary?.holds =
 export const kindOf = (p: Position) => (took(p) ? p : 'absent') as 'yes' | 'no' | 'abstain' | 'absent'
 
 export const result = (v: Vote) => `${v.passed ? 'Passed' : 'Failed'} ${v.tally.yes}\u2060–\u2060${v.tally.no}`
+
+/** The magazine headline. The plain title is always shown with it. */
+export const headline = (v: Vote) => (headlines as Record<string, string>)[v.id] ?? v.title
 
 export const describe = (p: Position) =>
   ({ yes: 'Voted yes', no: 'Voted no', abstain: 'Abstained', absent: 'Did not vote', recused: 'Recused', 'on leave': 'On leave' })[p]

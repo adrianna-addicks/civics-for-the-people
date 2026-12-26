@@ -20,7 +20,7 @@ export default function Decisions() {
         {[null, ...topics].map((t) => <button key={t ?? 'all'} aria-pressed={t === topic} onClick={() => setTopic(t)}>{t ?? 'All subjects'}</button>)}
       </div>
       <p className="note" aria-live="polite">{shown.length} votes, {formatDate(shown[shown.length - 1].date)} to {formatDate(shown[0].date)}. Selected because they split the council; not a full voting record.</p>
-      <ul className="cards-list">{shown.map((v) => <DecisionRow key={v.id} vote={v} />)}</ul>
+      <ul className="entries">{shown.map((v) => <DecisionRow key={v.id} vote={v} />)}</ul>
     </Layout>
   )
 }

@@ -5,7 +5,8 @@ import { DecisionRow } from '../components/DecisionRow'
 import { Kpi } from '../components/Kpi'
 import { Layout } from '../components/Layout'
 import { Ladder } from '../components/Ladder'
-import { byCity, data, meetings, slug } from '../lib/council'
+import { Tab } from '../components/Tab'
+import { byCity, data, districtNumber, fullName, meetings, membersOf, slug } from '../lib/council'
 
 const votes = byCity('San Antonio')
 const close = votes.filter((v) => Math.abs(v.tally.yes - v.tally.no) === 1)
@@ -34,21 +35,41 @@ export default function Home() {
 
   return (
     <Layout title="Civics for the People" path="/" description="Find out who represents you, what they voted for, what it costs, and what happens after a decision is made." className="home">
-      <div className="hero">
-        <h1>You live here. You should know how it works.</h1>
-        <p>Find out who represents you, what they voted for, what it costs, and what happens after a decision is made.</p>
-        <p className="go"><Link href="/districts" className="primary">Find your district</Link><Link href="/quiz">Or take a seat at City Hall</Link></p>
+      <div className="band cover">
+        <div className="cover-words">
+          <h1>You live here. You should know how it works.</h1>
+          <div>
+            <h2><Link href="/arena">Who’s Picking Up the Check?</Link></h2>
+            <p>The Spurs want a new downtown arena. Here is who would pay, and how much of it is settled.</p>
+            <p className="go"><Link href="/arena" className="primary">Open the arena case file</Link><Link href="/districts">Find your district</Link></p>
+          </div>
+        </div>
+        <Tab />
       </div>
 
-      <section aria-labelledby="start">
-        <h2 id="start">Start with your question</h2>
+      <section aria-labelledby="start" className="band questions">
+        <h2 id="start">What Do You Want to Know?</h2>
         <ul className="start">
           {START.map(([href, q, a]) => <li key={href}><Link href={href}><span className="q">{q}</span><span className="a">{a}</span></Link></li>)}
         </ul>
       </section>
 
+      <section aria-labelledby="seats">
+        <h2 id="seats">Who Works for You</h2>
+        <p className="lede">Ten districts, ten votes. Mayor Gina Ortiz Jones is elected by the whole city and holds the eleventh.</p>
+        <ul className="directory">
+          {membersOf('San Antonio').filter((m) => districtNumber(m)).map((m) => <li key={m.id}><Link href={`/districts/${districtNumber(m)}`}><span className="number">{districtNumber(m)}</span><span>{fullName(m)}</span></Link></li>)}
+        </ul>
+      </section>
+
+      <section aria-labelledby="recent">
+        <h2 id="recent">They Didn’t All Agree</h2>
+        <ul className="entries">{votes.slice(0, 5).map((v) => <DecisionRow key={v.id} vote={v} />)}</ul>
+        <p><Link href="/decisions">See every decision on file</Link></p>
+      </section>
+
       <section aria-labelledby="numbers">
-        <h2 id="numbers">What is on file so far</h2>
+        <h2 id="numbers">What’s on File</h2>
         <div className="kpis">
           <Kpi value={`${votes.length}`} label={`votes that split San Antonio’s council, from ${meetings(votes)} meetings`}
             how="Votes since August 2025 where members divided on the arena, the budget, data centers, the censure of the mayor or immigration, and a named roll call could be found."
@@ -64,14 +85,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section aria-labelledby="recent">
-        <h2 id="recent">Recent split decisions</h2>
-        <ul className="cards-list">{votes.slice(0, 5).map((v) => <DecisionRow key={v.id} vote={v} />)}</ul>
-        <p><Link href="/decisions">See every decision on file</Link></p>
-      </section>
-
       <section aria-labelledby="after">
-        <h2 id="after">The vote was only the beginning</h2>
+        <h2 id="after">A Yes Isn’t a Check</h2>
         <p className="lede">Approving a project and paying for it are different things. Here is how far each piece of the arena money has actually gone.</p>
         <Ladder />
         <p><Link href="/arena">Open the arena case file</Link></p>

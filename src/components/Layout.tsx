@@ -30,7 +30,7 @@ export function Layout({ title, description, path, image = '/share.png', childre
         <meta name="twitter:card" content="summary_large_image" />
       </Head>
       <a className="skip" href="#main">Skip to the page</a>
-      <div className="masthead"><div className="masthead-in">
+      <div className={path === '/' ? 'masthead cover-top' : 'masthead'}><div className="masthead-in">
         <Link href="/" className="wordmark">Civics for the People</Link>
         <nav aria-label="Main">
           {NAV.map(([href, label]) => <Link key={href} href={href} aria-current={at === href || at.startsWith(`${href}/`) ? 'page' : undefined}>{label}</Link>)}

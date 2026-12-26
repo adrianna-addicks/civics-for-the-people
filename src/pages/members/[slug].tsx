@@ -2,7 +2,6 @@ import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
 import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
-import { Medal } from '../../components/Medal'
 import { MemberVote } from '../../components/MemberVote'
 import { Sources } from '../../components/Sources'
 import { byCity, called, data, districtNumber, fullName, meetings, membersOf, seatLabel, sharedVotes, slug, strength, type Position } from '../../lib/council'
@@ -19,13 +18,13 @@ export default function Member({ id }: { id: string }) {
   const counts: [string, number][] = [['Voted yes', n('yes')], ['Voted no', n('no')], ['Abstained', n('abstain')], ['Stepped aside', n('recused')], ['On leave', n('on leave')], ['Absent', n('absent')], ['Seat held by someone else', notSeated]]
   return (
     <Layout title={fullName(m)} path={`/members/${slug(id)}`} description={`How ${fullName(m)} voted when the ${m.city} council split, what they said, and where to check it.`}>
-      <p className="crumb"><Link href={m.city === 'Austin' ? '/votes#austin' : '/districts'}>{m.city}</Link> <span>{seatLabel(m)}</span></p>
-      <div className="sheet plate">
+      <div className="band plate">
         <div>
+          <p className="crumb"><Link href={m.city === 'Austin' ? '/votes#austin' : '/districts'}>{m.city}</Link> <span>{seatLabel(m)}</span></p>
           <h1>{fullName(m)}</h1>
           <p className="intro">Took part in {took} of {votes.length} votes that split the {m.city} council, from {meetings(votes)} meetings.{m.city === 'San Antonio' && d > 0 && <> <Link href={`/districts/${d}`}>See District {d}</Link></>}</p>
         </div>
-        <div aria-hidden="true"><Medal size="large" tone="seat" big={d > 0 ? `${d}` : 'Mayor'} small={d > 0 ? 'District' : undefined} /></div>
+        <p className="number" aria-hidden="true">{d > 0 ? d : 'M'}</p>
       </div>
       {m.status && <div className="status"><p>{m.status}</p>{m.statusSource && <Sources items={[m.statusSource]} />}</div>}
 
@@ -40,7 +39,7 @@ export default function Member({ id }: { id: string }) {
         {topics.map((t) => (
           <div key={t} className="topic">
             <h3>{t}</h3>
-            <ul className="cards-list">
+            <ul className="entries">
               {votes.filter((v) => (v.topic ?? 'Other') === t).map((v) => <MemberVote key={v.id} vote={v} id={id} />)}
             </ul>
           </div>

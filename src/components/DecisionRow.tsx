@@ -1,21 +1,16 @@
 import Link from 'next/link'
-import { formatDate, result, type Vote } from '../lib/council'
+import { formatDate, headline, result, type Vote } from '../lib/council'
 import { Badge } from './Badge'
-import { Medal, outcomeMedal } from './Medal'
 
 export function DecisionRow({ vote }: { vote: Vote }) {
-  const medal = outcomeMedal(vote)
   return (
-    <li className={`card ${medal.tone}`}>
-      <div className="stub">
-        <p className="sr">{result(vote)}</p>
-        <div aria-hidden="true"><Medal {...medal} /></div>
-      </div>
-      <div className="face">
-        <p className="date">{formatDate(vote.date)}</p>
-        <h3><Link href={`/decisions/${vote.id}`}>{vote.title}</Link></h3>
-        <p className="what-it-was">{vote.description}</p>
-        <p className="record"><Badge vote={vote} /></p>
+    <li className="entry">
+      <p className={`chit ${vote.passed ? 'passed' : 'failed'}`}><span className="sr">{result(vote)}</span><span aria-hidden="true">{vote.passed ? 'Passed' : 'Failed'}<strong>{vote.tally.yes}{'\u2060\u2013\u2060'}{vote.tally.no}</strong></span></p>
+      <div>
+        <h3><Link href={`/decisions/${vote.id}`}>{headline(vote)}</Link></h3>
+        <p className="plainly">{vote.title}</p>
+        <p>{vote.description}</p>
+        <p className="date">{formatDate(vote.date)} <Badge vote={vote} /></p>
       </div>
     </li>
   )
