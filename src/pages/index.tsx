@@ -1,7 +1,10 @@
 import Head from 'next/head'
 import { useEffect, useMemo, useState } from 'react'
+import Link from 'next/link'
 import { ArenaStory } from '../components/ArenaStory'
+import { DistrictMap } from '../components/DistrictMap'
 import { Members } from '../components/Members'
+import { MemberLine } from '../components/MemberLine'
 import { RollCall } from '../components/RollCall'
 import { Threads } from '../components/Threads'
 import { CITIES, data, formatDate, slug, type City } from '../lib/council'
@@ -39,6 +42,15 @@ export default function Home() {
   const address = (hash: string) => window.history.replaceState(null, '', `#${hash}`)
   const choose = (c: City) => { setCity(c); setSelected(null); setVote(null); setMember(null); address(slug(c)) }
   const openVote = (id: string | null) => { setVote(id); address(id ?? slug(city)) }
+  const showVote = (id: string) => {
+    openVote(id)
+    requestAnimationFrame(() => requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ block: 'center' })))
+  }
+  // Tapping a district opens its member's line, just below the map.
+  const follow = (id: string) => {
+    setSelected(id)
+    requestAnimationFrame(() => document.getElementById('follow')?.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }))
+  }
   const openMember = (id: string | null) => { setMember(id); address(id ? `member-${slug(id)}` : slug(city)) }
 
   const votes = useMemo(() => data.votes.filter((v) => v.city === city).sort((a, b) => b.date.localeCompare(a.date)), [city])
@@ -69,8 +81,11 @@ export default function Home() {
           <p className="intro">
             {votes.length} selected votes that split the {city} City Council, {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}. How each member voted, and what they said.
           </p>
+          {sa && <p className="more"><Link href="/quiz">How would you have voted?</Link> Five questions.</p>}
         </header>
 
+        {sa && <DistrictMap members={members} votes={votes} selected={selected} onSelect={follow} />}
+        <MemberLine members={members} votes={votes} selected={selected} onSelect={setSelected} onOpen={showVote} />
         <Threads key={city} members={members} votes={votes} selected={selected} onSelect={setSelected} />
         {sa && <ArenaStory steps={data.arena} votes={votes} />}
         <RollCall members={members} votes={votes} selected={selected} onSelect={setSelected} open={vote} onOpen={openVote} />
@@ -92,6 +107,7 @@ export default function Home() {
             <p>Two members agree when both vote yes, both vote no or both abstain. Absences do not count. Voting alike does not show that members worked together.</p>
             <p>Votes come from city minutes and vote sheets.{sa && ' The December 17, 2026 votes come from news coverage until the city posts its minutes.'} Statements are paraphrased; follow the source for the full record.</p>
             <p>Civics for the People is run by Adrianna Addicks, a San Antonio resident.</p>
+            {sa && <p>District shapes are simplified from the city’s boundary file.</p>}
             <p>Updated {formatDate(data.asOf)}. <a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
           </div>
         </section>

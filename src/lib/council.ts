@@ -6,7 +6,9 @@ export interface Source { label: string; url: string }
 export interface Official { id: string; name: string; city: City; seat: string; status: string | null; statusSource: Source | null }
 export interface Statement { who: string; text: string; source: Source }
 export interface Vote {
-  id: string; city: City; date: string; topic: string | null; title: string; description: string
+  id: string; city: City; date: string; topic: string | null; title: string; short: string; description: string
+  /** Someone who held a seat that day but is not on today's council. */
+  temporary?: { name: string; seat: string; holds: string; vote: Position }
   outcome: string; note: string | null; passed: boolean; official: boolean
   tally: { yes: number; no: number; abstain: number }
   votes: Record<string, Position>; said: Statement[]; sources: Source[]
@@ -30,6 +32,13 @@ export function agreement(a: string, b: string, votes: Vote[]) {
   const same = shared.filter((v) => v.votes[a] === v.votes[b]).length
   return { same, shared: shared.length, rate: shared.length ? same / shared.length : 0 }
 }
+
+/** How a seat voted, counting whoever held it that day. */
+export const seatVote = (v: Vote, id: string): Position => (v.temporary?.holds === id ? v.temporary.vote : v.votes[id])
+
+export const kindOf = (p: Position) => (took(p) ? p : 'absent') as 'yes' | 'no' | 'abstain' | 'absent'
+
+export const result = (v: Vote) => `${v.passed ? 'Passed' : 'Failed'} ${v.tally.yes}\u2060–\u2060${v.tally.no}`
 
 export const describe = (p: Position) =>
   ({ yes: 'Voted yes', no: 'Voted no', abstain: 'Abstained', absent: 'Did not vote', recused: 'Recused', 'on leave': 'On leave' })[p]

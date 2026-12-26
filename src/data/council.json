@@ -217,7 +217,8 @@
     }
    ],
    "topic": "Budget",
-   "said": []
+   "said": [],
+   "short": "Buy I-35 building"
   },
   {
    "id": "au-2026-05-07-homes",
@@ -254,7 +255,8 @@
     }
    ],
    "topic": "Housing",
-   "said": []
+   "said": [],
+   "short": "Two- and three-unit homes"
   },
   {
    "id": "au-2026-05-21-density",
@@ -291,7 +293,8 @@
     }
    ],
    "topic": "Housing",
-   "said": []
+   "said": [],
+   "short": "Density bonus"
   },
   {
    "id": "au-2026-05-21-height",
@@ -328,7 +331,8 @@
     }
    ],
    "topic": "Housing",
-   "said": []
+   "said": [],
+   "short": "Bonus: extra height"
   },
   {
    "id": "au-2026-05-28-policy",
@@ -369,7 +373,8 @@
     }
    ],
    "topic": "Budget",
-   "said": []
+   "said": [],
+   "short": "Looser money rules"
   },
   {
    "id": "au-2026-05-28-bondpkg",
@@ -406,7 +411,8 @@
     }
    ],
    "topic": "Budget",
-   "said": []
+   "said": [],
+   "short": "Bond package"
   },
   {
    "id": "au-2026-07-23-dogshead",
@@ -443,7 +449,8 @@
     }
    ],
    "topic": "Development",
-   "said": []
+   "said": [],
+   "short": "Dog’s Head zone"
   },
   {
    "id": "au-2026-07-23-dogsplan",
@@ -480,7 +487,8 @@
     }
    ],
    "topic": "Development",
-   "said": []
+   "said": [],
+   "short": "Dog’s Head plan"
   },
   {
    "id": "au-2026-07-23-fourunit",
@@ -517,7 +525,8 @@
     }
    ],
    "topic": "Housing",
-   "said": []
+   "said": [],
+   "short": "Four-unit housing"
   },
   {
    "id": "au-2026-08-04-bond",
@@ -567,7 +576,8 @@
       "url": "https://theaustinindependent.org/council-presents-voters-with-difficult-choice-on-bonds-for-parks-and-libraries-plus-a-lesson-on-how-to-comply-with-financial-policies/"
      }
     }
-   ]
+   ],
+   "short": "Parks and libraries bond"
   },
   {
    "id": "au-2026-08-12-reserves",
@@ -617,7 +627,8 @@
       "url": "https://www.yahoo.com/news/politics/articles/divided-austin-council-passes-6-163129893.html"
      }
     }
-   ]
+   ],
+   "short": "Reserves for libraries"
   },
   {
    "id": "au-2026-08-12-911",
@@ -683,7 +694,8 @@
       "url": "https://www.kut.org/austin/2026-08-12/austin-city-budget-cuts-social-services-tx-property-taxes"
      }
     }
-   ]
+   ],
+   "short": "Move 911"
   },
   {
    "id": "au-2026-08-12-budget",
@@ -769,7 +781,8 @@
       "url": "https://theaustinbulletin.com/austin-city-budget-2027/"
      }
     }
-   ]
+   ],
+   "short": "2027 budget"
   },
   {
    "id": "au-2026-08-12-taxrate",
@@ -810,7 +823,8 @@
     }
    ],
    "topic": "Budget",
-   "said": []
+   "said": [],
+   "short": "Tax increase"
   },
   {
    "id": "au-2026-08-12-911fund",
@@ -847,7 +861,8 @@
     }
    ],
    "topic": "911 dispatch",
-   "said": []
+   "said": [],
+   "short": "Cuts for 911 office"
   },
   {
    "id": "sa-2025-08-21-pause",
@@ -891,7 +906,12 @@
      "url": "https://communityimpact.com/san-antonio/north-san-antonio/government/2025/08/08/san-antonio-city-council-backs-spurs-arena-rejects-mayors-pause"
     }
    ],
-   "temporaryMemberVotes": 1,
+   "temporary": {
+    "name": "Leo Castillo-Anguiano",
+    "seat": "District 2",
+    "holds": "McKee-Rodriguez",
+    "vote": "yes"
+   },
    "topic": "Arena",
    "said": [
     {
@@ -918,7 +938,8 @@
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
      }
     }
-   ]
+   ],
+   "short": "Pause the arena"
   },
   {
    "id": "sa-2025-08-21-termsheet",
@@ -962,7 +983,12 @@
      "url": "https://communityimpact.com/san-antonio/north-san-antonio/government/2025/08/08/san-antonio-city-council-backs-spurs-arena-rejects-mayors-pause"
     }
    ],
-   "temporaryMemberVotes": 1,
+   "temporary": {
+    "name": "Leo Castillo-Anguiano",
+    "seat": "District 2",
+    "holds": "McKee-Rodriguez",
+    "vote": "no"
+   },
    "topic": "Arena",
    "said": [
     {
@@ -1021,7 +1047,8 @@
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
      }
     }
-   ]
+   ],
+   "short": "Arena term sheet"
   },
   {
    "id": "sa-2026-02-27-censure",
@@ -1115,7 +1142,8 @@
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={63D680F0-7B19-4ACE-94C7-67B0D0570FDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
      }
     }
-   ]
+   ],
+   "short": "Censure the mayor"
   },
   {
    "id": "sa-2026-08-17-ballot",
@@ -1233,7 +1261,8 @@
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
      }
     }
-   ]
+   ],
+   "short": "Arena on the ballot"
   },
   {
    "id": "sa-2026-09-10-land",
@@ -1307,7 +1336,8 @@
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
      }
     }
-   ]
+   ],
+   "short": "Arena land"
   },
   {
    "id": "sa-2026-09-10-amend",
@@ -1361,7 +1391,8 @@
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
      }
     }
-   ]
+   ],
+   "short": "Midtown housing"
   },
   {
    "id": "sa-2026-09-17-delay",
@@ -1431,7 +1462,8 @@
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
      }
     }
-   ]
+   ],
+   "short": "Delay the budget"
   },
   {
    "id": "sa-2026-09-17-police",
@@ -1489,7 +1521,8 @@
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
      }
     }
-   ]
+   ],
+   "short": "10 police officers"
   },
   {
    "id": "sa-2026-09-17-budget",
@@ -1623,7 +1656,8 @@
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
      }
     }
-   ]
+   ],
+   "short": "Budget and tax rise"
   },
   {
    "id": "sa-2026-09-17-guardian",
@@ -1660,7 +1694,8 @@
     }
    ],
    "topic": "Budget",
-   "said": []
+   "said": [],
+   "short": "Guardian House"
   },
   {
    "id": "sa-2026-09-17-fees",
@@ -1697,7 +1732,8 @@
     }
    ],
    "topic": "Budget",
-   "said": []
+   "said": [],
+   "short": "City fees"
   },
   {
    "id": "sa-2026-10-29-dc-mayor",
@@ -1734,7 +1770,8 @@
     }
    ],
    "topic": "Data centers",
-   "said": []
+   "said": [],
+   "short": "Stricter data center rules"
   },
   {
    "id": "sa-2026-10-29-dc-whyte",
@@ -1771,7 +1808,8 @@
     }
    ],
    "topic": "Data centers",
-   "said": []
+   "said": [],
+   "short": "Looser data center rules"
   },
   {
    "id": "sa-2026-10-29-dc",
@@ -1825,7 +1863,8 @@
       "url": "https://www.tpr.org/government-politics/2026-10-29/san-antonio-leaders-will-now-have-to-ok-every-new-data-center"
      }
     }
-   ]
+   ],
+   "short": "Data center rules"
   },
   {
    "id": "sa-2026-12-17-fourth",
@@ -1875,7 +1914,8 @@
       "url": "https://www.ksat.com/news/local/2026/12/17/san-antonio-council-calls-to-abolish-ice-get-more-info-on-sapd-interactions-with-ice/"
      }
     }
-   ]
+   ],
+   "short": "Fourth Amend­ment"
   },
   {
    "id": "sa-2026-12-17-abolish",
@@ -1945,7 +1985,8 @@
       "url": "https://www.tpr.org/government-politics/2026-12-17/san-antonio-city-council-approves-three-ice-opposition-resolutions-after-freezing-debate"
      }
     }
-   ]
+   ],
+   "short": "Abolish ICE"
   }
  ],
  "arena": [

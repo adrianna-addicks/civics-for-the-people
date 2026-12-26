@@ -1,6 +1,7 @@
 import { Fragment } from 'react'
-import { agreement, formatDate, type Official, type Vote } from '../lib/council'
-import { Said } from './Said'
+import { agreement, formatDate, result, type Official, type Vote } from '../lib/council'
+import { Reasons } from './Reasons'
+import { SixLine } from './SixLine'
 import { Sources } from './Sources'
 
 interface Props {
@@ -70,16 +71,17 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
                       </td>
                     )
                   })}
-                  <td className="result">{v.passed ? 'Passed' : 'Failed'} {v.tally.yes}–{v.tally.no}</td>
+                  <td className="result">{result(v)}</td>
                 </tr>
                 {isOpen && (
                   <tr className="detail">
                     <td colSpan={members.length + 2}>
-                      <div>
+                      <div className="vote">
                         <p>{v.description}</p>
                         <p>{v.outcome}{v.note && ` ${v.note}`}</p>
                         {!v.official && <p>These votes come from news coverage. The city has not posted its minutes yet.</p>}
-                        <Said vote={v} />
+                        <SixLine vote={v} members={members} />
+                        <Reasons vote={v} members={members} />
                         <Sources items={v.sources} />
                         <p className="sources">To share this vote, copy this page’s address.</p>
                       </div>

@@ -11,10 +11,10 @@ for (const vote of data.votes) {
   for (const id of listed) if (!roster.includes(id)) errors.push(`${vote.id}: ${id} is not on this council`)
 
   // Two 2025 tallies include a temporary District 2 member who is not on the roster.
-  const extra = vote.temporaryMemberVotes ?? 0
-  const missing = ['yes', 'no', 'abstain'].reduce(
-    (sum, key) => sum + Math.abs(vote.tally[key] - Object.values(vote.votes).filter((v) => v === key).length), 0)
-  if (missing !== extra) errors.push(`${vote.id}: roll call does not match the tally`)
+  const cast = [...Object.values(vote.votes), vote.temporary?.vote]
+  for (const key of ['yes', 'no', 'abstain'])
+    if (vote.tally[key] !== cast.filter((v) => v === key).length) errors.push(`${vote.id}: roll call does not match the tally for ${key}`)
+  if (!vote.short) errors.push(`${vote.id}: no short title`)
   for (const s of vote.said) if (!roster.includes(s.who) || !s.source?.url) errors.push(`${vote.id}: statement from ${s.who} is not attributable`)
   if (!vote.sources.length) errors.push(`${vote.id}: no source`)
 }
