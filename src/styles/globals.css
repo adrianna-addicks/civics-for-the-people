@@ -156,9 +156,7 @@ header + section { margin-top: 64px; }
 .swatch.no { background: var(--no-soft); }
 .swatch.abstain { background: #b4c0c4; }
 .swatch.absent { background: var(--wash); border: 1px solid #8a999f; }
-.mayor { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 8px; }
-.mayor:hover span { text-decoration: underline; text-underline-offset: 3px; }
-.mayor[aria-pressed='true'] { font-weight: 900; }
+.mayor { max-width: 46ch; margin-top: 14px; }
 .where .legend { margin-top: 8px; }
 .where .note { margin-top: 8px; }
 .thumbs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 8px; }

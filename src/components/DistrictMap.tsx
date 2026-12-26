@@ -6,12 +6,13 @@ interface Props { members: Official[]; votes: Vote[]; selected: string | null; o
 
 const BOX = `-4 -4 ${MAP_BOX[0] + 8} ${MAP_BOX[1] + 8}`
 
+const KEY = [['yes', 'Member voted yes'], ['no', 'Member voted no'], ['abstain', 'Member abstained'], ['absent', 'Member did not vote']] as const
+
 export function DistrictMap({ members, votes, selected, onSelect }: Props) {
   const [id, setId] = useState(votes[0].id)
   const vote = votes.find((v) => v.id === id) ?? votes[0]
   const mayor = members.find((m) => m.seat === 'Mayor')!
   const districts = DISTRICTS.map((d, i) => ({ ...d, number: i + 1, member: members.find((m) => m.seat === `District ${i + 1}`)! }))
-  const mayorKind = kindOf(vote.votes[mayor.id])
 
   return (
     <section aria-labelledby="where">
@@ -22,6 +23,10 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
         <div className="big">
           <h3 aria-live="polite">{vote.title}</h3>
           <p className="date">{formatDate(vote.date)}. {result(vote)}</p>
+          <ul className="legend">
+            {KEY.filter(([kind]) => kind === 'yes' || kind === 'no' || districts.some((d) => kindOf(seatVote(vote, d.member.id)) === kind))
+              .map(([kind, words]) => <li key={kind}><i className={`swatch ${kind}`} aria-hidden="true" />{words}</li>)}
+          </ul>
           <svg className="districts" viewBox={BOX} role="group" aria-label="San Antonio council districts">
             {districts.map((d) => {
               const kind = kindOf(seatVote(vote, d.member.id))
@@ -39,12 +44,10 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
             })}
             {districts.map((d) => <text key={d.number} className={kindOf(seatVote(vote, d.member.id))} x={d.x} y={d.y + 4} aria-hidden="true">{d.number}</text>)}
           </svg>
-          <button className="mayor" aria-pressed={selected === mayor.id} onClick={() => onSelect(mayor.id)}>
-            <i className={`swatch ${mayorKind}`} aria-hidden="true" /><span>Mayor {mayor.name}, whole city: {describe(vote.votes[mayor.id]).toLowerCase()}</span>
-          </button>
-          <ul className="legend" aria-hidden="true">
-            <li><i className="swatch yes" />Yes</li><li><i className="swatch no" />No</li><li><i className="swatch abstain" />Abstained</li><li><i className="swatch absent" />Did not vote</li>
-          </ul>
+          <p className="mayor">
+            The mayor votes too, but has no district to color. On this one, {mayor.name} <strong>{describe(vote.votes[mayor.id]).toLowerCase()}</strong>.{' '}
+            <button className="text" onClick={() => onSelect(mayor.id)}>Follow {mayor.id}</button>
+          </p>
           {vote.temporary && <p className="note">{vote.temporary.seat} was held by a temporary member, {vote.temporary.name}.</p>}
         </div>
         <div className="thumbs" role="group" aria-label="Choose a vote">
