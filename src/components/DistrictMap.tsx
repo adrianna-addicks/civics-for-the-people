@@ -1,18 +1,19 @@
 import { useState } from 'react'
 import { called, describe, formatDate, fullName, kindOf, result, seatVote, type Official, type Vote } from '../lib/council'
-import { DISTRICTS, MAP_BOX } from '../lib/districts'
+import { MAPS } from '../lib/districts'
 
 interface Props { members: Official[]; votes: Vote[]; selected: string | null; onSelect: (id: string) => void }
 
-const BOX = `-4 -4 ${MAP_BOX[0] + 8} ${MAP_BOX[1] + 8}`
 
 const KEY = [['yes', 'Member voted yes'], ['no', 'Member voted no'], ['abstain', 'Member abstained'], ['absent', 'Member did not vote']] as const
 
 export function DistrictMap({ members, votes, selected, onSelect }: Props) {
   const [id, setId] = useState(votes[0].id)
+  const { box, districts: shapes } = MAPS[votes[0].city]
+  const BOX = `-4 -4 ${box[0] + 8} ${box[1] + 8}`
   const vote = votes.find((v) => v.id === id) ?? votes[0]
   const mayor = members.find((m) => m.seat === 'Mayor')!
-  const districts = DISTRICTS.map((d, i) => ({ ...d, number: i + 1, member: members.find((m) => m.seat === `District ${i + 1}`)! }))
+  const districts = shapes.map((d, i) => ({ ...d, number: i + 1, member: members.find((m) => m.seat.split(',')[0] === `District ${i + 1}`)! }))
 
   return (
     <section aria-labelledby="where">
@@ -27,7 +28,7 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
             {KEY.filter(([kind]) => kind === 'yes' || kind === 'no' || districts.some((d) => kindOf(seatVote(vote, d.member.id)) === kind))
               .map(([kind, words]) => <li key={kind}><i className={`swatch ${kind}`} aria-hidden="true" />{words}</li>)}
           </ul>
-          <svg className="districts" viewBox={BOX} role="group" aria-label="San Antonio council districts">
+          <svg className="districts" viewBox={BOX} role="group" aria-label={`${vote.city} council districts`}>
             {districts.map((d) => {
               const kind = kindOf(seatVote(vote, d.member.id))
               const temp = vote.temporary?.holds === d.member.id ? vote.temporary : null

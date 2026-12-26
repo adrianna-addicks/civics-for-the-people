@@ -6,7 +6,7 @@ Live site: https://civics-for-the-people-xfny.vercel.app
 
 ## What it shows
 
-- **Where the votes come from.** A San Antonio district map colored by each member's vote. Choose a district to follow its member.
+- **Where the votes come from.** A district map for each city, colored by each member's vote. Choose a district to follow its member.
 - **Follow one member.** Every vote in date order: how the member voted, whether council decided the same way, and who voted with them.
 - **The threads between them.** Members in a ring, in district order, joined when they vote alike. Switch issues to see the threads change. Position on the ring means nothing.
 - **The Spurs arena, vote by vote.** The money, each vote, and what members said at the time.
