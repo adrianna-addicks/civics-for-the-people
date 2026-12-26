@@ -15,8 +15,12 @@ for (const vote of data.votes) {
   const missing = ['yes', 'no', 'abstain'].reduce(
     (sum, key) => sum + Math.abs(vote.tally[key] - Object.values(vote.votes).filter((v) => v === key).length), 0)
   if (missing !== extra) errors.push(`${vote.id}: roll call does not match the tally`)
+  for (const s of vote.said) if (!roster.includes(s.who) || !s.source?.url) errors.push(`${vote.id}: statement from ${s.who} is not attributable`)
   if (!vote.sources.length) errors.push(`${vote.id}: no source`)
 }
+
+for (const step of data.arena)
+  if (step.voteId && !data.votes.some((v) => v.id === step.voteId)) errors.push(`Arena story: no vote ${step.voteId}`)
 
 if (errors.length) {
   console.error(errors.join('\n'))

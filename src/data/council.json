@@ -7,32 +7,7 @@
    "city": "San Antonio",
    "seat": "Mayor",
    "status": null,
-   "statusSource": null,
-   "label": "progressive",
-   "labelSource": "San Antonio Report",
-   "statements": [
-    {
-     "text": "Opposed the tax increase, saying eligible costs could have moved out of the General Fund.",
-     "source": {
-      "label": "KSAT",
-      "url": "https://www.ksat.com/news/local/2026/09/17/san-antonio-approves-first-property-tax-hike-in-34-years/"
-     }
-    },
-    {
-     "text": "Prefers reforming Immigration and Customs Enforcement to abolishing it.",
-     "source": {
-      "label": "KSAT",
-      "url": "https://www.ksat.com/news/local/2026/12/17/san-antonio-council-calls-to-abolish-ice-get-more-info-on-sapd-interactions-with-ice/"
-     }
-    },
-    {
-     "text": "Opposed using and extending the Midtown zone for the arena.",
-     "source": {
-      "label": "Focus on San Antonio",
-      "url": "https://focusonsanantonio.com/city-council-backs-plan-to-purchase-land-for-spurs-arena-but-not-without-opposition/"
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Kaur",
@@ -40,25 +15,7 @@
    "city": "San Antonio",
    "seat": "District 1",
    "status": null,
-   "statusSource": null,
-   "label": "business-centric",
-   "labelSource": "San Antonio Report",
-   "statements": [
-    {
-     "text": "Argued homestead exemptions had given more relief than a rate cut would.",
-     "source": {
-      "label": "September 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    },
-    {
-     "text": "Backed the term sheet and was comfortable with the existing economic study.",
-     "source": {
-      "label": "August 21, 2025 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "McKee-Rodriguez",
@@ -66,32 +23,7 @@
    "city": "San Antonio",
    "seat": "District 2",
    "status": null,
-   "statusSource": null,
-   "label": "progressive",
-   "labelSource": "San Antonio Report",
-   "statements": [
-    {
-     "text": "Said debate on the Immigration and Customs Enforcement resolutions was unnecessary because members' positions were already known.",
-     "source": {
-      "label": "Texas Public Radio",
-      "url": "https://www.tpr.org/government-politics/2026-12-17/san-antonio-city-council-approves-three-ice-opposition-resolutions-after-freezing-debate"
-     }
-    },
-    {
-     "text": "Opposed the arena project, citing the Eastside.",
-     "source": {
-      "label": "August 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    },
-    {
-     "text": "Said cuts would fall hardest on low-income residents.",
-     "source": {
-      "label": "September 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Viagran",
@@ -99,32 +31,7 @@
    "city": "San Antonio",
    "seat": "District 3",
    "status": null,
-   "statusSource": null,
-   "label": "business-centric",
-   "labelSource": "San Antonio Report",
-   "statements": [
-    {
-     "text": "Asked colleagues to pass the budget without floor amendments.",
-     "source": {
-      "label": "September 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    },
-    {
-     "text": "Said a process was already in place under the agreed arena term sheet.",
-     "source": {
-      "label": "August 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    },
-    {
-     "text": "Co-filed the request to call for abolishing Immigration and Customs Enforcement.",
-     "source": {
-      "label": "City of San Antonio archive",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Default.aspx"
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Mungia",
@@ -132,25 +39,7 @@
    "city": "San Antonio",
    "seat": "District 4",
    "status": null,
-   "statusSource": null,
-   "label": null,
-   "labelSource": null,
-   "statements": [
-    {
-     "text": "Called the tax increase unwelcome but necessary.",
-     "source": {
-      "label": "KSAT",
-      "url": "https://www.ksat.com/news/local/2026/09/17/san-antonio-approves-first-property-tax-hike-in-34-years/"
-     }
-    },
-    {
-     "text": "Wanted residents to have the chance to approve arena funding.",
-     "source": {
-      "label": "August 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Castillo",
@@ -158,32 +47,7 @@
    "city": "San Antonio",
    "seat": "District 5",
    "status": null,
-   "statusSource": null,
-   "label": "progressive",
-   "labelSource": "San Antonio Report",
-   "statements": [
-    {
-     "text": "Framed the Fourth Amendment resolution as advance planning for state law changes.",
-     "source": {
-      "label": "KSAT",
-      "url": "https://www.ksat.com/news/local/2026/12/17/san-antonio-council-calls-to-abolish-ice-get-more-info-on-sapd-interactions-with-ice/"
-     }
-    },
-    {
-     "text": "Strongly supported letting residents vote on arena funding.",
-     "source": {
-      "label": "August 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    },
-    {
-     "text": "Said an austerity budget would mean unemployment.",
-     "source": {
-      "label": "September 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Galvan",
@@ -191,32 +55,7 @@
    "city": "San Antonio",
    "seat": "District 6",
    "status": null,
-   "statusSource": null,
-   "label": "progressive",
-   "labelSource": "San Antonio Report",
-   "statements": [
-    {
-     "text": "Said deeper budget cuts would hit residents directly.",
-     "source": {
-      "label": "KSAT",
-      "url": "https://www.ksat.com/news/local/2026/09/17/san-antonio-approves-first-property-tax-hike-in-34-years/"
-     }
-    },
-    {
-     "text": "Wants every data center to come before council.",
-     "source": {
-      "label": "Texas Public Radio",
-      "url": "https://www.tpr.org/government-politics/2026-10-29/san-antonio-leaders-will-now-have-to-ok-every-new-data-center"
-     }
-    },
-    {
-     "text": "Supports the Spurs but not public financing of sports facilities.",
-     "source": {
-      "label": "August 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Alderete Gavito",
@@ -224,32 +63,7 @@
    "city": "San Antonio",
    "seat": "District 7",
    "status": null,
-   "statusSource": null,
-   "label": "business-centric",
-   "labelSource": "San Antonio Report",
-   "statements": [
-    {
-     "text": "Said she would oppose the tax increase and preferred a 1.6% across-the-board cut.",
-     "source": {
-      "label": "Meeting summary",
-      "url": "https://www.openpublica.com/meetings/sanantonio-texas-city-council-2026-09-17-6aac5c829ea41e8f4db6d16b"
-     }
-    },
-    {
-     "text": "Opposed the budget because it included a tax increase.",
-     "source": {
-      "label": "September 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    },
-    {
-     "text": "Co-filed the request to call for abolishing Immigration and Customs Enforcement.",
-     "source": {
-      "label": "City of San Antonio archive",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Default.aspx"
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Meza Gonzalez",
@@ -257,25 +71,7 @@
    "city": "San Antonio",
    "seat": "District 8",
    "status": null,
-   "statusSource": null,
-   "label": "business-centric",
-   "labelSource": "San Antonio Report",
-   "statements": [
-    {
-     "text": "Called the budget cuts necessary and strategic.",
-     "source": {
-      "label": "September 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    },
-    {
-     "text": "Stressed not delaying the arena project.",
-     "source": {
-      "label": "August 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Spears",
@@ -283,32 +79,7 @@
    "city": "San Antonio",
    "seat": "District 9",
    "status": null,
-   "statusSource": null,
-   "label": "conservative",
-   "labelSource": "news coverage",
-   "statements": [
-    {
-     "text": "Warned against requiring an election for every major revenue bond.",
-     "source": {
-      "label": "San Antonio Report",
-      "url": "https://sanantonioreport.org/city-council-rejects-public-vote-on-spurs-arena-contributon/"
-     }
-    },
-    {
-     "text": "Wanted a 1.6% cut across departments and more police officers.",
-     "source": {
-      "label": "September 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    },
-    {
-     "text": "Said the mayor's conduct did not meet the threshold for censure.",
-     "source": {
-      "label": "February 27, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={63D680F0-7B19-4ACE-94C7-67B0D0570FDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Whyte",
@@ -316,32 +87,7 @@
    "city": "San Antonio",
    "seat": "District 10",
    "status": null,
-   "statusSource": null,
-   "label": "conservative",
-   "labelSource": "news coverage",
-   "statements": [
-    {
-     "text": "Opposed answering the shortfall with a tax increase.",
-     "source": {
-      "label": "KSAT",
-      "url": "https://www.ksat.com/news/local/2026/09/17/san-antonio-approves-first-property-tax-hike-in-34-years/"
-     }
-    },
-    {
-     "text": "Called the Immigration and Customs Enforcement resolutions a political statement and favors reform through Congress.",
-     "source": {
-      "label": "Texas Public Radio",
-      "url": "https://www.tpr.org/government-politics/2026-12-17/san-antonio-city-council-approves-three-ice-opposition-resolutions-after-freezing-debate"
-     }
-    },
-    {
-     "text": "Said city spending was out of control.",
-     "source": {
-      "label": "September 17, 2026 minutes",
-      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Watson",
@@ -349,18 +95,7 @@
    "city": "Austin",
    "seat": "Mayor",
    "status": null,
-   "statusSource": null,
-   "label": null,
-   "labelSource": null,
-   "statements": [
-    {
-     "text": "Voted against a city budget for the first time, citing debt and affordability.",
-     "source": {
-      "label": "The Austin Independent",
-      "url": "https://theaustinindependent.org/council-presents-voters-with-difficult-choice-on-bonds-for-parks-and-libraries-plus-a-lesson-on-how-to-comply-with-financial-policies/"
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Harper-Madison",
@@ -368,10 +103,7 @@
    "city": "Austin",
    "seat": "District 1",
    "status": "Leaving office. Misael Ramos won the seat in December 2026.",
-   "statusSource": null,
-   "label": null,
-   "labelSource": null,
-   "statements": []
+   "statusSource": null
   },
   {
    "id": "Fuentes",
@@ -382,18 +114,7 @@
    "statusSource": {
     "label": "KUT",
     "url": "https://www.kut.org/austin/2026-07-21/austin-tx-city-council-vanessa-fuentes-cancer-diagnosis"
-   },
-   "label": null,
-   "labelSource": null,
-   "statements": [
-    {
-     "text": "Backed the budget for sustaining city services.",
-     "source": {
-      "label": "Austin American-Statesman",
-      "url": "https://www.yahoo.com/news/politics/articles/divided-austin-council-passes-6-163129893.html"
-     }
-    }
-   ]
+   }
   },
   {
    "id": "Velásquez",
@@ -401,18 +122,7 @@
    "city": "Austin",
    "seat": "District 3",
    "status": "Re-elected December 2026.",
-   "statusSource": null,
-   "label": null,
-   "labelSource": null,
-   "statements": [
-    {
-     "text": "Opposed the bond election because residents already carry enough cost.",
-     "source": {
-      "label": "The Austin Independent",
-      "url": "https://theaustinindependent.org/council-presents-voters-with-difficult-choice-on-bonds-for-parks-and-libraries-plus-a-lesson-on-how-to-comply-with-financial-policies/"
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Vela",
@@ -420,10 +130,7 @@
    "city": "Austin",
    "seat": "District 4, Mayor Pro Tem",
    "status": null,
-   "statusSource": null,
-   "label": null,
-   "labelSource": null,
-   "statements": []
+   "statusSource": null
   },
   {
    "id": "Alter",
@@ -431,10 +138,7 @@
    "city": "Austin",
    "seat": "District 5",
    "status": "Re-elected December 2026 by 66 votes, in unofficial results.",
-   "statusSource": null,
-   "label": null,
-   "labelSource": null,
-   "statements": []
+   "statusSource": null
   },
   {
    "id": "Laine",
@@ -442,18 +146,7 @@
    "city": "Austin",
    "seat": "District 6",
    "status": null,
-   "statusSource": null,
-   "label": null,
-   "labelSource": null,
-   "statements": [
-    {
-     "text": "Argued emergency communications needed change now.",
-     "source": {
-      "label": "KUT",
-      "url": "https://www.kut.org/austin/2026-08-12/austin-city-budget-cuts-social-services-tx-property-taxes"
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Siegel",
@@ -461,10 +154,7 @@
    "city": "Austin",
    "seat": "District 7",
    "status": null,
-   "statusSource": null,
-   "label": null,
-   "labelSource": null,
-   "statements": []
+   "statusSource": null
   },
   {
    "id": "Ellis",
@@ -472,25 +162,7 @@
    "city": "Austin",
    "seat": "District 8",
    "status": "Leaving office. Selena Xie won the seat in November 2026.",
-   "statusSource": null,
-   "label": null,
-   "labelSource": null,
-   "statements": [
-    {
-     "text": "Objected to spending one-time reserves on ongoing costs.",
-     "source": {
-      "label": "Austin American-Statesman",
-      "url": "https://www.yahoo.com/news/politics/articles/divided-austin-council-passes-6-163129893.html"
-     }
-    },
-    {
-     "text": "Worried the 911 move could slow response times.",
-     "source": {
-      "label": "KUT",
-      "url": "https://www.kut.org/austin/2026-08-12/austin-city-budget-cuts-social-services-tx-property-taxes"
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Qadri",
@@ -498,18 +170,7 @@
    "city": "Austin",
    "seat": "District 9",
    "status": "Re-elected November 2026.",
-   "statusSource": null,
-   "label": null,
-   "labelSource": null,
-   "statements": [
-    {
-     "text": "Called the budget imperfect but protective of services.",
-     "source": {
-      "label": "The Austin Bulletin",
-      "url": "https://theaustinbulletin.com/austin-city-budget-2027/"
-     }
-    }
-   ]
+   "statusSource": null
   },
   {
    "id": "Duchen",
@@ -517,18 +178,7 @@
    "city": "Austin",
    "seat": "District 10",
    "status": null,
-   "statusSource": null,
-   "label": null,
-   "labelSource": null,
-   "statements": [
-    {
-     "text": "Said voters are squeezed and council was not responding.",
-     "source": {
-      "label": "The Austin Bulletin",
-      "url": "https://theaustinbulletin.com/austin-city-budget-2027/"
-     }
-    }
-   ]
+   "statusSource": null
   }
  ],
  "votes": [
@@ -565,7 +215,9 @@
      "label": "October 9, 2025 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=462317"
     }
-   ]
+   ],
+   "topic": "Budget",
+   "said": []
   },
   {
    "id": "au-2026-05-07-homes",
@@ -600,7 +252,9 @@
      "label": "May 7, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=477773"
     }
-   ]
+   ],
+   "topic": "Housing",
+   "said": []
   },
   {
    "id": "au-2026-05-21-density",
@@ -635,7 +289,9 @@
      "label": "May 21, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=477775"
     }
-   ]
+   ],
+   "topic": "Housing",
+   "said": []
   },
   {
    "id": "au-2026-05-21-height",
@@ -670,7 +326,9 @@
      "label": "May 21, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=477775"
     }
-   ]
+   ],
+   "topic": "Housing",
+   "said": []
   },
   {
    "id": "au-2026-05-28-policy",
@@ -679,7 +337,7 @@
    "title": "Loosen financial policies",
    "description": "Alter motion, seconded by Siegel; dropped a limit tying debt service to about 20% of spending.",
    "outcome": "Passed; cleared a hurdle to a 2026 bond election.",
-   "note": "Fuentes was on parental leave.",
+   "note": "An alternative from Duchen that kept stricter policies failed 2 to 7, with the same members on each side.",
    "passed": true,
    "tally": {
     "yes": 7,
@@ -709,42 +367,9 @@
      "label": "The Austin Independent",
      "url": "https://theaustinindependent.org/council-presents-voters-with-difficult-choice-on-bonds-for-parks-and-libraries-plus-a-lesson-on-how-to-comply-with-financial-policies/"
     }
-   ]
-  },
-  {
-   "id": "au-2026-05-28-policyalt",
-   "city": "Austin",
-   "date": "2026-05-28",
-   "title": "Keep stricter financial policies",
-   "description": "Would have kept stricter policies and required a compliance review.",
-   "outcome": "Failed.",
-   "note": "Fuentes was on parental leave.",
-   "passed": false,
-   "tally": {
-    "yes": 2,
-    "no": 7,
-    "abstain": 0
-   },
-   "official": true,
-   "votes": {
-    "Watson": "yes",
-    "Harper-Madison": "absent",
-    "Fuentes": "on leave",
-    "Velásquez": "no",
-    "Vela": "no",
-    "Alter": "no",
-    "Laine": "no",
-    "Siegel": "no",
-    "Ellis": "no",
-    "Qadri": "no",
-    "Duchen": "yes"
-   },
-   "sources": [
-    {
-     "label": "May 28, 2026 minutes",
-     "url": "https://services.austintexas.gov/edims/document.cfm?id=477778"
-    }
-   ]
+   ],
+   "topic": "Budget",
+   "said": []
   },
   {
    "id": "au-2026-05-28-bondpkg",
@@ -779,7 +404,9 @@
      "label": "May 28, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=477778"
     }
-   ]
+   ],
+   "topic": "Budget",
+   "said": []
   },
   {
    "id": "au-2026-07-23-dogshead",
@@ -814,7 +441,9 @@
      "label": "July 23, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=480196"
     }
-   ]
+   ],
+   "topic": "Development",
+   "said": []
   },
   {
    "id": "au-2026-07-23-dogsplan",
@@ -849,7 +478,9 @@
      "label": "July 23, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=480196"
     }
-   ]
+   ],
+   "topic": "Development",
+   "said": []
   },
   {
    "id": "au-2026-07-23-fourunit",
@@ -884,7 +515,9 @@
      "label": "July 23, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=480196"
     }
-   ]
+   ],
+   "topic": "Housing",
+   "said": []
   },
   {
    "id": "au-2026-08-04-bond",
@@ -922,6 +555,17 @@
     {
      "label": "The Austin Independent",
      "url": "https://theaustinindependent.org/council-presents-voters-with-difficult-choice-on-bonds-for-parks-and-libraries-plus-a-lesson-on-how-to-comply-with-financial-policies/"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Velásquez",
+     "text": "Residents are already carrying enough cost.",
+     "source": {
+      "label": "The Austin Independent",
+      "url": "https://theaustinindependent.org/council-presents-voters-with-difficult-choice-on-bonds-for-parks-and-libraries-plus-a-lesson-on-how-to-comply-with-financial-policies/"
+     }
     }
    ]
   },
@@ -961,6 +605,17 @@
     {
      "label": "Austin American-Statesman",
      "url": "https://www.yahoo.com/news/politics/articles/divided-austin-council-passes-6-163129893.html"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Ellis",
+     "text": "Objected to spending one-time money on ongoing costs.",
+     "source": {
+      "label": "Austin American-Statesman",
+      "url": "https://www.yahoo.com/news/politics/articles/divided-austin-council-passes-6-163129893.html"
+     }
     }
    ]
   },
@@ -1009,6 +664,25 @@
      "label": "The Austin Bulletin",
      "url": "https://theaustinbulletin.com/austin-city-budget-2027/"
     }
+   ],
+   "topic": "911 dispatch",
+   "said": [
+    {
+     "who": "Laine",
+     "text": "Emergency communications needed to change.",
+     "source": {
+      "label": "KUT",
+      "url": "https://www.kut.org/austin/2026-08-12/austin-city-budget-cuts-social-services-tx-property-taxes"
+     }
+    },
+    {
+     "who": "Ellis",
+     "text": "Worried the move could slow response times.",
+     "source": {
+      "label": "KUT",
+      "url": "https://www.kut.org/austin/2026-08-12/austin-city-budget-cuts-social-services-tx-property-taxes"
+     }
+    }
    ]
   },
   {
@@ -1052,6 +726,49 @@
      "label": "The Austin Bulletin",
      "url": "https://theaustinbulletin.com/austin-city-budget-2027/"
     }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Watson",
+     "text": "Did not believe the budget accomplished its goals.",
+     "source": {
+      "label": "Austin American-Statesman",
+      "url": "https://www.yahoo.com/news/politics/articles/divided-austin-council-passes-6-163129893.html"
+     }
+    },
+    {
+     "who": "Duchen",
+     "text": "Voters are squeezed, and the council was not responding.",
+     "source": {
+      "label": "The Austin Bulletin",
+      "url": "https://theaustinbulletin.com/austin-city-budget-2027/"
+     }
+    },
+    {
+     "who": "Ellis",
+     "text": "Supported it despite parts she did not like.",
+     "source": {
+      "label": "Austin American-Statesman",
+      "url": "https://www.yahoo.com/news/politics/articles/divided-austin-council-passes-6-163129893.html"
+     }
+    },
+    {
+     "who": "Fuentes",
+     "text": "It sustains services across the city.",
+     "source": {
+      "label": "Austin American-Statesman",
+      "url": "https://www.yahoo.com/news/politics/articles/divided-austin-council-passes-6-163129893.html"
+     }
+    },
+    {
+     "who": "Qadri",
+     "text": "It was imperfect but protected services residents rely on.",
+     "source": {
+      "label": "The Austin Bulletin",
+      "url": "https://theaustinbulletin.com/austin-city-budget-2027/"
+     }
+    }
    ]
   },
   {
@@ -1091,7 +808,9 @@
      "label": "The Austin Bulletin",
      "url": "https://theaustinbulletin.com/austin-city-budget-2027/"
     }
-   ]
+   ],
+   "topic": "Budget",
+   "said": []
   },
   {
    "id": "au-2026-08-12-911fund",
@@ -1126,7 +845,9 @@
      "label": "August 12, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=486842"
     }
-   ]
+   ],
+   "topic": "911 dispatch",
+   "said": []
   },
   {
    "id": "sa-2025-08-21-pause",
@@ -1170,14 +891,41 @@
      "url": "https://communityimpact.com/san-antonio/north-san-antonio/government/2025/08/08/san-antonio-city-council-backs-spurs-arena-rejects-mayors-pause"
     }
    ],
-   "temporaryMemberVotes": 1
+   "temporaryMemberVotes": 1,
+   "topic": "Arena",
+   "said": [
+    {
+     "who": "Jones",
+     "text": "Council should not vote on terms until an independent economic study was done.",
+     "source": {
+      "label": "August 21, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Galvan",
+     "text": "Supported an independent analysis and more time with residents.",
+     "source": {
+      "label": "August 21, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Viagran",
+     "text": "There was enough information already, and another study was not needed.",
+     "source": {
+      "label": "August 21, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ]
   },
   {
    "id": "sa-2025-08-21-termsheet",
    "city": "San Antonio",
    "date": "2025-08-21",
    "title": "Arena term sheet",
-   "description": "Nonbinding term sheet committing up to $489 million in city money to a downtown arena.",
+   "description": "A nonbinding outline of the arena deal, with up to $489 million from the city.",
    "outcome": "Approved; negotiations went ahead.",
    "note": "District 2 was held by a temporary member, Leo Castillo-Anguiano, who voted no.",
    "passed": true,
@@ -1214,7 +962,66 @@
      "url": "https://communityimpact.com/san-antonio/north-san-antonio/government/2025/08/08/san-antonio-city-council-backs-spurs-arena-rejects-mayors-pause"
     }
    ],
-   "temporaryMemberVotes": 1
+   "temporaryMemberVotes": 1,
+   "topic": "Arena",
+   "said": [
+    {
+     "who": "Kaur",
+     "text": "Was comfortable with the economic study already done and cited the community benefits.",
+     "source": {
+      "label": "August 21, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Mungia",
+     "text": "Supported more public engagement and an independent economic analysis.",
+     "source": {
+      "label": "August 21, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Castillo",
+     "text": "Wanted to know what the project would cost the general fund and utility customers.",
+     "source": {
+      "label": "August 21, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Galvan",
+     "text": "Past research found that arenas did not bring local economic benefit.",
+     "source": {
+      "label": "August 21, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Alderete Gavito",
+     "text": "It was not a choice between housing and an entertainment district.",
+     "source": {
+      "label": "August 21, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Meza Gonzalez",
+     "text": "It was a first step toward keeping the city competitive for tourism and conventions.",
+     "source": {
+      "label": "August 21, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Whyte",
+     "text": "Residents should know the city’s share before they voted on the county’s.",
+     "source": {
+      "label": "August 21, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ]
   },
   {
    "id": "sa-2026-02-27-censure",
@@ -1223,7 +1030,7 @@
    "title": "Censure of Mayor Jones",
    "description": "Formal reprimand over the mayor's confrontation with Kaur.",
    "outcome": "Censured. Symbolic, though Jones agreed to leadership training and to step aside from the Governance Committee.",
-   "note": null,
+   "note": "Spears was one of five councilwomen who had asked the council to consider censure.",
    "passed": true,
    "tally": {
     "yes": 8,
@@ -1256,6 +1063,57 @@
     {
      "label": "Community Impact",
      "url": "https://communityimpact.com/san-antonio/north-san-antonio/government/2026/02/27/san-antonio-city-council-votes-to-censure-mayor-jones-in-historic-vote/"
+    }
+   ],
+   "topic": null,
+   "said": [
+    {
+     "who": "Spears",
+     "text": "The conduct was unprofessional but did not meet the threshold for censure, and the investigation lacked fairness.",
+     "source": {
+      "label": "February 27, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={63D680F0-7B19-4ACE-94C7-67B0D0570FDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Castillo",
+     "text": "The issue was conduct that violated workplace standards, not hurt feelings.",
+     "source": {
+      "label": "February 27, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={63D680F0-7B19-4ACE-94C7-67B0D0570FDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "McKee-Rodriguez",
+     "text": "Strong leadership and conduct violations could both be true.",
+     "source": {
+      "label": "February 27, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={63D680F0-7B19-4ACE-94C7-67B0D0570FDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Alderete Gavito",
+     "text": "Censure was serious but necessary for accountability.",
+     "source": {
+      "label": "February 27, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={63D680F0-7B19-4ACE-94C7-67B0D0570FDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Meza Gonzalez",
+     "text": "Policy disagreement was expected, but disrespect was not justified.",
+     "source": {
+      "label": "February 27, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={63D680F0-7B19-4ACE-94C7-67B0D0570FDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Whyte",
+     "text": "A safe and professional workplace was necessary to serve residents.",
+     "source": {
+      "label": "February 27, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={63D680F0-7B19-4ACE-94C7-67B0D0570FDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
     }
    ]
   },
@@ -1300,6 +1158,81 @@
      "label": "The Civic",
      "url": "https://www.thecivic.com/p/moving-forward-san-antonio-city-council"
     }
+   ],
+   "topic": "Arena",
+   "said": [
+    {
+     "who": "Mungia",
+     "text": "He had supported the term sheet and wanted residents to have the chance to say yes to the funding.",
+     "source": {
+      "label": "August 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Castillo",
+     "text": "Strongly supported letting residents vote.",
+     "source": {
+      "label": "August 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "McKee-Rodriguez",
+     "text": "Many District 2 residents opposed the project, and he doubted it would help the Eastside.",
+     "source": {
+      "label": "August 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Galvan",
+     "text": "Supports the Spurs but not public financing of sports facilities.",
+     "source": {
+      "label": "August 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Meza Gonzalez",
+     "text": "It was important not to delay the project.",
+     "source": {
+      "label": "August 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Viagran",
+     "text": "A process was already in place under the agreed term sheet.",
+     "source": {
+      "label": "August 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Alderete Gavito",
+     "text": "The project needed trust and a united effort to move forward.",
+     "source": {
+      "label": "August 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Spears",
+     "text": "Voters had already spoken in November, and the terms had been discussed in public.",
+     "source": {
+      "label": "August 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Whyte",
+     "text": "Residents had already debated and voted on the financing.",
+     "source": {
+      "label": "August 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
    ]
   },
   {
@@ -1339,6 +1272,41 @@
      "label": "Focus on San Antonio",
      "url": "https://focusonsanantonio.com/city-council-backs-plan-to-purchase-land-for-spurs-arena-but-not-without-opposition/"
     }
+   ],
+   "topic": "Arena",
+   "said": [
+    {
+     "who": "Jones",
+     "text": "Raised concerns about financial equity and the city’s history of segregation, and said the zone could cover the land without being extended.",
+     "source": {
+      "label": "September 10, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "McKee-Rodriguez",
+     "text": "Said during debate that he would vote no on the whole item.",
+     "source": {
+      "label": "September 10, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Kaur",
+     "text": "Cited the economic and educational value of the cultural institutions also funded.",
+     "source": {
+      "label": "September 10, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Galvan",
+     "text": "Was concerned about fairness to districts that have no such zone.",
+     "source": {
+      "label": "September 10, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
    ]
   },
   {
@@ -1373,6 +1341,25 @@
     {
      "label": "September 10, 2026 minutes",
      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Arena",
+   "said": [
+    {
+     "who": "Mungia",
+     "text": "Wanted the zone to end as early as possible, without a large unspent balance.",
+     "source": {
+      "label": "September 10, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Castillo",
+     "text": "Cited the need for deeply affordable housing.",
+     "source": {
+      "label": "September 10, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
     }
    ]
   },
@@ -1417,6 +1404,33 @@
      "label": "The Civic",
      "url": "https://www.thecivic.com/p/san-antonio-city-council-approves"
     }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Whyte",
+     "text": "Another week would let staff find a 1.6% cut in place of the tax increase.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Alderete Gavito",
+     "text": "The deadline was that day, the cuts had no support, and a delay would waste staff time.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Jones",
+     "text": "Another work session would be worthwhile.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
    ]
   },
   {
@@ -1455,6 +1469,25 @@
     {
      "label": "KSAT",
      "url": "https://www.ksat.com/news/local/2026/09/17/san-antonio-approves-first-property-tax-hike-in-34-years/"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Spears",
+     "text": "More police officers were the one thing she had asked for.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Castillo",
+     "text": "Adding the officers this way was not strategic.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
     }
    ]
   },
@@ -1499,6 +1532,97 @@
      "label": "Focus on San Antonio",
      "url": "https://focusonsanantonio.com/san-antonio-council-oks-budget-tax-rate-hike-but-avoids-deeper-spending-cuts/"
     }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Jones",
+     "text": "Moving eligible costs to other funds could have reduced the shortfall by $18 million over two years.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Alderete Gavito",
+     "text": "Could not support a budget that included a tax increase.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Spears",
+     "text": "The tax increase squeezed the middle class on top of higher fees.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Whyte",
+     "text": "City spending was out of control.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Kaur",
+     "text": "Homestead exemptions had given homeowners more relief than a rate cut would.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "McKee-Rodriguez",
+     "text": "Cuts would fall hardest on low-income residents.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Viagran",
+     "text": "Asked colleagues to pass the budget without amendments from the floor.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Mungia",
+     "text": "Losing services for the most vulnerable would cost everyone in the end.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Castillo",
+     "text": "An austerity budget would mean unemployment.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Galvan",
+     "text": "The budget preserved services while raising revenue and choosing cuts carefully.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Meza Gonzalez",
+     "text": "The reductions were necessary and strategic.",
+     "source": {
+      "label": "September 17, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
    ]
   },
   {
@@ -1506,7 +1630,7 @@
    "city": "San Antonio",
    "date": "2026-09-17",
    "title": "Guardian House funding",
-   "description": "Voted separately from the budget because Mungia recused.",
+   "description": "Money for Guardian House, voted on separately because Mungia recused himself. The minutes do not give the amount.",
    "outcome": "Passed.",
    "note": null,
    "passed": true,
@@ -1534,7 +1658,9 @@
      "label": "September 17, 2026 minutes",
      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
     }
-   ]
+   ],
+   "topic": "Budget",
+   "said": []
   },
   {
    "id": "sa-2026-09-17-fees",
@@ -1569,7 +1695,9 @@
      "label": "September 17, 2026 minutes",
      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={F935981B-703F-4005-959E-02EF4E88F5A3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
     }
-   ]
+   ],
+   "topic": "Budget",
+   "said": []
   },
   {
    "id": "sa-2026-10-29-dc-mayor",
@@ -1604,7 +1732,9 @@
      "label": "Data center ordinance and vote sheet",
      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={D5FEDAA1-99F5-4F13-A9E2-6074F654FA9B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
     }
-   ]
+   ],
+   "topic": "Data centers",
+   "said": []
   },
   {
    "id": "sa-2026-10-29-dc-whyte",
@@ -1639,7 +1769,9 @@
      "label": "Data center ordinance and vote sheet",
      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={D5FEDAA1-99F5-4F13-A9E2-6074F654FA9B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
     }
-   ]
+   ],
+   "topic": "Data centers",
+   "said": []
   },
   {
    "id": "sa-2026-10-29-dc",
@@ -1682,16 +1814,27 @@
      "label": "City of San Antonio",
      "url": "https://www.sa.gov/Directory/News-Releases/D6-Councilmember%E2%80%99s-Data-Center-Regulations-Approved-by-City-Council"
     }
+   ],
+   "topic": "Data centers",
+   "said": [
+    {
+     "who": "Galvan",
+     "text": "Every proposed data center should come before council.",
+     "source": {
+      "label": "Texas Public Radio",
+      "url": "https://www.tpr.org/government-politics/2026-10-29/san-antonio-leaders-will-now-have-to-ok-every-new-data-center"
+     }
+    }
    ]
   },
   {
-   "id": "sa-2026-12-17-ice-report",
+   "id": "sa-2026-12-17-fourth",
    "city": "San Antonio",
    "date": "2026-12-17",
-   "title": "Police reporting on immigration contacts",
-   "description": "Expands monthly San Antonio Police Department reports on contacts with Immigration and Customs Enforcement.",
-   "outcome": "Passed; a public dashboard is due in January.",
-   "note": null,
+   "title": "Fourth Amendment and police reporting",
+   "description": "Two resolutions. One directs policy on officers’ contact with federal immigration agents. The other expands monthly police reports on that contact.",
+   "outcome": "Both passed.",
+   "note": "McKee-Rodriguez, Castillo and Galvan submitted the first on Dec. 8. The two split the same way, so they appear once.",
    "passed": true,
    "tally": {
     "yes": 9,
@@ -1721,44 +1864,16 @@
      "label": "KSAT",
      "url": "https://www.ksat.com/news/local/2026/12/17/san-antonio-council-calls-to-abolish-ice-get-more-info-on-sapd-interactions-with-ice/"
     }
-   ]
-  },
-  {
-   "id": "sa-2026-12-17-fourth",
-   "city": "San Antonio",
-   "date": "2026-12-17",
-   "title": "Fourth Amendment protections",
-   "description": "Directs policy on officer contact with federal immigration agents and on access to city property.",
-   "outcome": "Passed.",
-   "note": "Submitted Dec. 8 by McKee-Rodriguez, Castillo and Galvan.",
-   "passed": true,
-   "tally": {
-    "yes": 9,
-    "no": 2,
-    "abstain": 0
-   },
-   "official": false,
-   "votes": {
-    "Jones": "yes",
-    "Kaur": "yes",
-    "McKee-Rodriguez": "yes",
-    "Viagran": "yes",
-    "Mungia": "yes",
-    "Castillo": "yes",
-    "Galvan": "yes",
-    "Alderete Gavito": "yes",
-    "Meza Gonzalez": "yes",
-    "Spears": "no",
-    "Whyte": "no"
-   },
-   "sources": [
+   ],
+   "topic": "Immigration",
+   "said": [
     {
-     "label": "Texas Public Radio",
-     "url": "https://www.tpr.org/government-politics/2026-12-17/san-antonio-city-council-approves-three-ice-opposition-resolutions-after-freezing-debate"
-    },
-    {
-     "label": "KSAT",
-     "url": "https://www.ksat.com/news/local/2026/12/17/san-antonio-council-calls-to-abolish-ice-get-more-info-on-sapd-interactions-with-ice/"
+     "who": "Castillo",
+     "text": "It prepares the city for possible changes in state law.",
+     "source": {
+      "label": "KSAT",
+      "url": "https://www.ksat.com/news/local/2026/12/17/san-antonio-council-calls-to-abolish-ice-get-more-info-on-sapd-interactions-with-ice/"
+     }
     }
    ]
   },
@@ -1803,50 +1918,109 @@
      "label": "City of San Antonio archive",
      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Default.aspx"
     }
+   ],
+   "topic": "Immigration",
+   "said": [
+    {
+     "who": "Jones",
+     "text": "Prefers reforming the agency to abolishing it.",
+     "source": {
+      "label": "KSAT",
+      "url": "https://www.ksat.com/news/local/2026/12/17/san-antonio-council-calls-to-abolish-ice-get-more-info-on-sapd-interactions-with-ice/"
+     }
+    },
+    {
+     "who": "McKee-Rodriguez",
+     "text": "Debate was unnecessary because members’ positions were already known.",
+     "source": {
+      "label": "Texas Public Radio",
+      "url": "https://www.tpr.org/government-politics/2026-12-17/san-antonio-city-council-approves-three-ice-opposition-resolutions-after-freezing-debate"
+     }
+    },
+    {
+     "who": "Whyte",
+     "text": "The vote was a political statement; reform should go through Congress.",
+     "source": {
+      "label": "Texas Public Radio",
+      "url": "https://www.tpr.org/government-politics/2026-12-17/san-antonio-city-council-approves-three-ice-opposition-resolutions-after-freezing-debate"
+     }
+    }
    ]
   }
  ],
- "shifts": [
+ "arena": [
   {
-   "official": "Mungia",
-   "city": "San Antonio",
-   "steps": [
-    "In August 2025 he voted for the arena term sheet and against a pause.",
-    "In August 2026 he voted to put arena funding on the ballot.",
-    "In September 2026 he voted for the arena land purchase."
-   ],
-   "reason": "He said he had supported the deal and wanted residents to have the chance to say yes to the funding.",
+   "date": "2025-08-21",
+   "title": "Council rejects a pause",
+   "money": null,
+   "text": "Mayor Jones asked to hold off until an independent economic study was done.",
+   "voteId": "sa-2025-08-21-pause",
+   "sources": []
+  },
+  {
+   "date": "2025-08-21",
+   "title": "Council approves the outline of a deal",
+   "money": "$489 million from the city",
+   "text": "The same day, council approved a nonbinding term sheet for a $1.3 billion arena. The Spurs would put in $500 million and cover overruns.",
+   "voteId": "sa-2025-08-21-termsheet",
    "sources": [
     {
-     "label": "August 21, 2025 minutes",
-     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     "label": "Spectrum News",
+     "url": "https://spectrumlocalnews.com/tx/south-texas-el-paso/news/2025/11/04/bexar-county-project-marvel-election-day-results"
     },
     {
-     "label": "August 17, 2026 minutes",
-     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={79837FBC-CDDD-4066-8795-C6ED8A9C4B4B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
-    },
-    {
-     "label": "September 10, 2026 minutes",
-     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     "label": "Axios San Antonio",
+     "url": "https://www.axios.com/local/san-antonio/2025/11/05/san-antonio-election-results-downtown-spurs-arena"
     }
    ]
   },
   {
-   "official": "Spears",
-   "city": "San Antonio",
-   "steps": [
-    "In February 2026 she was one of five councilwomen who asked the council to consider a censure vote on Mayor Jones.",
-    "She then cast the only vote against censure."
-   ],
-   "reason": "She said she had supported an investigation, but that the facts did not rise to the level of censure and the process lacked fairness.",
+   "date": "2025-11-04",
+   "title": "County voters approve their share",
+   "money": "Up to $311 million from the county",
+   "text": "Proposition B passed with 52% of the vote. It raised the county’s hotel tax. The city’s share was not on the ballot.",
+   "voteId": null,
    "sources": [
     {
-     "label": "KSAT",
-     "url": "https://www.ksat.com/news/local/2026/02/27/san-antonio-mayor-gina-ortiz-jones-censured-in-historic-first/"
+     "label": "Ballotpedia",
+     "url": "https://ballotpedia.org/Bexar_County,_Texas,_Proposition_B,_Increase_Hotel_Occupancy_Tax_to_Fund_San_Antonio_Spurs_Arena_Venue_Project_Measure_(November_2025)"
     },
     {
-     "label": "February 27, 2026 minutes",
-     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={63D680F0-7B19-4ACE-94C7-67B0D0570FDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     "label": "Axios San Antonio",
+     "url": "https://www.axios.com/local/san-antonio/2025/11/05/san-antonio-election-results-downtown-spurs-arena"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-17",
+   "title": "Council declines a city vote",
+   "money": null,
+   "text": "Jones asked to put the city’s $489 million on the November ballot. Mungia, who had backed the deal, voted with her.",
+   "voteId": "sa-2026-08-17-ballot",
+   "sources": []
+  },
+  {
+   "date": "2026-09-10",
+   "title": "Council funds the land",
+   "money": "$60 million, about $115 million with financing",
+   "text": "The money comes from the Midtown tax zone, which was extended from 2041 to 2060. It buys the former Institute of Texan Cultures site.",
+   "voteId": "sa-2026-09-10-land",
+   "sources": []
+  },
+  {
+   "date": null,
+   "title": "Next: the final agreements",
+   "money": null,
+   "text": "The term sheet was not binding, so the final agreements still need a council vote. In June, city staff expected negotiations to finish by the end of December 2026.",
+   "voteId": null,
+   "sources": [
+    {
+     "label": "Texas Public Radio",
+     "url": "https://www.tpr.org/text/government-politics/2026-06-17/san-antonio-inches-closer-to-buying-property-for-spurs-arena-as-it-prepares-to-talk-with-team-owners"
+    },
+    {
+     "label": "San Antonio Report",
+     "url": "https://sanantonioreport.org/gina-ortiz-jones-qa-next-round-on-spurs-arena/"
     }
    ]
   }

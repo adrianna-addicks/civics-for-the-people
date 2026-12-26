@@ -1,5 +1,6 @@
-import { Fragment, useState } from 'react'
+import { Fragment } from 'react'
 import { agreement, formatDate, type Official, type Vote } from '../lib/council'
+import { Said } from './Said'
 import { Sources } from './Sources'
 
 interface Props {
@@ -7,10 +8,11 @@ interface Props {
   votes: Vote[]
   selected: string | null
   onSelect: (id: string | null) => void
+  open: string | null
+  onOpen: (id: string | null) => void
 }
 
-export function RollCall({ members, votes, selected, onSelect }: Props) {
-  const [open, setOpen] = useState<string | null>(null)
+export function RollCall({ members, votes, selected, onSelect, open, onOpen }: Props) {
   const person = members.find((m) => m.id === selected)
 
   return (
@@ -19,13 +21,13 @@ export function RollCall({ members, votes, selected, onSelect }: Props) {
       <p className="lede" aria-live="polite">
         {person
           ? <>Compared with {person.name}. The number under each name is how often they voted the same way. Faded votes differ from {person.id}’s. <button className="text" onClick={() => onSelect(null)}>Clear</button></>
-          : 'Members who vote alike sit next to each other. Choose a name to compare everyone with that person. Choose a vote to read what it did.'}
+          : 'Mayor first, then by district. Choose a name to compare everyone with that person. Choose a vote to read what it did and what members said.'}
       </p>
       <ul className="legend" aria-hidden="true">
         <li><i className="mark yes" />Yes</li>
         <li><i className="mark no" />No</li>
         <li><i className="mark abstain" />Abstained</li>
-        <li><i className="mark absent" />Did not vote</li>
+        <li><i className="mark absent" />Absent, on leave or recused</li>
       </ul>
 
       <table className="roll">
@@ -51,9 +53,9 @@ export function RollCall({ members, votes, selected, onSelect }: Props) {
             const isOpen = open === v.id
             return (
               <Fragment key={v.id}>
-                <tr className={isOpen ? 'open' : undefined}>
+                <tr id={v.id} className={isOpen ? 'open' : undefined}>
                   <th scope="row" className="what">
-                    <button aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : v.id)}>
+                    <button aria-expanded={isOpen} onClick={() => onOpen(isOpen ? null : v.id)}>
                       <span className="title">{v.title}</span>
                       <span className="date">{formatDate(v.date)}</span>
                     </button>
@@ -77,7 +79,9 @@ export function RollCall({ members, votes, selected, onSelect }: Props) {
                         <p>{v.description}</p>
                         <p>{v.outcome}{v.note && ` ${v.note}`}</p>
                         {!v.official && <p>These votes come from news coverage. The city has not posted its minutes yet.</p>}
+                        <Said vote={v} />
                         <Sources items={v.sources} />
+                        <p className="sources">To share this vote, copy this page’s address.</p>
                       </div>
                     </td>
                   </tr>

@@ -3,24 +3,24 @@ import raw from '../data/council.json'
 export type City = 'San Antonio' | 'Austin'
 export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave'
 export interface Source { label: string; url: string }
-export interface Official {
-  id: string; name: string; city: City; seat: string; status: string | null; statusSource: Source | null
-  label: string | null; labelSource: string | null
-  statements: { text: string; source: Source }[]
-}
+export interface Official { id: string; name: string; city: City; seat: string; status: string | null; statusSource: Source | null }
+export interface Statement { who: string; text: string; source: Source }
 export interface Vote {
-  id: string; city: City; date: string; title: string; description: string; outcome: string
-  note: string | null; passed: boolean; official: boolean
+  id: string; city: City; date: string; topic: string | null; title: string; description: string
+  outcome: string; note: string | null; passed: boolean; official: boolean
   tally: { yes: number; no: number; abstain: number }
-  votes: Record<string, Position>; sources: Source[]
+  votes: Record<string, Position>; said: Statement[]; sources: Source[]
 }
-export interface Shift {
-  official: string; city: City; steps: string[]; reason: string; sources: Source[]
+export interface Step {
+  date: string | null; title: string; money: string | null; text: string; voteId: string | null; sources: Source[]
 }
 
-export const data = raw as unknown as { asOf: string; officials: Official[]; votes: Vote[]; shifts: Shift[] }
+/** Officials are listed mayor first, then by district. That order is used everywhere. */
+export const data = raw as unknown as { asOf: string; officials: Official[]; votes: Vote[]; arena: Step[] }
 
 export const CITIES: City[] = ['San Antonio', 'Austin']
+
+export const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-')
 
 const took = (p: Position) => p === 'yes' || p === 'no' || p === 'abstain'
 
@@ -31,25 +31,8 @@ export function agreement(a: string, b: string, votes: Vote[]) {
   return { same, shared: shared.length, rate: shared.length ? same / shared.length : 0 }
 }
 
-/** Yes on something that passed, or no on something that failed. */
-export function winning(id: string, votes: Vote[]) {
-  const cast = votes.filter((v) => v.votes[id] === 'yes' || v.votes[id] === 'no')
-  return { won: cast.filter((v) => (v.votes[id] === 'yes') === v.passed).length, cast: cast.length }
-}
-
-/** Orders members between the two who agree least, so voting blocs sit side by side. */
-export function orderByAgreement(officials: Official[], votes: Vote[]) {
-  let poles: [string, string] = [officials[0].id, officials[1].id]
-  let lowest = 2
-  for (const a of officials) for (const b of officials) {
-    if (a.id >= b.id) continue
-    const { rate, shared } = agreement(a.id, b.id, votes)
-    if (shared >= votes.length / 2 && rate < lowest) { lowest = rate; poles = [a.id, b.id] }
-  }
-  const at = (id: string, pole: string) => (id === pole ? 1 : agreement(id, pole, votes).rate)
-  const lean = (id: string) => at(id, poles[0]) - at(id, poles[1])
-  return [...officials].sort((x, y) => lean(y.id) - lean(x.id) || x.id.localeCompare(y.id))
-}
+export const describe = (p: Position) =>
+  ({ yes: 'Voted yes', no: 'Voted no', abstain: 'Abstained', absent: 'Did not vote', recused: 'Recused', 'on leave': 'On leave' })[p]
 
 export function formatDate(iso: string) {
   const [y, m, d] = iso.split('-').map(Number)
