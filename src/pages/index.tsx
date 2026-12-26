@@ -1,12 +1,13 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useEffect } from 'react'
+import { Card } from '../components/Card'
 import { DecisionRow } from '../components/DecisionRow'
 import { Kpi } from '../components/Kpi'
 import { Layout } from '../components/Layout'
 import { Ladder } from '../components/Ladder'
 import { Tab } from '../components/Tab'
-import { byCity, data, districtNumber, fullName, meetings, membersOf, slug } from '../lib/council'
+import { byCity, data, districtNumber, meetings, membersOf, slug } from '../lib/council'
 
 const votes = byCity('San Antonio')
 const close = votes.filter((v) => Math.abs(v.tally.yes - v.tally.no) === 1)
@@ -39,7 +40,7 @@ export default function Home() {
         <div className="cover-words">
           <h1>You live here. You should know how it works.</h1>
           <div>
-            <h2><Link href="/arena">Who’s Picking Up the Check?</Link></h2>
+            <h2><Link href="/arena" className="slab">Who’s Picking Up the Check?</Link></h2>
             <p>The Spurs want a new downtown arena. Here is who would pay, and how much of it is settled.</p>
             <p className="go"><Link href="/arena" className="primary">Open the arena case file</Link><Link href="/districts">Find your district</Link></p>
           </div>
@@ -54,11 +55,12 @@ export default function Home() {
         </ul>
       </section>
 
-      <section aria-labelledby="seats">
-        <h2 id="seats">Who Works for You</h2>
-        <p className="lede">Ten districts, ten votes. Mayor Gina Ortiz Jones is elected by the whole city and holds the eleventh.</p>
-        <ul className="directory">
-          {membersOf('San Antonio').filter((m) => districtNumber(m)).map((m) => <li key={m.id}><Link href={`/districts/${districtNumber(m)}`}><span className="number">{districtNumber(m)}</span><span>{fullName(m)}</span></Link></li>)}
+      <section aria-labelledby="seats" className="band lineup">
+        <h2 id="seats">Collect All Eleven</h2>
+        <p className="lede">They work for you. Ten represent a district, and Mayor Gina Ortiz Jones is elected by the whole city. Each has one vote. The numbers count {votes.length} votes that split the council. “Other” means abstained, stepped aside, away or not yet in the seat.</p>
+        <ul className="deck">
+          {[...membersOf('San Antonio')].sort((x, y) => districtNumber(x) - districtNumber(y)).map((m) => <li key={m.id}><Card member={m} /></li>)}
+          <li><Link href="/quiz" className="card you"><span className="card-top"><b>?</b><span>Your seat</span></span><span className="you-ask">How would you vote?</span><span className="card-name">You</span><span className="card-stats"><span>Take the quiz</span></span></Link></li>
         </ul>
       </section>
 

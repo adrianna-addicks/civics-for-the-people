@@ -4,7 +4,7 @@ import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
 import { Paddles } from '../../components/Paddles'
 import { Reasons } from '../../components/Reasons'
-import { Receipt } from '../../components/Receipt'
+import { Scoreboard } from '../../components/Scoreboard'
 import { Sources } from '../../components/Sources'
 import { called, data, EVIDENCE, evidenceOf, formatDate, headline, membersOf, result, slug, type Vote } from '../../lib/council'
 
@@ -28,12 +28,12 @@ export default function Decision({ id }: { id: string }) {
       <div className="band story-top">
         <div>
           <p className="crumb"><Link href="/decisions">Decisions</Link> <span>{vote.city}, {formatDate(vote.date)}</span></p>
-          <h1>{headline(vote)}</h1>
+          <h1><span className="slab">{headline(vote)}</span></h1>
           <p className="plainly">{vote.title}</p>
           <p className="intro">{vote.description}</p>
           {vote.instrument && <p className="note">{KIND[vote.instrument]}{vote.number && ` City number ${vote.number}.`}</p>}
         </div>
-        <Receipt vote={vote} />
+        <Scoreboard vote={vote} />
       </div>
 
       <section aria-labelledby="who">

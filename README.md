@@ -51,6 +51,6 @@ MIT
 
 ## Look
 
-Receipts and paddles. `Receipt.tsx` sums up each decision, `Paddles.tsx` shows the vote, and `Tab.tsx` is the cover art. Solid navy means yes and outlined white means no.
+Loud, like a basketball magazine. `Scoreboard.tsx` sums up each decision, `Paddles.tsx` shows the vote, `Card.tsx` is a trading card for each member with their district's outline, and `Tab.tsx` is the cover art. Every card is the same color so color never hints at a side. Solid black means yes and outlined white means no.
 
 Headlines are in `src/data/headlines.json`. Change one there and it changes everywhere. A vote with no headline uses its plain title.

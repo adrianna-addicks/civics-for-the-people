@@ -1,0 +1,27 @@
+import { Badge } from './Badge'
+import { formatDate, type Vote } from '../lib/council'
+
+/** Every decision gets a scoreboard: the count, the result, what it did, what it didn't, and what came next. */
+export function Scoreboard({ vote }: { vote: Vote }) {
+  const didNotVote = 11 - vote.tally.yes - vote.tally.no - vote.tally.abstain
+  const others: [string, number][] = [['Abstained', vote.tally.abstain], ['Did not vote', didNotVote]]
+  return (
+    <div className="board">
+      <div className="board-lights">
+        <p className="board-head">{vote.city} City Council <span>{formatDate(vote.date)}</span></p>
+        <dl>
+          <div><dt>Yes</dt><dd>{vote.tally.yes}</dd></div>
+          <div><dt>No</dt><dd>{vote.tally.no}</dd></div>
+        </dl>
+        {others.filter(([, n]) => n > 0).map(([l, n]) => <p key={l} className="board-other">{l}: {n}</p>)}
+        <p className="board-result">{vote.passed ? 'Passed' : 'Failed'}</p>
+      </div>
+      <div className="board-notes">
+        <h2>What it did</h2><p>{vote.outcome}</p>
+        {vote.didNot && <><h2>What it did not do</h2><p>{vote.didNot}</p></>}
+        <h2>What came next</h2><p>{vote.next ?? 'Not tracked yet. This page does not know whether the decision has been carried out.'}</p>
+        <p className="board-foot"><Badge vote={vote} /></p>
+      </div>
+    </div>
+  )
+}

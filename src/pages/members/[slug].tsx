@@ -1,5 +1,6 @@
 import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
+import { Card } from '../../components/Card'
 import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
 import { MemberVote } from '../../components/MemberVote'
@@ -24,7 +25,7 @@ export default function Member({ id }: { id: string }) {
           <h1>{fullName(m)}</h1>
           <p className="intro">Took part in {took} of {votes.length} votes that split the {m.city} council, from {meetings(votes)} meetings.{m.city === 'San Antonio' && d > 0 && <> <Link href={`/districts/${d}`}>See District {d}</Link></>}</p>
         </div>
-        <p className="number" aria-hidden="true">{d > 0 ? d : 'M'}</p>
+        <Card member={m} link={false} />
       </div>
       {m.status && <div className="status"><p>{m.status}</p>{m.statusSource && <Sources items={[m.statusSource]} />}</div>}
 

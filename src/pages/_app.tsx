@@ -1,12 +1,12 @@
 import type { AppProps } from 'next/app'
-import '@fontsource/bitter/latin-400.css'
-import '@fontsource/bitter/latin-700.css'
-import '@fontsource/bitter/latin-900.css'
 import '@fontsource/courier-prime/latin-400.css'
 import '@fontsource/courier-prime/latin-700.css'
-import '@fontsource/libre-franklin/latin-400.css'
-import '@fontsource/libre-franklin/latin-600.css'
-import '@fontsource/libre-franklin/latin-800.css'
+import '@fontsource/kanit/latin-900-italic.css'
+import '@fontsource/kanit/latin-ext-900-italic.css'
+import '@fontsource/barlow/latin-400.css'
+import '@fontsource/barlow/latin-600.css'
+import '@fontsource/barlow/latin-800.css'
+import '@fontsource/permanent-marker/latin-400.css'
 import '../styles/globals.css'
 
 export default function App({ Component, pageProps }: AppProps) {
