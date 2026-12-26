@@ -411,7 +411,40 @@
     }
    ],
    "topic": "Budget",
-   "said": [],
+   "said": [
+    {
+     "who": "Watson",
+     "text": "Supports parks, but leadership sometimes means saying “not yet.” Waiting would leave the city more room to borrow in 2028.",
+     "source": {
+      "label": "Austin Current",
+      "url": "https://austincurrent.org/2026/05/29/austin-bond-election-delay-prop-q/"
+     }
+    },
+    {
+     "who": "Duchen",
+     "text": "Voters have been asked to fund something every two years, and they are tired of it.",
+     "source": {
+      "label": "Austin Current",
+      "url": "https://austincurrent.org/2026/05/29/austin-bond-election-delay-prop-q/"
+     }
+    },
+    {
+     "who": "Alter",
+     "text": "City parks badly need the money. Asked colleagues to wait until July for the final decision.",
+     "source": {
+      "label": "Austin Current",
+      "url": "https://austincurrent.org/2026/05/29/austin-bond-election-delay-prop-q/"
+     }
+    },
+    {
+     "who": "Siegel",
+     "text": "Voters should get the chance to invest in parks, which nearly everyone uses.",
+     "source": {
+      "label": "Austin Current",
+      "url": "https://austincurrent.org/2026/05/29/austin-bond-election-delay-prop-q/"
+     }
+    }
+   ],
    "short": "Bond package"
   },
   {
@@ -449,7 +482,48 @@
     }
    ],
    "topic": "Development",
-   "said": [],
+   "said": [
+    {
+     "who": "Harper-Madison",
+     "text": "Everyone in the room had a right to be heard, and the sign-up sheet showed more support than the crowd did.",
+     "source": {
+      "label": "Austin Current",
+      "url": "https://austincurrent.org/2026/07/23/dogshead-austin-texas-development/"
+     }
+    },
+    {
+     "who": "Vela",
+     "text": "Bringing the land into the city also brings Austin’s protections to it.",
+     "source": {
+      "label": "Austin Free Press",
+      "url": "https://austinfreepress.org/passion-project/"
+     }
+    },
+    {
+     "who": "Siegel",
+     "text": "Austin should welcome growth openly, but the city negotiated from a weak position.",
+     "source": {
+      "label": "Austin Free Press",
+      "url": "https://austinfreepress.org/passion-project/"
+     }
+    },
+    {
+     "who": "Laine",
+     "text": "Was satisfied with the developer’s answer about keeping data centers off the land for a decade.",
+     "source": {
+      "label": "Austin Current",
+      "url": "https://austincurrent.org/2026/07/23/dogshead-austin-texas-development/"
+     }
+    },
+    {
+     "who": "Duchen",
+     "text": "Came ready to vote no, but it could transform the city. Wants better public engagement before the next vote.",
+     "source": {
+      "label": "Austin Current",
+      "url": "https://austincurrent.org/2026/07/23/dogshead-austin-texas-development/"
+     }
+    }
+   ],
    "short": "Dog’s Head zone"
   },
   {
@@ -575,6 +649,30 @@
       "label": "The Austin Independent",
       "url": "https://theaustinindependent.org/council-presents-voters-with-difficult-choice-on-bonds-for-parks-and-libraries-plus-a-lesson-on-how-to-comply-with-financial-policies/"
      }
+    },
+    {
+     "who": "Watson",
+     "text": "Protecting the public’s trust now makes bigger things possible later.",
+     "source": {
+      "label": "Austin Free Press",
+      "url": "https://austinfreepress.org/generating-interest/"
+     }
+    },
+    {
+     "who": "Vela",
+     "text": "In a July 28 release, called the bond a chance to leave Austin better for future generations.",
+     "source": {
+      "label": "Austin Free Press",
+      "url": "https://austinfreepress.org/generating-interest/"
+     }
+    },
+    {
+     "who": "Siegel",
+     "text": "In a July 28 release, said it would benefit every part of the city.",
+     "source": {
+      "label": "Austin Free Press",
+      "url": "https://austinfreepress.org/generating-interest/"
+     }
     }
    ],
    "short": "Parks and libraries bond"
@@ -692,6 +790,38 @@
      "source": {
       "label": "KUT",
       "url": "https://www.kut.org/austin/2026-08-12/austin-city-budget-cuts-social-services-tx-property-taxes"
+     }
+    },
+    {
+     "who": "Vela",
+     "text": "Supports the goal, but did not see a clear plan for getting there.",
+     "source": {
+      "label": "The Austin Chronicle",
+      "url": "https://www.austinchronicle.com/news/council-creates-new-emergency-communications-office-as-part-of-6-6-billion-budget/"
+     }
+    },
+    {
+     "who": "Siegel",
+     "text": "Called it a small first step toward a joint emergency communications office.",
+     "source": {
+      "label": "KXAN, via AOL",
+      "url": "https://www.aol.com/articles/austin-6-6b-budget-includes-033936000.html"
+     }
+    },
+    {
+     "who": "Watson",
+     "text": "Did not want it decided in the budget, before council had reviewed the full consultant report.",
+     "source": {
+      "label": "The Austin Chronicle",
+      "url": "https://www.austinchronicle.com/news/council-creates-new-emergency-communications-office-as-part-of-6-6-billion-budget/"
+     }
+    },
+    {
+     "who": "Duchen",
+     "text": "Agreed with the city manager: keep the current system and improve it.",
+     "source": {
+      "label": "The Austin Chronicle",
+      "url": "https://www.austinchronicle.com/news/council-creates-new-emergency-communications-office-as-part-of-6-6-billion-budget/"
      }
     }
    ],
