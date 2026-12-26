@@ -1,6 +1,6 @@
 # Civics for the People
 
-How San Antonio and Austin city council members vote on the issues that divide them.
+When the San Antonio and Austin councils split, who stands together?
 
 Live site: https://civics-for-the-people-xfny.vercel.app
 
@@ -16,7 +16,7 @@ Live site: https://civics-for-the-people-xfny.vercel.app
 
 Votes and members have their own addresses, such as `#sa-2026-08-17-ballot` and `#member-galvan`.
 
-Two members agree when both vote yes, both vote no, or both abstain. Absences do not count. The member view counts how often council decided the way a member voted on these selected votes; it is not a score. There are no ideology, influence or contradiction scores.
+Two members agree when both vote yes, both vote no, or both abstain. Absences do not count. There are no win rates and no ideology, influence or contradiction scores.
 
 ## Data
 

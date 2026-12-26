@@ -11,7 +11,7 @@ import { CITIES, data, formatDate, slug, type City } from '../lib/council'
 
 const SITE = 'https://civics-for-the-people-xfny.vercel.app'
 const ISSUES = 'https://github.com/adrianna-addicks/civics-for-the-people/issues'
-const ABOUT = 'How each San Antonio and Austin council member voted on the issues that split them, what they said, and where to check it.'
+const ABOUT = 'When the San Antonio and Austin councils split, who stands together? How each member voted, what they said, and where to check it.'
 
 export default function Home() {
   const [city, setCity] = useState<City>('San Antonio')
@@ -79,7 +79,7 @@ export default function Home() {
             {CITIES.map((c) => <button key={c} aria-pressed={city === c} onClick={() => choose(c)}>{c}</button>)}
           </div>
           <p className="intro">
-            {votes.length} selected votes that split the {city} City Council, {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}. How each member voted, and what they said.
+            When {city}’s council splits, who stands together? Here are {votes.length} votes that divided it, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}, and what members said.
           </p>
           {sa && <p className="more"><Link href="/quiz">How would you have voted?</Link> Five questions.</p>}
         </header>
