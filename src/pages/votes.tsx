@@ -54,7 +54,7 @@ export default function Votes() {
   const sa = city === 'San Antonio'
 
   return (
-    <Layout title="Who votes together" path="/votes" description="When the San Antonio and Austin councils split, who stands together? How each member voted, what they said, and where to check it.">
+    <Layout title="Vote maps" path="/votes" description="When the San Antonio and Austin councils split, who stands together? How each member voted, what they said, and where to check it.">
         <header>
           <h1 className="sr">How city council votes in {city}</h1>
           <div className="cities" role="group" aria-label="City">

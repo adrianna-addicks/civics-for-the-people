@@ -6,6 +6,7 @@ import { DecisionRow } from '../components/DecisionRow'
 import { Kpi } from '../components/Kpi'
 import { Layout } from '../components/Layout'
 import { Ladder } from '../components/Ladder'
+import { Maps } from '../components/Maps'
 import { Tab } from '../components/Tab'
 import { byCity, data, districtNumber, meetings, membersOf, slug } from '../lib/council'
 
@@ -53,6 +54,11 @@ export default function Home() {
         <ul className="start">
           {START.map(([href, q, a]) => <li key={href}><Link href={href}><span className="q">{q}</span><span className="a">{a}</span></Link></li>)}
         </ul>
+      </section>
+
+      <section aria-labelledby="maps" className="band mapped">
+        <h2 id="maps">Get on the Map</h2>
+        <Maps />
       </section>
 
       <section aria-labelledby="seats" className="band lineup">

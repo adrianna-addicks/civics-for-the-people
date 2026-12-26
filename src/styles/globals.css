@@ -624,6 +624,30 @@ footer a { color: #fff; }
 .quiz h1 { line-height: 0.95; }
 .primary { border: 4px solid var(--ink); }
 
+/* Maps */
+.map path { stroke: var(--rust); opacity: 0.85; }
+.map path.far { opacity: 0.1; }
+.map .dot { stroke: var(--ink); fill: var(--yellow); stroke-width: 4; }
+.map .off .dot { fill: #fff; stroke: #7a7487; }
+.map .on .dot { fill: var(--pink); }
+.map text { font-size: 21px; font-weight: 800; }
+.map .off text { font-weight: 600; }
+.questions + .mapped { margin-top: 0; padding-top: 130px; }
+.mapped + .lineup { margin-top: 0; padding-top: 130px; }
+.maps { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: 26px; }
+section > h2 + .maps { margin-top: 28px; }
+.panel { display: flex; flex-direction: column; padding: 20px 22px 18px; background: #fff; border: 5px solid var(--ink); }
+.panel h3 { font: italic 900 32px/1 var(--display); text-transform: uppercase; }
+.panel-say { min-height: 3.1em; margin-top: 8px; font-weight: 600; }
+.panel svg { margin: auto 0; }
+.panel p + p, .panel svg + p { margin-top: 8px; }
+.panel .map { overflow: visible; }
+.panel .map text { font-size: 25px; }
+.panel .pickmap path { stroke: var(--ink); stroke-width: 1.6; stroke-linejoin: round; }
+.panel .pickmap g { cursor: pointer; outline: none; }
+.panel .pickmap g:hover path, .panel .pickmap g:focus-visible path { fill: var(--yellow); stroke-width: 3; }
+.panel .pickmap text { font: italic 900 15px/1 var(--display); }
+
 @media (max-width: 800px) {
   main { padding: var(--top) 16px 76px; }
   section { margin-top: 64px; }
@@ -645,7 +669,7 @@ footer a { color: #fff; }
   .member h3 button { grid-template-columns: 1fr auto; }
   .map text { font-size: 27px; }
   .map tspan + tspan { baseline-shift: -7px; }
-  .map .dot { r: 12px; }
+  .map .dot { r: 15px; }
   .sides div { grid-template-columns: 1fr; gap: 0; }
       .register li, .defs > div { grid-template-columns: minmax(0, 1fr); }
     .pick, .district-head { grid-template-columns: minmax(0, 1fr); gap: 20px; }
@@ -692,6 +716,10 @@ footer a { color: #fff; }
   .questions { padding-top: 124px; }
   .questions + .lineup { padding-top: 72px; }
   .cover-top nav a { padding: 0 6px; }
+  .maps { grid-template-columns: minmax(0, 1fr); }
+  .panel { padding: 16px 14px; }
+  .panel .map text { font-size: 30px; }
+  .questions + .mapped, .mapped + .lineup { padding-top: 72px; }
   .deck { grid-template-columns: 1fr 1fr; gap: 16px 12px; }
   .card { padding: 6px; }
   .card-top b { font-size: 38px; }

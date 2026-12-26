@@ -12,6 +12,57 @@ const W = 740
 const H = 496
 const R = 196
 
+/** Pairs of members who cast the same vote at least `threshold` percent of the time. */
+export function links(members: Official[], votes: Vote[], threshold: number) {
+  return members.flatMap((m, i) => members.slice(i + 1).map((n) => ({ a: m.id, b: n.id, ...agreement(m.id, n.id, votes) })))
+    .filter((p) => p.shared > 0 && p.rate * 100 >= threshold)
+}
+
+/** The ring map. Used on the front page and on the vote maps page. */
+export function Ring({ members, votes, threshold, selected, onSelect }: Props & { threshold: number }) {
+  // Places on the ring follow district number and never move. Only the threads carry meaning.
+  const at = Object.fromEntries(members.map((m, i) => {
+    const angle = (i / members.length) * 2 * Math.PI - Math.PI / 2
+    return [m.id, { x: Math.round(W / 2 + R * Math.cos(angle)), y: Math.round(H / 2 + R * Math.sin(angle)), cos: Math.cos(angle), sin: Math.sin(angle) }]
+  }))
+
+  const shown = links(members, votes, threshold)
+  const mine = (p: { a: string; b: string }) => p.a === selected || p.b === selected
+  const joined = shown.filter(mine).map((p) => (p.a === selected ? p.b : p.a))
+  return (
+    <svg className="map" viewBox={`0 -24 ${W} ${H + 24}`} role="group" aria-label="Council members in a ring, joined when they vote the same way">
+      {shown.map((p) => {
+        const a = at[p.a], b = at[p.b]
+        const bend = (v: number, mid: number) => Math.round(mid + (v - mid) * 0.45)
+        return (
+          <path key={p.a + p.b} className={selected ? (mine(p) ? 'near' : 'far') : undefined}
+            d={`M${a.x} ${a.y}Q${bend((a.x + b.x) / 2, W / 2)} ${bend((a.y + b.y) / 2, H / 2)} ${b.x} ${b.y}`}
+            strokeWidth={p.rate === 1 ? 8 : p.rate >= 0.9 ? 4.5 : 2}>
+            <title>{`${called(p.a)} and ${called(p.b)}: same vote ${p.same} of ${p.shared} times`}</title>
+          </path>
+        )
+      })}
+      {members.map((m) => {
+        const p = at[m.id]
+        const words = m.id.includes('-') ? m.id.split(/(?<=-)/) : called(m.id).split(' ')
+        const anchor = p.cos > 0.2 ? 'start' : p.cos < -0.2 ? 'end' : 'middle'
+        const x = anchor === 'middle' ? 0 : Math.sign(p.cos) * 23
+        const top = anchor === 'middle' ? (p.sin < 0 ? -30 - (words.length - 1) * 20 : 42) : 6 - (words.length - 1) * 10
+        const toggle = () => onSelect(selected === m.id ? null : m.id)
+        return (
+          <g key={m.id} transform={`translate(${p.x} ${p.y})`} role="button" tabIndex={0} aria-label={`${fullName(m)}, ${seatLabel(m)}`}
+            aria-pressed={selected === m.id} className={selected === m.id ? 'on' : selected && !joined.includes(m.id) ? 'off' : undefined}
+            onClick={toggle} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle() } }}>
+            <circle className="hit" r={28} />
+            <circle className="dot" r={13} />
+            <text textAnchor={anchor}>{words.map((w, i) => <tspan key={w} x={x} y={top + i * 20}>{w}</tspan>)}</text>
+          </g>
+        )
+      })}
+    </svg>
+  )
+}
+
 export function Threads({ members, votes, selected, onSelect }: Props) {
   const [topic, setTopic] = useState<string | null>(null)
   const [threshold, setThreshold] = useState(80)
@@ -19,14 +70,7 @@ export function Threads({ members, votes, selected, onSelect }: Props) {
   const topics = [...new Set(votes.map((v) => v.topic).filter((t): t is string => !!t))]
   const counted = topic ? votes.filter((v) => v.topic === topic) : votes
 
-  // Places on the ring follow district number and never move. Only the threads carry meaning.
-  const at = Object.fromEntries(members.map((m, i) => {
-    const angle = (i / members.length) * 2 * Math.PI - Math.PI / 2
-    return [m.id, { x: Math.round(W / 2 + R * Math.cos(angle)), y: Math.round(H / 2 + R * Math.sin(angle)), cos: Math.cos(angle), sin: Math.sin(angle) }]
-  }))
-
-  const pairs = members.flatMap((m, i) => members.slice(i + 1).map((n) => ({ a: m.id, b: n.id, ...agreement(m.id, n.id, counted) })))
-  const shown = pairs.filter((p) => p.shared > 0 && p.rate * 100 >= threshold)
+  const shown = links(members, counted, threshold)
   const mine = (p: { a: string; b: string }) => p.a === selected || p.b === selected
   const joined = shown.filter(mine).map((p) => (p.a === selected ? p.b : p.a))
 
@@ -52,36 +96,7 @@ export function Threads({ members, votes, selected, onSelect }: Props) {
               <button className="text" onClick={() => onSelect(null)}>Clear</button></>
           : 'Choose a name to see only their lines.'}
       </p>
-      <svg className="map" viewBox={`0 -24 ${W} ${H + 24}`} role="group" aria-label="Council members in a ring, joined when they vote the same way">
-        {shown.map((p) => {
-          const a = at[p.a], b = at[p.b]
-          const bend = (v: number, mid: number) => Math.round(mid + (v - mid) * 0.45)
-          return (
-            <path key={p.a + p.b} className={selected ? (mine(p) ? 'near' : 'far') : undefined}
-              d={`M${a.x} ${a.y}Q${bend((a.x + b.x) / 2, W / 2)} ${bend((a.y + b.y) / 2, H / 2)} ${b.x} ${b.y}`}
-              strokeWidth={p.rate === 1 ? 4 : p.rate >= 0.9 ? 2.5 : 1.25}>
-              <title>{`${called(p.a)} and ${called(p.b)}: same vote ${p.same} of ${p.shared} times`}</title>
-            </path>
-          )
-        })}
-        {members.map((m) => {
-          const p = at[m.id]
-          const words = m.id.includes('-') ? m.id.split(/(?<=-)/) : called(m.id).split(' ')
-          const anchor = p.cos > 0.2 ? 'start' : p.cos < -0.2 ? 'end' : 'middle'
-          const x = anchor === 'middle' ? 0 : Math.sign(p.cos) * 18
-          const top = anchor === 'middle' ? (p.sin < 0 ? -18 - (words.length - 1) * 20 : 32) : 6 - (words.length - 1) * 10
-          const toggle = () => onSelect(selected === m.id ? null : m.id)
-          return (
-            <g key={m.id} transform={`translate(${p.x} ${p.y})`} role="button" tabIndex={0} aria-label={`${fullName(m)}, ${seatLabel(m)}`}
-              aria-pressed={selected === m.id} className={selected === m.id ? 'on' : selected && !joined.includes(m.id) ? 'off' : undefined}
-              onClick={toggle} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle() } }}>
-              <circle className="hit" r={28} />
-              <circle className="dot" r={9} />
-              <text textAnchor={anchor}>{words.map((w, i) => <tspan key={w} x={x} y={top + i * 20}>{w}</tspan>)}</text>
-            </g>
-          )
-        })}
-      </svg>
+      <Ring members={members} votes={counted} threshold={threshold} selected={selected} onSelect={onSelect} />
       <p className="note">Thickest lines: the same vote every time. Medium: at least 90% of the time.</p>
     </section>
   )
