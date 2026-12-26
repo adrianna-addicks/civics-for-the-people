@@ -45,7 +45,7 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
             {districts.map((d) => <text key={d.number} className={kindOf(seatVote(vote, d.member.id))} x={d.x} y={d.y + 4} aria-hidden="true">{d.number}</text>)}
           </svg>
           <p className="mayor">
-            The mayor votes too, but has no district to color. On this one, {mayor.name} <strong>{describe(vote.votes[mayor.id]).toLowerCase()}</strong>.{' '}
+            The mayor is the only member elected by the whole city, so there is no one district to color. On this vote, {mayor.name} <strong>{describe(vote.votes[mayor.id]).toLowerCase()}</strong>.{' '}
             <button className="text" onClick={() => onSelect(mayor.id)}>Follow {mayor.id}</button>
           </p>
           {vote.temporary && <p className="note">{vote.temporary.seat} was held by a temporary member, {vote.temporary.name}.</p>}
