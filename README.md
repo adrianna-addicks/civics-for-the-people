@@ -2,7 +2,7 @@
 
 How San Antonio and Austin city council members vote on the issues that divide them.
 
-Live site: https://civics-for-the-people.vercel.app
+Live site: https://civics-for-the-people-xfny.vercel.app
 
 ## What it shows
 
