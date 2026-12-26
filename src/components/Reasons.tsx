@@ -1,4 +1,4 @@
-import { kindOf, type Official, type Vote } from '../lib/council'
+import { fullName, kindOf, seatLabel, type Official, type Vote } from '../lib/council'
 
 const HEAD = { yes: 'voted yes', no: 'voted no', abstain: 'abstained', absent: 'did not vote' }
 const WORDS = ['None', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven']
@@ -20,7 +20,7 @@ export function Reasons({ vote, members }: { vote: Vote; members: Official[] }) 
             <ul>
               {said.map((s) => (
                 <li key={s.who + s.text}>
-                  <strong>{s.member.name}</strong> <span className="how">{s.member.seat}</span>
+                  <strong>{fullName(s.member)}</strong> <span className="how">{seatLabel(s.member)}</span>
                   <br />{s.text}{!oneSource && <> <a href={s.source.url} target="_blank" rel="noreferrer">{s.source.label}</a></>}
                 </li>
               ))}

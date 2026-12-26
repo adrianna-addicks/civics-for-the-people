@@ -1,4 +1,4 @@
-import { agreement, describe, formatDate, kindOf, seatVote, type Official, type Vote } from '../lib/council'
+import { agreement, called, describe, formatDate, fullName, kindOf, seatVote, type Official, type Vote } from '../lib/council'
 
 interface Props {
   members: Official[]; votes: Vote[]; selected: string | null
@@ -38,12 +38,12 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen }: Props
       <h2 id="follow">Follow one member</h2>
       <p className="lede">When the council splits, where does this member land, and who is with them?</p>
       <div className="topics people" role="group" aria-label="Member">
-        {members.map((m) => <button key={m.id} aria-pressed={m.id === person.id} onClick={() => onSelect(m.id)}>{m.id}</button>)}
+        {members.map((m) => <button key={m.id} aria-pressed={m.id === person.id} onClick={() => onSelect(m.id)}>{called(m.id)}</button>)}
       </div>
       <div className="finding" aria-live="polite">
-        <p className="big-line">When council split, {person.name} most often stood with {list(closest.map((o) => o.id))}.</p>
+        <p className="big-line">When council split, {fullName(person)} most often stood with {list(closest.map((o) => called(o.id)))}.</p>
         <p>
-          {closest.length > 1 ? 'Each' : closest[0].id} voted the same way as {person.id} on {most} of the {took} votes {person.id} took part in.{' '}
+          {closest.length > 1 ? 'Each' : called(closest[0].id)} voted the same way as {called(person.id)} on {most} of the {took} votes {called(person.id)} took part in.{' '}
           These are {rows.length} votes that divided the council, not a full record. Most council votes are unanimous.
         </p>
       </div>
@@ -54,7 +54,7 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen }: Props
           const sided = p === 'yes' || p === 'no'
           const temp = v.temporary?.holds === person.id ? v.temporary : null
           const withThem = members.filter((m) => m.id !== person.id && kindOf(p) !== 'absent' && seatVote(v, m.id) === p)
-            .map((m) => (v.temporary?.holds === m.id ? `${v.temporary.name} (temporary)` : m.id))
+            .map((m) => (v.temporary?.holds === m.id ? `${v.temporary.name} (temporary)` : called(m.id)))
           return (
             <li key={v.id}>
               <div className="track" aria-hidden="true">

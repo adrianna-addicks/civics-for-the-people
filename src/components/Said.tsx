@@ -1,4 +1,4 @@
-import { describe, type Vote } from '../lib/council'
+import { called, describe, type Vote } from '../lib/council'
 
 export function Said({ vote }: { vote: Vote }) {
   if (!vote.said.length) return null
@@ -6,7 +6,7 @@ export function Said({ vote }: { vote: Vote }) {
     <ul className="said">
       {vote.said.map((s) => (
         <li key={s.who + s.text}>
-          <strong>{s.who}</strong> <span className="how">{describe(vote.votes[s.who]).toLowerCase()}</span>
+          <strong>{called(s.who)}</strong> <span className="how">{describe(vote.votes[s.who]).toLowerCase()}</span>
           <br />{s.text} <a href={s.source.url} target="_blank" rel="noreferrer">{s.source.label}</a>
         </li>
       ))}

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { describe, formatDate, kindOf, result, seatVote, type Official, type Vote } from '../lib/council'
+import { called, describe, formatDate, fullName, kindOf, result, seatVote, type Official, type Vote } from '../lib/council'
 import { DISTRICTS, MAP_BOX } from '../lib/districts'
 
 interface Props { members: Official[]; votes: Vote[]; selected: string | null; onSelect: (id: string) => void }
@@ -45,8 +45,8 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
             {districts.map((d) => <text key={d.number} className={kindOf(seatVote(vote, d.member.id))} x={d.x} y={d.y + 4} aria-hidden="true">{d.number}</text>)}
           </svg>
           <p className="mayor">
-            The mayor is the only member elected by the whole city, so there is no one district to color. On this vote, {mayor.name} <strong>{describe(vote.votes[mayor.id]).toLowerCase()}</strong>.{' '}
-            <button className="text" onClick={() => onSelect(mayor.id)}>Follow {mayor.id}</button>
+            The mayor is the only member elected by the whole city, so there is no one district to color. On this vote, {fullName(mayor)} <strong>{describe(vote.votes[mayor.id]).toLowerCase()}</strong>.{' '}
+            <button className="text" onClick={() => onSelect(mayor.id)}>Follow {called(mayor.id)}</button>
           </p>
           {vote.temporary && <p className="note">{vote.temporary.seat} was held by a temporary member, {vote.temporary.name}.</p>}
         </div>

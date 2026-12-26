@@ -20,6 +20,13 @@ export interface Step {
 /** Officials are listed mayor first, then by district. That order is used everywhere. */
 export const data = raw as unknown as { asOf: string; officials: Official[]; votes: Vote[]; arena: Step[] }
 
+const isMayor = (id: string) => data.officials.find((o) => o.id === id)?.seat === 'Mayor'
+
+/** Names as shown on the page. A mayor always carries the title. */
+export const called = (id: string) => (isMayor(id) ? `Mayor ${id}` : id)
+export const fullName = (o: Official) => (o.seat === 'Mayor' ? `Mayor ${o.name}` : o.name)
+export const seatLabel = (o: Official) => (o.seat === 'Mayor' ? 'Elected citywide' : o.seat)
+
 export const CITIES: City[] = ['San Antonio', 'Austin']
 
 export const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-')

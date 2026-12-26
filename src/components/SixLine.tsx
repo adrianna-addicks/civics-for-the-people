@@ -1,11 +1,11 @@
-import { kindOf, seatVote, type Official, type Vote } from '../lib/council'
+import { called, kindOf, seatVote, type Official, type Vote } from '../lib/council'
 
 const ORDER = ['yes', 'abstain', 'no', 'absent']
 
 /** Eleven seats with yes votes first, and a line after the sixth. */
 export function SixLine({ vote, members }: { vote: Vote; members: Official[] }) {
   const seats = members
-    .map((m) => ({ name: vote.temporary?.holds === m.id ? vote.temporary.name.split(' ').pop()! : m.id, kind: kindOf(seatVote(vote, m.id)) }))
+    .map((m) => ({ name: vote.temporary?.holds === m.id ? vote.temporary.name.split(' ').pop()! : called(m.id), kind: kindOf(seatVote(vote, m.id)) }))
     .sort((a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind))
   const { yes } = vote.tally
   return (

@@ -1056,7 +1056,7 @@
    "date": "2026-02-27",
    "title": "Censure of Mayor Jones",
    "description": "Formal reprimand over the mayor's confrontation with Kaur.",
-   "outcome": "Censured. Symbolic, though Jones agreed to leadership training and to step aside from the Governance Committee.",
+   "outcome": "Censured. Symbolic, though Mayor Jones agreed to leadership training and to step aside from the Governance Committee.",
    "note": "Spears was one of five councilwomen who had asked the council to consider censure.",
    "passed": true,
    "tally": {
@@ -1740,7 +1740,7 @@
    "city": "San Antonio",
    "date": "2026-10-29",
    "title": "Data centers: mayor’s stricter rules",
-   "description": "Jones's added requirements for data centers.",
+   "description": "Mayor Jones's added requirements for data centers.",
    "outcome": "Failed.",
    "note": null,
    "passed": false,
@@ -2036,7 +2036,7 @@
    "date": "2026-08-17",
    "title": "Council declines a city vote",
    "money": null,
-   "text": "Jones asked to put the city’s $489 million on the November ballot. Mungia, who had backed the deal, voted with her.",
+   "text": "Mayor Jones asked to put the city’s $489 million on the November ballot. Mungia, who had backed the deal, voted with her.",
    "voteId": "sa-2026-08-17-ballot",
    "sources": []
   },

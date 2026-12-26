@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { agreement, type Official, type Vote } from '../lib/council'
+import { agreement, called, fullName, seatLabel, type Official, type Vote } from '../lib/council'
 
 interface Props {
   members: Official[]
@@ -46,10 +46,13 @@ export function Threads({ members, votes, selected, onSelect }: Props) {
       </label>
       <p className="reading" aria-live="polite">
         {selected
-          ? <>{selected} is joined to {joined.length ? joined.join(', ') : 'no one'}. <button className="text" onClick={() => onSelect(null)}>Clear</button></>
+          ? <>{joined.length
+              ? `${called(selected)} is joined to ${joined.map(called).join(', ')}.`
+              : `No one here votes with ${called(selected)} at least ${threshold}% of the time. Move the slider left to see looser threads.`}{' '}
+              <button className="text" onClick={() => onSelect(null)}>Clear</button></>
           : `${shown.length} of ${pairs.length} pairs are joined. Choose a name to follow one person’s threads.`}
       </p>
-      <svg className="map" viewBox={`0 0 ${W} ${H}`} role="group" aria-label="Council members in a ring, joined when they vote the same way">
+      <svg className="map" viewBox={`0 -24 ${W} ${H + 24}`} role="group" aria-label="Council members in a ring, joined when they vote the same way">
         {shown.map((p) => {
           const a = at[p.a], b = at[p.b]
           const bend = (v: number, mid: number) => Math.round(mid + (v - mid) * 0.45)
@@ -57,19 +60,19 @@ export function Threads({ members, votes, selected, onSelect }: Props) {
             <path key={p.a + p.b} className={selected ? (mine(p) ? 'near' : 'far') : undefined}
               d={`M${a.x} ${a.y}Q${bend((a.x + b.x) / 2, W / 2)} ${bend((a.y + b.y) / 2, H / 2)} ${b.x} ${b.y}`}
               strokeWidth={p.rate === 1 ? 4 : p.rate >= 0.9 ? 2.5 : 1.25}>
-              <title>{`${p.a} and ${p.b}: same vote ${p.same} of ${p.shared} times`}</title>
+              <title>{`${called(p.a)} and ${called(p.b)}: same vote ${p.same} of ${p.shared} times`}</title>
             </path>
           )
         })}
         {members.map((m) => {
           const p = at[m.id]
-          const words = m.id.includes('-') ? m.id.split(/(?<=-)/) : m.id.split(' ')
+          const words = m.id.includes('-') ? m.id.split(/(?<=-)/) : called(m.id).split(' ')
           const anchor = p.cos > 0.2 ? 'start' : p.cos < -0.2 ? 'end' : 'middle'
           const x = anchor === 'middle' ? 0 : Math.sign(p.cos) * 18
           const top = anchor === 'middle' ? (p.sin < 0 ? -18 - (words.length - 1) * 20 : 32) : 6 - (words.length - 1) * 10
           const toggle = () => onSelect(selected === m.id ? null : m.id)
           return (
-            <g key={m.id} transform={`translate(${p.x} ${p.y})`} role="button" tabIndex={0} aria-label={`${m.name}, ${m.seat}`}
+            <g key={m.id} transform={`translate(${p.x} ${p.y})`} role="button" tabIndex={0} aria-label={`${fullName(m)}, ${seatLabel(m)}`}
               aria-pressed={selected === m.id} className={selected === m.id ? 'on' : selected && !joined.includes(m.id) ? 'off' : undefined}
               onClick={toggle} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle() } }}>
               <circle className="hit" r={28} />

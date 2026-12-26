@@ -1,7 +1,7 @@
 import Head from 'next/head'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
-import { data, result, type Vote } from '../lib/council'
+import { called, data, fullName, result, type Vote } from '../lib/council'
 
 const SITE = 'https://civics-for-the-people-xfny.vercel.app'
 const ABOUT = 'Five real San Antonio council votes. Answer first, then see who voted like you.'
@@ -26,7 +26,7 @@ export default function Quiz() {
   const done = at === questions.length
   const q = questions[Math.min(at, questions.length - 1)]
   const mine = picks[at]
-  const names = (same: boolean) => members.filter((m) => (q.vote.votes[m.id] === mine) === same).map((m) => m.id).join(', ') || 'No one'
+  const names = (same: boolean) => members.filter((m) => (q.vote.votes[m.id] === mine) === same).map((m) => called(m.id)).join(', ') || 'No one'
 
   return (
     <>
@@ -70,7 +70,7 @@ export default function Quiz() {
             <h1 ref={heading} tabIndex={-1}>Your five votes beside theirs</h1>
             <p className="step">In district order. Five votes are not a full record.</p>
             <ul className="tally">
-              {members.map((m) => <li key={m.id}><span>{m.name}</span><span>same on {questions.filter((x, i) => x.vote.votes[m.id] === picks[i]).length} of {questions.length}</span></li>)}
+              {members.map((m) => <li key={m.id}><span>{fullName(m)}</span><span>same on {questions.filter((x, i) => x.vote.votes[m.id] === picks[i]).length} of {questions.length}</span></li>)}
             </ul>
             <p><Link href="/">See every vote</Link></p>
             <div className="answers"><button className="next" onClick={() => { setPicks([]); setAt(0) }}>Start over</button></div>

@@ -1,4 +1,4 @@
-import { describe, formatDate, slug, type Official, type Vote } from '../lib/council'
+import { describe, formatDate, fullName, seatLabel, slug, type Official, type Vote } from '../lib/council'
 import { Sources } from './Sources'
 
 interface Props { members: Official[]; votes: Vote[]; open: string | null; onOpen: (id: string | null) => void }
@@ -16,8 +16,8 @@ export function Members({ members, votes, open, onOpen }: Props) {
             <div key={m.id} id={`member-${slug(m.id)}`} className="member">
               <h3>
                 <button aria-expanded={isOpen} onClick={() => onOpen(isOpen ? null : m.id)}>
-                  <span className="full">{m.name}</span>
-                  <span className="seat">{m.seat}</span>
+                  <span className="full">{fullName(m)}</span>
+                  <span className="seat">{seatLabel(m)}</span>
                 </button>
               </h3>
               {isOpen && (

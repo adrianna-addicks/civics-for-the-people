@@ -1,5 +1,5 @@
 import { Fragment } from 'react'
-import { agreement, formatDate, result, type Official, type Vote } from '../lib/council'
+import { agreement, called, formatDate, fullName, result, type Official, type Vote } from '../lib/council'
 import { Reasons } from './Reasons'
 import { SixLine } from './SixLine'
 import { Sources } from './Sources'
@@ -21,7 +21,7 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
       <h2 id="roll">The roll call</h2>
       <p className="lede" aria-live="polite">
         {person
-          ? <>Compared with {person.name}. The number under each name is how often they voted the same way. Faded votes differ from {person.id}’s. <button className="text" onClick={() => onSelect(null)}>Clear</button></>
+          ? <>Compared with {fullName(person)}. The number under each name is how often they voted the same way. Faded votes differ from {called(person.id)}’s. <button className="text" onClick={() => onSelect(null)}>Clear</button></>
           : 'Mayor first, then by district. Choose a name to compare everyone with that person. Choose a vote to read what it did and what members said.'}
       </p>
       <ul className="legend" aria-hidden="true">
@@ -40,7 +40,7 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
               return (
                 <th key={m.id} scope="col" className="who">
                   <button aria-pressed={selected === m.id} onClick={() => onSelect(selected === m.id ? null : m.id)}>
-                    <span className="name">{m.id}</span>
+                    <span className="name">{called(m.id)}</span>
                     {selected && <span className="rate">{a ? `${Math.round(a.rate * 100)}%` : ''}</span>}
                   </button>
                 </th>
@@ -66,7 +66,7 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
                     const kind = p === 'yes' || p === 'no' || p === 'abstain' ? p : 'absent'
                     const faded = selected && kind !== 'absent' && p !== v.votes[selected]
                     return (
-                      <td key={m.id} className={faded ? 'cell faded' : 'cell'} title={`${m.id}: ${p}`}>
+                      <td key={m.id} className={faded ? 'cell faded' : 'cell'} title={`${called(m.id)}: ${p}`}>
                         <i className={`mark ${kind}`} aria-hidden="true" /><span className="sr">{p}</span>
                       </td>
                     )
