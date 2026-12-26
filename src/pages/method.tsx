@@ -18,6 +18,7 @@ const FIXES: [string, string][] = [
   ['Arena term sheet', 'Mungia’s reason was too short to explain his vote. It now includes his point that the city could still back out.'],
   ['District 2, August 2025', 'McKee-Rodriguez looked absent. A temporary member, Leo Castillo-Anguiano, held the seat that day.'],
   ['Who votes together', 'Closest matches were ranked by percentage, which favored members who missed votes. They are now ranked by number of matching votes, with percentages and counts shown on each member’s page.'],
+  ['Austin 911', 'The page said council moved 911 call takers out of the police department. Council created an office and started the transition; the call takers had not moved.'],
   ['Fuentes', 'An early version showed missed votes without saying she was on parental leave.'],
   ['Mungia and Spears', 'An early version described their votes as changes of position. The record did not support that, and it was removed.'],
 ]
@@ -41,7 +42,7 @@ export default function Method() {
         <h2 id="choose">How votes are chosen</h2>
         <p>San Antonio votes are listed when members split on the arena, the budget, data centers, the censure of the mayor or immigration, and a named roll call could be found. Austin votes are listed when members split on the budget, borrowing, housing, development or 911 dispatch.</p>
         <p>Votes at one meeting on the same subject with the same split are listed once. San Antonio’s {sa.length} votes come from only {meetings(sa)} meetings, so they are not {sa.length} independent tests of anything.</p>
-        <p>Known gaps: two arena contracts passed 10–1 on May 7, 2026. They are in the arena case file, but the full roll calls have not been pulled, so they are not counted among the votes.</p>
+        <p>Known gaps: two arena contracts passed 10–1 on May 7, 2026. The full roll calls have not been pulled, so they are not counted among the votes.</p>
         <p>Most council votes are unanimous. Looking only at split votes makes members seem more divided than they usually are.</p>
       </section>
 
@@ -64,6 +65,7 @@ export default function Method() {
         <p><strong>Same standard for everyone.</strong> Every member and both mayors are checked the same way.</p>
         <p><strong>Facts, not opinion.</strong> This site records what happened. It does not endorse anyone or tell you how to vote.</p>
         <p><strong>Headlines.</strong> Each decision has a short headline and a plain title. The plain title always appears with it, and headlines should not take a side. If one does, report it.</p>
+        <p><strong>Supports, contradicts, negates.</strong> These labels compare what two decisions say and do. They are this site’s reading, not the city’s. They never describe a person or a motive, and a failed proposal can only be negated by what council passed instead.</p>
         <p><strong>Paraphrase.</strong> Statements are shortened and reworded. Follow the source for the full record.</p>
         <p><strong>Right to respond.</strong> Anyone named here can ask for a correction or for added context. Use the link below.</p>
         <p><strong>Privacy.</strong> No account, no ads and no saved quiz answers.</p>
@@ -73,7 +75,7 @@ export default function Method() {
 
       <section aria-labelledby="corrections">
         <h2 id="corrections">Corrections</h2>
-        <p>All of these were made on December 25, 2026.</p>
+        <p>All of these were made on December 25 and 26, 2026.</p>
         <dl className="defs">{FIXES.map(([w, d]) => <div key={w}><dt>{w}</dt><dd>{d}</dd></div>)}</dl>
         <p><a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
         <p><a href="https://github.com/adrianna-addicks/civics-for-the-people/commits/main" target="_blank" rel="noreferrer">See every change ever made to this site</a></p>

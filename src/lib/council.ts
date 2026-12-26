@@ -17,12 +17,9 @@ export interface Vote {
   didNot: string | null; next: string | null; conflict: string | null; checked: string | null
   votes: Record<string, Position>; said: Statement[]; sources: Source[]
 }
-export interface Step {
-  date: string | null; title: string; money: string | null; text: string; voteId: string | null; sources: Source[]
-}
 
 /** Officials are listed mayor first, then by district. That order is used everywhere. */
-export const data = raw as unknown as { asOf: string; officials: Official[]; votes: Vote[]; arena: Step[] }
+export const data = raw as unknown as { asOf: string; officials: Official[]; votes: Vote[] }
 
 const isMayor = (id: string) => data.officials.find((o) => o.id === id)?.seat === 'Mayor'
 

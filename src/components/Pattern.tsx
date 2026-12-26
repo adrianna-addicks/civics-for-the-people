@@ -1,0 +1,32 @@
+import Link from 'next/link'
+import { byCity, called, meetings, membersOf, sharedVotes, slug, type City } from '../lib/council'
+
+/** Plain counts for one council. Every figure is worked out from the roll calls, with the number behind it. */
+export function Pattern({ city }: { city: City }) {
+  const votes = byCity(city), members = membersOf(city), mayor = members[0]
+  const pairs = members.flatMap((m, i) => members.slice(i + 1).map((n) => ({ m, n, ...sharedVotes(m.id, n.id, votes) }))).filter((p) => p.shared >= 10)
+  const rate = (p: { same: number; shared: number }) => p.same / p.shared
+  const best = Math.max(...pairs.map(rate)), worst = Math.min(...pairs.map(rate))
+  const at = (r: number) => pairs.filter((p) => rate(p) === r).sort((a, b) => b.shared - a.shared)
+  const against = members.map((m) => {
+    const cast = votes.filter((v) => v.votes[m.id] === 'yes' || v.votes[m.id] === 'no')
+    return { m, n: cast.filter((v) => (v.votes[m.id] === 'yes') !== v.passed).length, of: cast.length }
+  }).sort((a, b) => b.n - a.n)
+  const boss = against.find((x) => x.m.id === mayor.id)!
+  const one = votes.filter((v) => Math.abs(v.tally.yes - v.tally.no) === 1).length
+  const Name = ({ id }: { id: string }) => <Link href={`/members/${slug(id)}`}>{called(id)}</Link>
+  const Pairs = ({ of }: { of: typeof pairs }) => <>{of.map((p) => <span key={p.m.id + p.n.id} className="line"><Name id={p.m.id} /> and <Name id={p.n.id} /> cast the same vote <b>{p.same} of {p.shared}</b> times.</span>)}</>
+  return (
+    <div className="panel pattern">
+      <h3>{city}</h3>
+      <dl>
+        <div><dt>Closest match</dt><dd><Pairs of={at(best)} /></dd></div>
+        <div><dt>Furthest apart</dt><dd><Pairs of={at(worst)} /></dd></div>
+        <div><dt>Most often outvoted</dt><dd><Name id={against[0].m.id} />, on <b>{against[0].n} of {against[0].of}</b> votes.</dd></div>
+        <div><dt>The mayor</dt><dd><Name id={mayor.id} /> was outvoted on <b>{boss.n} of {boss.of}</b>.</dd></div>
+        <div><dt>Decided by one vote</dt><dd><b>{one} of {votes.length}</b>.</dd></div>
+      </dl>
+      <p className="note">From {votes.length} votes that split the council, at {meetings(votes)} meetings. Pairs need at least 10 votes in common.</p>
+    </div>
+  )
+}

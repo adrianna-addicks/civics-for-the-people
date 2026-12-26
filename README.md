@@ -1,6 +1,6 @@
 # Civics for the People
 
-Who represents you, what they voted for, what it costs, and what happens after a decision is made. San Antonio first, with Austin's council votes alongside.
+How the San Antonio and Austin councils vote, who votes together, and whether one decision supports, contradicts or negates another.
 
 Live site: https://civics-for-the-people-xfny.vercel.app
 
@@ -12,8 +12,8 @@ Live site: https://civics-for-the-people-xfny.vercel.app
 | `/districts`, `/districts/7` | Find a district, and see how its seat voted |
 | `/members/kaur` | One person's record: taking part, votes by subject, who voted the same way |
 | `/decisions`, `/decisions/<id>` | What a vote did, what it did not do, who voted for it and why, what happened next |
-| `/votes` | The explorer: district map, one member's line, the ring, the arena story, the roll call |
-| `/arena` | The arena case file: stages, money, decisions, studies, promises, changes, open questions, sources |
+| `/patterns` | How each council votes, which decisions support, contradict or negate each other, what the city did next, and the two cities side by side |
+| `/votes` | The explorer: district map, one member's line, the ring, the roll call |
 | `/quiz` | Five real votes with both sides |
 | `/method` | How votes are chosen and checked, what words mean, corrections |
 
@@ -21,7 +21,7 @@ Older links such as `/#sa-2026-08-17-ballot` and `/#member-galvan` still work.
 
 ## Data
 
-Votes are in `src/data/council.json`. The arena case file is in `src/lib/arena.ts`. District shapes are in `src/lib/districts.ts`.
+Votes are in `src/data/council.json`. Pairs of decisions and what followed are in `src/lib/links-between.ts`. District shapes are in `src/lib/districts.ts`.
 
 Each vote has the full roll call, its sources, and these fields:
 
@@ -45,12 +45,16 @@ npm run dev
 
 Pushing `main` deploys to Vercel. Pushing any other branch makes a separate preview, linked in the Vercel dashboard.
 
+## Removed
+
+The Spurs arena case file (`/arena`) and the arena timeline were removed on December 26, 2026, at the owner's request, so the site could focus on voting patterns in both cities. The arena votes themselves are still on file. The old pages are in git history at commit 321c441.
+
 ## License
 
 MIT
 
 ## Look
 
-Loud, like a basketball magazine. `Scoreboard.tsx` sums up each decision, `Paddles.tsx` shows the vote, `Card.tsx` is a trading card for each member with their district's outline, and `Tab.tsx` is the cover art. Every card is the same color so color never hints at a side. Solid black means yes and outlined white means no.
+Loud, like a basketball magazine. `Scoreboard.tsx` sums up each decision, `Paddles.tsx` shows the vote, `Card.tsx` is a trading card for each member with their district's outline, and `Cover.tsx` is the cover art. Every card is the same color so color never hints at a side. Solid black means yes and outlined white means no.
 
 Headlines are in `src/data/headlines.json`. Change one there and it changes everywhere. A vote with no headline uses its plain title.

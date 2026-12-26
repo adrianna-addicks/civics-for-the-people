@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Layout, ISSUES } from '../components/Layout'
-import { ArenaStory } from '../components/ArenaStory'
 import { DistrictMap } from '../components/DistrictMap'
 import { Members } from '../components/Members'
 import { MemberLine } from '../components/MemberLine'
@@ -68,7 +67,6 @@ export default function Votes() {
         <DistrictMap key={`map-${city}`} members={members} votes={votes} selected={selected} onSelect={follow} />
         <MemberLine members={members} votes={votes} selected={selected} onSelect={setSelected} onOpen={showVote} />
         <Threads key={city} members={members} votes={votes} selected={selected} onSelect={setSelected} />
-        {sa && <ArenaStory steps={data.arena} votes={votes} />}
         <RollCall members={members} votes={votes} selected={selected} onSelect={setSelected} open={vote} onOpen={openVote} />
         <Members members={members} votes={votes} open={member} onOpen={openMember} />
 

@@ -2,11 +2,13 @@ import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
 import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
+import { PairCard } from '../../components/PairCard'
 import { Paddles } from '../../components/Paddles'
 import { Reasons } from '../../components/Reasons'
 import { Scoreboard } from '../../components/Scoreboard'
 import { Sources } from '../../components/Sources'
 import { called, data, EVIDENCE, evidenceOf, formatDate, headline, membersOf, result, slug, type Vote } from '../../lib/council'
+import { pairsFor } from '../../lib/links-between'
 
 const KIND: Record<string, string> = {
   Motion: 'A motion is a request for council to act. If it fails, nothing changes.',
@@ -45,6 +47,14 @@ export default function Decision({ id }: { id: string }) {
         <Reasons vote={vote} members={members} />
       </section>
 
+      {pairsFor(id).length > 0 && (
+        <section aria-labelledby="fits">
+          <h2 id="fits">Does it add up?</h2>
+          <ul className="pairs">{pairsFor(id).map((p) => <PairCard key={p.a + p.b} pair={p} level="h3" />)}</ul>
+          <p className="note">These labels compare what the decisions say and do, not why anyone voted. <Link href="/patterns">See every pair</Link></p>
+        </section>
+      )}
+
       {same.length > 0 && (
         <section aria-labelledby="same">
           <h2 id="same">Part of the same debate</h2>
@@ -57,7 +67,6 @@ export default function Decision({ id }: { id: string }) {
         <h2 id="evidence">The evidence</h2>
         <p><strong>{EVIDENCE[e].label}.</strong> {vote.conflict ?? EVIDENCE[e].means}</p>
         <Sources items={vote.sources} />
-        {vote.topic === 'Arena' && <p><Link href="/arena">See where this fits in the arena case file</Link></p>}
         <CopyLink path={`/decisions/${id}`} label="Copy a link to this decision" />
         <p className="note">See any member’s record: {members.map((m, i) => <span key={m.id}>{i > 0 && ', '}<Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></span>)}</p>
       </section>
