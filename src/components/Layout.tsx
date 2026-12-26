@@ -30,17 +30,17 @@ export function Layout({ title, description, path, image = '/share.png', childre
         <meta name="twitter:card" content="summary_large_image" />
       </Head>
       <a className="skip" href="#main">Skip to the page</a>
-      <div className="masthead">
+      <div className="masthead"><div className="masthead-in">
         <Link href="/" className="wordmark">Civics for the People</Link>
         <nav aria-label="Main">
           {NAV.map(([href, label]) => <Link key={href} href={href} aria-current={at === href || at.startsWith(`${href}/`) ? 'page' : undefined}>{label}</Link>)}
         </nav>
-      </div>
+      </div></div>
       <main id="main" className={className}>{children}</main>
-      <footer>
+      <footer><div className="footer-in">
         <p>Run by Adrianna Addicks, a San Antonio resident. Records updated {formatDate(data.asOf)}.</p>
         <p><Link href="/method">How we know</Link> <Link href="/method#corrections">Corrections</Link> <a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
-      </footer>
+      </div></footer>
     </>
   )
 }

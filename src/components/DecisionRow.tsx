@@ -1,16 +1,22 @@
 import Link from 'next/link'
-import { Badge } from './Badge'
 import { formatDate, result, type Vote } from '../lib/council'
+import { Badge } from './Badge'
+import { outcomeSeal, Seal } from './Seal'
 
 export function DecisionRow({ vote }: { vote: Vote }) {
+  const seal = outcomeSeal(vote)
   return (
-    <li className="decision">
-      <p className="date">{formatDate(vote.date)}</p>
-      <div>
-        <h3><Link href={`/decisions/${vote.id}`}>{vote.title}</Link></h3>
-        <p>{vote.description}</p>
+    <li className={`coupon ${seal.tone}`}>
+      <div className="stub">
+        <p className="sr">{result(vote)}</p>
+        <div aria-hidden="true"><Seal {...seal} /></div>
       </div>
-      <p className="outcome"><strong>{result(vote)}</strong><Badge vote={vote} /></p>
+      <div className="face">
+        <p className="date">{formatDate(vote.date)}</p>
+        <h3><Link href={`/decisions/${vote.id}`}>{vote.title}</Link></h3>
+        <p className="what-it-was">{vote.description}</p>
+        <p className="record"><Badge vote={vote} /></p>
+      </div>
     </li>
   )
 }

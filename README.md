@@ -48,3 +48,7 @@ Pushing `main` deploys to Vercel. Pushing any other branch makes a separate prev
 ## License
 
 MIT
+
+## Engraved artwork
+
+The borders, seals and wheels in `public/ornament` are drawn by `python3 scripts/ornament.py`. They are original decoration, not copies of a real certificate or a city seal.
