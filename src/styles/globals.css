@@ -136,7 +136,7 @@ header + section { margin-top: 64px; }
 .member h3 button:hover .full { text-decoration: underline; text-underline-offset: 3px; }
 .member .full { font-weight: 700; }
 .member .seat { color: var(--quiet); }
-.profile { max-width: 68ch; padding: 0 0 22px; }
+.profile { max-width: 760px; padding: 0 0 22px; }
 .profile > * + * { margin-top: 8px; }
 
 .about { max-width: 68ch; margin-top: 12px; }
@@ -289,8 +289,8 @@ details summary { width: fit-content; min-height: 32px; margin-top: 6px; color: 
 
 .decisions, .register { list-style: none; margin-top: 16px; }
 .decision { display: grid; grid-template-columns: 130px minmax(0, 1fr) 210px; gap: 4px 24px; padding: 16px 0; border-top: 1px solid var(--line); }
-.decision h3, .register h3, .seatvotes h3, .seatvotes h4 { font-size: 18px; line-height: 1.3; }
-.decision .date, .register .date, .seatvotes .date { color: var(--quiet); font-size: 15px; }
+.decision h3, .register h3 { font-size: 18px; line-height: 1.3; }
+.decision .date, .register .date { color: var(--quiet); font-size: 15px; }
 .outcome { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
 .badge { display: inline-block; padding: 3px 9px 1px; font-size: 13px; line-height: 1.4; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
 .badge.twice { border-color: var(--yes); }
@@ -316,14 +316,6 @@ details summary { width: fit-content; min-height: 32px; margin-top: 6px; color: 
 .seats a { display: grid; grid-template-columns: 76px 1fr; align-items: center; min-height: 46px; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; }
 .seats a:hover { background: var(--wash); }
 .seats .n { font-family: var(--display); font-weight: 700; font-size: 21px; color: var(--vermilion); font-variant-numeric: lining-nums; }
-.seatvotes { list-style: none; margin-top: 14px; }
-.seatvotes li { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line); }
-.seatvotes li > div { max-width: 68ch; }
-.how-voted { display: flex; align-items: center; gap: 10px; height: 26px; }
-.how-voted .mark { flex: none; width: 24px; height: 16px; }
-.how-voted .mark.no::before { inset: 5px 0; }
-.how-voted .mark.abstain::before { inset: 1px 15%; }
-.how-voted .mark.absent::before { inset: 6px 36%; }
 .topic { margin-top: 28px; }
 .topic > h3 { font-family: var(--display); font-size: 24px; }
 .counts { display: flex; flex-wrap: wrap; gap: 14px 40px; }
@@ -335,6 +327,27 @@ details summary { width: fit-content; min-height: 32px; margin-top: 6px; color: 
 .alike th, .alike td, .promises th, .promises td { padding: 10px 14px 8px 0; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
 .alike thead th, .promises thead th { border-top: 0; font-size: 15px; font-weight: 400; color: var(--quiet); }
 .alike td { font-variant-numeric: tabular-nums; }
+
+/* One member on one decision: the decision leads */
+.mvs { list-style: none; margin-top: 14px; }
+.mv { max-width: 760px; padding: 24px 0 26px; border-top: 2px solid var(--ink); }
+.mv .date { font-size: 15px; color: var(--quiet); }
+.mv h3, .mv h4 { font-family: var(--display); font-weight: 700; font-size: clamp(25px, 3.4vw, 32px); line-height: 1.12; text-wrap: balance; }
+.mv h3 a, .mv h4 a { color: var(--ink); text-decoration: none; }
+.mv h3 a:hover, .mv h4 a:hover { color: var(--vermilion); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.mv-what { margin-top: 6px; font-size: 19px; line-height: 1.42; }
+.mv-vote { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 14px; }
+.chip { display: inline-block; padding: 6px 13px 3px; font-size: 17px; line-height: 1.35; white-space: nowrap; background: #ccd6d9; color: var(--ink); }
+.chip.yes { background: var(--yes); color: #fff; }
+.chip.no { background: var(--no-soft); }
+.chip.absent { background: none; box-shadow: inset 0 0 0 1px #8a999f; }
+.mv-why { margin-top: 16px; }
+.mv-label { font-weight: 700; }
+.mv-why a { font-size: 15px; }
+.mv-more { padding-top: 16px; border-top: 2px solid var(--ink); font-size: 18px; }
+.mv-short { margin-top: 6px; list-style: none; }
+.mv-short li { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 14px; align-items: center; padding: 7px 0; }
+.mv-short .chip { font-size: 15px; text-align: center; }
 
 /* Case file */
 .stages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 18px; margin-top: 20px; list-style: none; }
@@ -408,7 +421,7 @@ details summary { width: fit-content; min-height: 32px; margin-top: 6px; color: 
   .sides div { grid-template-columns: 1fr; gap: 0; }
   .masthead { padding: 16px 16px 8px; }
   .masthead nav { gap: 0 18px; }
-  .decision, .register li, .seatvotes li, .defs > div { grid-template-columns: minmax(0, 1fr); }
+  .decision, .register li, .defs > div { grid-template-columns: minmax(0, 1fr); }
   .outcome { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 4px; }
   .pick, .district-head { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .stages { grid-template-columns: minmax(0, 1fr); gap: 18px; }

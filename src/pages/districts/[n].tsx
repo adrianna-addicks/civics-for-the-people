@@ -2,7 +2,8 @@ import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
 import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
-import { byCity, describe, districtNumber, formatDate, fullName, kindOf, meetings, membersOf, result, seatVote, slug } from '../../lib/council'
+import { MemberVote } from '../../components/MemberVote'
+import { byCity, districtNumber, fullName, meetings, membersOf, seatVote, slug } from '../../lib/council'
 import { MAPS } from '../../lib/districts'
 import { LOOKUP } from '../../lib/links'
 
@@ -28,21 +29,8 @@ export default function District({ n }: { n: number }) {
       <section aria-labelledby="seat">
         <h2 id="seat">How this seat voted</h2>
         <p className="lede">{votes.length} votes that split the council, from {meetings(votes)} meetings. They were picked because they divided members, so they are not the seat’s full record.</p>
-        <ul className="seatvotes">
-          {votes.map((v) => {
-            const p = seatVote(v, member.id), temp = v.temporary?.holds === member.id ? v.temporary : null
-            const why = temp ? null : v.said.find((s) => s.who === member.id)
-            return (
-              <li key={v.id}>
-                <p className="how-voted"><i className={`mark ${kindOf(p)}`} aria-hidden="true" /><strong>{describe(p)}</strong></p>
-                <div>
-                  <h3><Link href={`/decisions/${v.id}`}>{v.title}</Link></h3>
-                  <p className="date">{formatDate(v.date)}. {result(v)}.{temp && ` Cast by ${temp.name}, a temporary member.`}</p>
-                  {why && <p>{why.text}</p>}
-                </div>
-              </li>
-            )
-          })}
+        <ul className="mvs">
+          {votes.map((v) => <MemberVote key={v.id} vote={v} id={member.id} seat={seatVote(v, member.id)} />)}
         </ul>
       </section>
 

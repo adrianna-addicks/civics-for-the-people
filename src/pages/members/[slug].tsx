@@ -2,8 +2,9 @@ import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
 import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
+import { MemberVote } from '../../components/MemberVote'
 import { Sources } from '../../components/Sources'
-import { byCity, called, data, describe, districtNumber, formatDate, fullName, kindOf, meetings, membersOf, result, seatLabel, sharedVotes, slug, strength, type Position } from '../../lib/council'
+import { byCity, called, data, districtNumber, fullName, meetings, membersOf, seatLabel, sharedVotes, slug, strength, type Position } from '../../lib/council'
 
 export default function Member({ id }: { id: string }) {
   const m = data.officials.find((o) => o.id === id)!
@@ -33,21 +34,8 @@ export default function Member({ id }: { id: string }) {
         {topics.map((t) => (
           <div key={t} className="topic">
             <h3>{t}</h3>
-            <ul className="seatvotes">
-              {votes.filter((v) => (v.topic ?? 'Other') === t).map((v) => {
-                const temp = v.temporary?.holds === id ? v.temporary : null
-                const said = v.said.filter((s) => s.who === id)
-                return (
-                  <li key={v.id}>
-                    <p className="how-voted">{temp ? <strong>Not in the seat</strong> : <><i className={`mark ${kindOf(v.votes[id])}`} aria-hidden="true" /><strong>{describe(v.votes[id])}</strong></>}</p>
-                    <div>
-                      <h4><Link href={`/decisions/${v.id}`}>{v.title}</Link></h4>
-                      <p className="date">{formatDate(v.date)}. {result(v)}.{temp && ` ${temp.name}, a temporary member, held the seat.`}</p>
-                      {said.map((s) => <p key={s.text}>{s.text} <a href={s.source.url} target="_blank" rel="noreferrer">{s.source.label}</a></p>)}
-                    </div>
-                  </li>
-                )
-              })}
+            <ul className="mvs">
+              {votes.filter((v) => (v.topic ?? 'Other') === t).map((v) => <MemberVote key={v.id} vote={v} id={id} />)}
             </ul>
           </div>
         ))}
