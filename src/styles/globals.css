@@ -174,25 +174,29 @@ header + section { margin-top: 64px; }
 #follow { scroll-margin-top: 16px; }
 .people { gap: 0 20px; }
 .people button { min-height: 44px; }
-.line { display: grid; grid-template-columns: 40px minmax(0, 1fr); }
-.lanes { display: grid; grid-template-rows: 188fr 60fr 188fr; align-items: center; font-weight: 900; }
-.lanes span:nth-child(2) { font-weight: 400; font-size: 14px; color: var(--quiet); }
-.plot { position: relative; }
-.across, .down { position: relative; }
-.down { display: none; }
-.plot svg { display: block; width: 100%; height: 400px; }
-.plot rect.yes { fill: #e9f2f5; }
-.plot rect.no { fill: #fbf1e2; }
-.plot path { fill: none; stroke: #a3b1b6; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
-.plot path.on { stroke: var(--yes); stroke-width: 5; stroke-linejoin: round; }
-.dot { position: absolute; width: 15px; height: 15px; margin: -7.5px; border: 2px solid var(--paper); border-radius: 50%; background: var(--quiet); }
-.plot .dot.yes { background: var(--yes); }
-.plot .dot.no { background: var(--no); }
-.stops { grid-column: 2; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); list-style: none; }
-.stops button { width: 100%; padding: 8px 2px; text-align: center; line-height: 1.2; }
-.stops .title { display: block; font-size: 12.5px; font-weight: 700; }
-.stops button:hover .title { text-decoration: underline; text-underline-offset: 2px; }
-.stops .date { display: block; margin-top: 3px; font-size: 12.5px; color: var(--quiet); }
+.finding { max-width: 60ch; margin-top: 20px; }
+.finding .big-line { font-size: 24px; font-weight: 900; line-height: 1.3; }
+.finding p + p { margin-top: 6px; }
+.path-head { display: grid; grid-template-columns: 110px 110px; gap: 20px; width: 240px; margin-top: 28px; font-size: 14px; font-weight: 700; line-height: 1.2; text-align: center; align-items: end; }
+.path { margin-top: 8px; list-style: none; }
+.path li { display: grid; grid-template-columns: 240px minmax(0, 1fr) minmax(0, 0.85fr); column-gap: 32px; }
+.track { position: relative; background: linear-gradient(90deg, #e6ebec 0 46%, transparent 46% 54%, #e6ebec 54%); }
+.track svg { overflow: visible; position: absolute; inset: 0; width: 100%; height: 100%; }
+.track path { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.track i { z-index: 1; position: absolute; top: 50%; width: 19px; height: 19px; margin: -9.5px; background: var(--ink); border: 3px solid var(--paper); border-radius: 50%; }
+.track i.none { background: var(--paper); border-color: var(--ink); }
+.about-vote, .stand { padding: 13px 0; border-top: 1px solid var(--line); }
+.path li:first-child > * { border-top: 0; }
+.about-vote button { font-weight: 700; line-height: 1.3; }
+.about-vote button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.about-vote p { font-size: 15px; line-height: 1.4; }
+.about-vote .date { color: var(--quiet); }
+.stand p { display: flex; align-items: center; gap: 10px; line-height: 1.35; }
+.stand .mark { flex: none; width: 24px; height: 16px; }
+.stand .mark.no::before { inset: 5px 0; }
+.stand .mark.abstain::before { inset: 1px 15%; }
+.stand .mark.absent::before { inset: 6px 36%; }
+.stand .with { margin-top: 3px; font-size: 15px; color: var(--quiet); }
 
 /* Inside a vote */
 .detail .vote > p { max-width: 68ch; }
@@ -256,16 +260,12 @@ header + section { margin-top: 64px; }
   .thumbs { display: flex; margin: 0 -16px; padding: 0 16px 8px; overflow-x: auto; }
   .thumbs button { flex: 0 0 124px; }
   .people { gap: 0 18px; }
-  /* Time runs down, with each vote's name beside its row */
-  .line { grid-template-columns: 116px minmax(0, 1fr); gap: 6px 10px; }
-  .lanes { grid-column: 2; grid-row: 1; grid-template-rows: none; grid-template-columns: 188fr 60fr 188fr; justify-items: center; }
-  .plot { grid-column: 2; grid-row: 2; }
-  .across { display: none; }
-  .down { display: block; height: 100%; }
-  .down svg { height: 100%; }
-  .stops { grid-column: 1; grid-row: 2; grid-template-columns: none; grid-auto-rows: minmax(60px, 1fr); }
-  .stops button { height: 100%; padding: 4px 0; text-align: left; }
-  .stops .title, .stops .date { font-size: 14px; }
+  .finding .big-line { font-size: 21px; }
+  .path-head { grid-template-columns: 1fr 1fr; gap: 8px; width: 116px; font-size: 12px; }
+  .path li { grid-template-columns: 92px minmax(0, 1fr); column-gap: 14px; }
+  .track { grid-row: 1 / 3; }
+  .stand { padding-top: 0; border-top: 0; }
+  .about-vote { padding-bottom: 6px; }
   .six ol { grid-template-columns: 1fr; }
   .six li { justify-content: flex-start; min-height: 30px; padding: 4px 10px; font-size: 15px; }
   .six li:nth-child(6)::after { top: auto; bottom: -4px; left: -8px; right: -8px; width: auto; height: 5px; }
