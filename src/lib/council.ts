@@ -4,7 +4,7 @@ export type City = 'San Antonio' | 'Austin'
 export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave'
 export interface Source { label: string; url: string }
 export interface Official {
-  id: string; name: string; city: City; seat: string; status: string | null
+  id: string; name: string; city: City; seat: string; status: string | null; statusSource: Source | null
   label: string | null; labelSource: string | null
   statements: { text: string; source: Source }[]
 }
@@ -15,7 +15,7 @@ export interface Vote {
   votes: Record<string, Position>; sources: Source[]
 }
 export interface Shift {
-  official: string; city: City; before: string; after: string; reason: string; sources: Source[]
+  official: string; city: City; steps: string[]; reason: string; sources: Source[]
 }
 
 export const data = raw as unknown as { asOf: string; officials: Official[]; votes: Vote[]; shifts: Shift[] }

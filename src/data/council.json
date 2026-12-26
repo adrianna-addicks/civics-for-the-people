@@ -7,6 +7,7 @@
    "city": "San Antonio",
    "seat": "Mayor",
    "status": null,
+   "statusSource": null,
    "label": "progressive",
    "labelSource": "San Antonio Report",
    "statements": [
@@ -39,6 +40,7 @@
    "city": "San Antonio",
    "seat": "District 1",
    "status": null,
+   "statusSource": null,
    "label": "business-centric",
    "labelSource": "San Antonio Report",
    "statements": [
@@ -64,6 +66,7 @@
    "city": "San Antonio",
    "seat": "District 2",
    "status": null,
+   "statusSource": null,
    "label": "progressive",
    "labelSource": "San Antonio Report",
    "statements": [
@@ -96,6 +99,7 @@
    "city": "San Antonio",
    "seat": "District 3",
    "status": null,
+   "statusSource": null,
    "label": "business-centric",
    "labelSource": "San Antonio Report",
    "statements": [
@@ -128,6 +132,7 @@
    "city": "San Antonio",
    "seat": "District 4",
    "status": null,
+   "statusSource": null,
    "label": null,
    "labelSource": null,
    "statements": [
@@ -153,6 +158,7 @@
    "city": "San Antonio",
    "seat": "District 5",
    "status": null,
+   "statusSource": null,
    "label": "progressive",
    "labelSource": "San Antonio Report",
    "statements": [
@@ -185,6 +191,7 @@
    "city": "San Antonio",
    "seat": "District 6",
    "status": null,
+   "statusSource": null,
    "label": "progressive",
    "labelSource": "San Antonio Report",
    "statements": [
@@ -217,6 +224,7 @@
    "city": "San Antonio",
    "seat": "District 7",
    "status": null,
+   "statusSource": null,
    "label": "business-centric",
    "labelSource": "San Antonio Report",
    "statements": [
@@ -249,6 +257,7 @@
    "city": "San Antonio",
    "seat": "District 8",
    "status": null,
+   "statusSource": null,
    "label": "business-centric",
    "labelSource": "San Antonio Report",
    "statements": [
@@ -274,6 +283,7 @@
    "city": "San Antonio",
    "seat": "District 9",
    "status": null,
+   "statusSource": null,
    "label": "conservative",
    "labelSource": "news coverage",
    "statements": [
@@ -306,6 +316,7 @@
    "city": "San Antonio",
    "seat": "District 10",
    "status": null,
+   "statusSource": null,
    "label": "conservative",
    "labelSource": "news coverage",
    "statements": [
@@ -338,6 +349,7 @@
    "city": "Austin",
    "seat": "Mayor",
    "status": null,
+   "statusSource": null,
    "label": null,
    "labelSource": null,
    "statements": [
@@ -356,6 +368,7 @@
    "city": "Austin",
    "seat": "District 1",
    "status": "Leaving office. Misael Ramos won the seat in December 2026.",
+   "statusSource": null,
    "label": null,
    "labelSource": null,
    "statements": []
@@ -365,7 +378,11 @@
    "name": "Vanessa Fuentes",
    "city": "Austin",
    "seat": "District 2",
-   "status": null,
+   "status": "On parental leave from May 4 to late July 2026, which covers every vote she missed here.",
+   "statusSource": {
+    "label": "KUT",
+    "url": "https://www.kut.org/austin/2026-07-21/austin-tx-city-council-vanessa-fuentes-cancer-diagnosis"
+   },
    "label": null,
    "labelSource": null,
    "statements": [
@@ -384,6 +401,7 @@
    "city": "Austin",
    "seat": "District 3",
    "status": "Re-elected December 2026.",
+   "statusSource": null,
    "label": null,
    "labelSource": null,
    "statements": [
@@ -402,6 +420,7 @@
    "city": "Austin",
    "seat": "District 4, Mayor Pro Tem",
    "status": null,
+   "statusSource": null,
    "label": null,
    "labelSource": null,
    "statements": []
@@ -412,6 +431,7 @@
    "city": "Austin",
    "seat": "District 5",
    "status": "Re-elected December 2026 by 66 votes, in unofficial results.",
+   "statusSource": null,
    "label": null,
    "labelSource": null,
    "statements": []
@@ -422,6 +442,7 @@
    "city": "Austin",
    "seat": "District 6",
    "status": null,
+   "statusSource": null,
    "label": null,
    "labelSource": null,
    "statements": [
@@ -440,6 +461,7 @@
    "city": "Austin",
    "seat": "District 7",
    "status": null,
+   "statusSource": null,
    "label": null,
    "labelSource": null,
    "statements": []
@@ -450,6 +472,7 @@
    "city": "Austin",
    "seat": "District 8",
    "status": "Leaving office. Selena Xie won the seat in November 2026.",
+   "statusSource": null,
    "label": null,
    "labelSource": null,
    "statements": [
@@ -475,6 +498,7 @@
    "city": "Austin",
    "seat": "District 9",
    "status": "Re-elected November 2026.",
+   "statusSource": null,
    "label": null,
    "labelSource": null,
    "statements": [
@@ -493,6 +517,7 @@
    "city": "Austin",
    "seat": "District 10",
    "status": null,
+   "statusSource": null,
    "label": null,
    "labelSource": null,
    "statements": [
@@ -549,7 +574,7 @@
    "title": "Allow two- and three-unit homes",
    "description": "Code change allowing them in all zoning districts where housing is permitted.",
    "outcome": "Passed.",
-   "note": null,
+   "note": "Fuentes was on parental leave.",
    "passed": true,
    "tally": {
     "yes": 9,
@@ -560,7 +585,7 @@
    "votes": {
     "Watson": "yes",
     "Harper-Madison": "yes",
-    "Fuentes": "absent",
+    "Fuentes": "on leave",
     "Velásquez": "yes",
     "Vela": "yes",
     "Alter": "yes",
@@ -584,7 +609,7 @@
    "title": "Citywide density bonus",
    "description": "Added height in exchange for affordable housing.",
    "outcome": "Passed.",
-   "note": null,
+   "note": "Fuentes was on parental leave.",
    "passed": true,
    "tally": {
     "yes": 8,
@@ -595,7 +620,7 @@
    "votes": {
     "Watson": "yes",
     "Harper-Madison": "absent",
-    "Fuentes": "absent",
+    "Fuentes": "on leave",
     "Velásquez": "yes",
     "Vela": "yes",
     "Alter": "yes",
@@ -619,7 +644,7 @@
    "title": "Density bonus: extra height",
    "description": "Vela amendment on added height.",
    "outcome": "Failed 5-4, short of the votes needed.",
-   "note": null,
+   "note": "Fuentes was on parental leave.",
    "passed": false,
    "tally": {
     "yes": 5,
@@ -630,7 +655,7 @@
    "votes": {
     "Watson": "no",
     "Harper-Madison": "absent",
-    "Fuentes": "absent",
+    "Fuentes": "on leave",
     "Velásquez": "no",
     "Vela": "yes",
     "Alter": "yes",
@@ -654,7 +679,7 @@
    "title": "Loosen financial policies",
    "description": "Alter motion, seconded by Siegel; dropped a limit tying debt service to about 20% of spending.",
    "outcome": "Passed; cleared a hurdle to a 2026 bond election.",
-   "note": null,
+   "note": "Fuentes was on parental leave.",
    "passed": true,
    "tally": {
     "yes": 7,
@@ -665,7 +690,7 @@
    "votes": {
     "Watson": "no",
     "Harper-Madison": "absent",
-    "Fuentes": "absent",
+    "Fuentes": "on leave",
     "Velásquez": "yes",
     "Vela": "yes",
     "Alter": "yes",
@@ -693,7 +718,7 @@
    "title": "Keep stricter financial policies",
    "description": "Would have kept stricter policies and required a compliance review.",
    "outcome": "Failed.",
-   "note": null,
+   "note": "Fuentes was on parental leave.",
    "passed": false,
    "tally": {
     "yes": 2,
@@ -704,7 +729,7 @@
    "votes": {
     "Watson": "yes",
     "Harper-Madison": "absent",
-    "Fuentes": "absent",
+    "Fuentes": "on leave",
     "Velásquez": "no",
     "Vela": "no",
     "Alter": "no",
@@ -728,7 +753,7 @@
    "title": "Move a 2026 bond package forward",
    "description": "Siegel motion to move a 2026 bond package forward.",
    "outcome": "Passed.",
-   "note": null,
+   "note": "Fuentes was on parental leave.",
    "passed": true,
    "tally": {
     "yes": 6,
@@ -739,7 +764,7 @@
    "votes": {
     "Watson": "no",
     "Harper-Madison": "absent",
-    "Fuentes": "absent",
+    "Fuentes": "on leave",
     "Velásquez": "yes",
     "Vela": "yes",
     "Alter": "yes",
@@ -763,7 +788,7 @@
    "title": "Dog’s Head financing zone",
    "description": "Creates Tax Increment Reinvestment Zone No. 21, which sets aside future tax growth for development.",
    "outcome": "Passed.",
-   "note": null,
+   "note": "Fuentes was on parental leave.",
    "passed": true,
    "tally": {
     "yes": 7,
@@ -774,7 +799,7 @@
    "votes": {
     "Watson": "yes",
     "Harper-Madison": "yes",
-    "Fuentes": "absent",
+    "Fuentes": "on leave",
     "Velásquez": "no",
     "Vela": "yes",
     "Alter": "yes",
@@ -798,7 +823,7 @@
    "title": "Dog’s Head financing plan",
    "description": "Preliminary project and financing plan.",
    "outcome": "Passed.",
-   "note": "Four related items split the same way, so they appear once.",
+   "note": "Four related items split the same way, so they appear once. Fuentes was on parental leave.",
    "passed": true,
    "tally": {
     "yes": 8,
@@ -809,7 +834,7 @@
    "votes": {
     "Watson": "yes",
     "Harper-Madison": "yes",
-    "Fuentes": "absent",
+    "Fuentes": "on leave",
     "Velásquez": "no",
     "Vela": "yes",
     "Alter": "yes",
@@ -833,7 +858,7 @@
    "title": "Allow four-unit housing",
    "description": "Starts code amendments for up to four attached units.",
    "outcome": "Passed.",
-   "note": null,
+   "note": "Fuentes was on parental leave.",
    "passed": true,
    "tally": {
     "yes": 9,
@@ -844,7 +869,7 @@
    "votes": {
     "Watson": "yes",
     "Harper-Madison": "yes",
-    "Fuentes": "absent",
+    "Fuentes": "on leave",
     "Velásquez": "yes",
     "Vela": "yes",
     "Alter": "yes",
@@ -1144,7 +1169,8 @@
      "label": "Community Impact",
      "url": "https://communityimpact.com/san-antonio/north-san-antonio/government/2025/08/08/san-antonio-city-council-backs-spurs-arena-rejects-mayors-pause"
     }
-   ]
+   ],
+   "temporaryMemberVotes": 1
   },
   {
    "id": "sa-2025-08-21-termsheet",
@@ -1187,7 +1213,8 @@
      "label": "Community Impact",
      "url": "https://communityimpact.com/san-antonio/north-san-antonio/government/2025/08/08/san-antonio-city-council-backs-spurs-arena-rejects-mayors-pause"
     }
-   ]
+   ],
+   "temporaryMemberVotes": 1
   },
   {
    "id": "sa-2026-02-27-censure",
@@ -1783,8 +1810,11 @@
   {
    "official": "Mungia",
    "city": "San Antonio",
-   "before": "Voted for the arena term sheet and against a pause in August 2025.",
-   "after": "Voted to put arena funding on the ballot in August 2026, then for the arena land purchase in September.",
+   "steps": [
+    "In August 2025 he voted for the arena term sheet and against a pause.",
+    "In August 2026 he voted to put arena funding on the ballot.",
+    "In September 2026 he voted for the arena land purchase."
+   ],
    "reason": "He said he had supported the deal and wanted residents to have the chance to say yes to the funding.",
    "sources": [
     {
@@ -1804,9 +1834,11 @@
   {
    "official": "Spears",
    "city": "San Antonio",
-   "before": "Was one of five councilwomen who asked for a censure vote on Mayor Jones.",
-   "after": "Cast the only vote against censure in February 2026.",
-   "reason": "She said the conduct was unprofessional but did not meet the bar for censure, and that the investigation lacked fairness.",
+   "steps": [
+    "In February 2026 she was one of five councilwomen who asked the council to consider a censure vote on Mayor Jones.",
+    "She then cast the only vote against censure."
+   ],
+   "reason": "She said she had supported an investigation, but that the facts did not rise to the level of censure and the process lacked fairness.",
    "sources": [
     {
      "label": "KSAT",

@@ -32,7 +32,7 @@ export function Members({ members, votes }: { members: Official[]; votes: Vote[]
             <div className="profile">
               <p>Votes most often with {most.names} ({most.pct}%) and least often with {least.names} ({least.pct}%).</p>
               {m.label && <p>Described as {m.label} in {m.labelSource === 'news coverage' ? 'news coverage' : `the ${m.labelSource}`}.</p>}
-              {m.status && <p>{m.status}</p>}
+              {m.status && <div><p>{m.status}</p>{m.statusSource && <Sources items={[m.statusSource]} />}</div>}
               {m.statements.length > 0
                 ? <ul>{m.statements.map((s) => <li key={s.text}>{s.text}<Sources items={[s.source]} /></li>)}</ul>
                 : <p>No public statements on these votes have been added yet.</p>}

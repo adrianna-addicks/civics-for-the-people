@@ -48,7 +48,7 @@ export function VoteMap({ members, votes, selected, onSelect }: Props) {
   return (
     <section aria-labelledby="map">
       <h2 id="map">Who votes together</h2>
-      <p className="lede">The closer two people are, the more often they vote the same way. A line joins every pair that agrees at least this often:</p>
+      <p className="lede">Members near each other tend to vote alike, though the spacing is approximate. A line joins every pair that agrees at least this often:</p>
       <label className="slider">
         <input type="range" min={50} max={100} step={5} value={threshold} onChange={(e) => setThreshold(Number(e.target.value))} />
         <output>{threshold}% of votes, {shown.length} {shown.length === 1 ? 'pair' : 'pairs'}</output>

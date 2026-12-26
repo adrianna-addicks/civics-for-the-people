@@ -11,10 +11,10 @@ for (const vote of data.votes) {
   for (const id of listed) if (!roster.includes(id)) errors.push(`${vote.id}: ${id} is not on this council`)
 
   // Two 2025 tallies include a temporary District 2 member who is not on the roster.
-  const onLeave = Object.values(vote.votes).filter((v) => v === 'on leave').length
+  const extra = vote.temporaryMemberVotes ?? 0
   const missing = ['yes', 'no', 'abstain'].reduce(
     (sum, key) => sum + Math.abs(vote.tally[key] - Object.values(vote.votes).filter((v) => v === key).length), 0)
-  if (missing !== onLeave) errors.push(`${vote.id}: roll call does not match the tally`)
+  if (missing !== extra) errors.push(`${vote.id}: roll call does not match the tally`)
   if (!vote.sources.length) errors.push(`${vote.id}: no source`)
 }
 

@@ -59,14 +59,13 @@ export default function Home() {
 
         {shifts.length > 0 && (
           <section aria-labelledby="shifts">
-            <h2 id="shifts">Where positions moved</h2>
-            <p className="lede">A change is listed only when both sides of it are on record. Each one includes the reason the member gave.</p>
+            <h2 id="shifts">Votes in sequence</h2>
+            <p className="lede">Votes by the same member that read differently side by side, with the reason they gave.</p>
             {shifts.map((s) => (
               <article key={s.official} className="shift">
                 <h3>{s.official}</h3>
                 <dl>
-                  <dt>Before</dt><dd>{s.before}</dd>
-                  <dt>After</dt><dd>{s.after}</dd>
+                  <dt>Record</dt><dd>{s.steps.map((step) => <p key={step}>{step}</p>)}</dd>
                   <dt>Reason</dt><dd>{s.reason}</dd>
                 </dl>
                 <Sources items={s.sources} />
