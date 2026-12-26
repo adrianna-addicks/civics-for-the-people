@@ -16,7 +16,7 @@ export default function Member({ id }: { id: string }) {
   const topics = [...new Set(votes.map((v) => v.topic ?? 'Other'))]
   const pairs = membersOf(m.city).filter((o) => o.id !== id).map((o) => ({ o, ...sharedVotes(id, o.id, votes) })).sort((a, b) => b.same / b.shared - a.same / a.shared || b.shared - a.shared)
   const d = districtNumber(m)
-  const counts: [string, number][] = [['Voted yes', n('yes')], ['Voted no', n('no')], ['Abstained', n('abstain')], ['Stepped aside', n('recused')], ['On leave', n('on leave')], ['Absent', n('absent')], ['Seat held by someone else', notSeated]]
+  const counts: [string, number][] = [['Voted yes', n('yes')], ['Voted no', n('no')], ['Abstained', n('abstain')], ['Recused', n('recused')], ['On leave', n('on leave')], ['Absent', n('absent')], ['Seat held by someone else', notSeated]]
   return (
     <Layout title={fullName(m)} path={`/members/${slug(id)}`} description={`How ${fullName(m)} voted when the ${m.city} council split, what they said, and where to check it.`}>
       <div className="band plate">
@@ -32,7 +32,7 @@ export default function Member({ id }: { id: string }) {
       <section aria-labelledby="part">
         <h2 id="part">Taking part</h2>
         <dl className="counts">{counts.filter(([, c]) => c > 0).map(([label, c]) => <div key={label}><dt>{label}</dt><dd>{c}</dd></div>)}</dl>
-        <p className="note">Missing a vote, stepping aside and abstaining are different things, and none of them is a no. This covers only the votes on file, so it is not an attendance rate.</p>
+        <p className="note">Being absent, recused or abstaining are different things, and none of them is a no. Recused means the member stepped aside from that vote, usually because of a conflict of interest. This covers only the votes on file, so it is not an attendance rate.</p>
       </section>
 
       <section aria-labelledby="record">

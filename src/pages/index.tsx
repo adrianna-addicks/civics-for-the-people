@@ -57,7 +57,7 @@ export default function Home() {
 
       <section aria-labelledby="seats" className="band lineup">
         <h2 id="seats">Collect All Eleven</h2>
-        <p className="lede">They work for you. Ten represent a district, and Mayor Gina Ortiz Jones is elected by the whole city. Each has one vote. The numbers count {votes.length} votes that split the council. “Other” means abstained, stepped aside, away or not yet in the seat.</p>
+        <p className="lede">They work for you. Ten represent a district, and Mayor Gina Ortiz Jones is elected by the whole city. Each has one vote. The numbers count {votes.length} votes that split the council. “Other” means abstained, recused, away or not yet in the seat.</p>
         <ul className="deck">
           {[...membersOf('San Antonio')].sort((x, y) => districtNumber(x) - districtNumber(y)).map((m) => <li key={m.id}><Card member={m} /></li>)}
           <li><Link href="/quiz" className="card you"><span className="card-top"><b>?</b><span>Your seat</span></span><span className="you-ask">How would you vote?</span><span className="card-name">You</span><span className="card-stats"><span>Take the quiz</span></span></Link></li>

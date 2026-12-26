@@ -40,7 +40,7 @@ export default function Decision({ id }: { id: string }) {
         <h2 id="who">Who voted for it, and why</h2>
         <div className="stage"><Paddles vote={vote} members={members} /></div>
         {vote.temporary && <p>{vote.temporary.seat} was held that day by a temporary member, {vote.temporary.name}.</p>}
-        {away.length > 0 && <p>Did not vote: {away.map((m) => `${called(m.id)} (${vote.votes[m.id] === 'recused' ? 'stepped aside' : vote.votes[m.id]})`).join(', ')}. That is not a no vote.</p>}
+        {away.length > 0 && <p>Did not vote: {away.map((m) => `${called(m.id)} (${vote.votes[m.id]})`).join(', ')}. That is not a no vote.{away.some((m) => vote.votes[m.id] === 'recused') && ' Recused means a member stepped aside from the vote, usually because of a conflict of interest.'}</p>}
         {vote.note && <p>{vote.note}</p>}
         <Reasons vote={vote} members={members} />
       </section>

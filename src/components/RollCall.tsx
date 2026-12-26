@@ -30,7 +30,7 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
         <li><i className="mark yes" />Yes</li>
         <li><i className="mark no" />No</li>
         <li><i className="mark abstain" />Abstained</li>
-        <li><i className="mark absent" />Did not vote: away, on leave or stepped aside</li>
+        <li><i className="mark absent" />Did not vote: away, on leave or recused</li>
         {votes.some((v) => v.temporary) && <li><i className="temp">T</i>Seat held by a temporary member</li>}
       </ul>
 
