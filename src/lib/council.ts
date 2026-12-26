@@ -11,6 +11,9 @@ export interface Vote {
   temporary?: { name: string; seat: string; holds: string; vote: Position }
   outcome: string; note: string | null; passed: boolean; official: boolean
   tally: { yes: number; no: number; abstain: number }
+  /** What kind of action this was, when the record says. */
+  instrument: string | null; number: string | null
+  didNot: string | null; next: string | null; conflict: string | null; checked: string | null
   votes: Record<string, Position>; said: Statement[]; sources: Source[]
 }
 export interface Step {
@@ -55,3 +58,25 @@ export function formatDate(iso: string) {
   const month = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'][m - 1]
   return `${month}\u00a0${d}, ${y}`
 }
+
+export type Evidence = 'twice' | 'once' | 'provisional' | 'conflict'
+
+export const evidenceOf = (v: Vote): Evidence => (v.conflict ? 'conflict' : !v.official ? 'provisional' : v.checked ? 'twice' : 'once')
+
+export const EVIDENCE: Record<Evidence, { label: string; means: string }> = {
+  twice: { label: 'City record, checked twice', means: 'The roll call comes from city minutes or a vote sheet and was read again on a second pass.' },
+  once: { label: 'City record, checked once', means: 'The roll call comes from city minutes or a vote sheet. A second reading is still to do.' },
+  provisional: { label: 'Provisional, from news', means: 'The city has not posted its minutes. The roll call comes from news coverage and may change.' },
+  conflict: { label: 'Records disagree', means: 'Two sources say different things. Both are shown and the difference is explained.' },
+}
+
+export const byCity = (city: City) => data.votes.filter((v) => v.city === city).sort((a, b) => b.date.localeCompare(a.date))
+export const membersOf = (city: City) => data.officials.filter((o) => o.city === city)
+export const meetings = (votes: Vote[]) => new Set(votes.map((v) => v.date)).size
+export const districtNumber = (o: Official) => Number(o.seat.match(/District (\d+)/)?.[1] ?? 0)
+
+export function sharedVotes(a: string, b: string, votes: Vote[]) {
+  const both = votes.filter((v) => took(v.votes[a]) && took(v.votes[b]))
+  return { same: both.filter((v) => v.votes[a] === v.votes[b]).length, shared: both.length, days: meetings(both) }
+}
+export const strength = (shared: number) => (shared < 10 ? 'Thin evidence' : shared < 30 ? 'Limited evidence' : 'Stronger evidence')

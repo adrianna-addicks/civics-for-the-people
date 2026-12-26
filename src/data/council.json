@@ -218,7 +218,13 @@
    ],
    "topic": "Budget",
    "said": [],
-   "short": "Buy I-35 building"
+   "short": "Buy I-35 building",
+   "instrument": null,
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-05-07-homes",
@@ -256,7 +262,13 @@
    ],
    "topic": "Housing",
    "said": [],
-   "short": "Two- and three-unit homes"
+   "short": "Two- and three-unit homes",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": "It did not change the rules yet. It started the process of writing them.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-05-21-density",
@@ -294,7 +306,13 @@
    ],
    "topic": "Housing",
    "said": [],
-   "short": "Density bonus"
+   "short": "Density bonus",
+   "instrument": "Ordinance",
+   "number": "20260521-056",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-05-21-height",
@@ -332,7 +350,13 @@
    ],
    "topic": "Housing",
    "said": [],
-   "short": "Bonus: extra height"
+   "short": "Bonus: extra height",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-05-28-policy",
@@ -374,7 +398,13 @@
    ],
    "topic": "Budget",
    "said": [],
-   "short": "Looser money rules"
+   "short": "Looser money rules",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-05-28-bondpkg",
@@ -445,7 +475,13 @@
      }
     }
    ],
-   "short": "Bond package"
+   "short": "Bond package",
+   "instrument": "Resolution",
+   "number": "20260528-097",
+   "didNot": "It did not call an election. It told staff to prepare one for a later vote.",
+   "next": "On August 4, council directed staff to prepare the bond ordinance, 8 to 3.",
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-07-23-dogshead",
@@ -524,7 +560,13 @@
      }
     }
    ],
-   "short": "Dog’s Head zone"
+   "short": "Dog’s Head zone",
+   "instrument": "Ordinance",
+   "number": "20260723-111",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-07-23-dogsplan",
@@ -562,7 +604,13 @@
    ],
    "topic": "Development",
    "said": [],
-   "short": "Dog’s Head plan"
+   "short": "Dog’s Head plan",
+   "instrument": null,
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-07-23-fourunit",
@@ -600,7 +648,13 @@
    ],
    "topic": "Housing",
    "said": [],
-   "short": "Four-unit housing"
+   "short": "Four-unit housing",
+   "instrument": "Resolution",
+   "number": "20260723-086",
+   "didNot": "It did not change the building code yet. It asked staff to work on it.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-08-04-bond",
@@ -691,7 +745,13 @@
      }
     }
    ],
-   "short": "Parks and libraries bond"
+   "short": "Parks and libraries bond",
+   "instrument": "Resolution",
+   "number": "20260804-002",
+   "didNot": "It did not call the election. It told the city manager to prepare the ordinance.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-08-12-reserves",
@@ -742,7 +802,13 @@
      }
     }
    ],
-   "short": "Reserves for libraries"
+   "short": "Reserves for libraries",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-08-12-911",
@@ -841,7 +907,13 @@
      }
     }
    ],
-   "short": "Move 911"
+   "short": "Move 911",
+   "instrument": null,
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-08-12-budget",
@@ -928,7 +1000,13 @@
      }
     }
    ],
-   "short": "2027 budget"
+   "short": "2027 budget",
+   "instrument": "Ordinance",
+   "number": "20260812-007",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-08-12-taxrate",
@@ -970,7 +1048,13 @@
    ],
    "topic": "Budget",
    "said": [],
-   "short": "Tax increase"
+   "short": "Tax increase",
+   "instrument": "Ordinance",
+   "number": "20260812-001",
+   "didNot": null,
+   "next": null,
+   "conflict": "News coverage calls this a 3.5% increase. The wording in the minutes appears to call it about 8.3%. The two figures have not been reconciled here.",
+   "checked": "2026-12-25"
   },
   {
    "id": "au-2026-08-12-911fund",
@@ -1008,7 +1092,13 @@
    ],
    "topic": "911 dispatch",
    "said": [],
-   "short": "Cuts for 911 office"
+   "short": "Cuts for 911 office",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "sa-2025-08-21-pause",
@@ -1085,7 +1175,13 @@
      }
     }
    ],
-   "short": "Pause the arena"
+   "short": "Pause the arena",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not end the arena project or approve it.",
+   "next": "Council approved the term sheet the same day.",
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "sa-2025-08-21-termsheet",
@@ -1194,7 +1290,13 @@
      }
     }
    ],
-   "short": "Arena term sheet"
+   "short": "Arena term sheet",
+   "instrument": "Resolution",
+   "number": "2025-08-21-0031R",
+   "didNot": "It did not commit the city to pay. The term sheet says no one has a legal obligation until the final agreements are signed.",
+   "next": "County voters approved the county’s share in November 2025. The final agreements were still being negotiated in November 2026.",
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "sa-2026-02-27-censure",
@@ -1289,7 +1391,13 @@
      }
     }
    ],
-   "short": "Censure the mayor"
+   "short": "Censure the mayor",
+   "instrument": "Censure",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
   },
   {
    "id": "sa-2026-08-17-ballot",
@@ -1298,7 +1406,7 @@
    "title": "Put arena funding on the ballot",
    "description": "Mayor Jones's proposal for a city vote on the arena money.",
    "outcome": "Failed; no city vote on the contribution in November 2026.",
-   "note": "The clerk’s minutes say the motion “prevailed,” but they record 5 votes for and 6 against.",
+   "note": null,
    "passed": false,
    "tally": {
     "yes": 5,
@@ -1408,7 +1516,13 @@
      }
     }
    ],
-   "short": "Arena funding on the ballot"
+   "short": "Arena funding on the ballot",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not approve the city’s $489 million. The final agreements still need a council vote.",
+   "next": "Council approved buying the arena land on September 10, 2026.",
+   "conflict": "The minutes say the motion “prevailed,” but they record 5 votes for and 6 against, and news coverage reports it failed. This site treats it as failed.",
+   "checked": null
   },
   {
    "id": "sa-2026-09-10-land",
@@ -1483,7 +1597,13 @@
      }
     }
    ],
-   "short": "Arena land"
+   "short": "Arena land",
+   "instrument": "Ordinance",
+   "number": "2026-09-10-0555",
+   "didNot": "It did not finish the purchase or approve the arena. The city expects the sale to close in early 2027.",
+   "next": "The University of Texas regents authorized the sale on November 19, 2026.",
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "sa-2026-09-10-amend",
@@ -1554,7 +1674,13 @@
      }
     }
    ],
-   "short": "Arena land: change the plan"
+   "short": "Arena land: change the plan",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": "Council approved the land purchase with this change, 7 to 2.",
+   "conflict": null,
+   "checked": "2026-12-25"
   },
   {
    "id": "sa-2026-09-17-delay",
@@ -1625,7 +1751,13 @@
      }
     }
    ],
-   "short": "Delay the budget"
+   "short": "Delay the budget",
+   "instrument": "Motion to postpone",
+   "number": null,
+   "didNot": null,
+   "next": "Council adopted the budget the same day, 7 to 4.",
+   "conflict": null,
+   "checked": null
   },
   {
    "id": "sa-2026-09-17-police",
@@ -1684,7 +1816,13 @@
      }
     }
    ],
-   "short": "10 police officers"
+   "short": "10 police officers",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": "Council adopted the budget the same day, 7 to 4.",
+   "conflict": null,
+   "checked": null
   },
   {
    "id": "sa-2026-09-17-budget",
@@ -1819,7 +1957,13 @@
      }
     }
    ],
-   "short": "2027 budget and tax increase"
+   "short": "2027 budget and tax increase",
+   "instrument": "Ordinance",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
   },
   {
    "id": "sa-2026-09-17-guardian",
@@ -1857,7 +2001,13 @@
    ],
    "topic": "Budget",
    "said": [],
-   "short": "Guardian House"
+   "short": "Guardian House",
+   "instrument": null,
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
   },
   {
    "id": "sa-2026-09-17-fees",
@@ -1895,7 +2045,13 @@
    ],
    "topic": "Budget",
    "said": [],
-   "short": "City fees"
+   "short": "City fees",
+   "instrument": null,
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
   },
   {
    "id": "sa-2026-10-29-dc-mayor",
@@ -1933,7 +2089,13 @@
    ],
    "topic": "Data centers",
    "said": [],
-   "short": "Stricter data center rules"
+   "short": "Stricter data center rules",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": "Council passed Galvan’s rules the same day, 9 to 2.",
+   "conflict": null,
+   "checked": null
   },
   {
    "id": "sa-2026-10-29-dc-whyte",
@@ -1971,7 +2133,13 @@
    ],
    "topic": "Data centers",
    "said": [],
-   "short": "Looser data center rules"
+   "short": "Looser data center rules",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": "Council passed Galvan’s rules the same day, 9 to 2.",
+   "conflict": null,
+   "checked": null
   },
   {
    "id": "sa-2026-10-29-dc",
@@ -2026,7 +2194,13 @@
      }
     }
    ],
-   "short": "Data center rules"
+   "short": "Data center rules",
+   "instrument": "Ordinance",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
   },
   {
    "id": "sa-2026-12-17-fourth",
@@ -2077,7 +2251,13 @@
      }
     }
    ],
-   "short": "Police and immigration"
+   "short": "Police and immigration",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
   },
   {
    "id": "sa-2026-12-17-abolish",
@@ -2148,7 +2328,13 @@
      }
     }
    ],
-   "short": "Call to abolish ICE"
+   "short": "Call to abolish ICE",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": "It did not change federal law. Council has no authority over the agency.",
+   "next": null,
+   "conflict": null,
+   "checked": null
   }
  ],
  "arena": [

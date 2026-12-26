@@ -1,0 +1,82 @@
+import { Layout, ISSUES } from '../components/Layout'
+import { byCity, data, EVIDENCE, evidenceOf, meetings, type Evidence } from '../lib/council'
+
+const WORDS: [string, string][] = [
+  ['Proposal', 'An idea on the table. Nothing has changed.'],
+  ['Term sheet', 'A written outline of a possible deal. Usually, and in the arena’s case, not binding.'],
+  ['Motion', 'A request for council to act. It has to pass to matter.'],
+  ['Resolution', 'States a position or gives staff direction. Not a law.'],
+  ['Ordinance', 'A local law or a formal approval, such as a budget.'],
+  ['Authorized', 'Permission to spend or sign. The money has not moved yet.'],
+  ['Signed agreement', 'A contract. Now someone can be held to it.'],
+  ['Payment', 'Money has left the account.'],
+  ['Abstain', 'Present, but choosing not to vote yes or no.'],
+  ['Recuse', 'Stepping aside, usually because of a conflict of interest.'],
+]
+const FIXES: [string, string][] = [
+  ['Arena land amendment', 'Mayor Jones’s reason for her no vote was missing, and the housing part was not credited to Kaur. Both were added from the September 10, 2026 minutes.'],
+  ['Arena term sheet', 'Mungia’s reason was too short to explain his vote. It now includes his point that the city could still back out.'],
+  ['District 2, August 2025', 'McKee-Rodriguez looked absent. A temporary member, Leo Castillo-Anguiano, held the seat that day.'],
+  ['Who votes together', 'Closest matches were ranked by percentage, which favored members who missed votes. They are now ranked by number of matching votes, with percentages and counts shown on each member’s page.'],
+  ['Fuentes', 'An early version showed missed votes without saying she was on parental leave.'],
+  ['Mungia and Spears', 'An early version described their votes as changes of position. The record did not support that, and it was removed.'],
+]
+
+export default function Method() {
+  const all = data.votes
+  const count = (e: Evidence) => all.filter((v) => evidenceOf(v) === e).length
+  const sa = byCity('San Antonio')
+  return (
+    <Layout title="How we know" path="/method" description="How votes are chosen, how each fact is checked, what the labels mean, and what has been corrected.">
+      <h1>How we know</h1>
+      <p className="intro">Every fact here should lead you to a record you can open. This page explains how votes are picked, how they are checked, and what is still missing.</p>
+
+      <section aria-labelledby="labels">
+        <h2 id="labels">What the labels mean</h2>
+        <dl className="defs">{(Object.keys(EVIDENCE) as Evidence[]).map((e) => <div key={e}><dt><span className={`badge ${e}`}>{EVIDENCE[e].label}</span></dt><dd>{EVIDENCE[e].means} <strong>{count(e)} of {all.length} votes.</strong></dd></div>)}</dl>
+        <p>When something could not be found, the page says “not on file.” That means it is missing here. It does not mean anyone did something wrong.</p>
+      </section>
+
+      <section aria-labelledby="choose">
+        <h2 id="choose">How votes are chosen</h2>
+        <p>San Antonio votes are listed when members split on the arena, the budget, data centers, the censure of the mayor or immigration, and a named roll call could be found. Austin votes are listed when members split on the budget, borrowing, housing, development or 911 dispatch.</p>
+        <p>Votes at one meeting on the same subject with the same split are listed once. San Antonio’s {sa.length} votes come from only {meetings(sa)} meetings, so they are not {sa.length} independent tests of anything.</p>
+        <p>Known gaps: two arena contracts passed 10–1 on May 7, 2026. They are in the arena case file, but the full roll calls have not been pulled, so they are not counted among the votes.</p>
+        <p>Most council votes are unanimous. Looking only at split votes makes members seem more divided than they usually are.</p>
+      </section>
+
+      <section aria-labelledby="numbers">
+        <h2 id="numbers">How to read the numbers</h2>
+        <p><strong>Same vote.</strong> Two members match when both vote yes, both vote no or both abstain. Votes either one missed are left out. It shows what they did, not why.</p>
+        <p><strong>Out of.</strong> 80% of 5 votes and 80% of 100 votes are not equally strong. That is why the count always sits beside the percentage.</p>
+        <p><strong>Taking part.</strong> Counts only the votes on file. It is not an attendance rate.</p>
+        <p><strong>Money.</strong> Proposed, authorized, signed and paid amounts are never added together.</p>
+        <p>There are no scores, grades or political labels here.</p>
+      </section>
+
+      <section aria-labelledby="words">
+        <h2 id="words">Words worth knowing</h2>
+        <dl className="defs">{WORDS.map(([w, d]) => <div key={w}><dt>{w}</dt><dd>{d}</dd></div>)}</dl>
+      </section>
+
+      <section aria-labelledby="rules">
+        <h2 id="rules">Rules this site follows</h2>
+        <p><strong>Same standard for everyone.</strong> Every member and both mayors are checked the same way.</p>
+        <p><strong>Facts, not opinion.</strong> This site records what happened. It does not endorse anyone or tell you how to vote.</p>
+        <p><strong>Paraphrase.</strong> Statements are shortened and reworded. Follow the source for the full record.</p>
+        <p><strong>Right to respond.</strong> Anyone named here can ask for a correction or for added context. Use the link below.</p>
+        <p><strong>Privacy.</strong> No account, no ads and no saved quiz answers.</p>
+        <p><strong>Access.</strong> Pages are built to work by keyboard, on a phone and with a screen reader. Tell us where they don’t.</p>
+        <p><strong>Who runs it.</strong> Adrianna Addicks, a San Antonio resident.</p>
+      </section>
+
+      <section aria-labelledby="corrections">
+        <h2 id="corrections">Corrections</h2>
+        <p>All of these were made on December 25, 2026.</p>
+        <dl className="defs">{FIXES.map(([w, d]) => <div key={w}><dt>{w}</dt><dd>{d}</dd></div>)}</dl>
+        <p><a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
+        <p><a href="https://github.com/adrianna-addicks/civics-for-the-people/commits/main" target="_blank" rel="noreferrer">See every change ever made to this site</a></p>
+      </section>
+    </Layout>
+  )
+}

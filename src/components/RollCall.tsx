@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { Fragment } from 'react'
 import { agreement, called, formatDate, fullName, result, type Official, type Vote } from '../lib/council'
 import { CopyLink } from './CopyLink'
@@ -82,11 +83,13 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
                       <div className="vote">
                         <p>{v.description}</p>
                         <p>{v.outcome}{v.note && ` ${v.note}`}</p>
+                        {v.conflict && <p>{v.conflict}</p>}
                         {!v.official && <p>These votes come from news coverage. The city has not posted its minutes yet.</p>}
                         <SixLine vote={v} members={members} />
                         <Reasons vote={v} members={members} />
                         <Sources items={v.sources} />
-                        <CopyLink id={v.id} label="Copy a link to this vote" />
+                        <p><Link href={`/decisions/${v.id}`}>Open this decision’s own page</Link></p>
+                        <CopyLink path={`/decisions/${v.id}`} label="Copy a link to this vote" />
                       </div>
                     </td>
                   </tr>

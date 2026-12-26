@@ -1,34 +1,40 @@
 # Civics for the People
 
-When the San Antonio and Austin councils split, who stands together?
+Who represents you, what they voted for, what it costs, and what happens after a decision is made. San Antonio first, with Austin's council votes alongside.
 
 Live site: https://civics-for-the-people-xfny.vercel.app
 
-## What it shows
+## Pages
 
-- **Where the votes come from.** A district map for each city, colored by each member's vote. Choose a district to follow its member.
-- **Follow one member.** Every vote in date order: how the member voted, whether council decided the same way, and who voted with them.
-- **The threads between them.** Members in a ring, in district order, joined when they vote alike. Switch issues to see the threads change. Position on the ring means nothing.
-- **The Spurs arena, vote by vote.** The money, each vote, and what members said at the time.
-- **The roll call.** Every member's vote on every listed item. Open a vote to see how close it came to six and why members voted as they did.
-- **Member by member.** What each person said beside how they voted.
-- **How would you have voted?** Five San Antonio votes as a quiz, at `/quiz`.
+| Address | What it does |
+|---|---|
+| `/` | Starting points, by question |
+| `/districts`, `/districts/7` | Find a district, and see how its seat voted |
+| `/members/kaur` | One person's record: taking part, votes by subject, who voted the same way |
+| `/decisions`, `/decisions/<id>` | What a vote did, what it did not do, who voted for it and why, what happened next |
+| `/votes` | The explorer: district map, one member's line, the ring, the arena story, the roll call |
+| `/arena` | The arena case file: stages, money, decisions, studies, promises, changes, open questions, sources |
+| `/quiz` | Five real votes with both sides |
+| `/method` | How votes are chosen and checked, what words mean, corrections |
 
-Votes and members have their own addresses, such as `#sa-2026-08-17-ballot` and `#member-galvan`.
-
-Two members agree when both vote yes, both vote no, or both abstain. Absences do not count. There are no win rates and no ideology, influence or contradiction scores.
+Older links such as `/#sa-2026-08-17-ballot` and `/#member-galvan` still work.
 
 ## Data
 
-Everything is in `src/data/council.json`. Each vote has the full roll call and links to its sources. `"official": true` means every vote came from city minutes or a vote sheet.
+Votes are in `src/data/council.json`. The arena case file is in `src/lib/arena.ts`. District shapes are in `src/lib/districts.ts`.
 
-To add a vote, copy an existing entry, fill in all 11 members, and run `npm run check`. The check also runs before every build, and the build stops if a roll call does not match its tally or has no source.
+Each vote has the full roll call, its sources, and these fields:
 
-`short` is the label used on the map and the line. `temporary` records a vote cast by someone who held a seat that day but is not on today's council. District shapes are in `src/lib/districts.ts`.
+- `official`: the roll call came from city minutes or a vote sheet. If false, the page says it is provisional.
+- `checked`: the date of a second reading against the record, or null.
+- `conflict`: what two records disagree about, or null. Never pick a side silently.
+- `instrument`: motion, amendment, resolution or ordinance.
+- `didNot`, `next`: what the vote did not do, and what followed. Leave null if unknown.
+- `temporary`: a vote cast by someone who held a seat that day but is not on today's council.
 
-Statements go in a vote's `said` list, with who said it and a source. The steps of the arena story are in `arena`.
+Run `npm run check` after any change. The build stops if a roll call does not match its tally or has no source.
 
-A vote is listed when members split on a covered subject and a named roll call could be found. Votes at one meeting on the same subject with the same split are listed once. This is not a full voting record.
+Rules: never invent a figure, never count an absence or abstention as a no, never add proposed and paid money together, and say "not on file" when something is missing. Log fixes in `src/pages/method.tsx`.
 
 ## Run it
 
@@ -37,7 +43,7 @@ npm install
 npm run dev
 ```
 
-Pushing to `main` deploys to Vercel.
+Pushing `main` deploys to Vercel. Pushing any other branch makes a separate preview, linked in the Vercel dashboard.
 
 ## License
 

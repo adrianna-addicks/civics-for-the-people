@@ -1,14 +1,15 @@
 {
   "name": "civics-for-the-people",
-  "version": "2.1.0",
+  "version": "3.0.0",
   "private": true,
   "description": "How San Antonio and Austin council members vote",
   "scripts": {
     "dev": "next dev",
     "check": "node scripts/check-data.mjs",
-    "build": "node scripts/check-data.mjs && next build"
+    "build": "node scripts/check-data.mjs && next build && node scripts/sitemap.mjs"
   },
   "dependencies": {
+    "@fontsource/bodoni-moda": "^6.0.0",
     "@fontsource/overpass": "^5.0.0",
     "next": "^14.2.0",
     "react": "^18.2.0",

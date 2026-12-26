@@ -1,14 +1,10 @@
 import { useState } from 'react'
-import { called, describe, formatDate, fullName, kindOf, result, seatVote, type City, type Official, type Vote } from '../lib/council'
+import { called, describe, formatDate, fullName, kindOf, result, seatVote, type Official, type Vote } from '../lib/council'
 import { MAPS } from '../lib/districts'
+import { LOOKUP } from '../lib/links'
 
 interface Props { members: Official[]; votes: Vote[]; selected: string | null; onSelect: (id: string) => void }
 
-
-const LOOKUP: Record<City, string> = {
-  'San Antonio': 'https://gis.sanantonio.gov/mycouncilmember/default.html',
-  Austin: 'https://www.austintexas.gov/council/city-council-district-map',
-}
 
 const KEY = [['yes', 'Member voted yes'], ['no', 'Member voted no'], ['abstain', 'Member abstained'], ['absent', 'Member did not vote']] as const
 

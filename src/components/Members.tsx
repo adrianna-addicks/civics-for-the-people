@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { called, describe, formatDate, fullName, seatLabel, slug, type Official, type Vote } from '../lib/council'
 import { CopyLink } from './CopyLink'
 import { Sources } from './Sources'
@@ -36,7 +37,8 @@ export function Members({ members, votes, open, onOpen }: Props) {
                     </ul>
                   ) : <p>No statements on these votes have been added yet.</p>}
                   {silent.length > 0 && <p className="quiet">Also voted, with no statement on file: {silent.map((v) => `${v.short} (${describe(v.votes[m.id]).toLowerCase().replace('voted ', '')})`).join(', ')}.</p>}
-                  <CopyLink id={`member-${slug(m.id)}`} label={`Copy a link to ${called(m.id)}`} />
+                  <p><Link href={`/members/${slug(m.id)}`}>Open the full record for {called(m.id)}</Link></p>
+                  <CopyLink path={`/members/${slug(m.id)}`} label={`Copy a link to ${called(m.id)}`} />
                 </div>
               )}
             </div>
