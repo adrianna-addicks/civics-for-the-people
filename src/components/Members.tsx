@@ -1,4 +1,5 @@
-import { describe, formatDate, fullName, seatLabel, slug, type Official, type Vote } from '../lib/council'
+import { called, describe, formatDate, fullName, seatLabel, slug, type Official, type Vote } from '../lib/council'
+import { CopyLink } from './CopyLink'
 import { Sources } from './Sources'
 
 interface Props { members: Official[]; votes: Vote[]; open: string | null; onOpen: (id: string | null) => void }
@@ -11,6 +12,7 @@ export function Members({ members, votes, open, onOpen }: Props) {
       <div className="members">
         {members.map((m) => {
           const said = votes.flatMap((v) => v.said.filter((s) => s.who === m.id).map((s) => ({ ...s, vote: v })))
+          const silent = votes.filter((v) => ['yes', 'no', 'abstain'].includes(v.votes[m.id]) && !v.said.some((s) => s.who === m.id))
           const isOpen = open === m.id
           return (
             <div key={m.id} id={`member-${slug(m.id)}`} className="member">
@@ -33,6 +35,8 @@ export function Members({ members, votes, open, onOpen }: Props) {
                       ))}
                     </ul>
                   ) : <p>No statements on these votes have been added yet.</p>}
+                  {silent.length > 0 && <p className="quiet">Also voted, with no statement on file: {silent.map((v) => `${v.short} (${describe(v.votes[m.id]).toLowerCase().replace('voted ', '')})`).join(', ')}.</p>}
+                  <CopyLink id={`member-${slug(m.id)}`} label={`Copy a link to ${called(m.id)}`} />
                 </div>
               )}
             </div>

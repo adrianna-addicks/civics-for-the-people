@@ -33,24 +33,24 @@ export function Threads({ members, votes, selected, onSelect }: Props) {
   return (
     <section aria-labelledby="threads">
       <h2 id="threads">The threads between them</h2>
-      <p className="lede">A thread joins two members who vote the same way. Where a name sits on the ring is only its district order. Change the issue and watch the threads move.</p>
+      <p className="lede">Each line joins two people who usually vote the same way. A thicker line means they agree more often. Names sit in district order, so where someone sits means nothing.</p>
       <div className="topics" role="group" aria-label="Issue">
         {[null, ...topics].map((t) => (
           <button key={t ?? 'all'} aria-pressed={topic === t} onClick={() => setTopic(t)}>{t ?? 'All votes'}</button>
         ))}
       </div>
       <label className="slider">
-        <span>Agree at least</span>
+        <span>Show people who agree at least</span>
         <input type="range" min={50} max={100} step={5} value={threshold} onChange={(e) => setThreshold(Number(e.target.value))} />
-        <output>{threshold}% of {counted.length} votes</output>
+        <output>{threshold}% of the time</output>
       </label>
       <p className="reading" aria-live="polite">
         {selected
           ? <>{joined.length
               ? `${called(selected)} is joined to ${joined.map(called).join(', ')}.`
-              : `No one here votes with ${called(selected)} at least ${threshold}% of the time. Move the slider left to see looser threads.`}{' '}
+              : `No one here votes with ${called(selected)} at least ${threshold}% of the time. Move the slider left to see more lines.`}{' '}
               <button className="text" onClick={() => onSelect(null)}>Clear</button></>
-          : `${shown.length} of ${pairs.length} pairs are joined. Choose a name to follow one person’s threads.`}
+          : 'Choose a name to see only their lines.'}
       </p>
       <svg className="map" viewBox={`0 -24 ${W} ${H + 24}`} role="group" aria-label="Council members in a ring, joined when they vote the same way">
         {shown.map((p) => {
@@ -82,7 +82,7 @@ export function Threads({ members, votes, selected, onSelect }: Props) {
           )
         })}
       </svg>
-      <p className="note">Thickest threads: the same vote every time. Medium: at least 90%.</p>
+      <p className="note">Thickest lines: the same vote every time. Medium: at least 90% of the time.</p>
     </section>
   )
 }

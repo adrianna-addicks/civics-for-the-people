@@ -1,5 +1,6 @@
 import { Fragment } from 'react'
 import { agreement, called, formatDate, fullName, result, type Official, type Vote } from '../lib/council'
+import { CopyLink } from './CopyLink'
 import { Reasons } from './Reasons'
 import { SixLine } from './SixLine'
 import { Sources } from './Sources'
@@ -28,7 +29,8 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
         <li><i className="mark yes" />Yes</li>
         <li><i className="mark no" />No</li>
         <li><i className="mark abstain" />Abstained</li>
-        <li><i className="mark absent" />Absent, on leave or recused</li>
+        <li><i className="mark absent" />Did not vote: away, on leave or stepped aside</li>
+        {votes.some((v) => v.temporary) && <li><i className="temp">T</i>Seat held by a temporary member</li>}
       </ul>
 
       <table className="roll">
@@ -63,11 +65,12 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
                   </th>
                   {members.map((m) => {
                     const p = v.votes[m.id]
+                    const temp = v.temporary?.holds === m.id ? v.temporary : null
                     const kind = p === 'yes' || p === 'no' || p === 'abstain' ? p : 'absent'
                     const faded = selected && kind !== 'absent' && p !== v.votes[selected]
                     return (
-                      <td key={m.id} className={faded ? 'cell faded' : 'cell'} title={`${called(m.id)}: ${p}`}>
-                        <i className={`mark ${kind}`} aria-hidden="true" /><span className="sr">{p}</span>
+                      <td key={m.id} className={faded ? 'cell faded' : 'cell'} title={temp ? `Seat held that day by ${temp.name}, a temporary member, who voted ${temp.vote}` : `${called(m.id)}: ${p}`}>
+                        {temp ? <i className="temp" aria-hidden="true">T</i> : <i className={`mark ${kind}`} aria-hidden="true" />}<span className="sr">{temp ? `Seat held by ${temp.name}, who voted ${temp.vote}` : p}</span>
                       </td>
                     )
                   })}
@@ -83,7 +86,7 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
                         <SixLine vote={v} members={members} />
                         <Reasons vote={v} members={members} />
                         <Sources items={v.sources} />
-                        <p className="sources">To share this vote, copy this page’s address.</p>
+                        <CopyLink id={v.id} label="Copy a link to this vote" />
                       </div>
                     </td>
                   </tr>

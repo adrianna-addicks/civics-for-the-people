@@ -1,9 +1,14 @@
 import { useState } from 'react'
-import { called, describe, formatDate, fullName, kindOf, result, seatVote, type Official, type Vote } from '../lib/council'
+import { called, describe, formatDate, fullName, kindOf, result, seatVote, type City, type Official, type Vote } from '../lib/council'
 import { MAPS } from '../lib/districts'
 
 interface Props { members: Official[]; votes: Vote[]; selected: string | null; onSelect: (id: string) => void }
 
+
+const LOOKUP: Record<City, string> = {
+  'San Antonio': 'https://gis.sanantonio.gov/mycouncilmember/default.html',
+  Austin: 'https://www.austintexas.gov/council/city-council-district-map',
+}
 
 const KEY = [['yes', 'Member voted yes'], ['no', 'Member voted no'], ['abstain', 'Member abstained'], ['absent', 'Member did not vote']] as const
 
@@ -18,12 +23,13 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
   return (
     <section aria-labelledby="where">
       <h2 id="where">Where the votes come from</h2>
-      <p className="lede">Each district takes the color of its council member’s vote. Choose a vote, then choose a district to follow its member.</p>
+      <p className="lede">Each district takes the color of its council member’s vote. Choose a vote, then tap your district to follow your member.</p>
+      <p className="lookup">Don’t know your district? <a href={LOOKUP[vote.city]} target="_blank" rel="noreferrer">Look it up by address on the city’s site</a></p>
       <svg className="shapes" aria-hidden="true"><defs>{districts.map((d) => <path key={d.number} id={`d${d.number}`} d={d.shape} />)}</defs></svg>
       <div className="where">
         <div className="big">
           <h3 aria-live="polite">{vote.title}</h3>
-          <p className="date">{formatDate(vote.date)}. {result(vote)}</p>
+          <p className="date">{formatDate(vote.date)}. {result(vote)}{!vote.official && '. From news coverage; the city has not posted its minutes'}</p>
           <ul className="legend">
             {KEY.filter(([kind]) => kind === 'yes' || kind === 'no' || districts.some((d) => kindOf(seatVote(vote, d.member.id)) === kind))
               .map(([kind, words]) => <li key={kind}><i className={`swatch ${kind}`} aria-hidden="true" />{words}</li>)}

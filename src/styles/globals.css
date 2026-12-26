@@ -73,7 +73,8 @@ header + section { margin-top: 64px; }
 .cell { padding: 0 1px; }
 .cell .mark { transition: opacity 0.15s; }
 .faded .mark { opacity: 0.16; }
-.detail td { background: var(--wash); }
+/* An open vote slides over the sticky names instead of under them */
+.detail td { position: relative; z-index: 2; background: var(--wash); }
 .detail .vote { padding: 4px 0 20px; }
 .detail p + p { margin-top: 8px; }
 .sources { font-size: 15px; color: var(--quiet); }
@@ -195,6 +196,16 @@ header + section { margin-top: 64px; }
 .stand .mark.abstain::before { inset: 1px 15%; }
 .stand .mark.absent::before { inset: 6px 36%; }
 .stand .with { margin-top: 3px; font-size: 15px; color: var(--quiet); }
+
+.stand .why { margin-top: 6px; font-size: 15px; }
+.quiet { color: var(--quiet); }
+.lookup { margin-top: 8px; }
+.runner { margin-top: 12px; font-size: 15px; color: var(--quiet); }
+.temp { display: flex; align-items: center; justify-content: center; width: 100%; height: 26px; font: 700 13px/1 Overpass, sans-serif; color: var(--quiet); border: 1px dashed #8a999f; }
+.legend .temp { width: 30px; height: 20px; }
+.copy { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 14px; }
+.copy button { min-height: 44px; padding: 0 16px; font-weight: 700; color: var(--yes); border: 2px solid var(--yes); }
+.copy button:hover { background: var(--yes); color: #fff; }
 
 /* Inside a vote */
 .detail .vote > p { max-width: 68ch; }

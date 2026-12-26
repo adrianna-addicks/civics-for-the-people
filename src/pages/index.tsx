@@ -82,6 +82,7 @@ export default function Home() {
             When {city}’s council splits, who stands together? Here are {votes.length} votes that divided it, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}, and what members said.
           </p>
           {sa && <p className="more"><Link href="/quiz">How would you have voted?</Link> Five questions.</p>}
+          <p className="runner">Run by Adrianna Addicks, a San Antonio resident. <a href="#about">About this record</a></p>
         </header>
 
         <DistrictMap key={`map-${city}`} members={members} votes={votes} selected={selected} onSelect={follow} />
@@ -106,7 +107,6 @@ export default function Home() {
             </p>
             <p>Two members agree when both vote yes, both vote no or both abstain. Absences do not count. Voting alike does not show that members worked together.</p>
             <p>Votes come from city minutes and vote sheets.{sa && ' The December 17, 2026 votes come from news coverage until the city posts its minutes.'} Statements are paraphrased; follow the source for the full record.</p>
-            <p>Civics for the People is run by Adrianna Addicks, a San Antonio resident.</p>
             <p>District shapes are simplified from the city’s boundary file.{!sa && ' Austin’s file credits Citygate GIS, the Travis County Clerk and the City of Austin.'}</p>
             <p>Updated {formatDate(data.asOf)}. <a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
           </div>

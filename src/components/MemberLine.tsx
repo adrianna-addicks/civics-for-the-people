@@ -7,7 +7,7 @@ interface Props {
 
 const list = (names: string[]) => names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`
 
-/** Left when council decided the way this member voted, right when it decided the other way, middle when they took no side. */
+/** Left when this member's side won, right when it lost, middle when they took no side. */
 function lane(v: Vote, id: string) {
   const p = v.votes[id]
   if (p !== 'yes' && p !== 'no') return 50
@@ -36,7 +36,7 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen }: Props
   return (
     <section aria-labelledby="follow">
       <h2 id="follow">Follow one member</h2>
-      <p className="lede">When the council splits, where does this member land, and who is with them?</p>
+      <p className="lede">When the council splits, where does this member land, who is with them, and why? The line runs left when their side won, right when it lost, and down the middle when they took no side.</p>
       <div className="topics people" role="group" aria-label="Member">
         {members.map((m) => <button key={m.id} aria-pressed={m.id === person.id} onClick={() => onSelect(m.id)}>{called(m.id)}</button>)}
       </div>
@@ -47,11 +47,12 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen }: Props
           These are {rows.length} votes that divided the council, not a full record. Most council votes are unanimous.
         </p>
       </div>
-      <div className="path-head" aria-hidden="true"><span>Council decided the same way</span><span>Council decided the other way</span></div>
+      <div className="path-head" aria-hidden="true"><span>Their side won</span><span>Their side lost</span></div>
       <ol className="path">
         {rows.map((v, i) => {
           const p = v.votes[person.id]
           const sided = p === 'yes' || p === 'no'
+          const reason = v.said.find((s) => s.who === person.id)
           const temp = v.temporary?.holds === person.id ? v.temporary : null
           const withThem = members.filter((m) => m.id !== person.id && kindOf(p) !== 'absent' && seatVote(v, m.id) === p)
             .map((m) => (v.temporary?.holds === m.id ? `${v.temporary.name} (temporary)` : called(m.id)))
@@ -71,6 +72,7 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen }: Props
                   <span>{temp ? `${temp.name} held this seat` : <strong>{describe(p)}</strong>}. It {v.passed ? 'passed' : 'failed'} {v.tally.yes}{'\u2060–\u2060'}{v.tally.no}.</span>
                 </p>
                 {kindOf(p) !== 'absent' && <p className="with">{withThem.length ? <>With {list(withThem)}</> : p === 'abstain' ? 'No one else abstained' : 'No one else voted this way'}</p>}
+                {reason ? <p className="why">{reason.text}</p> : kindOf(p) !== 'absent' && !withThem.length && <p className="why">No reason on file.</p>}
               </div>
             </li>
           )

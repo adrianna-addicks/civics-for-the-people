@@ -1147,7 +1147,7 @@
     },
     {
      "who": "Mungia",
-     "text": "Supported more public engagement and an independent economic analysis.",
+     "text": "Wanted more public engagement and an independent economic analysis, and pointed out that the city could still back out of a nonbinding deal if the analysis came back bad.",
      "source": {
       "label": "August 21, 2025 minutes",
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={152B2718-1311-4C92-A08A-81AADEA41430}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
@@ -1408,7 +1408,7 @@
      }
     }
    ],
-   "short": "Arena on the ballot"
+   "short": "Arena funding on the ballot"
   },
   {
    "id": "sa-2026-09-10-land",
@@ -1489,8 +1489,8 @@
    "id": "sa-2026-09-10-amend",
    "city": "San Antonio",
    "date": "2026-09-10",
-   "title": "Add housing to the Midtown zone plan",
-   "description": "Mungia’s amendment to the arena land item. Requires a finance plan that includes housing programs and lets the tax zone end sooner.",
+   "title": "Arena land deal: change the Midtown zone plan",
+   "description": "Mungia’s amendment to the arena land purchase. Requires a finance plan and lets the Midtown tax zone end before 2060. Kaur added housing programs to it.",
    "outcome": "Passed, then attached to the arena land purchase.",
    "note": null,
    "passed": true,
@@ -1536,9 +1536,25 @@
       "label": "September 10, 2026 minutes",
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
      }
+    },
+    {
+     "who": "Jones",
+     "text": "Suggested that approving each project on its own would do the same thing, and noted the change could bring in a project the zone’s board had not approved.",
+     "source": {
+      "label": "September 10, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Kaur",
+     "text": "Asked to add emergency housing programs, rental repairs and a possible housing bond.",
+     "source": {
+      "label": "September 10, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
     }
    ],
-   "short": "Midtown housing"
+   "short": "Arena land: change the plan"
   },
   {
    "id": "sa-2026-09-17-delay",
@@ -1803,7 +1819,7 @@
      }
     }
    ],
-   "short": "Budget and tax rise"
+   "short": "2027 budget and tax increase"
   },
   {
    "id": "sa-2026-09-17-guardian",
@@ -2016,7 +2032,7 @@
    "id": "sa-2026-12-17-fourth",
    "city": "San Antonio",
    "date": "2026-12-17",
-   "title": "Fourth Amendment and police reporting",
+   "title": "Police contact with immigration agents",
    "description": "Two resolutions. One directs policy on officers’ contact with federal immigration agents. The other expands monthly police reports on that contact.",
    "outcome": "Both passed.",
    "note": "McKee-Rodriguez, Castillo and Galvan submitted the first on Dec. 8. The two split the same way, so they appear once.",
@@ -2061,13 +2077,13 @@
      }
     }
    ],
-   "short": "Fourth Amend­ment"
+   "short": "Police and immigration"
   },
   {
    "id": "sa-2026-12-17-abolish",
    "city": "San Antonio",
    "date": "2026-12-17",
-   "title": "Call to abolish immigration agency",
+   "title": "Call to abolish ICE",
    "description": "Asks Congress to abolish Immigration and Customs Enforcement. Led by McKee-Rodriguez.",
    "outcome": "Passed; largely symbolic, since council has no authority over the agency.",
    "note": "McKee-Rodriguez, Viagran, Castillo, Galvan and Alderete Gavito filed the request on Dec. 8.",
@@ -2132,7 +2148,7 @@
      }
     }
    ],
-   "short": "Abolish ICE"
+   "short": "Call to abolish ICE"
   }
  ],
  "arena": [
@@ -2190,7 +2206,7 @@
    "date": "2026-09-10",
    "title": "Council funds the land",
    "money": "$60 million, about $115 million with financing",
-   "text": "The money comes from the Midtown tax zone, which was extended from 2041 to 2060. It buys the former Institute of Texan Cultures site.",
+   "text": "The money comes from the Midtown tax zone, which was extended from 2041 to 2060. It buys the former Institute of Texan Cultures site. First, council voted 10 to 1 to require a finance plan that includes housing programs.",
    "voteId": "sa-2026-09-10-land",
    "sources": []
   },
