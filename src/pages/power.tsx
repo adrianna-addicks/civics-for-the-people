@@ -4,7 +4,7 @@ import { CityName } from '../components/CityName'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
 import { CITIES, cityClass, slug, type City } from '../lib/council'
-import { ATX, CODE, DIFFER, DIFFER_SOURCES, erasOf, EVERYONE, GUIDE } from '../lib/power'
+import { ATX, CHARTERS, CODE, DIFFER, DIFFER_SOURCES, erasOf, EVERYONE, GUIDE, SHELVED } from '../lib/power'
 
 export default function Power() {
   const [city, setCity] = useState<City>('San Antonio')
@@ -43,6 +43,8 @@ export default function Power() {
           <tbody>{DIFFER.map(([q, sa, atx]) => <tr key={q}><th scope="row">{q}</th><td data-city="San Antonio">{sa}</td><td data-city="Austin">{atx}</td></tr>)}</tbody>
         </table>
         <Sources items={DIFFER_SOURCES} />
+        <h3 className="path-title">Read the charters yourself</h3>
+        <ul className="plain">{CITIES.map((c) => <li key={c}><a href={CHARTERS[c]}>{c}’s charter</a>{c === 'Austin' ? ', before the November 2026 changes' : ', from the city clerk. It may not show the 2024 changes'}</li>)}</ul>
         <h3 className="path-title">See it in real votes</h3>
         <ul className="plain">
           <li>San Antonio’s council voted to require its approval of <Link href="/decisions/sa-2026-10-21-tri">who leads the bond committees</Link>. Mayor Jones voted no.</li>
@@ -65,7 +67,8 @@ export default function Power() {
 
       <section aria-labelledby="gaps">
         <h2 id="gaps">What this page leaves out</h2>
-        <p>This is a summary of each charter, not the whole thing, and it is not legal advice. The San Antonio text comes from the city’s 2024 voter guide, with the changes voters approved. The Austin text is the city’s 2023 copy, with the changes voters approved in 2026.</p>
+        <p>This is a summary of each charter, not the whole thing, and it is not legal advice. The San Antonio text comes from the city’s 2024 voter guide, with the changes voters approved. The Austin text is the city’s 2023 copy, with the changes voters approved in 2026. A court stopped a charter vote planned for 2024, so nothing on that ballot took effect then.</p>
+        <Sources items={[SHELVED]} />
         <p>The timelines cover the big turning points, not every election. For San Antonio’s years under Spain, the 1773 and 1790 stories come from a local historian’s reading of the original letters.</p>
         <p>See something wrong or missing? <Link href="/report">Tell us</Link>.</p>
       </section>
