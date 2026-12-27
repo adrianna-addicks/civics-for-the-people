@@ -2,6 +2,7 @@ import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
 import { CityName } from '../../components/CityName'
 import { CopyLink } from '../../components/CopyLink'
+import { PhoneVote } from '../../components/Phone'
 import { Layout } from '../../components/Layout'
 import { PairCard } from '../../components/PairCard'
 import { Paddles } from '../../components/Paddles'
@@ -27,7 +28,7 @@ export default function Decision({ id }: { id: string }) {
   const away = members.filter((m) => !['yes', 'no', 'abstain'].includes(vote.votes[m.id]) && vote.temporary?.holds !== m.id)
   const e = evidenceOf(vote)
   return (
-    <Layout title={headline(vote) === vote.title ? vote.title : `${headline(vote)}: ${vote.title}`} path={`/decisions/${id}`} description={`${vote.description} ${result(vote)}, ${formatDate(vote.date)}. Who voted for it, why, and what happened next.`}>
+    <Layout title={headline(vote) === vote.title ? vote.title : `${headline(vote)}: ${vote.title}`} path={`/decisions/${id}`} description={`${vote.description} ${result(vote)}, ${formatDate(vote.date)}. Who voted for it, why, and what happened next.`} phone={<PhoneVote vote={vote} />}>
       <div className="band story-top">
         <div>
           <p className="crumb"><Link href="/decisions">Decisions</Link> <CityName city={vote.city} /> <span>{formatDate(vote.date)}</span></p>

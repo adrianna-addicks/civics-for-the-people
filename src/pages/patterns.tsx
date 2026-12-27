@@ -11,9 +11,17 @@ import { ACROSS, AFTER, AGENDA, KIND, PAIRS, type Kind } from '../lib/links-betw
 const find = (id: string) => data.votes.find((v) => v.id === id) as Vote
 const KINDS = Object.keys(KIND) as Kind[]
 
+const DOORS = [
+  { id: 'pattern', name: 'Who agrees, who doesn’t', says: 'The closest and furthest apart' },
+  { id: 'pairs', name: 'Do these votes go together?', says: 'Which ones back each other up, and which clash' },
+  { id: 'after', name: 'What the city did next', says: 'After the vote was over' },
+  { id: 'agenda', name: 'Can they go around the mayor?', says: 'How an item gets to a vote' },
+  { id: 'across', name: 'San Antonio next to Austin', says: 'Same question, two councils' },
+]
+
 export default function Patterns() {
   return (
-    <Layout title="Voting patterns" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions back each other up, clash, or were chosen over something else, and what each city did after the vote.">
+    <Layout title="Voting patterns" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions back each other up, clash, or were chosen over something else, and what each city did after the vote." doors={DOORS} lead="Which council members usually vote the same way, and how one decision affects the next.">
       <div className="band">
         <h1><span className="slab">Who votes together?</span></h1>
         <p className="intro">See which council members usually vote the same way, which ones rarely do, and how one decision affects the next.</p>

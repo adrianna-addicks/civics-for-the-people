@@ -17,6 +17,7 @@ Live site: https://www.civicsforthepeople.org
 | `/quiz` | Five real votes from either city, with both sides |
 | `/method` | How votes are chosen and checked, what words mean |
 | `/power` | Who holds power under each charter, and the history of each council (`src/lib/power.ts`) |
+| `/more` | The phone menu. Phones (760px and under) get their own view: `src/components/Phone.tsx`, `src/styles/phone.css`, `src/lib/place.tsx` |
 | `/report` | How to report an error, by email |
 
 Older links such as `/#sa-2026-08-17-ballot` and `/#member-galvan` still work.

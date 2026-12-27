@@ -1,9 +1,11 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useEffect, useState } from 'react'
+import { PhoneDistricts } from '../../components/Phone'
 import { Layout } from '../../components/Layout'
 import { CITIES, cityClass, districtNumber, districtPath, fullName, membersOf, slug, type City } from '../../lib/council'
 import { MAPS } from '../../lib/districts'
+import { usePlace } from '../../lib/place'
 import { LOOKUP } from '../../lib/links'
 
 export default function Districts() {
@@ -15,10 +17,12 @@ export default function Districts() {
     window.addEventListener('hashchange', read)
     return () => window.removeEventListener('hashchange', read)
   }, [])
+  const { city: home } = usePlace()
+  useEffect(() => { if (home && !window.location.hash.includes('austin')) setCity(home) }, [home])
   const choose = (c: City) => { setCity(c); window.history.replaceState(window.history.state, '', c === 'Austin' ? '#austin' : window.location.pathname) }
   const members = membersOf(city), { box, districts } = MAPS[city]
   return (
-    <Layout title="Find your district" path="/districts" description="The ten council districts in San Antonio and Austin: who holds each seat and how it voted.">
+    <Layout title="Find your district" path="/districts" description="The ten council districts in San Antonio and Austin: who holds each seat and how it voted." phone={<PhoneDistricts />}>
       <h1>Find your district</h1>
       <p className="intro">Tap the map or pick a number. Not sure? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">Look up your address on the city’s site</a>, then come back.</p>
       <div className="switch" role="group" aria-label="City">

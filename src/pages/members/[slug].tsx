@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { Card } from '../../components/Card'
 import { CityName } from '../../components/CityName'
 import { CopyLink } from '../../components/CopyLink'
+import { PhoneMember } from '../../components/Phone'
 import { Layout } from '../../components/Layout'
 import { MemberVote } from '../../components/MemberVote'
 import { Takeaways } from '../../components/Takeaways'
@@ -20,7 +21,7 @@ export default function Member({ id }: { id: string }) {
   const d = districtNumber(m)
   const counts: [string, number][] = [['Voted yes', n('yes')], ['Voted no', n('no')], ['Abstained', n('abstain')], ['Recused', n('recused')], ['On leave', n('on leave')], ['Absent', n('absent')], ['Seat held by someone else', notSeated]]
   return (
-    <Layout title={fullName(m)} path={`/members/${slug(id)}`} description={`How ${fullName(m)} voted when ${m.city} council members disagreed, what they said, and where to check it.`}>
+    <Layout title={fullName(m)} path={`/members/${slug(id)}`} description={`How ${fullName(m)} voted when ${m.city} council members disagreed, what they said, and where to check it.`} phone={<PhoneMember id={id} />}>
       <div className="band plate">
         <div>
           <p className="crumb"><Link href={m.city === 'Austin' ? '/districts#austin' : '/districts'}><CityName city={m.city} /></Link> <span>{seatLabel(m)}</span></p>

@@ -7,8 +7,10 @@ import '@fontsource/barlow/latin-400.css'
 import '@fontsource/barlow/latin-600.css'
 import '@fontsource/barlow/latin-800.css'
 import '@fontsource/permanent-marker/latin-400.css'
+import { PlaceProvider } from '../lib/place'
 import '../styles/globals.css'
+import '../styles/phone.css'
 
 export default function App({ Component, pageProps }: AppProps) {
-  return <Component {...pageProps} />
+  return <PlaceProvider><Component {...pageProps} /></PlaceProvider>
 }

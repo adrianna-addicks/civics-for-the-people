@@ -1,18 +1,51 @@
 import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
-import type { ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { data, formatDate } from '../lib/council'
+import { PhoneBar, PhoneTabs } from './Phone'
 
 export const SITE = 'https://www.civicsforthepeople.org'
 export const EMAIL = 'hello@civicsforthepeople.org'
 
 const NAV = [['/districts', 'Districts'], ['/decisions', 'Decisions'], ['/votes', 'Vote maps'], ['/patterns', 'Patterns'], ['/power', 'Who runs it'], ['/quiz', 'Quiz'], ['/method', 'How we know']]
 
-interface Props { title: string; description: string; path: string; image?: string; children: ReactNode; className?: string }
+interface Props { title: string; description: string; path: string; image?: string; children: ReactNode; className?: string
+  /** What a phone shows first. The computer page is one tap away at #full. */
+  phone?: ReactNode
+  /** For long pages: a phone gets this list and opens one part at a time. */
+  doors?: Door[]; lead?: ReactNode }
 
-export function Layout({ title, description, path, image = '/share.png', children, className }: Props) {
+export interface Door { id: string; name: string; says?: string }
+
+export function Layout({ title, description, path, image = '/share.png', children, className, phone, doors, lead }: Props) {
   const at = useRouter().pathname
+  const main = useRef<HTMLElement>(null)
+  const short = !!(phone || doors)
+  const [open, setOpen] = useState<string | null>(null)
+
+  // Only phones use this. #full opens the whole page, and any other address opens the part it points to.
+  useEffect(() => {
+    if (!short) return
+    const read = () => {
+      const hash = decodeURIComponent(window.location.hash.slice(1))
+      main.current?.querySelectorAll('[data-open]').forEach((e) => e.removeAttribute('data-open'))
+      const el = hash ? document.getElementById(hash) : null
+      let top = el && main.current?.contains(el) ? el : null
+      while (top && top.parentElement !== main.current) top = top.parentElement
+      top?.setAttribute('data-open', '')
+      const now = hash === 'full' ? 'full' : top ? hash : null
+      setOpen(now)
+      if (!window.matchMedia('(max-width: 760px)').matches) return
+      requestAnimationFrame(() => (!top || top.getAttribute('aria-labelledby') === hash ? window.scrollTo(0, 0) : el!.scrollIntoView()))
+    }
+    if (window.location.hash) read()
+    window.addEventListener('hashchange', read)
+    return () => window.removeEventListener('hashchange', read)
+  }, [path, short, doors])
+
+  const mode = !short ? undefined : !open ? 'short' : open === 'full' ? 'full' : 'one'
+  const next = doors && doors[doors.findIndex((d) => d.id === open) + 1]
   const full = path === '/' ? title : `${title} | Civics for the People`
   return (
     <>
@@ -29,6 +62,7 @@ export function Layout({ title, description, path, image = '/share.png', childre
         <meta property="og:image" content={SITE + image} />
         <meta name="twitter:card" content="summary_large_image" />
       </Head>
+      <PhoneBar home={path === '/'} />
       <a className="skip" href="#main">Skip to the page</a>
       <div className={path === '/' ? 'masthead cover-top' : 'masthead'}><div className="masthead-in">
         <Link href="/" className="wordmark"><span>Civics</span> <span className="scrawl">for the People</span></Link>
@@ -36,11 +70,19 @@ export function Layout({ title, description, path, image = '/share.png', childre
           {NAV.map(([href, label]) => <Link key={href} href={href} aria-current={at === href || at.startsWith(`${href}/`) ? 'page' : undefined}>{label}</Link>)}
         </nav>
       </div></div>
-      <main id="main" className={className}>{children}</main>
+      {short && mode === 'short' && (
+        <main className="phone">
+          {phone ?? <><h1>{title}</h1>{lead && <p className="tell">{lead}</p>}<ul className="doors">{doors!.map((d) => <li key={d.id}><a href={`#${d.id}`}><span>{d.name}{d.says && <small>{d.says}</small>}</span></a></li>)}</ul></>}
+        </main>
+      )}
+      {short && mode !== 'short' && <p className="phone-back"><a href="#start">Back</a></p>}
+      <main id="main" ref={main} className={className} data-phone={mode}>{children}</main>
+      {mode === 'one' && <p className="phone-next">{next && doors!.some((d) => d.id === open) ? <a href={`#${next.id}`}>Next: {next.name}</a> : <a href="#start">{doors ? 'Back to the list' : 'Back to the short version'}</a>}</p>}
       <footer><div className="footer-in">
         <p>Run by Adrianna Addicks, a San Antonio resident. Records updated {formatDate(data.asOf)}.</p>
         <p><Link href="/method">How we know</Link> <Link href="/report">Report an error</Link></p>
       </div></footer>
+      <PhoneTabs />
     </>
   )
 }

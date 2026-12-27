@@ -1,16 +1,20 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { DecisionRow } from '../../components/DecisionRow'
+import { PhoneVotes } from '../../components/Phone'
 import { Layout } from '../../components/Layout'
 import { byCity, CITIES, cityClass, formatDate, type City } from '../../lib/council'
+import { usePlace } from '../../lib/place'
 
 export default function Decisions() {
   const [city, setCity] = useState<City>('San Antonio')
   const [topic, setTopic] = useState<string | null>(null)
+  const { city: home } = usePlace()
+  useEffect(() => { if (home) { setCity(home); setTopic(null) } }, [home])
   const all = byCity(city)
   const topics = [...new Set(all.map((v) => v.topic).filter((t): t is string => !!t))]
   const shown = topic ? all.filter((v) => v.topic === topic) : all
   return (
-    <Layout title="Decisions" path="/decisions" description="Every council vote on file where members disagreed: what it did, who voted for it, and what happened next.">
+    <Layout title="Decisions" path="/decisions" description="Every council vote on file where members disagreed: what it did, who voted for it, and what happened next." phone={<PhoneVotes />}>
       <h1>Decisions</h1>
       <p className="intro">Votes where council members disagreed, newest first. Open one to see what it did, what it did not do, and what happened next.</p>
       <div className="switch" role="group" aria-label="City">

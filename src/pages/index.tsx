@@ -5,10 +5,11 @@ import { CityName } from '../components/CityName'
 import { Sticker } from '../components/Cover'
 import { Deck } from '../components/Deck'
 import { DecisionRow } from '../components/DecisionRow'
+import { PhoneHome } from '../components/Phone'
 import { Layout } from '../components/Layout'
 import { Maps } from '../components/Maps'
 import { PairCard } from '../components/PairCard'
-import { byCity, called, CITIES, cityClass, data, outvoted, slug } from '../lib/council'
+import { byCity, called, CITIES, cityClass, data, outvoted, slug, type Vote } from '../lib/council'
 import { PAIRS, type Pair } from '../lib/links-between'
 
 /** One of each kind, from both cities. */
@@ -30,14 +31,15 @@ export default function Home() {
   }, [router])
 
   /** Opens one vote at random. Without scripts, the link goes to the full list. */
+  const draw = (of: Vote[]) => router.push(`/decisions/${of[Math.floor(Math.random() * of.length)].id}`)
   const surprise = (e: MouseEvent) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey) return
     e.preventDefault()
-    router.push(`/decisions/${data.votes[Math.floor(Math.random() * data.votes.length)].id}`)
+    draw(data.votes)
   }
 
   return (
-    <Layout title="Civics for the People" path="/" description="How the San Antonio and Austin councils vote, who votes together, and whether their decisions support or contradict each other." className="home">
+    <Layout title="Civics for the People" path="/" description="How the San Antonio and Austin councils vote, who votes together, and whether their decisions support or contradict each other." className="home" phone={<PhoneHome surprise={(c) => draw(c ? byCity(c) : data.votes)} />}>
       <div className="band cover">
         <div className="cover-art">
           <figure><Link href="/votes#san-antonio" aria-label="See San Antonio’s vote maps"><Sticker city="San Antonio" /><span className="map-name">San Antonio</span></Link></figure>

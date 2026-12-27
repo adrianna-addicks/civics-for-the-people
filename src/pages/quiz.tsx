@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
 import { called, CITIES, cityClass, data, fullName, membersOf, result, slug, type City, type Vote } from '../lib/council'
+import { usePlace } from '../lib/place'
 
 type Pick = 'yes' | 'no' | 'unsure'
 interface Question { id: string; ask: string; background: string; money: string; pro: string; con: string }
@@ -36,7 +37,8 @@ export default function Quiz() {
   const started = useRef(false)
   useEffect(() => { if (started.current) heading.current?.focus(); started.current = true }, [at])
 
-  useEffect(() => { if (window.location.hash === '#austin') setCity('Austin') }, [])
+  const { city: home } = usePlace()
+  useEffect(() => { if (window.location.hash === '#austin') setCity('Austin'); else if (home && at === 0 && !picks.length) setCity(home) }, [home]) // eslint-disable-line react-hooks/exhaustive-deps
   const start = (c: City) => { setCity(c); setPicks([]); setAt(0); setShared(false); window.history.replaceState(null, '', `#${slug(c)}`) }
   const other = CITIES.find((c) => c !== city)!
 

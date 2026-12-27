@@ -4,7 +4,17 @@ import { CityName } from '../components/CityName'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
 import { CITIES, cityClass, slug, type City } from '../lib/council'
+import { usePlace } from '../lib/place'
 import { ATX2, ATX5, CHARTERS, CHIEFS, CODE, DIFFER, DIFFER_SOURCES, erasOf, EVERYONE, MAYOR_SOURCES, SHELVED, STAFF } from '../lib/power'
+
+const DOORS = [
+  { id: 'chain', name: 'Who’s in charge?', says: 'Voters, council, city manager' },
+  { id: 'mayor', name: 'What can a mayor do?', says: 'And what they can’t' },
+  { id: 'differ', name: 'San Antonio vs. Austin', says: 'Where the rules differ' },
+  { id: 'history', name: 'How council changed', says: 'From 1731 in San Antonio, 1839 in Austin' },
+  { id: 'read', name: 'Read the charters', says: 'The real thing, for both cities' },
+  { id: 'gaps', name: 'What’s missing here', says: 'And how it was checked' },
+]
 
 export default function Power() {
   const [city, setCity] = useState<City>('San Antonio')
@@ -20,10 +30,12 @@ export default function Power() {
       ;(el ?? document.getElementById('history'))?.scrollIntoView()
     })
   }, [])
+  const { city: home } = usePlace()
+  useEffect(() => { if (home && !/^#(history-|austin|san-antonio)/.test(window.location.hash)) setCity(home) }, [home])
   const openAll = () => document.querySelectorAll<HTMLDetailsElement>('details.era').forEach((d) => { d.open = true })
   useEffect(() => { window.addEventListener('beforeprint', openAll); return () => window.removeEventListener('beforeprint', openAll) }, [])
   return (
-    <Layout title="Who runs the city?" path="/power" description="What the city charters of San Antonio and Austin say about who holds power, and how each council came to be.">
+    <Layout title="Who runs the city?" path="/power" description="What the city charters of San Antonio and Austin say about who holds power, and how each council came to be." doors={DOORS} lead={<>Not the mayor alone. Council decides, and a city manager it hired carries it out. If you want a rule changed, start with <Link href="/districts">your council member</Link>.</>}>
       <h1>Who runs the city?</h1>
       <p className="intro">Not the mayor alone. Council decides. A city manager, hired by council, carries it out. So if you want a rule changed, start with <Link href="/districts">your council member</Link>. They have one of the 11 votes.</p>
       <p className="lede">These rules come from each city’s charter, which works like a constitution.</p>

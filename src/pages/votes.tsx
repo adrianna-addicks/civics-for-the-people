@@ -6,6 +6,7 @@ import { MemberLine, type Part } from '../components/MemberLine'
 import { RollCall } from '../components/RollCall'
 import { Threads } from '../components/Threads'
 import { CITIES, cityClass, data, formatDate, slug, type City } from '../lib/council'
+import { usePlace } from '../lib/place'
 
 type View = 'map' | 'member' | 'alike' | 'roll'
 const VIEWS: [View, string, string][] = [
@@ -24,6 +25,9 @@ export default function Votes() {
   const [vote, setVote] = useState<string | null>(null)
   const [view, setView] = useState<View>('map')
   const [part, setPart] = useState<Part>('know')
+
+  const { city: home } = usePlace()
+  useEffect(() => { if (home && !window.location.hash) { setCity(home); setSelected(null); setVote(null) } }, [home])
 
   // Addresses: #austin, #austin-alike, #<vote id>, #member-<name>
   useEffect(() => {

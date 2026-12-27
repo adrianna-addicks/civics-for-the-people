@@ -15,12 +15,20 @@ const WORDS: [string, string][] = [
   ['Recuse', 'Stepping aside, usually because of a conflict of interest.'],
 ]
 
+const DOORS = [
+  { id: 'labels', name: 'What the labels mean' },
+  { id: 'choose', name: 'How votes are chosen' },
+  { id: 'numbers', name: 'How to read the numbers' },
+  { id: 'words', name: 'Words worth knowing' },
+  { id: 'rules', name: 'Rules this site follows' },
+]
+
 export default function Method() {
   const all = data.votes
   const count = (e: Evidence) => all.filter((v) => evidenceOf(v) === e).length
   const sa = byCity('San Antonio')
   return (
-    <Layout title="How we know" path="/method" description="How votes are chosen, how each fact is checked and what the labels mean.">
+    <Layout title="How we know" path="/method" description="How votes are chosen, how each fact is checked and what the labels mean." doors={DOORS}>
       <h1>How we know</h1>
       <p className="intro">Every fact here should lead you to a record you can open. This page explains how votes are picked, how they are checked, and what is still missing.</p>
 
