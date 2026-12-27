@@ -1,7 +1,7 @@
 import type { City, Source } from './council'
 
 /** Who a member was before council, and where they are in their time there. `left` counts terms after the current one. */
-export interface Term { before: string; since: string; term: string; ends: string; left: string; note: string; sources: Source[] }
+export interface Term { before: string; since: string; term: string; ends: string; left: string; note: string; unsure?: boolean; sources: Source[] }
 const s = (label: string, url: string): Source => ({ label, url })
 
 const TPR25 = s('Texas Public Radio, April 2025', 'https://www.tpr.org/government-politics/2025-04-01/may-2025-election-san-antonio-city-council')
@@ -31,11 +31,11 @@ export const TERMS: Record<string, Term> = {
   Spears: { ...first, before: 'Accountant.', sources: [TPR25, SAR] },
   Whyte: { ...second, before: 'Attorney.', sources: [TPR25, SAR] },
 
-  Watson: { before: 'Attorney. Mayor from 1997 to 2001, then a state senator for 13 years.', since: 'Jan. 2023', term: 'Second', ends: 'Jan. 2029', left: '0', note: `${last} citywide. The one won in 2022 was only two years long, to move mayor’s races to presidential election years.`, sources: [s('City of Austin', 'https://austintexas.gov/mayor'), s('KVUE', 'https://www.kvue.com/article/news/politics/austin-mayor-and-council/kirk-watson-mayor-austin-re-election-announcement/269-acdef170-4a2c-4ed4-987e-23b90e29d3b2'), s('KUT, Nov. 2024', 'https://www.kut.org/austin/2024-11-14/kirk-watson-avoids-runoff-secures-new-term-as-austin-mayor')] },
+  Watson: { before: 'Attorney. Mayor from 1997 to 2001, then a state senator for 13 years.', since: 'Jan. 2023', term: 'Second', ends: 'Jan. 2029', left: 'Unclear', unsure: true, note: 'It’s unclear if another term is allowed. The limit is two in a row, and this is the second, but the one won in 2022 was only two years long. By this site’s reading of the city charter, running again would take a petition.', sources: [s('City of Austin', 'https://austintexas.gov/mayor'), s('KVUE', 'https://www.kvue.com/article/news/politics/austin-mayor-and-council/kirk-watson-mayor-austin-re-election-announcement/269-acdef170-4a2c-4ed4-987e-23b90e29d3b2'), s('KUT, Nov. 2024', 'https://www.kut.org/austin/2024-11-14/kirk-watson-avoids-runoff-secures-new-term-as-austin-mayor')] },
   'Harper-Madison': { before: 'Small business owner.', since: 'Jan. 2019', term: 'Second', ends: 'Jan. 6, 2027', left: '0', note: 'Leaving after two terms. Misael Ramos won the seat.', sources: [s('City of Austin', 'https://austintexas.gov/district1'), CBS] },
   Fuentes: { before: 'Community health advocate with the American Heart Association.', since: 'Jan. 2021', term: 'Second', ends: 'Jan. 2029', left: '0', note: `${last} in the district.`, sources: [KUT24, s('KXAN, Nov. 2024', 'https://www.kxan.com/news/your-local-election-hq/austin-city-council-elects-candidates-react-to-results/')] },
   'Velásquez': { before: 'Marketing strategist.', since: 'Jan. 2023', term: 'First', ends: 'Jan. 6, 2027', left: '1', note: 'Already won the next term, which starts Jan. 6, 2027. That will be the second in a row, and the last without a petition.', sources: [CI22, CBS] },
-  Vela: { before: 'Immigration and criminal defense attorney.', since: 'Feb. 2022', term: 'Second', ends: 'Jan. 2029', left: '0', note: `First finished nearly three years of another member’s term, which counts as a full one under the city charter. ${last} in the district.`, sources: [KUT24, s('Austin Bulldog, 2023', 'https://theaustinbulldog.org/ruling-allows-immediate-fundraising-for-2024-elections/')] },
+  Vela: { before: 'Immigration and criminal defense attorney.', since: 'Feb. 2022', term: 'Second', ends: 'Jan. 2029', left: 'Unclear', unsure: true, note: 'It’s unclear if another term is allowed. The limit is two in a row, and the first was nearly three years of another member’s term. By this site’s reading of the city charter, that counts as one, so running again would take a petition.', sources: [KUT24, s('Austin Bulldog, 2023', 'https://theaustinbulldog.org/ruling-allows-immediate-fundraising-for-2024-elections/')] },
   Alter: { before: 'Attorney and staff member for state senators.', since: 'Jan. 2023', term: 'First', ends: 'Jan. 6, 2027', left: '1', note: 'Won the next term by 66 votes, in unofficial results. It starts Jan. 6, 2027, and would be the last without a petition.', sources: [CI22, s('Austin Chronicle, Dec. 2026', 'https://www.austinchronicle.com/news/ryan-alter-wins-re-election-in-district-5-by-razor-thin-margin/')] },
   Laine: { before: 'Real estate appraiser. Co-founded a Round Rock schools parent group.', since: 'Jan. 2025', term: 'First', ends: 'Jan. 2029', left: '1', note: 'Can run for one more four-year term.', sources: [KUT24] },
   Siegel: { before: 'Teacher, then an attorney for the City of Austin.', since: 'Jan. 2025', term: 'First', ends: 'Jan. 2029', left: '1', note: 'Can run for one more four-year term.', sources: [KUT24] },
@@ -50,7 +50,7 @@ export const LIMITS: Record<City, { text: string; sources: Source[] }> = {
     sources: [s('City voter guide', 'https://www.sa.gov/files/assets/main/v/1/occ/documents/voter-information-guide.pdf'), s('Resolution 2025-12-18-0048R', 'https://webapp9.sanantonio.gov/FileNetArchive/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D.pdf')],
   },
   Austin: {
-    text: 'Members can win two four-year terms in a row. To run for a third, they need signatures from 5% of the voters they represent. Finishing more than two years of someone else’s term counts as one. The terms left here are this site’s reading of the city charter.',
+    text: 'Members can win two four-year terms in a row. To run for a third, they need signatures from 5% of the voters they represent. Finishing more than two years of someone else’s term counts as one. Where it’s unclear how a term counts, the page says so.',
     sources: [s('City charter, term limits', 'https://services.austintexas.gov/edims/document.cfm?id=426975'), s('KUT, Aug. 2026', 'https://www.kut.org/austin/2026-08-20/austin-tx-paige-ellis-third-term-district-8-city-council')],
   },
 }
