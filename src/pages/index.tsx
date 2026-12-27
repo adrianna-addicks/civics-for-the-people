@@ -58,8 +58,8 @@ export default function Home() {
       )}
 
       <section aria-labelledby="pairs">
-        <h2 id="pairs">How One Vote Affects Another</h2>
-        <p className="lede">Read each one across, like a sentence.</p>
+        <h2 id="pairs">Do These Votes Go Together?</h2>
+        <p className="lede">Each box compares two votes by the same council on the same subject. Some back each other up. Some don’t.</p>
         <ul className="pairs">{FEATURED.map((p) => <PairCard key={p.a} pair={p} level="h3" />)}</ul>
         <p><Link href="/patterns">See all {PAIRS.length} pairs, and what each city did next</Link></p>
       </section>

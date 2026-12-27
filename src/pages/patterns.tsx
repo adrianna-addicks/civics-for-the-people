@@ -26,8 +26,8 @@ export default function Patterns() {
       </section>
 
       <section aria-labelledby="pairs">
-        <h2 id="pairs">How one vote affects another</h2>
-        <p className="lede">Here are related votes, side by side. Read each pair across, like a sentence. There are three kinds:</p>
+        <h2 id="pairs">Do these votes go together?</h2>
+        <p className="lede">Each box compares two votes by the same council on the same subject. The label in the middle tells you how they fit:</p>
         <dl className="kinds">{KINDS.map((k) => <div key={k}><dt className={`verb ${k}`}>{KIND[k].label}</dt><dd><strong>{KIND[k].means}</strong> {KIND[k].example}</dd></div>)}</dl>
         {CITIES.map((c) => (
           <div key={c} className="topic">
