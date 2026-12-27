@@ -63,6 +63,48 @@ export function Ring({ members, votes, threshold, selected, onSelect }: Props & 
   )
 }
 
+const list = (n: string[]) => (n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} and ${n[n.length - 1]}`)
+
+/** Sets of three or more where every pair is joined, biggest first, leaving out sets inside a bigger one. */
+export function groups(members: Official[], pairs: { a: string; b: string }[]) {
+  const joined = new Set(pairs.flatMap((p) => [`${p.a}|${p.b}`, `${p.b}|${p.a}`]))
+  const found: string[][] = []
+  const grow = (set: string[], from: number) => {
+    let bigger = false
+    members.forEach((m, i) => { if (!set.includes(m.id) && set.every((s) => joined.has(`${s}|${m.id}`))) { bigger = true; if (i >= from) grow([...set, m.id], i + 1) } })
+    if (!bigger && set.length > 2) found.push(set)
+  }
+  grow([], 0)
+  return found.sort((a, b) => b.length - a.length)
+}
+
+const TOPIC: Record<string, string> = { Arena: 'the arena', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch' }
+
+/** Says in words what the lines show. Counts only, never why. */
+function Reading({ members, all, counted, topic, threshold }: { members: Official[]; all: Vote[]; counted: Vote[]; topic: string | null; threshold: number }) {
+  const pairs = links(members, counted, threshold), sets = groups(members, pairs)
+  const about = topic ? `${counted.length} votes on ${TOPIC[topic] ?? topic}` : `${counted.length} votes`
+  const often = threshold === 100 ? 'every time' : `at least ${threshold}% of the time`
+  const alone = members.filter((m) => !pairs.some((p) => p.a === m.id || p.b === m.id))
+  const top = sets[0], points: string[] = []
+  if (!pairs.length) points.push(`No two members voted the same way ${often} on these ${about}. Move the slider left to see more lines.`)
+  else if (!top) points.push(`Only pairs, no groups. ${pairs.length === 1 ? 'One pair' : `${pairs.length} pairs`} voted the same way ${often} on these ${about}.`)
+  else {
+    points.push(`${list(top.map(called))} voted alike ${often}, across these ${about}.`)
+    if (threshold === 100) {
+      const against = members.filter((m) => !top.includes(m.id) && counted.every((v) => { const mine = v.votes[m.id], theirs = v.votes[top[0]]; return (mine === 'yes' && theirs === 'no') || (mine === 'no' && theirs === 'yes') }))
+      if (against.length) points.push(`${list(against.map((m) => called(m.id)))} voted against them every time.`)
+    }
+    if (sets.length > 1) points.push(sets.length === 2 ? `So did a second group: ${list(sets[1].map(called))}.` : `${sets.length - 1} other groups did too. The largest is ${list(sets[1].map(called))}.`)
+    if (topic) {
+      const spread = top.flatMap((a, i) => top.slice(i + 1).map((b) => ({ a, b, ...agreement(a, b, all) }))).sort((x, y) => x.rate - y.rate)[0]
+      if (spread.rate < 0.6) points.push(`That does not hold on everything. Across all subjects, ${called(spread.a)} and ${called(spread.b)} matched on only ${spread.same} of ${spread.shared} votes.`)
+    }
+  }
+  if (pairs.length && alone.length && alone.length < 5) points.push(`No one matched ${list(alone.map((m) => called(m.id)))} that often here.`)
+  return <div className="says" aria-live="polite"><h3>What this shows</h3><ul>{points.map((p) => <li key={p}>{p}</li>)}</ul><p className="note">Votes someone missed are left out.{topic && counted.length < 10 && ` With only ${counted.length} votes, treat this as a hint, not proof.`}</p></div>
+}
+
 export function Threads({ members, votes, selected, onSelect }: Props) {
   const [topic, setTopic] = useState<string | null>(null)
   const [threshold, setThreshold] = useState(80)
@@ -77,7 +119,7 @@ export function Threads({ members, votes, selected, onSelect }: Props) {
   return (
     <section aria-labelledby="threads">
       <h2 id="threads">The threads between them</h2>
-      <p className="lede">Each line joins two people who usually vote the same way. A thicker line means they agree more often. Names sit in district order, so where someone sits means nothing.</p>
+      <p className="lede">Each line joins two people who usually vote the same way. A thicker line means they agree more often. Names sit in district order, so where someone sits means nothing. Voting alike does not show that people worked together.</p>
       <div className="topics" role="group" aria-label="Issue">
         {[null, ...topics].map((t) => (
           <button key={t ?? 'all'} aria-pressed={topic === t} onClick={() => setTopic(t)}>{t ?? 'All votes'}</button>
@@ -88,6 +130,7 @@ export function Threads({ members, votes, selected, onSelect }: Props) {
         <input type="range" min={50} max={100} step={5} value={threshold} onChange={(e) => setThreshold(Number(e.target.value))} />
         <output>{threshold}% of the time</output>
       </label>
+      <Reading members={members} all={votes} counted={counted} topic={topic} threshold={threshold} />
       <p className="reading" aria-live="polite">
         {selected
           ? <>{joined.length
