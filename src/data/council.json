@@ -2522,6 +2522,363 @@
    }
   },
   {
+   "id": "sa-2025-09-18-police",
+   "city": "San Antonio",
+   "date": "2025-09-18",
+   "title": "Add 25 more police officers (2025)",
+   "description": "Two budget amendments. Whyte’s would have paid for 25 more officers with money for computers and nonprofit groups. Spears’s would have moved $1.39 million out of police overtime to do it.",
+   "outcome": "Both failed.",
+   "note": "Both amendments failed 4 to 7 with the same votes, so they appear once. District 2 was held by a temporary member, Leo Castillo-Anguiano, who voted no.",
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 7,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "no",
+    "Kaur": "no",
+    "McKee-Rodriguez": "on leave",
+    "Viagran": "no",
+    "Mungia": "no",
+    "Castillo": "no",
+    "Galvan": "no",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "yes",
+    "Whyte": "yes"
+   },
+   "sources": [
+    {
+     "label": "September 18, 2025 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={711D4411-CF0C-40EA-9D91-998387A4BA64}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "25 police officers",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": "It did not cancel the 40 officers already in the proposed budget.",
+   "next": "The 2026 budget passed 11–0 the same day.",
+   "conflict": null,
+   "checked": "2026-12-26",
+   "temporary": {
+    "name": "Leo Castillo-Anguiano",
+    "seat": "District 2",
+    "holds": "McKee-Rodriguez",
+    "vote": "no"
+   }
+  },
+  {
+   "id": "sa-2025-09-18-expire",
+   "city": "San Antonio",
+   "date": "2025-09-18",
+   "title": "Let old policy requests expire",
+   "description": "Mungia’s change to the rules for policy requests. A request would have expired once its main sponsor, or four of its five signers, left office.",
+   "outcome": "Failed.",
+   "note": "District 2 was held by a temporary member, Leo Castillo-Anguiano, who voted no.",
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 9,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "no",
+    "McKee-Rodriguez": "on leave",
+    "Viagran": "no",
+    "Mungia": "yes",
+    "Castillo": "no",
+    "Galvan": "no",
+    "Alderete Gavito": "no",
+    "Meza Gonzalez": "no",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "September 18, 2025 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={711D4411-CF0C-40EA-9D91-998387A4BA64}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Council rules",
+   "said": [
+    {
+     "who": "Spears",
+     "text": "Residents’ requests should not be set aside just because there was an election.",
+     "source": {
+      "label": "September 18, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={711D4411-CF0C-40EA-9D91-998387A4BA64}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Expiring policy requests",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": "Council passed the rules without this change the same day, 9 to 2.",
+   "conflict": null,
+   "checked": "2026-12-26",
+   "temporary": {
+    "name": "Leo Castillo-Anguiano",
+    "seat": "District 2",
+    "holds": "McKee-Rodriguez",
+    "vote": "no"
+   }
+  },
+  {
+   "id": "sa-2025-11-06-taxcredits",
+   "city": "San Antonio",
+   "date": "2025-11-06",
+   "title": "Raise the score needed for housing tax credit support",
+   "description": "Developers seeking state tax credits for affordable housing ask the city for support, and the city scores them. Kaur’s change raised the score needed for full support from 75 to 80, and the score for a lesser “no objection” letter from 60 to 65.",
+   "outcome": "Passed. The policy with this change then passed 10–0.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "yes",
+    "Mungia": "no",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "absent",
+    "Whyte": "yes"
+   },
+   "sources": [
+    {
+     "label": "November 6, 2025 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={C58622CB-0678-4AD3-A032-64554E5F500D}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Housing",
+   "said": [
+    {
+     "who": "Kaur",
+     "text": "Wanted to see homes with deeper discounts.",
+     "source": {
+      "label": "November 6, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={C58622CB-0678-4AD3-A032-64554E5F500D}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Mungia",
+     "text": "Supported the staff version. A committee had looked at this change and did not approve it.",
+     "source": {
+      "label": "November 6, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={C58622CB-0678-4AD3-A032-64554E5F500D}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Housing credit scores",
+   "instrument": "Amendment",
+   "number": "2025-11-06-0751",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2025-12-18-elections",
+   "city": "San Antonio",
+   "date": "2025-12-18",
+   "title": "Move city elections from May to November",
+   "description": "Moves elections for mayor and council from May to November of odd-numbered years, which a new state law allowed.",
+   "outcome": "Passed by one vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "no",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "no",
+    "Galvan": "yes",
+    "Alderete Gavito": "no",
+    "Meza Gonzalez": "no",
+    "Spears": "yes",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "December 18, 2025 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={AA38405D-5E2F-4FDA-AFB2-84BD8F065097}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    },
+    {
+     "label": "KSAT, Dec. 18, 2025",
+     "url": "https://www.ksat.com/news/local/2025/12/18/possible-election-dates-move-up-for-vote-at-san-antonio-city-council-meeting"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [
+    {
+     "who": "Spears",
+     "text": "Nine out of 10 people in her district survey supported November elections.",
+     "source": {
+      "label": "December 18, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={AA38405D-5E2F-4FDA-AFB2-84BD8F065097}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Castillo",
+     "text": "Wanted more time, more data and proper notice to residents. She said voters could make the decision.",
+     "source": {
+      "label": "December 18, 2025 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={AA38405D-5E2F-4FDA-AFB2-84BD8F065097}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "November elections",
+   "instrument": "Resolution",
+   "number": "2025-12-18-0048R",
+   "didNot": null,
+   "next": "The first November city election is set for 2029.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-02-12-ice",
+   "city": "San Antonio",
+   "date": "2026-02-12",
+   "title": "Study ways to protect residents amid immigration enforcement",
+   "description": "Backs a review of what the city can do to protect residents while federal immigration agents are active in San Antonio. Four council members asked for it.",
+   "outcome": "Passed. Staff were to report back.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "February 12, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={33324373-519C-43AD-904C-80B03C0A6DF8}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Immigration",
+   "said": [
+    {
+     "who": "Spears",
+     "text": "The city has no authority over immigration, and the law should be followed.",
+     "source": {
+      "label": "February 12, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={33324373-519C-43AD-904C-80B03C0A6DF8}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Whyte",
+     "text": "Did not want to risk state and federal money or get in the way of enforcement.",
+     "source": {
+      "label": "February 12, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={33324373-519C-43AD-904C-80B03C0A6DF8}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "City response to ICE",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": "It did not create any new rule by itself.",
+   "next": "In March, council told staff to start writing rules for detention centers.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-02-19-tierra",
+   "city": "San Antonio",
+   "date": "2026-02-19",
+   "title": "Support 65 affordable homes on Guilbeau Road",
+   "description": "Gives the city’s support to a developer’s bid for state tax credits to build Nuestra Tierra, 65 affordable homes in District 7.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "no",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "February 19, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={BDED16E5-1E14-493F-B0BC-E5FF2F346767}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Housing",
+   "said": [
+    {
+     "who": "Alderete Gavito",
+     "text": "Supports affordable housing but not at this spot, which has no bus service. Neighbors were overwhelmingly against it.",
+     "source": {
+      "label": "February 19, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={BDED16E5-1E14-493F-B0BC-E5FF2F346767}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Jones",
+     "text": "Affordable housing is needed across the city. She wanted the pool and dog park put back in the plan.",
+     "source": {
+      "label": "February 19, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={BDED16E5-1E14-493F-B0BC-E5FF2F346767}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Guilbeau Road homes",
+   "instrument": "Resolution",
+   "number": "2026-02-19-0020R",
+   "didNot": "It did not award the tax credits. The state decides that.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
    "id": "sa-2026-02-27-censure",
    "city": "San Antonio",
    "date": "2026-02-27",
@@ -2623,6 +2980,156 @@
    "checked": "2026-12-26"
   },
   {
+   "id": "sa-2026-03-05-detention",
+   "city": "San Antonio",
+   "date": "2026-03-05",
+   "title": "Start writing rules for detention centers",
+   "description": "Tells staff to draft city rules on building or running detention centers inside San Antonio.",
+   "outcome": "Passed. Staff could start writing the rules.",
+   "note": "Members voted the same way on McKee-Rodriguez’s change, which added work on a temporary ban, so it appears once.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "absent",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "March 5, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={3C3CAFA2-B924-463E-859F-70C6D1CCA908}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Immigration",
+   "said": [],
+   "short": "Detention rules, March",
+   "instrument": "Resolution",
+   "number": "2026-03-05-0022R",
+   "didNot": null,
+   "next": "Council passed the rules on April 16, 2026.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-04-02-voting",
+   "city": "San Antonio",
+   "date": "2026-04-02",
+   "title": "Postpone a new commission on voting",
+   "description": "Mayor Jones proposed a commission to find ways to raise voter turnout. This motion from Kaur put it off for more discussion in April or May.",
+   "outcome": "Passed. The commission was not created that day.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "no",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "no",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "yes",
+    "Whyte": "yes"
+   },
+   "sources": [
+    {
+     "label": "April 2, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={32000CC6-D937-429A-9DFE-68B5975736A0}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Council rules",
+   "said": [
+    {
+     "who": "Jones",
+     "text": "Wanted it approved right away, with recommendations due before July 4, 2026.",
+     "source": {
+      "label": "April 2, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={32000CC6-D937-429A-9DFE-68B5975736A0}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Voting commission delay",
+   "instrument": "Motion to postpone",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-04-16-detention",
+   "city": "San Antonio",
+   "date": "2026-04-16",
+   "title": "Set rules for detention centers",
+   "description": "Changes city building, fire and development codes to regulate building or running detention centers inside the city.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "April 16, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={8A513330-C82F-43D3-8119-D4483A183E39}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Immigration",
+   "said": [
+    {
+     "who": "Whyte",
+     "text": "Called it a waste of taxpayer money, and noted that zoning commissioners had recommended against it.",
+     "source": {
+      "label": "April 16, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={8A513330-C82F-43D3-8119-D4483A183E39}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Detention rules, April",
+   "instrument": "Ordinance",
+   "number": "2026-04-16-0257",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
    "id": "sa-2026-05-07-arenamanager",
    "city": "San Antonio",
    "date": "2026-05-07",
@@ -2664,7 +3171,7 @@
    "didNot": "It did not approve later phases. Those have to come back to council. Up to $6 million is a limit, not an amount already paid.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-26"
   },
   {
    "id": "sa-2026-05-07-vouchers",
@@ -2728,8 +3235,52 @@
    "number": null,
    "didNot": "It did not stop the rule. The narrower version is in effect.",
    "next": "Mayor Jones brought the idea back in December 2026. It fell short again.",
-   "conflict": "The city’s vote sheet says this amendment “prevailed,” but it lists only four yes votes and seven no votes. The San Antonio Report says it failed. This site counts it as failed. Sources describe the cutoff differently. The ordinance says more than five units. The San Antonio Report says five or more properties. This site uses the ordinance.",
-   "checked": null
+   "conflict": "The city’s vote sheet says this amendment “prevailed,” but it lists 4 yes votes and 7 no votes. The city’s minutes say it failed, 4 to 7. This site counts it as failed. Sources also describe the cutoff differently. The ordinance says more than five units. The San Antonio Report says five or more properties. This site uses the ordinance.",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-05-07-study",
+   "city": "San Antonio",
+   "date": "2026-05-07",
+   "title": "Hire a firm to study the arena district’s costs",
+   "description": "Pays MuniCap up to $350,000 to estimate what the arena district will cost the city in services, and what money it could bring in.",
+   "outcome": "Passed.",
+   "note": "Members voted the same way on the arena manager contract that day. It is a separate contract, so it is listed on its own.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "no",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "yes",
+    "Whyte": "yes"
+   },
+   "sources": [
+    {
+     "label": "May 7, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={06D40692-B78F-4A25-9EDE-665CCAF2DB2F}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Arena",
+   "said": [],
+   "short": "Arena cost study",
+   "instrument": "Ordinance",
+   "number": "2026-05-07-0291",
+   "didNot": "It did not approve building anything.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
   },
   {
    "id": "sa-2026-06-11-bondall",
@@ -2890,6 +3441,253 @@
    "checked": "2026-12-26"
   },
   {
+   "id": "sa-2026-08-06-wait",
+   "city": "San Antonio",
+   "date": "2026-08-06",
+   "title": "Postpone the arena advisory committee",
+   "description": "McKee-Rodriguez’s motion to put off creating a community committee for the arena district until September 3.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 8,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "no",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "no",
+    "Mungia": "yes",
+    "Castillo": "no",
+    "Galvan": "no",
+    "Alderete Gavito": "no",
+    "Meza Gonzalez": "no",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "August 6, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={ABDC5168-C089-4841-A781-0D401CA9FC57}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Arena",
+   "said": [],
+   "short": "Arena committee delay",
+   "instrument": "Motion to postpone",
+   "number": null,
+   "didNot": null,
+   "next": "Council created the committee the same day.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-08-06-chairs",
+   "city": "San Antonio",
+   "date": "2026-08-06",
+   "title": "Say where arena committee leaders must live",
+   "description": "McKee-Rodriguez’s change. The committee’s three leaders would have had to live in certain districts, and each council member would have had to pick at least one person from their own district.",
+   "outcome": "Failed by one vote.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 5,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "no",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "no",
+    "Mungia": "yes",
+    "Castillo": "no",
+    "Galvan": "yes",
+    "Alderete Gavito": "no",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "August 6, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={ABDC5168-C089-4841-A781-0D401CA9FC57}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Arena",
+   "said": [
+    {
+     "who": "Alderete Gavito",
+     "text": "The committee should choose its own leader.",
+     "source": {
+      "label": "August 6, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={ABDC5168-C089-4841-A781-0D401CA9FC57}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Arena committee leaders",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": "The minutes name Districts 1, 2 and 5 in the discussion, and Districts 1, 2 and 3 in the vote.",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-08-06-committee",
+   "city": "San Antonio",
+   "date": "2026-08-06",
+   "title": "Create an arena advisory committee",
+   "description": "Creates a community committee to advise the city on the downtown sports and entertainment district.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "no",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "yes",
+    "Whyte": "yes"
+   },
+   "sources": [
+    {
+     "label": "August 6, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={ABDC5168-C089-4841-A781-0D401CA9FC57}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Arena",
+   "said": [],
+   "short": "Arena committee",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": "The committee advises. It does not decide.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-08-13-taxrate",
+   "city": "San Antonio",
+   "date": "2026-08-13",
+   "title": "Propose the 2027 property tax rate",
+   "description": "Sets the property tax rate the city would take to public hearings, as part of the 2027 budget plan.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "no",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "August 13, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={471D3237-8B30-4683-A05E-DD99F56823F6}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Whyte",
+     "text": "Did not support raising taxes before every department’s budget had been reviewed.",
+     "source": {
+      "label": "August 13, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={471D3237-8B30-4683-A05E-DD99F56823F6}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Proposed tax rate",
+   "instrument": "Ordinance",
+   "number": "2026-08-13-0473",
+   "didNot": "It did not raise taxes yet. That took a second vote.",
+   "next": "Council adopted the same rate on September 17, 2026, 7 to 4.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-08-13-prek",
+   "city": "San Antonio",
+   "date": "2026-08-13",
+   "title": "Put the Pre-K 4 SA sales tax on the ballot",
+   "description": "Asks voters to keep the 1/8-cent sales tax that pays for Pre-K 4 SA for 20 more years.",
+   "outcome": "Passed. It went on the November 3, 2026 ballot.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "absent",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "absent",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "August 13, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={471D3237-8B30-4683-A05E-DD99F56823F6}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Whyte",
+     "text": "Supports the program, but wanted to wait for a November report on its first graduates, and thought 20 years was too long.",
+     "source": {
+      "label": "August 13, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={471D3237-8B30-4683-A05E-DD99F56823F6}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Pre-K 4 SA ballot",
+   "instrument": "Ordinance",
+   "number": "2026-08-13-0475",
+   "didNot": "It did not renew the tax. Voters decide that.",
+   "next": "Voters approved it, 290,744 to 109,860, according to the city’s official results in Ordinance 2026-11-17-0691.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
    "id": "sa-2026-08-17-ballot",
    "city": "San Antonio",
    "date": "2026-08-17",
@@ -3012,7 +3810,113 @@
    "didNot": "It did not approve the city’s $489 million. The final agreements still need a council vote.",
    "next": "Council approved buying the arena land on September 10, 2026.",
    "conflict": "The minutes say the motion “prevailed,” but they record 5 votes for and 6 against, and news coverage reports it failed. This site treats it as failed.",
-   "checked": null
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-09-03-wait",
+   "city": "San Antonio",
+   "date": "2026-09-03",
+   "title": "Postpone Esperanza’s land trust status",
+   "description": "Viagran’s motion to put off the decision on the Esperanza Community Land Trust until October.",
+   "outcome": "Failed. Council voted on the land trust the same day.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 7,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "no",
+    "Kaur": "absent",
+    "McKee-Rodriguez": "no",
+    "Viagran": "yes",
+    "Mungia": "no",
+    "Castillo": "no",
+    "Galvan": "no",
+    "Alderete Gavito": "no",
+    "Meza Gonzalez": "no",
+    "Spears": "yes",
+    "Whyte": "yes"
+   },
+   "sources": [
+    {
+     "label": "September 3, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={0A7B9E4E-A8A2-44F3-806E-2B06A6C00D9C}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Housing",
+   "said": [
+    {
+     "who": "Viagran",
+     "text": "Wanted time to study coming state rules and what it could cost the city.",
+     "source": {
+      "label": "September 3, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={0A7B9E4E-A8A2-44F3-806E-2B06A6C00D9C}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Land trust delay",
+   "instrument": "Motion to postpone",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": "The vote record says this motion “prevailed,” but it lists 3 yes votes and 7 no votes. The same minutes also say it failed. This site counts it as failed.",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-09-03-trust",
+   "city": "San Antonio",
+   "date": "2026-09-03",
+   "title": "Make Esperanza an official community land trust",
+   "description": "Recognizes Esperanza as a community land trust. A land trust keeps ownership of the land so the homes on it stay affordable.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "absent",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "no",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "September 3, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={0A7B9E4E-A8A2-44F3-806E-2B06A6C00D9C}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Housing",
+   "said": [
+    {
+     "who": "Jones",
+     "text": "The project matters to households with very low incomes.",
+     "source": {
+      "label": "September 3, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={0A7B9E4E-A8A2-44F3-806E-2B06A6C00D9C}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Esperanza land trust",
+   "instrument": "Ordinance",
+   "number": "2026-09-03-0525",
+   "didNot": "It did not give the group new money.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
   },
   {
    "id": "sa-2026-09-10-land",
@@ -3552,6 +4456,216 @@
    "checked": "2026-12-26"
   },
   {
+   "id": "sa-2026-10-08-impacts",
+   "city": "San Antonio",
+   "date": "2026-10-08",
+   "title": "Detention center: study the effect on city services",
+   "description": "McKee-Rodriguez’s addition. City departments would also work out how the proposed Eastside detention center could affect services such as emergency response.",
+   "outcome": "Passed, then added to the resolution.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "absent",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "October 8, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={33ABB2F3-F141-4243-9B59-8FF4AAE4A96D}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Immigration",
+   "said": [],
+   "short": "Detention: city services",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": "The minutes say this passed 9 to 2, but the vote record lists 8 yes votes and marks Kaur absent. This site uses the listed names. It passed either way.",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-10-08-utilities",
+   "city": "San Antonio",
+   "date": "2026-10-08",
+   "title": "Detention center: ask the utilities to study it",
+   "description": "Asks the city’s water and power utilities to study what serving the proposed Eastside detention center would involve.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "October 8, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={33ABB2F3-F141-4243-9B59-8FF4AAE4A96D}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Immigration",
+   "said": [],
+   "short": "Detention: utilities",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": "It did not stop the detention center.",
+   "next": "A week later, council told staff to work to prevent it.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-10-15-brooks",
+   "city": "San Antonio",
+   "date": "2026-10-15",
+   "title": "Detention center: add the Brooks office leases",
+   "description": "Mayor Jones’s addition. It asks staff to also try to prevent or delay $51 million in federal office leases at Brooks.",
+   "outcome": "Passed, then added to the resolution.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "no",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "October 15, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={C85CE874-E61B-4D4E-8ACC-4DD7524C0CDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Immigration",
+   "said": [
+    {
+     "who": "Jones",
+     "text": "The leases would give the federal government a larger legal footprint in the city.",
+     "source": {
+      "label": "October 15, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={C85CE874-E61B-4D4E-8ACC-4DD7524C0CDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Whyte",
+     "text": "Office space and a detention center should not be in the same resolution.",
+     "source": {
+      "label": "October 15, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={C85CE874-E61B-4D4E-8ACC-4DD7524C0CDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Detention: Brooks leases",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-10-15-oppose",
+   "city": "San Antonio",
+   "date": "2026-10-15",
+   "title": "Direct staff to try to prevent a detention center",
+   "description": "Tells the city manager and city attorney to act on, support or join efforts to keep an ICE detention center out of the city’s urban core.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "yes",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "yes",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "yes",
+    "Meza Gonzalez": "yes",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "October 15, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={C85CE874-E61B-4D4E-8ACC-4DD7524C0CDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ],
+   "topic": "Immigration",
+   "said": [
+    {
+     "who": "Viagran",
+     "text": "Opposed the Eastside detention center and urged Brooks not to lease to ICE.",
+     "source": {
+      "label": "October 15, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={C85CE874-E61B-4D4E-8ACC-4DD7524C0CDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    },
+    {
+     "who": "Whyte",
+     "text": "The federal government has a right to open it, so the resolution wastes time and money.",
+     "source": {
+      "label": "October 15, 2026 minutes",
+      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={C85CE874-E61B-4D4E-8ACC-4DD7524C0CDE}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+     }
+    }
+   ],
+   "short": "Detention: prevent it",
+   "instrument": "Resolution",
+   "number": "2026-10-15-0049R",
+   "didNot": "It did not stop the detention center by itself. That is a federal project.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
    "id": "sa-2026-10-21-tri",
    "city": "San Antonio",
    "date": "2026-10-21",
@@ -3806,6 +4920,111 @@
    "number": "2026-10-29-0638",
    "didNot": null,
    "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-10-29-remove",
+   "city": "San Antonio",
+   "date": "2026-10-29",
+   "title": "Take $35 million for downtown out of the 2027 bond",
+   "description": "Mayor Jones’s change. It would have taken $35 million for downtown work, much of it tied to the planned arena district, out of the bond.",
+   "outcome": "Failed. The money stayed in the bond plan.",
+   "note": "The first vote was 5–5 with Castillo absent. Council agreed to vote again, and this is the second vote.",
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 6,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "no",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "no",
+    "Mungia": "yes",
+    "Castillo": "abstain",
+    "Galvan": "yes",
+    "Alderete Gavito": "no",
+    "Meza Gonzalez": "no",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "Resolution 2026-10-29-0050R vote sheet",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={6CDABE40-E315-4427-B199-E3B64A88FE9F}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    },
+    {
+     "label": "News story on Yahoo, Oct. 2026",
+     "url": "https://www.yahoo.com/news/articles/san-antonio-leaders-lock-size-234053522.html"
+    }
+   ],
+   "topic": "Arena",
+   "said": [
+    {
+     "who": "Jones",
+     "text": "The money could go to other projects, such as replacing the city’s oldest senior center.",
+     "source": {
+      "label": "News story on Yahoo, Oct. 2026",
+      "url": "https://www.yahoo.com/news/articles/san-antonio-leaders-lock-size-234053522.html"
+     }
+    }
+   ],
+   "short": "Bond: remove $35 million",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": "Council approved the $650 million bond plan the same day, 9–0 with two abstentions.",
+   "conflict": "The vote sheet says the second vote “prevailed,” but it lists 4 yes votes and 6 no votes. News coverage says it failed. This site counts it as failed.",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "sa-2026-10-29-separate",
+   "city": "San Antonio",
+   "date": "2026-10-29",
+   "title": "Let voters decide the $35 million on its own",
+   "description": "Mayor Jones’s change. Voters would have had a separate question on the bond ballot for the $35 million in downtown work.",
+   "outcome": "Failed by one vote.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 5,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Jones": "yes",
+    "Kaur": "no",
+    "McKee-Rodriguez": "yes",
+    "Viagran": "no",
+    "Mungia": "yes",
+    "Castillo": "yes",
+    "Galvan": "yes",
+    "Alderete Gavito": "no",
+    "Meza Gonzalez": "no",
+    "Spears": "no",
+    "Whyte": "no"
+   },
+   "sources": [
+    {
+     "label": "Resolution 2026-10-29-0050R vote sheet",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={6CDABE40-E315-4427-B199-E3B64A88FE9F}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    },
+    {
+     "label": "News story on Yahoo, Oct. 2026",
+     "url": "https://www.yahoo.com/news/articles/san-antonio-leaders-lock-size-234053522.html"
+    }
+   ],
+   "topic": "Arena",
+   "said": [],
+   "short": "Bond: separate question",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": "Voters may see the bond on the May 2027 ballot.",
    "conflict": null,
    "checked": "2026-12-26"
   },
