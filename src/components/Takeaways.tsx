@@ -1,25 +1,39 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { byCity, called, data, fullName, slug } from '../lib/council'
+import { byCity, called, cityClass, data, fullName, slug } from '../lib/council'
+import { LIMITS, TERMS } from '../lib/terms'
+import { Sources } from './Sources'
 import { takeaways } from '../lib/takeaways'
 
 /** What to remember about one member, in bullets that can be copied and taken along. */
 export function Takeaways({ id, level: H = 'h3' }: { id: string; level?: 'h2' | 'h3' }) {
   const member = data.officials.find((o) => o.id === id)!, { points, stands, facts } = takeaways(id)
+  const t = TERMS[id], mayor = member.seat === 'Mayor'
   const reasons = stands.filter((s) => s.why)
   const total = byCity(member.city).length
   const [state, setState] = useState<'idle' | 'copied' | 'failed'>('idle')
   useEffect(() => setState('idle'), [id])
   const text = () => [
     `${fullName(member)}, ${member.city} City Council`, '',
+    `• ${mayor ? 'Before this job' : 'Before council'}: ${t.before}`, `• ${mayor ? 'Mayor' : 'On council'} since ${t.since}. Term: ${t.term.toLowerCase()}. Ends: ${t.ends}. Terms left after this one: ${t.left}.`, `• ${t.note}`, '',
     'Five big votes:', ...stands.map((s) => `• ${s.word} ${s.link} ${s.about}. It ${s.vote.passed ? 'passed' : 'failed'}.${s.why ? ` Reason given: ${s.why}` : ''}`), '',
     'The pattern:', ...points.map((p) => `• ${p.lead} ${p.rest}${p.votes ? ` ${p.votes.map((v) => v.title).join('; ')}.` : ''}`), '',
     `Based on ${total} votes where members disagreed. ${window.location.origin}/members/${slug(id)}`,
   ].join('\n')
   const copy = async () => { try { await navigator.clipboard.writeText(text()); setState('copied') } catch { setState('failed') } }
   return (
-    <div className="take">
+    <div className={`take ${cityClass(member.city)}`}>
       <H className="take-head">What to know about {fullName(member)}</H>
+      <p className="before"><strong>{mayor ? 'Before this job' : 'Before council'}:</strong> {t.before}</p>
+      <dl className="stats terms">
+        <div><dt>{mayor ? 'Mayor since' : 'On council since'}</dt><dd>{t.since}</dd></div>
+        <div><dt>Current term</dt><dd>{t.term}</dd></div>
+        <div><dt>This term ends</dt><dd>{t.ends}</dd></div>
+        <div><dt>Terms left after this</dt><dd>{t.left}</dd></div>
+      </dl>
+      <p className="term-note">{t.note}</p>
+      <details key={`${id}-limits`}><summary><span>How term limits work in {member.city}</span></summary><div className="limits"><p>{LIMITS[member.city].text}</p><Sources items={[...LIMITS[member.city].sources, ...t.sources]} /></div></details>
+
       <table className="card-votes">
         <caption>Five big votes</caption>
         <thead><tr><th scope="col">What council voted on</th><th scope="col">{called(id)}</th><th scope="col">Result</th></tr></thead>

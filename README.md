@@ -22,7 +22,7 @@ Older links such as `/#sa-2026-08-17-ballot` and `/#member-galvan` still work.
 
 ## Data
 
-Votes are in `src/data/council.json`. Pairs of decisions and what followed are in `src/lib/links-between.ts`. District shapes are in `src/lib/districts.ts`.
+Votes are in `src/data/council.json`. Pairs of decisions and what followed are in `src/lib/links-between.ts`. Bios and terms are in `src/lib/terms.ts`; update them after each election. District shapes are in `src/lib/districts.ts`.
 
 Each vote has the full roll call, its sources, and these fields:
 
