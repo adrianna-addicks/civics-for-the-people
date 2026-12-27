@@ -13,39 +13,13 @@ const WORDS: [string, string][] = [
   ['Abstain', 'Present, but choosing not to vote yes or no.'],
   ['Recuse', 'Stepping aside, usually because of a conflict of interest.'],
 ]
-const FIXES: [string, string][] = [
-  ['Austin’s budget', 'The site said the average homeowner would pay about $400 more a year. The city’s figure is about $286. The $400 came from a news story that was later corrected.'],
-  ['Austin’s earlier bonds', 'The site said about 90% of recent bond money was unspent. That was wrong. The city had not yet reached its benchmark of having 90% spent.'],
-  ['Austin’s tax rate', 'The site called it a 3.5% increase. The minutes call it effectively 8.3%. The 3.5% is a state limit.'],
-  ['Austin’s eviction prevention vote', 'It passed 11–0, not 9–0, and it set a priority for housing money rather than moving any.'],
-  ['Veterans’ housing vouchers', 'The rule covers landlords with more than five units. The site said five or more properties.'],
-  ['Arena land', 'The page left out that the $60 million is borrowed, that it could cost more than $115 million with financing, and that three cultural projects were in the same vote.'],
-  ['Policy requests', 'The page said a request’s status cannot change without a council vote. The rule is that a new mayor or council does not reset it.'],
-  ['Quiz', 'Two San Antonio questions said no reason was on file for one side. There was one for each, and both were added. Abstentions no longer count as a mismatch with your answer.'],
-  ['Missing San Antonio votes', 'The site listed 24 San Antonio votes. A search of the minutes found 23 more that fit, and they were added. “Council rules” now also covers elections, and the budget now also covers borrowing, as it does for Austin.'],
-  ['Missing Austin votes', 'The site listed 18 Austin votes. A search of the 2026 minutes found 21 more that fit its own rules, and they were added. That changed how often each member was outvoted and who matches most.'],
-  ['The mayors', 'The home page said both mayors get outvoted more often than not. Some Austin votes are not listed yet, so it now shows the counts without that claim.'],
-  ['Clashes with', 'Four pairs were marked as clashes when they were not. Turning down 10 extra police officers does not clash with a budget that already had 49 planned. The others were Austin’s building heights, the Midtown tax zone, and changing the June bond committee plan before voting it down. All four were removed.'],
-  ['Backs up', 'Two pairs were removed. Setting local police policy does not back up asking Congress to abolish ICE, and Mayor Jones voted yes on one and no on the other. The two votes on veterans’ housing vouchers were repeat tries at the same idea.'],
-  ['Cancels out', 'This label said passing one idea ended the other. In some cases the other had already been voted down. It is now “Instead of.”'],
-  ['Votes that came down to one', 'The count left out votes that passed with exactly six yes votes, and the December housing voucher vote, which needed one more yes. They are now included.'],
-  ['San Antonio next to Austin', 'Sending arena money and a parks bond to voters was labeled “Opposite answers.” They are different kinds of money, so the label was removed.'],
-  ['Austin homes', 'Two titles said council allowed two, three and four homes on a lot. Council only started writing those rules.'],
-  ['Arena land amendment', 'Mayor Jones’s reason for her no vote was missing, and the housing part was not credited to Kaur. Both were added from the September 10, 2026 minutes.'],
-  ['Arena term sheet', 'Mungia’s reason was too short to explain his vote. It now includes his point that the city could still back out.'],
-  ['District 2, August 2025', 'McKee-Rodriguez looked absent. A temporary member, Leo Castillo-Anguiano, held the seat that day.'],
-  ['Who votes together', 'Closest matches were ranked by percentage, which favored members who missed votes. They are now ranked by number of matching votes, with percentages and counts shown on each member’s page.'],
-  ['Austin 911', 'The page said council moved 911 call takers out of the police department. Council created an office and started the transition; the call takers had not moved.'],
-  ['Fuentes', 'An early version showed missed votes without saying she was on parental leave.'],
-  ['Mungia and Spears', 'An early version described their votes as changes of position. The record did not support that, and it was removed.'],
-]
 
 export default function Method() {
   const all = data.votes
   const count = (e: Evidence) => all.filter((v) => evidenceOf(v) === e).length
   const sa = byCity('San Antonio')
   return (
-    <Layout title="How we know" path="/method" description="How votes are chosen, how each fact is checked, what the labels mean, and what has been corrected.">
+    <Layout title="How we know" path="/method" description="How votes are chosen, how each fact is checked and what the labels mean.">
       <h1>How we know</h1>
       <p className="intro">Every fact here should lead you to a record you can open. This page explains how votes are picked, how they are checked, and what is still missing.</p>
 
@@ -88,18 +62,10 @@ export default function Method() {
         <p><strong>Headlines.</strong> Each decision has a short headline and a plain title. The plain title always appears with it, and headlines should not take a side. If one does, report it.</p>
         <p><strong>Backs up, clashes with, instead of.</strong> These labels compare what two decisions say and do. They are this site’s reading, not the city’s. They never describe a person or a motive. “Clashes with” is only used when council reversed itself on much the same question. “Instead of” is only used when council had two choices and passed one.</p>
         <p><strong>Paraphrase.</strong> Statements are shortened and reworded. Follow the source for the full record.</p>
-        <p><strong>Right to respond.</strong> Anyone named here can ask for a correction or for added context. Use the link below.</p>
+        <p><strong>Right to respond.</strong> Anyone named here can ask for a correction or for added context. <a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a>.</p>
         <p><strong>Privacy.</strong> No account, no ads and no saved quiz answers.</p>
         <p><strong>Access.</strong> Pages are built to work by keyboard, on a phone and with a screen reader. Tell us where they don’t.</p>
         <p><strong>Who runs it.</strong> Adrianna Addicks, a San Antonio resident.</p>
-      </section>
-
-      <section aria-labelledby="corrections">
-        <h2 id="corrections">Corrections</h2>
-        <p>All of these were made on December 25 and 26, 2026.</p>
-        <dl className="defs">{FIXES.map(([w, d]) => <div key={w}><dt>{w}</dt><dd>{d}</dd></div>)}</dl>
-        <p><a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
-        <p><a href="https://github.com/adrianna-addicks/civics-for-the-people/commits/main" target="_blank" rel="noreferrer">See every change ever made to this site</a></p>
       </section>
     </Layout>
   )

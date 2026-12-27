@@ -39,7 +39,7 @@ export function Layout({ title, description, path, image = '/share.png', childre
       <main id="main" className={className}>{children}</main>
       <footer><div className="footer-in">
         <p>Run by Adrianna Addicks, a San Antonio resident. Records updated {formatDate(data.asOf)}.</p>
-        <p><Link href="/method">How we know</Link> <Link href="/method#corrections">Corrections</Link> <a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
+        <p><Link href="/method">How we know</Link> <a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
       </div></footer>
     </>
   )

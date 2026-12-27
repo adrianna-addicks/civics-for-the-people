@@ -15,7 +15,7 @@ Live site: https://civics-for-the-people-xfny.vercel.app
 | `/patterns` | How each council votes, which decisions back up, clash with or were chosen instead of each other, what the city did next, and the two cities side by side |
 | `/votes` | The explorer: district map, one member's line, the ring, the roll call |
 | `/quiz` | Five real votes from either city, with both sides |
-| `/method` | How votes are chosen and checked, what words mean, corrections |
+| `/method` | How votes are chosen and checked, what words mean |
 
 Older links such as `/#sa-2026-08-17-ballot` and `/#member-galvan` still work.
 
@@ -34,7 +34,7 @@ Each vote has the full roll call, its sources, and these fields:
 
 Run `npm run check` after any change. The build stops if a roll call does not match its tally or has no source.
 
-Rules: never invent a figure, never count an absence or abstention as a no, never add proposed and paid money together, and say "not on file" when something is missing. Log fixes in `src/pages/method.tsx`.
+Rules: never invent a figure, never count an absence or abstention as a no, never add proposed and paid money together, and say "not on file" when something is missing.
 
 ## Run it
 
