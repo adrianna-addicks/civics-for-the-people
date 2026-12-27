@@ -15,18 +15,18 @@ export default function Patterns() {
     <Layout title="Do the votes add up?" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions support, contradict or negate each other, and what each city did after the vote.">
       <div className="band">
         <h1><span className="slab">Do the votes add up?</span></h1>
-        <p className="intro">A council makes one decision, then another. Sometimes the second backs up the first. Sometimes it works against it. Here is how that looks in San Antonio and Austin, and what each city did next.</p>
+        <p className="intro">Councils decide one thing, then decide another. Some decisions back each other up. Some cancel each other out.</p>
       </div>
 
       <section aria-labelledby="pattern">
         <h2 id="pattern">How each council votes</h2>
-        <p className="lede">These are only votes that split the council. Most council votes are unanimous, so members agree more often than this shows.</p>
+        <p className="lede">Split votes only. Most council votes are unanimous, so members agree more often than this shows.</p>
         <div className="two">{CITIES.map((c) => <Pattern key={c} city={c} />)}</div>
         <p><Link href="/votes">See it on the maps</Link></p>
       </section>
 
       <section aria-labelledby="pairs">
-        <h2 id="pairs">Decision against decision</h2>
+        <h2 id="pairs">Then they voted again</h2>
         <dl className="kinds">{KINDS.map((k) => <div key={k}><dt className={`verb ${k}`}>{KIND[k].label}</dt><dd>{KIND[k].means}</dd></div>)}</dl>
         {CITIES.map((c) => (
           <div key={c} className="topic">
@@ -34,7 +34,7 @@ export default function Patterns() {
             <ul className="pairs">{KINDS.flatMap((k) => PAIRS.filter((p) => p.city === c && p.kind === k)).map((p) => <PairCard key={p.a + p.b} pair={p} />)}</ul>
           </div>
         ))}
-        <p className="note">These labels compare what the decisions say and do. They are this site’s reading, not the city’s, and they say nothing about why anyone voted the way they did. If one looks wrong, <Link href="/method#corrections">report it</Link>.</p>
+        <p className="note">The labels are this site’s reading, not the city’s. They compare what decisions do, not why anyone voted. If one looks wrong, <Link href="/method#corrections">report it</Link>.</p>
       </section>
 
       <section aria-labelledby="after">

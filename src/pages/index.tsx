@@ -1,19 +1,21 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useEffect } from 'react'
-import { Cover } from '../components/Cover'
+import { Sticker } from '../components/Cover'
 import { Deck } from '../components/Deck'
 import { DecisionRow } from '../components/DecisionRow'
 import { Layout } from '../components/Layout'
 import { Maps } from '../components/Maps'
 import { PairCard } from '../components/PairCard'
-import { Pattern } from '../components/Pattern'
-import { byCity, CITIES, data, slug } from '../lib/council'
+import { byCity, called, CITIES, data, outvoted, slug } from '../lib/council'
 import { PAIRS, type Pair } from '../lib/links-between'
 
 /** One of each kind, from both cities. */
 const pick = (a: string) => PAIRS.find((p) => p.a === a) as Pair
 const FEATURED = [pick('au-2026-05-28-policy'), pick('sa-2026-09-10-land'), pick('sa-2026-10-29-dc')]
+
+const MAYORS = data.officials.filter((o) => o.seat === 'Mayor').map((o) => ({ id: o.id, ...outvoted(o.id) }))
+const bothOutvoted = MAYORS.every((m) => m.lost * 2 > m.of)
 
 export default function Home() {
   const router = useRouter()
@@ -30,15 +32,16 @@ export default function Home() {
   return (
     <Layout title="Civics for the People" path="/" description="How the San Antonio and Austin councils vote, who votes together, and whether their decisions support or contradict each other." className="home">
       <div className="band cover">
-        <div className="cover-words">
+        <div className="cover-art">
+          <figure><Sticker city="San Antonio" /><figcaption>San Antonio</figcaption></figure>
           <h1>You live here. You should know how it works.</h1>
-          <div>
-            <h2><Link href="/patterns" className="slab">Do the Votes Add Up?</Link></h2>
-            <p>Two city councils, {data.votes.length} split votes. See who votes together, and when one decision backs up or undercuts the next.</p>
-            <p className="go"><Link href="/patterns" className="primary">See what adds up</Link><Link href="/districts">Find your district</Link></p>
-          </div>
+          <figure><Sticker city="Austin" /><figcaption>Austin</figcaption></figure>
         </div>
-        <Cover />
+        <h2><Link href="/patterns" className="slab">Do the Votes Add&nbsp;Up?</Link></h2>
+        <div className="cover-foot">
+          <p>Two councils. {data.votes.length} split votes. Some decisions back each other up. Some cancel each other out.</p>
+          <p className="go"><Link href="/patterns" className="primary">See what adds up</Link><Link href="/districts">Find your district</Link></p>
+        </div>
       </div>
 
       <section aria-labelledby="maps" className="band mapped">
@@ -46,15 +49,18 @@ export default function Home() {
         <Maps />
       </section>
 
-      <section aria-labelledby="patterns">
-        <h2 id="patterns">How Each Council Votes</h2>
-        <div className="two">{CITIES.map((c) => <Pattern key={c} city={c} />)}</div>
-      </section>
+      {bothOutvoted && (
+        <section aria-labelledby="mayors" className="pull">
+          <h2 id="mayors">Both mayors get outvoted more often than not.</h2>
+          <dl>{MAYORS.map((m) => <div key={m.id}><dt><Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
+          <p className="note">Yes and no votes on file, all from votes that split the council. Most council votes are unanimous. <Link href="/patterns">See who matches and who doesn’t</Link></p>
+        </section>
+      )}
 
       <section aria-labelledby="pairs">
-        <h2 id="pairs">One Decision Meets Another</h2>
+        <h2 id="pairs">Then They Voted Again</h2>
         <ul className="pairs">{FEATURED.map((p) => <PairCard key={p.a} pair={p} level="h3" />)}</ul>
-        <p><Link href="/patterns">See all {PAIRS.length}, and what each city did next</Link></p>
+        <p><Link href="/patterns">See all {PAIRS.length} pairs, and what each city did next</Link></p>
       </section>
 
       <section aria-labelledby="seats" className="band lineup">
@@ -64,7 +70,7 @@ export default function Home() {
 
       <section aria-labelledby="recent">
         <h2 id="recent">They Didn’t All Agree</h2>
-        {CITIES.map((c) => <div key={c} className="topic"><h3>{c}</h3><ul className="entries">{byCity(c).slice(0, 3).map((v) => <DecisionRow key={v.id} vote={v} level="h4" />)}</ul></div>)}
+        {CITIES.map((c) => <div key={c} className="topic"><h3>{c}</h3><ul className="entries">{byCity(c).slice(0, 2).map((v) => <DecisionRow key={v.id} vote={v} level="h4" />)}</ul></div>)}
         <p><Link href="/decisions">See every decision on file</Link></p>
       </section>
     </Layout>

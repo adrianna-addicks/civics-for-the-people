@@ -12,19 +12,19 @@ export const KIND: Record<Kind, { label: string; means: string }> = {
 export interface Pair { city: City; kind: Kind; a: string; b: string | null; other?: string; why: string }
 
 export const PAIRS: Pair[] = [
-  { city: 'San Antonio', kind: 'supports', a: 'sa-2025-08-21-termsheet', b: 'sa-2026-09-10-land', why: 'In 2025, council approved an outline for a downtown arena. In 2026, it approved $60 million for the land to put it on.' },
-  { city: 'San Antonio', kind: 'supports', a: 'sa-2026-12-17-abolish', b: 'sa-2026-12-17-fourth', why: 'One asks Congress to abolish ICE. The other sets policy on city officers’ contact with immigration agents, which council can control.' },
-  { city: 'San Antonio', kind: 'contradicts', a: 'sa-2026-09-10-land', b: 'sa-2026-09-10-amend', why: 'The land deal stretches the Midtown tax zone from 2041 to 2060. A change passed the same day lets the zone end sooner.' },
-  { city: 'San Antonio', kind: 'contradicts', a: 'sa-2026-09-17-police', b: 'sa-2026-09-17-budget', why: 'Council turned down 10 more patrol officers, then adopted a budget that adds 49 officers. Those 49 were already in the plan: 27 are for the airport and 22 replace vacant park police jobs.' },
-  { city: 'San Antonio', kind: 'negates', a: 'sa-2026-09-17-budget', b: 'sa-2026-09-17-delay', why: 'Waiting a week would have let staff study a 1.6% cut in place of the tax increase. Council said no and adopted the increase that day.' },
-  { city: 'San Antonio', kind: 'negates', a: 'sa-2026-10-29-dc', b: 'sa-2026-10-29-dc-whyte', why: 'One plan would have let some data centers build without a council vote. The plan that passed requires a council vote for every one.' },
-  { city: 'San Antonio', kind: 'negates', a: 'sa-2025-08-21-termsheet', b: 'sa-2025-08-21-pause', why: 'Mayor Jones asked council to wait for an independent economic study. Council said no and approved the arena outline the same day.' },
-  { city: 'Austin', kind: 'supports', a: 'au-2026-05-28-policy', b: 'au-2026-08-04-bond', why: 'Council dropped a limit on debt payments in May. In August it told staff to prepare a parks and libraries bond.' },
-  { city: 'Austin', kind: 'supports', a: 'au-2026-05-07-homes', b: 'au-2026-07-23-fourunit', why: 'First council started rules for two and three homes on more lots. Then it started building rules for up to four attached homes.' },
-  { city: 'Austin', kind: 'supports', a: 'au-2026-08-12-911', b: 'au-2026-08-12-911fund', why: 'Council created an office to take over 911 call taking, then made $1.17 million in cuts elsewhere, partly from police, to pay for it.' },
-  { city: 'Austin', kind: 'supports', a: 'au-2026-07-23-dogshead', b: 'au-2026-07-23-dogsplan', why: 'One vote created the special tax zone. The other approved the first plan for spending its money.' },
-  { city: 'Austin', kind: 'contradicts', a: 'au-2026-05-21-density', b: 'au-2026-05-21-height', why: 'Council agreed to let builders go taller in exchange for affordable housing, but an amendment on added height fell short the same day.' },
-  { city: 'Austin', kind: 'negates', a: 'au-2026-08-12-reserves', b: null, other: 'A $326,321 cut to library contracts, proposed by Duchen', why: 'Siegel’s amendment replaced the cut with money from reserves, so the cut did not happen.' },
+  { city: 'San Antonio', kind: 'supports', a: 'sa-2025-08-21-termsheet', b: 'sa-2026-09-10-land', why: 'First the outline for a downtown arena. Then $60 million for the land to put it on.' },
+  { city: 'San Antonio', kind: 'supports', a: 'sa-2026-12-17-abolish', b: 'sa-2026-12-17-fourth', why: 'One is a message to Congress. The other sets policy for the city’s own police.' },
+  { city: 'San Antonio', kind: 'contradicts', a: 'sa-2026-09-10-land', b: 'sa-2026-09-10-amend', why: 'The land deal runs the Midtown tax zone to 2060. A change passed the same day lets it end sooner.' },
+  { city: 'San Antonio', kind: 'contradicts', a: 'sa-2026-09-17-police', b: 'sa-2026-09-17-budget', why: 'Council said no to 10 more patrol officers, then passed a budget with 49 new ones. Those were already planned: 27 for the airport, 22 shifted from park police.' },
+  { city: 'San Antonio', kind: 'negates', a: 'sa-2026-09-17-budget', b: 'sa-2026-09-17-delay', why: 'The delay would have bought a week to look for a 1.6% cut instead of a tax increase. Council passed the increase that day.' },
+  { city: 'San Antonio', kind: 'negates', a: 'sa-2026-10-29-dc', b: 'sa-2026-10-29-dc-whyte', why: 'The failed plan would have let some data centers skip a council vote. The one that passed lets none.' },
+  { city: 'San Antonio', kind: 'negates', a: 'sa-2025-08-21-termsheet', b: 'sa-2025-08-21-pause', why: 'Mayor Jones wanted an independent economic study first. Council approved the arena outline the same day.' },
+  { city: 'Austin', kind: 'supports', a: 'au-2026-05-28-policy', b: 'au-2026-08-04-bond', why: 'In May, council dropped a limit on debt payments. In August, it got a parks and libraries bond ready for the ballot.' },
+  { city: 'Austin', kind: 'supports', a: 'au-2026-05-07-homes', b: 'au-2026-07-23-fourunit', why: 'Two and three homes on a lot in May. Up to four attached homes in July. Both votes only started the rule writing.' },
+  { city: 'Austin', kind: 'supports', a: 'au-2026-08-12-911', b: 'au-2026-08-12-911fund', why: 'Council created an office to take over 911 calls, then cut $1.17 million elsewhere, partly from police, to fund it.' },
+  { city: 'Austin', kind: 'supports', a: 'au-2026-07-23-dogshead', b: 'au-2026-07-23-dogsplan', why: 'One vote drew the tax zone. The other approved the first plan for its money.' },
+  { city: 'Austin', kind: 'contradicts', a: 'au-2026-05-21-density', b: 'au-2026-05-21-height', why: 'Builders can go taller in exchange for affordable housing. A push for more height got five votes, and that was not enough.' },
+  { city: 'Austin', kind: 'negates', a: 'au-2026-08-12-reserves', b: null, other: 'A $326,321 cut to library contracts, proposed by Duchen', why: 'The cut was aimed at library contracts. Siegel’s amendment paid for them from reserves instead.' },
 ]
 
 export type Status = 'Done' | 'Under way' | 'Delayed' | 'Not finished' | 'Against advice' | 'Not on file'

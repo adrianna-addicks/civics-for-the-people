@@ -81,3 +81,10 @@ export function sharedVotes(a: string, b: string, votes: Vote[]) {
   return { same: both.filter((v) => v.votes[a] === v.votes[b]).length, shared: both.length, days: meetings(both) }
 }
 export const strength = (shared: number) => (shared < 10 ? 'Thin evidence' : shared < 30 ? 'Limited evidence' : 'Stronger evidence')
+
+/** Yes and no votes where the member ended up on the other side of the result. */
+export function outvoted(id: string) {
+  const city = data.officials.find((o) => o.id === id)!.city
+  const cast = byCity(city).filter((v) => v.votes[id] === 'yes' || v.votes[id] === 'no')
+  return { lost: cast.filter((v) => (v.votes[id] === 'yes') !== v.passed).length, of: cast.length }
+}

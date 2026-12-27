@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { byCity, called, meetings, membersOf, sharedVotes, slug, type City } from '../lib/council'
+import { byCity, called, meetings, membersOf, outvoted, sharedVotes, slug, type City } from '../lib/council'
 
 /** Plain counts for one council. Every figure is worked out from the roll calls, with the number behind it. */
 export function Pattern({ city }: { city: City }) {
@@ -8,10 +8,7 @@ export function Pattern({ city }: { city: City }) {
   const rate = (p: { same: number; shared: number }) => p.same / p.shared
   const best = Math.max(...pairs.map(rate)), worst = Math.min(...pairs.map(rate))
   const at = (r: number) => pairs.filter((p) => rate(p) === r).sort((a, b) => b.shared - a.shared)
-  const against = members.map((m) => {
-    const cast = votes.filter((v) => v.votes[m.id] === 'yes' || v.votes[m.id] === 'no')
-    return { m, n: cast.filter((v) => (v.votes[m.id] === 'yes') !== v.passed).length, of: cast.length }
-  }).sort((a, b) => b.n - a.n)
+  const against = members.map((m) => ({ m, n: outvoted(m.id).lost, of: outvoted(m.id).of })).sort((a, b) => b.n - a.n)
   const boss = against.find((x) => x.m.id === mayor.id)!
   const one = votes.filter((v) => Math.abs(v.tally.yes - v.tally.no) === 1).length
   const Name = ({ id }: { id: string }) => <Link href={`/members/${slug(id)}`}>{called(id)}</Link>
