@@ -64,7 +64,7 @@ export default function Power() {
       <section aria-labelledby="gaps">
         <h2 id="gaps">What this page leaves out</h2>
         <p>This is a summary of each charter, not the whole thing, and it is not legal advice. The San Antonio text comes from the city’s 2024 voter guide, with the changes voters approved. The Austin text is the city’s 2023 copy, with the changes voters approved in 2026.</p>
-        <p>San Antonio’s timeline starts in 1837. The town had its own government under Spain and Mexico before that, which is not covered yet.</p>
+        <p>The timelines cover the big turning points, not every election. The years between San Antonio’s first council in 1731 and Mexican rule are thin here.</p>
         <p>See something wrong or missing? <Link href="/report">Tell us</Link>.</p>
       </section>
     </Layout>
