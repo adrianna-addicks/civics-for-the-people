@@ -11,7 +11,7 @@ export function Pattern({ city }: { city: City }) {
   const at = (r: number) => pairs.filter((p) => rate(p) === r).sort((a, b) => b.shared - a.shared)
   const against = members.map((m) => ({ m, n: outvoted(m.id).lost, of: outvoted(m.id).of })).sort((a, b) => b.n - a.n)
   const boss = against.find((x) => x.m.id === mayor.id)!
-  const one = votes.filter((v) => Math.abs(v.tally.yes - v.tally.no) === 1).length
+  const one = votes.filter((v) => v.tally.yes === (v.passed ? 6 : 5)).length
   const Name = ({ id }: { id: string }) => <Link href={`/members/${slug(id)}`}>{called(id)}</Link>
   const Pairs = ({ of }: { of: typeof pairs }) => <>{of.map((p) => <span key={p.m.id + p.n.id} className="line"><Name id={p.m.id} /> and <Name id={p.n.id} /> cast the same vote <b>{p.same} of {p.shared}</b> times.</span>)}</>
   return (
@@ -22,7 +22,7 @@ export function Pattern({ city }: { city: City }) {
         <div><dt>Furthest apart</dt><dd><Pairs of={at(worst)} /></dd></div>
         <div><dt>Most often outvoted</dt><dd><Name id={against[0].m.id} />, on <b>{against[0].n} of {against[0].of}</b> votes.</dd></div>
         <div><dt>The mayor</dt><dd><Name id={mayor.id} /> was outvoted on <b>{boss.n} of {boss.of}</b>.</dd></div>
-        <div><dt>Decided by one vote</dt><dd><b>{one} of {votes.length}</b>.</dd></div>
+        <div><dt>Came down to one vote</dt><dd><b>{one} of {votes.length}</b>. It takes six yes votes to pass. These got exactly six, or fell short with five.</dd></div>
       </dl>
       <p className="note">From {votes.length} votes where members disagreed, at {meetings(votes)} meetings. Pairs need at least 10 votes in common.</p>
     </div>

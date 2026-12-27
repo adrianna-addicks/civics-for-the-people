@@ -14,7 +14,12 @@ const WORDS: [string, string][] = [
   ['Recuse', 'Stepping aside, usually because of a conflict of interest.'],
 ]
 const FIXES: [string, string][] = [
-  ['Clashes with', 'Three pairs were marked as clashes when they were not. Turning down 10 extra police officers does not clash with a budget that already had 49 planned, turning down extra building height does not clash with allowing some, and letting the Midtown tax zone end early was part of the same arena land deal that extended it. All three were removed.'],
+  ['Clashes with', 'Four pairs were marked as clashes when they were not. Turning down 10 extra police officers does not clash with a budget that already had 49 planned. The others were Austin’s building heights, the Midtown tax zone, and changing the June bond committee plan before voting it down. All four were removed.'],
+  ['Backs up', 'Two pairs were removed. Setting local police policy does not back up asking Congress to abolish ICE, and Mayor Jones voted yes on one and no on the other. The two votes on veterans’ housing vouchers were repeat tries at the same idea.'],
+  ['Cancels out', 'This label said passing one idea ended the other. In some cases the other had already been voted down. It is now “Instead of.”'],
+  ['Votes that came down to one', 'The count left out votes that passed with exactly six yes votes, and the December housing voucher vote, which needed one more yes. They are now included.'],
+  ['San Antonio next to Austin', 'Sending arena money and a parks bond to voters was labeled “Opposite answers.” They are different kinds of money, so the label was removed.'],
+  ['Austin homes', 'Two titles said council allowed two, three and four homes on a lot. Council only started writing those rules.'],
   ['Arena land amendment', 'Mayor Jones’s reason for her no vote was missing, and the housing part was not credited to Kaur. Both were added from the September 10, 2026 minutes.'],
   ['Arena term sheet', 'Mungia’s reason was too short to explain his vote. It now includes his point that the city could still back out.'],
   ['District 2, August 2025', 'McKee-Rodriguez looked absent. A temporary member, Leo Castillo-Anguiano, held the seat that day.'],
@@ -66,7 +71,7 @@ export default function Method() {
         <p><strong>Same standard for everyone.</strong> Every member and both mayors are checked the same way.</p>
         <p><strong>Facts, not opinion.</strong> This site records what happened. It does not endorse anyone or tell you how to vote.</p>
         <p><strong>Headlines.</strong> Each decision has a short headline and a plain title. The plain title always appears with it, and headlines should not take a side. If one does, report it.</p>
-        <p><strong>Backs up, clashes with, cancels out.</strong> These labels compare what two decisions say and do. They are this site’s reading, not the city’s. They never describe a person or a motive, and a failed idea is only marked “cancels out” when council passed something else in its place.</p>
+        <p><strong>Backs up, clashes with, instead of.</strong> These labels compare what two decisions say and do. They are this site’s reading, not the city’s. They never describe a person or a motive. “Clashes with” is only used when council reversed itself on much the same question. “Instead of” is only used when council had two choices and passed one.</p>
         <p><strong>Paraphrase.</strong> Statements are shortened and reworded. Follow the source for the full record.</p>
         <p><strong>Right to respond.</strong> Anyone named here can ask for a correction or for added context. Use the link below.</p>
         <p><strong>Privacy.</strong> No account, no ads and no saved quiz answers.</p>

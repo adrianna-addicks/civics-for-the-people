@@ -45,7 +45,7 @@ export default function Home() {
               <li key={c} className={cityClass(c)}><Link href={`/votes#${slug(c)}`}><b>{c}</b><span><strong>{byCity(c).length}</strong> votes where the council disagreed</span></Link></li>
             ))}
           </ul>
-          <p>Two cities, two councils. See who votes alike in each one, and which decisions cancel each other out.</p>
+          <p>Two cities, two councils. See who votes alike in each one, and how one decision affects the next.</p>
           <p className="go"><Link href="/patterns" className="primary">See the patterns</Link><Link href="/districts">Find your district</Link></p>
         </div>
       </div>

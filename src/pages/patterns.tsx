@@ -13,7 +13,7 @@ const KINDS = Object.keys(KIND) as Kind[]
 
 export default function Patterns() {
   return (
-    <Layout title="Voting patterns" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions back up, clash with or cancel out each other, and what each city did after the vote.">
+    <Layout title="Voting patterns" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions back each other up, clash, or were chosen over something else, and what each city did after the vote.">
       <div className="band">
         <h1><span className="slab">Who votes together?</span></h1>
         <p className="intro">See which council members usually vote the same way, which ones rarely do, and how one decision affects the next.</p>
