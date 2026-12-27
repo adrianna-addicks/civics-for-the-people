@@ -51,6 +51,6 @@ export const LIMITS: Record<City, { text: string; sources: Source[] }> = {
   },
   Austin: {
     text: 'Members can win two four-year terms in a row. To run for a third, they need signatures from 5% of the voters they represent. Finishing more than two years of someone else’s term counts as one. Where it’s unclear how a term counts, the page says so.',
-    sources: [s('City charter, term limits', 'https://services.austintexas.gov/edims/document.cfm?id=426975'), s('KUT, Aug. 2026', 'https://www.kut.org/austin/2026-08-20/austin-tx-paige-ellis-third-term-district-8-city-council')],
+    sources: [s('City charter, Article II, Section 5', 'https://library.municode.com/tx/austin/codes/code_of_ordinances?nodeId=CH_ARTIITHCO'), s('KUT, Aug. 2026', 'https://www.kut.org/austin/2026-08-20/austin-tx-paige-ellis-third-term-district-8-city-council')],
   },
 }
