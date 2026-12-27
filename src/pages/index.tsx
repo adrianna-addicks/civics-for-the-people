@@ -57,7 +57,7 @@ export default function Home() {
       <section aria-labelledby="mayors" className="pull">
         <h2 id="mayors">How often does each mayor get outvoted?</h2>
         <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
-        <p className="note">Counts only the votes on this site, where members disagreed. Some are still missing, so these numbers will change. Most of the time, everyone votes the same way. <Link href="/patterns">See who matches and who doesn’t</Link></p>
+        <p className="note">Counts only the votes on this site, where members disagreed. Austin’s 2026 minutes have been searched for these. San Antonio’s have not yet, so don’t compare the two. Most of the time, everyone votes the same way. <Link href="/patterns">See who matches and who doesn’t</Link></p>
       </section>
 
       <section aria-labelledby="pairs">

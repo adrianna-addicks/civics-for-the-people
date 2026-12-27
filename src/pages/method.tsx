@@ -22,6 +22,7 @@ const FIXES: [string, string][] = [
   ['Arena land', 'The page left out that the $60 million is borrowed, that it could cost more than $115 million with financing, and that three cultural projects were in the same vote.'],
   ['Policy requests', 'The page said a request’s status cannot change without a council vote. The rule is that a new mayor or council does not reset it.'],
   ['Quiz', 'Two San Antonio questions said no reason was on file for one side. There was one for each, and both were added. Abstentions no longer count as a mismatch with your answer.'],
+  ['Missing Austin votes', 'The site listed 18 Austin votes. A search of the 2026 minutes found 21 more that fit its own rules, and they were added. That changed how often each member was outvoted and who matches most.'],
   ['The mayors', 'The home page said both mayors get outvoted more often than not. Some Austin votes are not listed yet, so it now shows the counts without that claim.'],
   ['Clashes with', 'Four pairs were marked as clashes when they were not. Turning down 10 extra police officers does not clash with a budget that already had 49 planned. The others were Austin’s building heights, the Midtown tax zone, and changing the June bond committee plan before voting it down. All four were removed.'],
   ['Backs up', 'Two pairs were removed. Setting local police policy does not back up asking Congress to abolish ICE, and Mayor Jones voted yes on one and no on the other. The two votes on veterans’ housing vouchers were repeat tries at the same idea.'],
@@ -55,10 +56,11 @@ export default function Method() {
 
       <section aria-labelledby="choose">
         <h2 id="choose">How votes are chosen</h2>
-        <p>San Antonio votes are listed when members disagreed on the arena, the budget, council rules, data centers, housing, the censure of the mayor or immigration, and a named roll call could be found. Austin votes are listed when members disagreed on the budget, borrowing, council rules, housing, development or 911 dispatch.</p>
+        <p>San Antonio votes are listed when members disagreed on the arena, the budget, council rules, data centers, housing, the censure of the mayor or immigration, and a named roll call could be found. Austin votes are listed when members disagreed on the budget, borrowing, council rules, housing, development or 911 dispatch. Changes to the city charter count as council rules.</p>
+        <p>In both cities, rezonings of a single property, land condemnations, and ordinary contracts and grants are left out. A vote needs at least one yes and one no, so votes with only an abstention are left out too.</p>
         <p>Votes at one meeting on the same subject with the same yes and no votes are listed once. Votes on how to run a meeting, such as ending debate, are not listed. San Antonio’s {sa.length} votes come from only {meetings(sa)} meetings, so they are not {sa.length} independent tests of anything.</p>
         <p>Known gaps: a second arena contract also passed 10–1 on May 7, 2026. Its full roll call has not been pulled, so it is not listed.</p>
-        <p>In Austin, about a dozen votes where members disagreed are not listed yet. They come from budget changes on August 12, 2026, and from the July 23, August 4 and August 27 meetings. Mayor Watson cast the only no vote on several of them. Adding them would change how often each member is outvoted and who matches most.</p>
+        <p>For Austin, the posted minutes of the 2026 regular, budget and special meetings were searched for votes that fit these rules. Minutes for December are not posted yet, and only one 2025 meeting is covered. San Antonio’s minutes have not been searched meeting by meeting, so more votes are probably missing there. That is why the two cities’ totals should not be compared.</p>
         <p>Most council votes are unanimous. Looking only at the ones where they disagreed makes members seem more divided than they usually are.</p>
       </section>
 

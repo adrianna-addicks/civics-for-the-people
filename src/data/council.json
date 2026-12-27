@@ -287,7 +287,7 @@
    "didNot": "It did not set how much money each office gets.",
    "next": "The full policy passed 11–0 the same day.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-26"
   },
   {
    "id": "au-2026-01-22-cap",
@@ -380,7 +380,7 @@
    "didNot": "It did not add new money to any office.",
    "next": "The full policy passed 11–0 the same day.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-26"
   },
   {
    "id": "au-2026-01-22-laine",
@@ -424,7 +424,139 @@
    "didNot": "It did not include the cap on unspent money.",
    "next": "The full policy passed 11–0 the same day.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-03-12-lobby",
+   "city": "Austin",
+   "date": "2026-03-12",
+   "title": "Change the rules for lobbyists",
+   "description": "Changes who counts as a city official under the lobbying rules, and what lobbyists have to report about their contact with officials.",
+   "outcome": "The new rules passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "yes",
+    "Fuentes": "no",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "no",
+    "Laine": "yes",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "March 12, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=471182"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Lobbyist rules",
+   "instrument": "Ordinance",
+   "number": "20260312-002",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-03-26-middle",
+   "city": "Austin",
+   "date": "2026-03-26",
+   "title": "Start zoning rules for mid-size housing",
+   "description": "Starts work on new zoning for “missing middle” housing, such as townhomes and small apartment buildings, and for mixed-use buildings.",
+   "outcome": "Passed. Staff can start writing the rules.",
+   "note": "Members voted the same way that day on two parking studies, a central Austin transportation plan and zoning notice signs, so they appear once.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "absent",
+    "Fuentes": "yes",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "no"
+   },
+   "sources": [
+    {
+     "label": "March 26, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=472209"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Mid-size housing zones",
+   "instrument": "Resolution",
+   "number": "20260326-040",
+   "didNot": "It did not change any zoning yet.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-03-26-schools",
+   "city": "Austin",
+   "date": "2026-03-26",
+   "title": "Reuse closed school campuses",
+   "description": "Tells the city manager to explore working with school districts to reuse closed campuses, and to look for money to do it.",
+   "outcome": "Passed with exactly the six votes it needed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 2
+   },
+   "official": true,
+   "votes": {
+    "Watson": "no",
+    "Harper-Madison": "absent",
+    "Fuentes": "yes",
+    "Velásquez": "no",
+    "Vela": "abstain",
+    "Alter": "yes",
+    "Laine": "abstain",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "March 26, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=472209"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Closed school campuses",
+   "instrument": "Resolution",
+   "number": "20260326-045",
+   "didNot": "It did not buy any campus or spend money.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
   },
   {
    "id": "au-2026-05-07-homes",
@@ -477,7 +609,7 @@
    "title": "Citywide density bonus",
    "description": "Added height in exchange for affordable housing.",
    "outcome": "Passed.",
-   "note": "Fuentes was on parental leave.",
+   "note": "Members voted the same way on three changes to this plan, so they appear once. Fuentes was on parental leave.",
    "passed": true,
    "tally": {
     "yes": 8,
@@ -694,7 +826,7 @@
    "title": "Dog’s Head financing zone",
    "description": "Creates Tax Increment Reinvestment Zone No. 21, which sets aside part of future tax growth for development.",
    "outcome": "Passed.",
-   "note": "Fuentes was on parental leave.",
+   "note": "Members voted the same way on a change to the development agreement that day, so it appears once. Fuentes was on parental leave.",
    "passed": true,
    "tally": {
     "yes": 7,
@@ -873,6 +1005,446 @@
    "checked": "2026-12-25"
   },
   {
+   "id": "au-2026-07-23-dogsmoney",
+   "city": "Austin",
+   "date": "2026-07-23",
+   "title": "Dog’s Head: plan housing and parks money",
+   "description": "Alter’s direction to write an ordinance on the city’s share of Dog’s Head tax growth that does not go back into the zone: half for affordable housing, half for parks.",
+   "outcome": "Passed. Staff were told to write the ordinance.",
+   "note": "Fuentes was on parental leave.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "yes",
+    "Fuentes": "on leave",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "no"
+   },
+   "sources": [
+    {
+     "label": "July 23, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480196"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Dog’s Head money plan",
+   "instrument": null,
+   "number": null,
+   "didNot": "It did not set the money aside yet.",
+   "next": "Council passed the ordinance on November 5, 2026.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-07-30-weekly",
+   "city": "Austin",
+   "date": "2026-07-30",
+   "title": "Charter: drop the weekly meeting rule",
+   "description": "Would remove the requirement that council meet at least once a week.",
+   "outcome": "Passed. It moved forward as a proposed charter change.",
+   "note": "Fuentes was on parental leave. The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "yes",
+    "Fuentes": "on leave",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "no",
+    "Laine": "no",
+    "Siegel": "no",
+    "Ellis": "yes",
+    "Qadri": "no",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "July 30, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480198"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Weekly meeting rule",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not change the charter by itself.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-07-30-rules",
+   "city": "Austin",
+   "date": "2026-07-30",
+   "title": "Charter: how council sets its own rules",
+   "description": "Would remove the requirement that council set its meeting rules by ordinance.",
+   "outcome": "Passed. It moved forward as a proposed charter change.",
+   "note": "Fuentes was on parental leave. The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "yes",
+    "Fuentes": "on leave",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "no",
+    "Laine": "yes",
+    "Siegel": "no",
+    "Ellis": "yes",
+    "Qadri": "no",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "July 30, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480198"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "How council sets rules",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not change the charter by itself.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-07-30-campaign",
+   "city": "Austin",
+   "date": "2026-07-30",
+   "title": "Charter: campaign limit dates",
+   "description": "Would clarify what counts as an election, and move the yearly update of campaign donation limits to January 1.",
+   "outcome": "Passed. It moved forward as a proposed charter change.",
+   "note": "Fuentes was on parental leave. The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "yes",
+    "Fuentes": "on leave",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "no",
+    "Laine": "no",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "no",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "July 30, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480198"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Campaign limit dates",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not change the charter by itself.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-07-30-petitions",
+   "city": "Austin",
+   "date": "2026-07-30",
+   "title": "Charter: when petitions go to voters",
+   "description": "Would hold elections on citizen petitions on the next November election in an even-numbered year.",
+   "outcome": "Passed. It moved forward as a proposed charter change.",
+   "note": "The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 2,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Watson": "no",
+    "Harper-Madison": "yes",
+    "Fuentes": "abstain",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "no"
+   },
+   "sources": [
+    {
+     "label": "July 30, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480198"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Petition election dates",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not change the charter by itself.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-07-30-recallkeep",
+   "city": "Austin",
+   "date": "2026-07-30",
+   "title": "Charter: keep the recall threshold at 10%",
+   "description": "Mayor Watson’s change to a recall proposal. The proposal would have raised the share of voters who must sign to recall a council member from 10% to 15%. This kept it at 10%.",
+   "outcome": "The change passed. The proposal it was attached to then failed.",
+   "note": "The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "no",
+    "Fuentes": "yes",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "July 30, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480198"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Recall: keep 10%",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not change the charter by itself.",
+   "next": "Council voted down the whole recall proposal the same day.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-07-30-recall",
+   "city": "Austin",
+   "date": "2026-07-30",
+   "title": "Charter: recall rules",
+   "description": "The rest of a proposal to rewrite the charter’s section on recalling council members, after council kept the 10% signature rule.",
+   "outcome": "Failed. The recall section was not sent on.",
+   "note": "The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 7,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "no",
+    "Fuentes": "no",
+    "Velásquez": "yes",
+    "Vela": "no",
+    "Alter": "no",
+    "Laine": "no",
+    "Siegel": "no",
+    "Ellis": "yes",
+    "Qadri": "no",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "July 30, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480198"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Recall rules",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not change the charter by itself.",
+   "next": null,
+   "conflict": "The minutes list Fuentes as voting no, and also say she was off the dais. This site uses the listed vote. It failed either way.",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-07-30-attorney",
+   "city": "Austin",
+   "date": "2026-07-30",
+   "title": "Charter: council hires the city attorney",
+   "description": "Would have council appoint and remove the city attorney.",
+   "outcome": "Passed. It moved forward as a proposed charter change.",
+   "note": "The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 2,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Watson": "no",
+    "Harper-Madison": "yes",
+    "Fuentes": "yes",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "abstain",
+    "Ellis": "yes",
+    "Qadri": "no",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "July 30, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480198"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "City attorney",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not change the charter by itself.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-07-30-finance",
+   "city": "Austin",
+   "date": "2026-07-30",
+   "title": "Charter: accounting rules",
+   "description": "Duchen’s proposal to require the city’s financial practices to follow standard accounting rules.",
+   "outcome": "Failed. No other member voted for it.",
+   "note": "The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "passed": false,
+   "tally": {
+    "yes": 1,
+    "no": 10,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "no",
+    "Harper-Madison": "no",
+    "Fuentes": "no",
+    "Velásquez": "no",
+    "Vela": "no",
+    "Alter": "no",
+    "Laine": "no",
+    "Siegel": "no",
+    "Ellis": "no",
+    "Qadri": "no",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "July 30, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480198"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Accounting rules",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not change the charter by itself.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-07-30-cleanup",
+   "city": "Austin",
+   "date": "2026-07-30",
+   "title": "Charter: remove outdated wording",
+   "description": "Would correct the charter’s wording and remove language that no longer applies or cannot be enforced.",
+   "outcome": "Passed. It moved forward as a proposed charter change.",
+   "note": "The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "yes",
+    "Fuentes": "yes",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "no",
+    "Ellis": "yes",
+    "Qadri": "no",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "July 30, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480198"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Outdated wording",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not change the charter by itself.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "conflict": "The minutes give a 9–2 count but name only eight different yes votes, with Vela listed twice. Duchen is the only member not named, so this site counts Duchen as a yes.",
+   "checked": "2026-12-26"
+  },
+  {
    "id": "au-2026-08-04-bond",
    "city": "Austin",
    "date": "2026-08-04",
@@ -980,6 +1552,50 @@
    "next": "On August 6, council voted 11–0 to call the election. Voters approved both measures on November 3, 2026, by about 60% each: $260 million for parks and $35 million for libraries. Those results are unofficial.",
    "conflict": null,
    "checked": "2026-12-25"
+  },
+  {
+   "id": "au-2026-08-04-libraries",
+   "city": "Austin",
+   "date": "2026-08-04",
+   "title": "Add two libraries to the bond",
+   "description": "Harper-Madison’s change adding the Hampton at Oak Hill and Colony Park libraries to the bond plan.",
+   "outcome": "The change went into the plan.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "yes",
+    "Fuentes": "yes",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "no"
+   },
+   "sources": [
+    {
+     "label": "August 4, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480199"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Two libraries in the bond",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": "Voters approved $35 million for libraries on November 3, 2026.",
+   "conflict": null,
+   "checked": "2026-12-26"
   },
   {
    "id": "au-2026-08-12-reserves",
@@ -1158,7 +1774,7 @@
    "title": "2026-27 budget",
    "description": "$6.6 billion budget.",
    "outcome": "Adopted. About $286 more a year for the typical homeowner: about $114 in property tax and $172 in fees and rates.",
-   "note": "This site first said $400, from a news story that was later corrected.",
+   "note": "Members voted the same way on adding $32 million for street safety and $500,000 for a storage program, so those appear once. This site first said $400, from a news story that was later corrected.",
    "passed": true,
    "tally": {
     "yes": 9,
@@ -1335,6 +1951,314 @@
    "next": null,
    "conflict": null,
    "checked": "2026-12-25"
+  },
+  {
+   "id": "au-2026-08-12-table",
+   "city": "Austin",
+   "date": "2026-08-12",
+   "title": "Put the 911 office on hold",
+   "description": "Vela’s motion to set aside the proposal for a new 911 office.",
+   "outcome": "Failed. Council went on to create the office that day.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 5,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "yes",
+    "Fuentes": "no",
+    "Velásquez": "no",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "no",
+    "Siegel": "no",
+    "Ellis": "no",
+    "Qadri": "no",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "August 12, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=486842"
+    }
+   ],
+   "topic": "911 dispatch",
+   "said": [],
+   "short": "Pause the 911 office",
+   "instrument": "Motion to postpone",
+   "number": null,
+   "didNot": null,
+   "next": "Council created the office the same day, 6 to 2.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-08-12-onetime",
+   "city": "Austin",
+   "date": "2026-08-12",
+   "title": "One-time budget add-ons",
+   "description": "Four separate additions to the budget: $3 million for animal services buildings, $1 million for speed bumps and calmer streets, $250,000 for a family shelter and $200,000 for a grinder machine.",
+   "outcome": "All four passed.",
+   "note": "Members voted the same way on all four, so they appear once.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "no",
+    "Harper-Madison": "yes",
+    "Fuentes": "yes",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "August 12, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=486842"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "One-time add-ons",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-08-12-acme",
+   "city": "Austin",
+   "date": "2026-08-12",
+   "title": "Cut arts, culture and events money",
+   "description": "Alter’s $62,200 cut to the city’s arts, culture, music and entertainment office.",
+   "outcome": "Passed on a second vote.",
+   "note": "The first vote was 8–3. Council voted again, and Velásquez switched to no.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "no",
+    "Fuentes": "no",
+    "Velásquez": "no",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "no",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "August 12, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=486842"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Arts and events cut",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": "Later that day, a larger budget package cut $150,000 from the office instead.",
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-08-12-strips",
+   "city": "Austin",
+   "date": "2026-08-12",
+   "title": "Test strips for spiked drinks",
+   "description": "Qadri’s addition of $20,000 a year for strips that test drinks for drugs.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Watson": "no",
+    "Harper-Madison": "abstain",
+    "Fuentes": "yes",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "August 12, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=486842"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Drink test strips",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-08-12-package",
+   "city": "Austin",
+   "date": "2026-08-12",
+   "title": "Staff’s package of budget changes",
+   "description": "A group of changes to the budget recommended by city staff, as council had amended it.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "yes",
+    "Fuentes": "yes",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "no"
+   },
+   "sources": [
+    {
+     "label": "August 12, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=486842"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Staff budget package",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-11-05-dogsmoney",
+   "city": "Austin",
+   "date": "2026-11-05",
+   "title": "Dog’s Head: set aside housing and parks money",
+   "description": "Sets aside the city’s share of Dog’s Head tax growth for affordable housing and parks, and requires a yearly report.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "absent",
+    "Fuentes": "yes",
+    "Velásquez": "no",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "yes",
+    "Ellis": "yes",
+    "Qadri": "yes",
+    "Duchen": "no"
+   },
+   "sources": [
+    {
+     "label": "November 5, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=485886"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Dog’s Head set-aside",
+   "instrument": "Ordinance",
+   "number": "20261105-002",
+   "didNot": "It did not hand out any money yet. The amount depends on future growth.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "au-2026-11-05-noah",
+   "city": "Austin",
+   "date": "2026-11-05",
+   "title": "Track the loss of lower-cost apartments",
+   "description": "Duchen’s change to a housing plan update. City reports would have to count older, lower-cost homes that are torn down, including when builders use city incentives, and homes that are saved.",
+   "outcome": "The change went into the plan update.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Watson": "yes",
+    "Harper-Madison": "absent",
+    "Fuentes": "yes",
+    "Velásquez": "yes",
+    "Vela": "yes",
+    "Alter": "yes",
+    "Laine": "yes",
+    "Siegel": "no",
+    "Ellis": "yes",
+    "Qadri": "no",
+    "Duchen": "yes"
+   },
+   "sources": [
+    {
+     "label": "November 5, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=485886"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Track lost apartments",
+   "instrument": "Amendment",
+   "number": null,
+   "didNot": "It did not stop any demolition. It is about what the city reports.",
+   "next": "The housing plan update passed 10–0 the same day.",
+   "conflict": null,
+   "checked": "2026-12-26"
   },
   {
    "id": "sa-2025-08-21-pause",
@@ -1589,7 +2513,7 @@
    "didNot": "It did not approve any of the policies in those requests.",
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-26",
    "temporary": {
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
@@ -1874,7 +2798,7 @@
    "didNot": "It never took effect, because the plan itself failed.",
    "next": "Council voted the whole plan down the same day.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-26"
   },
   {
    "id": "sa-2026-06-11-bondplan",
@@ -1963,7 +2887,7 @@
    "didNot": "It did not change the bond or its projects.",
    "next": "In October 2026, council passed a narrower version covering only the three leaders.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-26"
   },
   {
    "id": "sa-2026-08-17-ballot",
@@ -2714,7 +3638,7 @@
    "didNot": "It did not approve the bond or choose any projects.",
    "next": "Council named the three leaders on November 5, 2026.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-26"
   },
   {
    "id": "sa-2026-10-29-dc-mayor",
@@ -2931,7 +3855,7 @@
    "didNot": "It did not approve the bond or choose any projects.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-26"
   },
   {
    "id": "sa-2026-12-17-fourth",
