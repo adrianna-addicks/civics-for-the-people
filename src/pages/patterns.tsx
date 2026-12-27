@@ -14,13 +14,13 @@ export default function Patterns() {
   return (
     <Layout title="Voting patterns" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions back up, clash with or cancel out each other, and what each city did after the vote.">
       <div className="band">
-        <h1><span className="slab">Who votes how</span></h1>
-        <p className="intro">Councils decide one thing, then decide another. Some decisions back each other up. Some cancel each other out.</p>
+        <h1><span className="slab">Who votes together?</span></h1>
+        <p className="intro">See which council members usually vote the same way, which ones rarely do, and how one decision affects the next.</p>
       </div>
 
       <section aria-labelledby="pattern">
-        <h2 id="pattern">The short version</h2>
-        <p className="lede">These are only the votes where members disagreed. Most of the time, everyone votes the same way.</p>
+        <h2 id="pattern">Who agrees, who doesn’t</h2>
+        <p className="lede">Most council votes are unanimous, so those are left out. These counts come only from votes where at least one member disagreed.</p>
         <div className="two">{CITIES.map((c) => <Pattern key={c} city={c} />)}</div>
         <p><Link href="/votes">See it on the maps</Link></p>
       </section>
