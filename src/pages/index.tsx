@@ -34,9 +34,9 @@ export default function Home() {
     <Layout title="Civics for the People" path="/" description="How the San Antonio and Austin councils vote, who votes together, and whether their decisions support or contradict each other." className="home">
       <div className="band cover">
         <div className="cover-art">
-          <figure><Sticker city="San Antonio" /><figcaption>San Antonio</figcaption></figure>
+          <figure><Link href="/votes#san-antonio" aria-label="See San Antonio’s vote maps"><Sticker city="San Antonio" /><span className="map-name">San Antonio</span></Link></figure>
           <h1>You live here. You should know how it works.</h1>
-          <figure><Sticker city="Austin" /><figcaption>Austin</figcaption></figure>
+          <figure><Link href="/votes#austin" aria-label="See Austin’s vote maps"><Sticker city="Austin" /><span className="map-name">Austin</span></Link></figure>
         </div>
         <h2><Link href="/patterns"><span className="say yes">Yes.</span> <span className="say no">No.</span> <span className="say what">Wait,&nbsp;What?</span></Link></h2>
         <div className="cover-foot">
