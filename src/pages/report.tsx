@@ -10,7 +10,6 @@ export default function Report() {
       <p className="intro">Tell us. If you’re named on this site, you can also ask for a correction or for added context.</p>
       <p className="report-email">{EMAIL}</p>
       <p className="report-go">
-        <a className="primary" href={`mailto:${EMAIL}?subject=${encodeURIComponent('Something to fix on Civics for the People')}`}>Write an email</a>
         <button onClick={copy}>{state === 'copied' ? 'Address copied' : 'Copy the address'}</button>
         <span className="sr" aria-live="polite">{state === 'copied' ? 'Address copied' : state === 'failed' ? 'Copying is blocked in this browser.' : ''}</span>
       </p>
