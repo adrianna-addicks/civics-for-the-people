@@ -23,7 +23,7 @@ export function Pattern({ city }: { city: City }) {
         <div><dt>The mayor</dt><dd><Name id={mayor.id} /> was outvoted on <b>{boss.n} of {boss.of}</b>.</dd></div>
         <div><dt>Decided by one vote</dt><dd><b>{one} of {votes.length}</b>.</dd></div>
       </dl>
-      <p className="note">From {votes.length} votes that split the council, at {meetings(votes)} meetings. Pairs need at least 10 votes in common.</p>
+      <p className="note">From {votes.length} votes where members disagreed, at {meetings(votes)} meetings. Pairs need at least 10 votes in common.</p>
     </div>
   )
 }

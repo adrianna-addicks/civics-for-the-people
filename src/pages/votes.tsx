@@ -53,14 +53,14 @@ export default function Votes() {
   const sa = city === 'San Antonio'
 
   return (
-    <Layout title="Vote maps" path="/votes" description="When the San Antonio and Austin councils split, who stands together? How each member voted, what they said, and where to check it.">
+    <Layout title="Vote maps" path="/votes" description="When San Antonio and Austin council members disagree, who stands together? How each member voted, what they said, and where to check it.">
         <header>
           <h1 className="sr">How city council votes in {city}</h1>
           <div className="cities" role="group" aria-label="City">
             {CITIES.map((c) => <button key={c} aria-pressed={city === c} onClick={() => choose(c)}>{c}</button>)}
           </div>
           <p className="intro">
-            When {city}’s council splits, who stands together? Here are {votes.length} votes that divided it, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}, and what members said.
+            When {city}’s council members disagree, who stands together? Here are {votes.length} of those votes, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}, and what members said.
           </p>
         </header>
 
@@ -75,9 +75,9 @@ export default function Votes() {
           <div className="about">
             <p>
               {sa
-                ? 'A vote is listed when members split on the arena, the budget, data centers, the censure of the mayor or immigration, and a named roll call could be found.'
-                : 'A vote is listed when members split on the budget, borrowing, housing, development or 911 dispatch, and a named roll call could be found.'}
-              {' '}Votes at one meeting on the same subject with the same split are listed once. Not every such vote has been added yet.
+                ? 'A vote is listed when members disagreed on the arena, the budget, data centers, the censure of the mayor or immigration, and a named roll call could be found.'
+                : 'A vote is listed when members disagreed on the budget, borrowing, housing, development or 911 dispatch, and a named roll call could be found.'}
+              {' '}Votes at one meeting on the same subject with the same yes and no votes are listed once. Not every such vote has been added yet.
             </p>
             <p>
               Most council votes are unanimous, so these make members look more divided than they usually are. They cannot measure who holds power.

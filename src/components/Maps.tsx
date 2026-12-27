@@ -48,7 +48,7 @@ export function Maps() {
             : `A line means the same vote at least ${AT_LEAST}% of the time. Tap a name.`}
         </p>
         <Ring members={members} votes={votes} threshold={AT_LEAST} selected={who} onSelect={setWho} />
-        <p className="note">From {votes.length} votes that split the council. Names sit in district order. Voting alike does not show that members worked together.</p>
+        <p className="note">From {votes.length} votes where members disagreed. Names sit in district order. Voting alike does not show that members worked together.</p>
         <p><Link href={`/votes#${slug(city)}`}>Change the issue or the percentage</Link></p>
       </div>
     </div>

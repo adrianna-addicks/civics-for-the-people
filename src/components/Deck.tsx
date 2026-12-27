@@ -9,7 +9,7 @@ export function Deck() {
   const members = [...membersOf(city)].sort((x, y) => districtNumber(x) - districtNumber(y))
   return (
     <>
-      <p className="lede">They work for you. Ten represent a district, and {fullName(members[0])} is elected by the whole city. Each has one vote. The numbers count {byCity(city).length} votes that split {city}’s council. “Other” means abstained, recused, away or not yet in the seat.</p>
+      <p className="lede">They work for you. Ten represent a district, and {fullName(members[0])} is elected by the whole city. Each has one vote. The numbers count {byCity(city).length} votes where {city}’s members disagreed. “Other” means abstained, recused, away or not yet in the seat.</p>
       <div className="switch" role="group" aria-label="City">
         {CITIES.map((c) => <button key={c} aria-pressed={c === city} onClick={() => setCity(c)}>{c}</button>)}
       </div>

@@ -20,7 +20,7 @@ export default function Patterns() {
 
       <section aria-labelledby="pattern">
         <h2 id="pattern">The short version</h2>
-        <p className="lede">Split votes only. Most council votes are unanimous, so members agree more often than this shows.</p>
+        <p className="lede">These are only the votes where members disagreed. Most of the time, everyone votes the same way.</p>
         <div className="two">{CITIES.map((c) => <Pattern key={c} city={c} />)}</div>
         <p><Link href="/votes">See it on the maps</Link></p>
       </section>

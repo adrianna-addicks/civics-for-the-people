@@ -36,15 +36,15 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen }: Props
   return (
     <section aria-labelledby="follow">
       <h2 id="follow">Follow one member</h2>
-      <p className="lede">When the council splits, where does this member land, who is with them, and why? The line runs left when their side won, right when it lost, and down the middle when they took no side.</p>
+      <p className="lede">When members disagree, where does this member land, who is with them, and why? The line runs left when their side won, right when it lost, and down the middle when they took no side.</p>
       <div className="topics people" role="group" aria-label="Member">
         {members.map((m) => <button key={m.id} aria-pressed={m.id === person.id} onClick={() => onSelect(m.id)}>{called(m.id)}</button>)}
       </div>
       <div className="finding" aria-live="polite">
-        <p className="big-line">When council split, {fullName(person)} most often stood with {list(closest.map((o) => called(o.id)))}.</p>
+        <p className="big-line">When members disagreed, {fullName(person)} most often stood with {list(closest.map((o) => called(o.id)))}.</p>
         <p>
           {closest.length > 1 ? 'Each' : called(closest[0].id)} voted the same way as {called(person.id)} on {most} of the {took} votes {called(person.id)} took part in.{' '}
-          These are {rows.length} votes that divided the council, not a full record. Most council votes are unanimous.
+          These are {rows.length} votes where members disagreed, not a full record. Most council votes are unanimous.
         </p>
       </div>
       <div className="path-head" aria-hidden="true"><span>Their side won</span><span>Their side lost</span></div>

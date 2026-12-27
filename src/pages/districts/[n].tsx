@@ -12,7 +12,7 @@ export default function District({ n }: { n: number }) {
   const votes = byCity('San Antonio')
   const { box, districts } = MAPS['San Antonio']
   return (
-    <Layout title={`District ${n}`} path={`/districts/${n}`} description={`How San Antonio’s District ${n} seat voted when the council split, and who holds it.`}>
+    <Layout title={`District ${n}`} path={`/districts/${n}`} description={`How San Antonio’s District ${n} seat voted when council members disagreed, and who holds it.`}>
       <div className="band district-head">
         <div>
           <p className="crumb"><Link href="/districts">Districts</Link> <span>San Antonio</span></p>
@@ -28,7 +28,7 @@ export default function District({ n }: { n: number }) {
 
       <section aria-labelledby="seat">
         <h2 id="seat">How this seat voted</h2>
-        <p className="lede">{votes.length} votes that split the council, from {meetings(votes)} meetings. They were picked because they divided members, so they are not the seat’s full record.</p>
+        <p className="lede">{votes.length} votes where members disagreed, from {meetings(votes)} meetings. They were picked for that reason, so they are not the seat’s full record.</p>
         <ul className="entries">
           {votes.map((v) => <MemberVote key={v.id} vote={v} id={member.id} seat={seatVote(v, member.id)} />)}
         </ul>

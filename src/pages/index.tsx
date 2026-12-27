@@ -39,7 +39,7 @@ export default function Home() {
         </div>
         <h2><Link href="/patterns"><span className="say yes">Yes.</span> <span className="say no">No.</span> <span className="say what">Wait,&nbsp;What?</span></Link></h2>
         <div className="cover-foot">
-          <p>Two councils. {data.votes.length} split votes. See who votes together, and which decisions cancel each other out.</p>
+          <p>In {data.votes.length} votes, council members disagreed. See who votes alike, and which decisions cancel each other out.</p>
           <p className="go"><Link href="/patterns" className="primary">See the patterns</Link><Link href="/districts">Find your district</Link></p>
         </div>
       </div>
@@ -53,7 +53,7 @@ export default function Home() {
         <section aria-labelledby="mayors" className="pull">
           <h2 id="mayors">Both mayors get outvoted more often than not.</h2>
           <dl>{MAYORS.map((m) => <div key={m.id}><dt><Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
-          <p className="note">Yes and no votes on file, all from votes that split the council. Most council votes are unanimous. <Link href="/patterns">See who matches and who doesn’t</Link></p>
+          <p className="note">Counts only votes where members disagreed. Most of the time, everyone votes the same way. <Link href="/patterns">See who matches and who doesn’t</Link></p>
         </section>
       )}
 
