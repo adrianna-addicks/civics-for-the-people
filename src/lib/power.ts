@@ -77,7 +77,7 @@ export const EVERYONE: Record<City, Source[]> = {
 const CANVASS = s('Austin council transcript, official 2026 vote count', 'https://services.austintexas.gov/edims/document.cfm?id=485664')
 export const DIFFER_SOURCES = [GUIDE, ATX, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
 export const SHELVED = s('Community Impact, Oct. 2026', 'https://communityimpact.com/east-austin/election/what-austin-voters-need-to-know-about-10-ballot-propositions-from-bonds-to-charter-changes/')
-export const CHARTERS: Record<City, string> = { 'San Antonio': 'https://www.sanantonio.gov/Portals/0/Files/Clerk/Legislative/CityCharter.pdf', Austin: ATX.url }
+export const CHARTERS: Record<City, string> = { 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX.url }
 
 /** Timelines are grouped so nobody faces one long scroll. Each era starts at the year given. */
 export const ERAS: Record<City, { from: string; name: string }[]> = {

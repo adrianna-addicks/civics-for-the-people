@@ -44,7 +44,7 @@ export default function Power() {
         </table>
         <Sources items={DIFFER_SOURCES} />
         <h3 className="path-title">Read the charters yourself</h3>
-        <ul className="plain">{CITIES.map((c) => <li key={c}><a href={CHARTERS[c]}>{c}’s charter</a>{c === 'Austin' ? ', before the November 2026 changes' : ', from the city clerk. It may not show the 2024 changes'}</li>)}</ul>
+        <ul className="plain">{CITIES.map((c) => <li key={c}><a href={CHARTERS[c]}>{c}’s charter</a>{c === 'Austin' ? ', before the November 2026 changes' : ', in the city’s online code'}</li>)}</ul>
         <h3 className="path-title">See it in real votes</h3>
         <ul className="plain">
           <li>San Antonio’s council voted to require its approval of <Link href="/decisions/sa-2026-10-21-tri">who leads the bond committees</Link>. Mayor Jones voted no.</li>
