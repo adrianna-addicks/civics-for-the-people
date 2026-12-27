@@ -912,3 +912,4 @@ main > .band:first-child h1 .slab { line-height: 1; }
 .pick .pickmap path { fill: var(--city); stroke: var(--ink); stroke-linejoin: round; }
 .pick .pickmap path:hover { fill: var(--orange); }
 .district-head path.here { fill: var(--city); }
+.cover h1 span { display: inline-block; }
