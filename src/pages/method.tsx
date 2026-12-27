@@ -1,4 +1,5 @@
-import { Layout, ISSUES } from '../components/Layout'
+import Link from 'next/link'
+import { Layout } from '../components/Layout'
 import { byCity, data, EVIDENCE, evidenceOf, meetings, type Evidence } from '../lib/council'
 
 const WORDS: [string, string][] = [
@@ -62,7 +63,7 @@ export default function Method() {
         <p><strong>Headlines.</strong> Each decision has a short headline and a plain title. The plain title always appears with it, and headlines should not take a side. If one does, report it.</p>
         <p><strong>Backs up, clashes with, instead of.</strong> These labels compare what two decisions say and do. They are this site’s reading, not the city’s. They never describe a person or a motive. “Clashes with” is only used when council reversed itself on much the same question. “Instead of” is only used when council had two choices and passed one.</p>
         <p><strong>Paraphrase.</strong> Statements are shortened and reworded. Follow the source for the full record.</p>
-        <p><strong>Right to respond.</strong> Anyone named here can ask for a correction or for added context. <a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a>.</p>
+        <p><strong>Right to respond.</strong> Anyone named here can ask for a correction or for added context. <Link href="/report">Report an error</Link>.</p>
         <p><strong>Privacy.</strong> No account, no ads and no saved quiz answers.</p>
         <p><strong>Access.</strong> Pages are built to work by keyboard, on a phone and with a screen reader. Tell us where they don’t.</p>
         <p><strong>Who runs it.</strong> Adrianna Addicks, a San Antonio resident.</p>

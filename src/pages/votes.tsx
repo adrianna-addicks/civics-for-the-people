@@ -1,5 +1,6 @@
+import Link from 'next/link'
 import { useEffect, useMemo, useState } from 'react'
-import { Layout, ISSUES } from '../components/Layout'
+import { Layout } from '../components/Layout'
 import { DistrictMap } from '../components/DistrictMap'
 import { MemberLine, type Part } from '../components/MemberLine'
 import { RollCall } from '../components/RollCall'
@@ -102,7 +103,7 @@ export default function Votes() {
             <p>Two members agree when both vote yes, both vote no or both abstain. Absences do not count. Voting alike does not show that members worked together.</p>
             <p>Votes come from city minutes and vote sheets.{sa && ' The December 17, 2026 votes come from news coverage until the city posts its minutes.'} Statements are paraphrased; follow the source for the full record.</p>
             <p>District shapes are simplified from the city’s boundary file.{!sa && ' Austin’s file credits Citygate GIS, the Travis County Clerk and the City of Austin.'}</p>
-            <p>Updated {formatDate(data.asOf)}. <a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
+            <p>Updated {formatDate(data.asOf)}. <Link href="/report">Report an error</Link></p>
           </div>
         </details>
     </Layout>

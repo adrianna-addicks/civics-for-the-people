@@ -5,7 +5,7 @@ import type { ReactNode } from 'react'
 import { data, formatDate } from '../lib/council'
 
 export const SITE = 'https://www.civicsforthepeople.org'
-export const ISSUES = 'https://github.com/adrianna-addicks/civics-for-the-people/issues'
+export const EMAIL = 'hello@civicsforthepeople.org'
 
 const NAV = [['/districts', 'Districts'], ['/decisions', 'Decisions'], ['/votes', 'Vote maps'], ['/patterns', 'Patterns'], ['/quiz', 'Quiz'], ['/method', 'How we know']]
 
@@ -39,7 +39,7 @@ export function Layout({ title, description, path, image = '/share.png', childre
       <main id="main" className={className}>{children}</main>
       <footer><div className="footer-in">
         <p>Run by Adrianna Addicks, a San Antonio resident. Records updated {formatDate(data.asOf)}.</p>
-        <p><Link href="/method">How we know</Link> <a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
+        <p><Link href="/method">How we know</Link> <Link href="/report">Report an error</Link></p>
       </div></footer>
     </>
   )

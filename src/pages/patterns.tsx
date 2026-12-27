@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { CityName } from '../components/CityName'
 import { CopyLink } from '../components/CopyLink'
-import { ISSUES, Layout } from '../components/Layout'
+import { Layout } from '../components/Layout'
 import { PairCard } from '../components/PairCard'
 import { Pattern } from '../components/Pattern'
 import { Sources } from '../components/Sources'
@@ -37,7 +37,7 @@ export default function Patterns() {
             {!PAIRS.some((p) => p.city === c && p.kind === 'contradicts') && <p className="note">No clashes found among the {c} votes on this site so far.</p>}
           </div>
         ))}
-        <p className="note">The labels are this site’s reading, not the city’s. They compare what decisions do, not why anyone voted. If one looks wrong, <a href={ISSUES} target="_blank" rel="noreferrer">report it</a>.</p>
+        <p className="note">The labels are this site’s reading, not the city’s. They compare what decisions do, not why anyone voted. If one looks wrong, <Link href="/report">report it</Link>.</p>
       </section>
 
       <section aria-labelledby="after">
