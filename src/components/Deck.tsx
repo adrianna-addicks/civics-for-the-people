@@ -15,7 +15,7 @@ export function Deck() {
       </div>
       <ul className="deck">
         {members.map((m) => <li key={m.id}><Card member={m} /></li>)}
-        <li><Link href="/quiz" className="card you"><span className="card-top"><b>?</b><span>Your seat</span></span><span className="you-ask">How would you vote?</span><span className="card-name">You</span><span className="card-stats"><span>Take the quiz</span></span></Link></li>
+        <li><Link href={city === 'Austin' ? '/quiz#austin' : '/quiz'} className="card you"><span className="card-top"><b>?</b><span>Your seat</span></span><span className="you-ask">How would you vote?</span><span className="card-name">You</span><span className="card-stats"><span>Take the quiz</span></span></Link></li>
       </ul>
     </>
   )

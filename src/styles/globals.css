@@ -682,6 +682,7 @@ section > h2 + .maps { margin-top: 28px; }
 .pull .note { grid-column: 1 / -1; max-width: 80ch; }
 
 /* Both cities */
+.quiz .switch { margin: 0 0 4px; }
 .cover + .mapped { margin-top: 0; padding-top: 130px; background: var(--ink); }
 .mapped h2 { color: #fff; }
 .switch { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 24px; }

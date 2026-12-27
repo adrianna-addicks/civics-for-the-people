@@ -14,7 +14,7 @@ Live site: https://civics-for-the-people-xfny.vercel.app
 | `/decisions`, `/decisions/<id>` | What a vote did, what it did not do, who voted for it and why, what happened next |
 | `/patterns` | How each council votes, which decisions back up, clash with or cancel out each other, what the city did next, and the two cities side by side |
 | `/votes` | The explorer: district map, one member's line, the ring, the roll call |
-| `/quiz` | Five real votes with both sides |
+| `/quiz` | Five real votes from either city, with both sides |
 | `/method` | How votes are chosen and checked, what words mean, corrections |
 
 Older links such as `/#sa-2026-08-17-ballot` and `/#member-galvan` still work.
