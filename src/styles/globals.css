@@ -928,12 +928,13 @@ main > .band:first-child h1 .slab { line-height: 1; }
 .card-votes td .say-none { padding: 4px 0; font: 700 16px/1.2 inherit; font-family: inherit; text-transform: none; border: 0; }
 .card-votes td .did-pass { background: var(--sky); border-color: var(--sky); }
 .card-votes td .did-fail { background: #dcd8e6; border-color: #dcd8e6; }
+details.about-record { margin-top: 64px; }
 .take details { margin-top: 12px; }
-.take summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; cursor: pointer; text-decoration: none; }
-.take summary span { text-decoration: underline; text-underline-offset: 3px; }
-.take summary::before { content: '+'; width: 24px; font: 900 24px/1 var(--display); }
-.take details[open] summary::before { content: '–'; }
-.take summary::-webkit-details-marker { display: none; }
+:is(.take, .profile, .about-record) summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; cursor: pointer; text-decoration: none; }
+:is(.take, .profile, .about-record) summary span { text-decoration: underline; text-underline-offset: 3px; }
+:is(.take, .profile, .about-record) summary::before { content: '+'; width: 24px; font: 900 24px/1 var(--display); }
+:is(.take, .profile, .about-record) details[open] summary::before, .about-record[open] summary::before { content: '–'; }
+:is(.take, .profile, .about-record) summary::-webkit-details-marker { display: none; }
 .take details ul { padding: 2px 0 4px 24px; list-style: none; }
 .take details li { max-width: 70ch; padding: 6px 0; }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
@@ -972,3 +973,33 @@ main > .band:first-child h1 .slab { line-height: 1; }
 .says li:first-child { font-weight: 700; }
 .says li::before { content: ''; position: absolute; left: 0; top: 14px; width: 9px; height: 9px; background: var(--ink); }
 .says .note { margin-top: 6px; }
+/* Vote maps: one view at a time */
+[hidden] { display: none !important; }
+.views { position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 32px; background: #fff; border: 4px solid var(--ink); }
+.views button { display: flex; flex-direction: column; gap: 3px; min-height: 64px; padding: 11px 16px 12px; text-align: left; color: var(--ink); background: #fff; border-right: 4px solid var(--ink); }
+.views button:last-child { border-right: 0; }
+.views button:hover { background: #f0eef5; }
+.views button[aria-pressed='true'] { background: var(--city); }
+.views b { font: italic 900 23px/1 var(--display); text-transform: uppercase; }
+.views span { font-size: 14px; font-weight: 600; line-height: 1.25; }
+.views ~ div > section { margin-top: 44px; }
+.pick-title { font: italic 900 22px/1.1 var(--display); }
+.pick-title + .topics { margin: 6px 0 14px; }
+.parts { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 640px; margin-top: 18px; border: 4px solid var(--ink); }
+.parts button { min-height: 48px; padding: 6px 10px; font: italic 900 20px/1.05 var(--display); text-align: center; color: var(--ink); background: #fff; border-right: 4px solid var(--ink); }
+.parts button:last-child { border-right: 0; }
+.parts button:hover { background: #f0eef5; }
+.parts button[aria-pressed='true'] { background: var(--city); }
+.more { margin-top: 24px; }
+.more button, .next-view button { min-height: 48px; padding: 0 22px; font-weight: 800; color: var(--ink); background: #fff; border: 4px solid var(--ink); }
+.more button:hover, .next-view button:hover { background: var(--yellow); }
+.next-view { margin-top: 56px; }
+.next-view button { background: var(--orange); }
+@media (max-width: 760px) {
+  .views { position: static; grid-template-columns: 1fr 1fr; }
+  .views button { min-height: 72px; padding: 10px 12px; }
+  .views button:nth-child(2) { border-right: 0; }
+  .views button:nth-child(-n+2) { border-bottom: 4px solid var(--ink); }
+  .views b { font-size: 19px; }
+  .parts button { padding: 6px; font-size: 16px; }
+}

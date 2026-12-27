@@ -4,6 +4,7 @@ import { agreement, called, formatDate, fullName, result, type Official, type Vo
 import { CopyLink } from './CopyLink'
 import { Reasons } from './Reasons'
 import { SixLine } from './SixLine'
+import { useShorter } from './Shorter'
 import { Sources } from './Sources'
 
 interface Props {
@@ -16,6 +17,7 @@ interface Props {
 }
 
 export function RollCall({ members, votes, selected, onSelect, open, onOpen }: Props) {
+  const { shown, pick, more } = useShorter(votes, 12, open)
   const person = members.find((m) => m.id === selected)
 
   return (
@@ -34,6 +36,7 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
         {votes.some((v) => v.temporary) && <li><i className="temp">T</i>Seat held by a temporary member</li>}
       </ul>
 
+      {pick}
       <table className="roll">
         <thead>
           <tr>
@@ -53,7 +56,7 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
           </tr>
         </thead>
         <tbody>
-          {votes.map((v) => {
+          {shown.map((v) => {
             const isOpen = open === v.id
             return (
               <Fragment key={v.id}>
@@ -99,6 +102,7 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
           })}
         </tbody>
       </table>
+      {more}
     </section>
   )
 }

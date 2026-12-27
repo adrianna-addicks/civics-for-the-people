@@ -39,7 +39,7 @@ export function Maps() {
           })}
           {districts.map((d, i) => <text key={i} x={d.x} y={d.y + 5} aria-hidden="true">{i + 1}</text>)}
         </svg>
-        <p><Link href={`/votes#${slug(city)}`}>See the map for every vote</Link></p>
+        <p><Link href={`/votes#${slug(city)}-map`}>See the map for every vote</Link></p>
       </div>
       <div className="panel">
         <h3><CityName city={city} /> Who votes alike</h3>
@@ -50,7 +50,7 @@ export function Maps() {
         </p>
         <Ring members={members} votes={votes} threshold={AT_LEAST} selected={who} onSelect={setWho} />
         <p className="note">From {votes.length} votes where members disagreed. Names sit in district order. Voting alike does not show that members worked together.</p>
-        <p><Link href={`/votes#${slug(city)}`}>Change the issue or the percentage</Link></p>
+        <p><Link href={`/votes#${slug(city)}-alike`}>Change the issue or the percentage</Link></p>
       </div>
     </div>
     </>

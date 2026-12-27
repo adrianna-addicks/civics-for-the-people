@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { called, describe, formatDate, fullName, kindOf, result, seatVote, type Official, type Vote } from '../lib/council'
 import { MAPS } from '../lib/districts'
 import { LOOKUP } from '../lib/links'
+import { useShorter } from './Shorter'
 
 interface Props { members: Official[]; votes: Vote[]; selected: string | null; onSelect: (id: string) => void }
 
@@ -10,6 +11,7 @@ const KEY = [['yes', 'Member voted yes'], ['no', 'Member voted no'], ['abstain',
 
 export function DistrictMap({ members, votes, selected, onSelect }: Props) {
   const [id, setId] = useState(votes[0].id)
+  const { shown, pick, more } = useShorter(votes, 12)
   const { box, districts: shapes } = MAPS[votes[0].city]
   const BOX = `-4 -4 ${box[0] + 8} ${box[1] + 8}`
   const vote = votes.find((v) => v.id === id) ?? votes[0]
@@ -53,8 +55,11 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
           </p>
           {vote.temporary && <p className="note">{vote.temporary.seat} was held by a temporary member, {vote.temporary.name}.</p>}
         </div>
+        <div>
+        <h3 className="pick-title">Choose a vote</h3>
+        {pick}
         <div className="thumbs" role="group" aria-label="Choose a vote">
-          {votes.map((v) => (
+          {shown.map((v) => (
             <button key={v.id} aria-pressed={v.id === vote.id} onClick={() => setId(v.id)}>
               <svg viewBox={BOX} aria-hidden="true">
                 {districts.map((d) => <use key={d.number} href={`#d${d.number}`} className={kindOf(seatVote(v, d.member.id))} />)}
@@ -63,6 +68,8 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
               <span className="date">{result(v)}</span>
             </button>
           ))}
+        </div>
+        {more}
         </div>
       </div>
     </section>

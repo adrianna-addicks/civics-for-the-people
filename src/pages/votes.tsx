@@ -1,33 +1,43 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Layout, ISSUES } from '../components/Layout'
 import { DistrictMap } from '../components/DistrictMap'
-import { Members } from '../components/Members'
-import { MemberLine } from '../components/MemberLine'
+import { MemberLine, type Part } from '../components/MemberLine'
 import { RollCall } from '../components/RollCall'
 import { Threads } from '../components/Threads'
 import { CITIES, cityClass, data, formatDate, slug, type City } from '../lib/council'
 
+type View = 'map' | 'member' | 'alike' | 'roll'
+const VIEWS: [View, string, string][] = [
+  ['map', 'Map', 'How each district voted'],
+  ['member', 'One member', 'What to know about them'],
+  ['alike', 'Who votes alike', 'The lines between them'],
+  ['roll', 'Every vote', 'The full roll call'],
+]
+
+/** Waits for the row to be drawn, then brings it into view. */
+const find = (id: string) => window.setTimeout(() => document.getElementById(id)?.scrollIntoView({ block: 'center' }), 80)
 
 export default function Votes() {
   const [city, setCity] = useState<City>('San Antonio')
   const [selected, setSelected] = useState<string | null>(null)
   const [vote, setVote] = useState<string | null>(null)
-  const [member, setMember] = useState<string | null>(null)
+  const [view, setView] = useState<View>('map')
+  const [part, setPart] = useState<Part>('know')
 
-  // Addresses: #austin, #<vote id>, #member-<name>
+  // Addresses: #austin, #austin-alike, #<vote id>, #member-<name>
   useEffect(() => {
     const read = () => {
       const hash = window.location.hash.slice(1)
-      const c = CITIES.find((x) => slug(x) === hash)
+      const c = CITIES.find((x) => hash === slug(x) || VIEWS.some(([w]) => hash === `${slug(x)}-${w}`))
       const v = data.votes.find((x) => x.id === hash)
       const m = data.officials.find((x) => `member-${slug(x.id)}` === hash)
       const found = c ?? v?.city ?? m?.city
       if (!found) return
       setCity(found)
-      setSelected(null)
+      setSelected(m?.id ?? null)
       setVote(v?.id ?? null)
-      setMember(m?.id ?? null)
-      if (v || m) requestAnimationFrame(() => requestAnimationFrame(() => document.getElementById(hash)?.scrollIntoView({ block: 'center' })))
+      setView(v ? 'roll' : m ? 'member' : VIEWS.find(([w]) => hash.endsWith(`-${w}`))?.[0] ?? 'map')
+      if (v) find(v.id)
     }
     read()
     window.addEventListener('hashchange', read)
@@ -35,22 +45,23 @@ export default function Votes() {
   }, [])
 
   const address = (hash: string) => window.history.replaceState(null, '', `#${hash}`)
-  const choose = (c: City) => { setCity(c); setSelected(null); setVote(null); setMember(null); address(slug(c)) }
-  const openVote = (id: string | null) => { setVote(id); address(id ?? slug(city)) }
-  const showVote = (id: string) => {
-    openVote(id)
-    requestAnimationFrame(() => requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ block: 'center' })))
+  const choose = (c: City) => { setCity(c); setSelected(null); setVote(null); address(`${slug(c)}-${view}`) }
+  // Changing the view starts it from the top.
+  const show = (w: View, hash = `${slug(city)}-${w}`) => {
+    setView(w)
+    address(hash)
+    requestAnimationFrame(() => document.getElementById('views')?.scrollIntoView({ block: 'start' }))
   }
-  // Tapping a district opens its member's line, just below the map.
-  const follow = (id: string) => {
-    setSelected(id)
-    requestAnimationFrame(() => document.getElementById('follow')?.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }))
-  }
-  const openMember = (id: string | null) => { setMember(id); address(id ? `member-${slug(id)}` : slug(city)) }
+  const openVote = (id: string | null) => { setVote(id); address(id ?? `${slug(city)}-roll`) }
+  const showVote = (id: string) => { setView('roll'); openVote(id); find(id) }
+  // Tapping a district opens its member.
+  const follow = (id: string) => { setSelected(id); setPart('know'); show('member', `member-${slug(id)}`) }
+  const pick = (id: string | null) => { setSelected(id); if (view === 'member' && id) address(`member-${slug(id)}`) }
 
   const votes = useMemo(() => data.votes.filter((v) => v.city === city).sort((a, b) => b.date.localeCompare(a.date)), [city])
   const members = useMemo(() => data.officials.filter((o) => o.city === city), [city])
   const sa = city === 'San Antonio'
+  const next = VIEWS[(VIEWS.findIndex(([w]) => w === view) + 1) % VIEWS.length]
 
   return (
     <Layout title="Vote maps" path="/votes" description="When San Antonio and Austin council members disagree, who stands together? How each member voted, what they said, and where to check it.">
@@ -64,14 +75,19 @@ export default function Votes() {
           </p>
         </header>
 
-        <DistrictMap key={`map-${city}`} members={members} votes={votes} selected={selected} onSelect={follow} />
-        <MemberLine members={members} votes={votes} selected={selected} onSelect={setSelected} onOpen={showVote} />
-        <Threads key={city} members={members} votes={votes} selected={selected} onSelect={setSelected} />
-        <RollCall members={members} votes={votes} selected={selected} onSelect={setSelected} open={vote} onOpen={openVote} />
-        <Members members={members} votes={votes} open={member} onOpen={openMember} />
+        <div id="views" className={`views ${cityClass(city)}`} role="group" aria-label="What to look at">
+          {VIEWS.map(([w, name, says]) => <button key={w} aria-pressed={view === w} onClick={() => show(w)}><b>{name}</b><span>{says}</span></button>)}
+        </div>
 
-        <section aria-labelledby="about">
-          <h2 id="about">About this record</h2>
+        <div hidden={view !== 'map'}><DistrictMap key={`map-${city}`} members={members} votes={votes} selected={selected} onSelect={follow} /></div>
+        <div hidden={view !== 'member'} className={cityClass(city)}><MemberLine key={`line-${city}`} members={members} votes={votes} selected={selected} onSelect={pick} onOpen={showVote} part={part} onPart={setPart} /></div>
+        <div hidden={view !== 'alike'}><Threads key={city} members={members} votes={votes} selected={selected} onSelect={setSelected} /></div>
+        <div hidden={view !== 'roll'}><RollCall key={`roll-${city}`} members={members} votes={votes} selected={selected} onSelect={setSelected} open={vote} onOpen={openVote} /></div>
+
+        <p className="next-view"><button onClick={() => show(next[0])}>Next: {next[1]}</button></p>
+
+        <details className="about-record">
+          <summary><span>About this record</span></summary>
           <div className="about">
             <p>
               {sa
@@ -88,7 +104,7 @@ export default function Votes() {
             <p>District shapes are simplified from the city’s boundary file.{!sa && ' Austin’s file credits Citygate GIS, the Travis County Clerk and the City of Austin.'}</p>
             <p>Updated {formatDate(data.asOf)}. <a href={ISSUES} target="_blank" rel="noreferrer">Report an error</a></p>
           </div>
-        </section>
+        </details>
     </Layout>
   )
 }

@@ -13,7 +13,7 @@ Live site: https://civics-for-the-people-xfny.vercel.app
 | `/members/kaur` | One person's record: taking part, votes by subject, who voted the same way |
 | `/decisions`, `/decisions/<id>` | What a vote did, what it did not do, who voted for it and why, what happened next |
 | `/patterns` | How each council votes, which decisions back up, clash with or were chosen instead of each other, what the city did next, and the two cities side by side |
-| `/votes` | The explorer: district map, one member's line, the ring, the roll call |
+| `/votes` | Four views, one at a time: the district map, one member, who votes alike, every vote |
 | `/quiz` | Five real votes from either city, with both sides |
 | `/method` | How votes are chosen and checked, what words mean |
 

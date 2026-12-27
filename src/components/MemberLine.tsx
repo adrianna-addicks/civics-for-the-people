@@ -1,9 +1,15 @@
 import { called, describe, formatDate, kindOf, seatVote, type Official, type Vote } from '../lib/council'
+import { Said } from './Said'
+import { useShorter } from './Shorter'
 import { Takeaways } from './Takeaways'
+
+export type Part = 'know' | 'order' | 'said'
+const PARTS: [Part, string][] = [['know', 'What to know'], ['order', 'Vote by vote'], ['said', 'What they said']]
 
 interface Props {
   members: Official[]; votes: Vote[]; selected: string | null
   onSelect: (id: string | null) => void; onOpen: (id: string) => void
+  part: Part; onPart: (p: Part) => void
 }
 
 const list = (names: string[]) => names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`
@@ -23,21 +29,26 @@ function piece(before: number | undefined, here: number, after: number | undefin
   return top + (after === undefined ? '' : `C${here} 75 ${(here + b) / 2} 87.5 ${b} 100`)
 }
 
-export function MemberLine({ members, votes, selected, onSelect, onOpen }: Props) {
+export function MemberLine({ members, votes, selected, onSelect, onOpen, part, onPart }: Props) {
   const person = members.find((m) => m.id === selected) ?? members[0]
-  const rows = [...votes].sort((a, b) => a.date.localeCompare(b.date))
+  const { shown: rows, pick, more } = useShorter(votes, 10)
   const lanes = rows.map((v) => lane(v, person.id))
 
   return (
     <section aria-labelledby="follow">
       <h2 id="follow">Follow one member</h2>
-      <p className="lede">Pick someone. Start with what to know, then see every vote behind it.</p>
+      <p className="lede">Pick someone, then pick what you want to see.</p>
       <div className="topics people" role="group" aria-label="Member">
         {members.map((m) => <button key={m.id} aria-pressed={m.id === person.id} onClick={() => onSelect(m.id)}>{called(m.id)}</button>)}
       </div>
-      <div aria-live="polite"><Takeaways id={person.id} /></div>
-      <h3 className="path-title">Every vote, in order</h3>
-      <p className="lede">The line runs left when {called(person.id)}’s side won, right when it lost, and down the middle when they took no side.</p>
+      <div className="parts" role="group" aria-label={`${called(person.id)}’s record`}>
+        {PARTS.map(([p, words]) => <button key={p} aria-pressed={part === p} onClick={() => onPart(p)}>{words}</button>)}
+      </div>
+      {part === 'know' && <Takeaways id={person.id} />}
+      {part === 'said' && <Said key={person.id} id={person.id} votes={votes} />}
+      {part === 'order' && <>
+      <p className="lede">Newest first. The line runs left when {called(person.id)}’s side won, right when it lost, and down the middle when they took no side.</p>
+      {pick}
       <div className="path-head" aria-hidden="true"><span>Their side won</span><span>Their side lost</span></div>
       <ol className="path">
         {rows.map((v, i) => {
@@ -69,6 +80,8 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen }: Props
           )
         })}
       </ol>
+      {more}
+      </>}
     </section>
   )
 }
