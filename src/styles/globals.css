@@ -912,19 +912,38 @@ main > .band:first-child h1 .slab { line-height: 1; }
 /* What to know about one member */
 .take { max-width: 1072px; margin-top: 24px; padding: 26px 28px 22px; background: #fff; border: 5px solid var(--ink); box-shadow: 10px 10px 0 var(--yellow); }
 .take .take-head { font: italic 900 clamp(28px, 4vw, 44px)/1 var(--display); letter-spacing: -0.01em; text-transform: uppercase; }
-.take-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 44px; margin-top: 22px; }
-.take-sub { padding-bottom: 8px; font: italic 900 22px/1.1 var(--display); border-bottom: 4px solid var(--ink); }
-.take ul { list-style: none; }
-.take li { padding: 11px 0; font-size: 18px; line-height: 1.4; border-bottom: 1px solid var(--ink); }
-.take li:last-child { border-bottom: 0; }
-.take-cols > div:first-child li { display: grid; grid-template-columns: 74px 1fr; gap: 12px; align-items: start; }
-.take .dots li { position: relative; padding-left: 22px; }
-.take .dots li::before { content: ''; position: absolute; left: 0; top: 19px; width: 10px; height: 10px; background: var(--ink); }
-.take li b { padding: 3px 4px 4px; font: italic 900 18px/1.1 var(--display); text-align: center; border: 3px solid var(--ink); }
-.take li em { display: block; margin-top: 3px; font-size: 16px; font-style: normal; color: var(--quiet); }
-.take .say-yes { color: #fff; background: var(--ink); }
-.take .say-no { background: #fff; }
-.take .say-none { font-family: inherit; font-size: 13px; font-style: normal; font-weight: 700; line-height: 1.15; border: 0; padding: 3px 0; text-align: left; }
+.take .take-sub, .card-votes caption { padding-bottom: 8px; font: italic 900 24px/1.1 var(--display); text-align: left; }
+.take .take-sub { margin-top: 34px; }
+.card-votes { width: 100%; margin-top: 24px; border-collapse: collapse; }
+.card-votes thead th { padding: 8px 0; font-size: 15px; font-weight: 700; line-height: 1.2; text-align: center; vertical-align: bottom; border-top: 4px solid var(--ink); border-bottom: 2px solid var(--ink); }
+.card-votes thead th:first-child { text-align: left; }
+.card-votes tbody th { padding: 13px 14px 13px 0; font-size: 21px; font-weight: 700; line-height: 1.25; text-align: left; }
+.card-votes tbody th a { color: var(--ink); text-decoration-thickness: 2px; }
+.card-votes tbody tr { border-bottom: 1px solid var(--ink); }
+.card-votes td { width: 150px; padding: 9px 5px; text-align: center; }
+.card-votes td b { display: block; padding: 8px 4px 10px; font: italic 900 24px/1 var(--display); text-transform: uppercase; border: 4px solid var(--ink); }
+.card-votes td:last-child { width: 176px; padding-right: 0; }
+.card-votes .say-yes { color: #fff; background: var(--ink); }
+.card-votes .say-no { background: #fff; }
+.card-votes td .say-none { padding: 4px 0; font: 700 16px/1.2 inherit; font-family: inherit; text-transform: none; border: 0; }
+.card-votes td .did-pass { background: var(--sky); border-color: var(--sky); }
+.card-votes td .did-fail { background: #dcd8e6; border-color: #dcd8e6; }
+.take details { margin-top: 12px; }
+.take summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; cursor: pointer; text-decoration: none; }
+.take summary span { text-decoration: underline; text-underline-offset: 3px; }
+.take summary::before { content: '+'; width: 24px; font: 900 24px/1 var(--display); }
+.take details[open] summary::before { content: '–'; }
+.take summary::-webkit-details-marker { display: none; }
+.take details ul { padding: 2px 0 4px 24px; list-style: none; }
+.take details li { max-width: 70ch; padding: 6px 0; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.stats div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding: 14px 16px 16px; border: 4px solid var(--ink); }
+.stats dd { font: italic 900 40px/1 var(--display); }
+.stats dt { margin-top: 8px; font-size: 16px; font-weight: 600; line-height: 1.25; }
+.ends { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; margin-top: 14px; }
+.ends div { padding: 10px 0; border-bottom: 1px solid var(--ink); }
+.ends dt { font-size: 15px; color: var(--quiet); }
+.ends dd { font-size: 19px; font-weight: 700; line-height: 1.3; }
 .take-foot { margin-top: 14px; }
 .take-foot button { min-height: 48px; padding: 0 22px; font-weight: 800; color: var(--ink); background: var(--orange); border: 4px solid var(--ink); }
 .take-foot button:hover { background: var(--yellow); }
@@ -932,5 +951,16 @@ main > .band:first-child h1 .slab { line-height: 1; }
 .path-title { margin-top: 56px; font: italic 900 30px/1 var(--display); text-transform: uppercase; }
 @media (max-width: 760px) {
   .take { padding: 20px 16px 16px; box-shadow: 6px 6px 0 var(--yellow); }
-  .take-cols { grid-template-columns: 1fr; }
+  .card-votes tbody th { padding: 11px 8px 11px 0; font-size: 17px; }
+  .card-votes thead th { font-size: 13px; }
+  .card-votes td { width: 74px; padding: 8px 3px; }
+  .card-votes td:last-child { width: 90px; }
+  .card-votes td b { padding: 7px 1px 8px; font-size: 17px; border-width: 3px; }
+  .card-votes td .say-none { font-size: 13px; }
+  .stats { gap: 8px; }
+  .stats div { padding: 10px 8px 12px; border-width: 3px; }
+  .stats dd { font-size: 24px; white-space: nowrap; }
+  .stats dt { font-size: 13px; }
+  .ends { gap: 0 16px; }
+  .ends dd { font-size: 16px; }
 }
