@@ -46,8 +46,8 @@ export const TERMS: Record<string, Term> = {
 
 export const LIMITS: Record<City, { text: string; sources: Source[] }> = {
   'San Antonio': {
-    text: 'Members can serve eight years. Terms used to be two years long. Voters made them four years in 2024, and terms already served still count. Council later moved the next election to November 2029, with the new term starting that December.',
-    sources: [s('City voter guide', 'https://www.sa.gov/files/assets/main/v/1/occ/documents/voter-information-guide.pdf'), s('Resolution 2025-12-18-0048R', 'https://webapp9.sanantonio.gov/FileNetArchive/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D.pdf')],
+    text: 'Members can serve eight years. Terms used to be two years long. Voters made them four years in 2024, and terms already served still count. Time as mayor is counted separately. Council later moved the next election to November 2029, with the new term starting that December.',
+    sources: [s('City charter, Section 20', 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH_ARTIIIMUEL'), s('Resolution 2025-12-18-0048R', 'https://webapp9.sanantonio.gov/FileNetArchive/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D.pdf')],
   },
   Austin: {
     text: 'Members can win two four-year terms in a row. To run for a third, they need signatures from 5% of the voters they represent. Finishing more than two years of someone else’s term counts as one. Where it’s unclear how a term counts, the page says so.',
