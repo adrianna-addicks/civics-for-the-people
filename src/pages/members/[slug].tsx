@@ -5,6 +5,7 @@ import { CityName } from '../../components/CityName'
 import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
 import { MemberVote } from '../../components/MemberVote'
+import { Takeaways } from '../../components/Takeaways'
 import { Sources } from '../../components/Sources'
 import { byCity, called, data, districtNumber, districtPath, fullName, meetings, membersOf, seatLabel, sharedVotes, slug, strength, type Position } from '../../lib/council'
 
@@ -29,6 +30,8 @@ export default function Member({ id }: { id: string }) {
         <Card member={m} link={false} />
       </div>
       {m.status && <div className="status"><p>{m.status}</p>{m.statusSource && <Sources items={[m.statusSource]} />}</div>}
+
+      <section aria-label="What to know"><Takeaways id={id} level="h2" /></section>
 
       <section aria-labelledby="part">
         <h2 id="part">Taking part</h2>

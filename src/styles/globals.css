@@ -188,9 +188,6 @@ header + section { margin-top: 64px; }
 #follow { scroll-margin-top: 16px; }
 .people { gap: 0 20px; }
 .people button { min-height: 44px; }
-.finding { max-width: 60ch; margin-top: 20px; }
-.finding .big-line { font-size: 24px; font-weight: 900; line-height: 1.3; }
-.finding p + p { margin-top: 6px; }
 .path-head { display: grid; grid-template-columns: 110px 110px; gap: 20px; width: 240px; margin-top: 28px; font-size: 14px; font-weight: 700; line-height: 1.2; text-align: center; align-items: end; }
 .path { margin-top: 8px; list-style: none; }
 .path li { display: grid; grid-template-columns: 240px minmax(0, 1fr) minmax(0, 0.85fr); column-gap: 32px; }
@@ -776,7 +773,6 @@ main > .band:first-child h1 .slab { line-height: 1; }
   .thumbs { display: flex; margin: 0 -16px; padding: 0 16px 8px; overflow-x: auto; }
   .thumbs button { flex: 0 0 124px; }
   .people { gap: 0 18px; }
-  .finding .big-line { font-size: 21px; }
   .path-head { grid-template-columns: 1fr 1fr; gap: 8px; width: 116px; font-size: 12px; }
   .path li { grid-template-columns: 92px minmax(0, 1fr); column-gap: 14px; }
   .track { grid-row: 1 / 3; }
@@ -913,3 +909,28 @@ main > .band:first-child h1 .slab { line-height: 1; }
 .pick .pickmap path:hover { fill: var(--orange); }
 .district-head path.here { fill: var(--city); }
 .cover h1 span { display: inline-block; }
+/* What to know about one member */
+.take { max-width: 1072px; margin-top: 24px; padding: 26px 28px 22px; background: #fff; border: 5px solid var(--ink); box-shadow: 10px 10px 0 var(--yellow); }
+.take .take-head { font: italic 900 clamp(28px, 4vw, 44px)/1 var(--display); letter-spacing: -0.01em; text-transform: uppercase; }
+.take-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 44px; margin-top: 22px; }
+.take-sub { padding-bottom: 8px; font: italic 900 22px/1.1 var(--display); border-bottom: 4px solid var(--ink); }
+.take ul { list-style: none; }
+.take li { padding: 11px 0; font-size: 18px; line-height: 1.4; border-bottom: 1px solid var(--ink); }
+.take li:last-child { border-bottom: 0; }
+.take-cols > div:first-child li { display: grid; grid-template-columns: 74px 1fr; gap: 12px; align-items: start; }
+.take .dots li { position: relative; padding-left: 22px; }
+.take .dots li::before { content: ''; position: absolute; left: 0; top: 19px; width: 10px; height: 10px; background: var(--ink); }
+.take li b { padding: 3px 4px 4px; font: italic 900 18px/1.1 var(--display); text-align: center; border: 3px solid var(--ink); }
+.take li em { display: block; margin-top: 3px; font-size: 16px; font-style: normal; color: var(--quiet); }
+.take .say-yes { color: #fff; background: var(--ink); }
+.take .say-no { background: #fff; }
+.take .say-none { font-family: inherit; font-size: 13px; font-style: normal; font-weight: 700; line-height: 1.15; border: 0; padding: 3px 0; text-align: left; }
+.take-foot { margin-top: 14px; }
+.take-foot button { min-height: 48px; padding: 0 22px; font-weight: 800; color: var(--ink); background: var(--orange); border: 4px solid var(--ink); }
+.take-foot button:hover { background: var(--yellow); }
+.take .note { margin-top: 12px; max-width: 80ch; }
+.path-title { margin-top: 56px; font: italic 900 30px/1 var(--display); text-transform: uppercase; }
+@media (max-width: 760px) {
+  .take { padding: 20px 16px 16px; box-shadow: 6px 6px 0 var(--yellow); }
+  .take-cols { grid-template-columns: 1fr; }
+}

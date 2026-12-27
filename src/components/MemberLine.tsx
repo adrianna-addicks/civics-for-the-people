@@ -1,4 +1,5 @@
-import { agreement, called, describe, formatDate, fullName, kindOf, seatVote, type Official, type Vote } from '../lib/council'
+import { called, describe, formatDate, kindOf, seatVote, type Official, type Vote } from '../lib/council'
+import { Takeaways } from './Takeaways'
 
 interface Props {
   members: Official[]; votes: Vote[]; selected: string | null
@@ -27,26 +28,16 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen }: Props
   const rows = [...votes].sort((a, b) => a.date.localeCompare(b.date))
   const lanes = rows.map((v) => lane(v, person.id))
 
-  // Ranked by how many times, not by percentage, so missing votes cannot push someone to the top.
-  const others = members.filter((m) => m.id !== person.id).map((m) => ({ id: m.id, ...agreement(person.id, m.id, votes) }))
-  const most = Math.max(...others.map((o) => o.same))
-  const closest = others.filter((o) => o.same === most)
-  const took = rows.filter((v) => kindOf(v.votes[person.id]) !== 'absent').length
-
   return (
     <section aria-labelledby="follow">
       <h2 id="follow">Follow one member</h2>
-      <p className="lede">When members disagree, where does this member land, who is with them, and why? The line runs left when their side won, right when it lost, and down the middle when they took no side.</p>
+      <p className="lede">Pick someone. Start with what to know, then see every vote behind it.</p>
       <div className="topics people" role="group" aria-label="Member">
         {members.map((m) => <button key={m.id} aria-pressed={m.id === person.id} onClick={() => onSelect(m.id)}>{called(m.id)}</button>)}
       </div>
-      <div className="finding" aria-live="polite">
-        <p className="big-line">When members disagreed, {fullName(person)} most often stood with {list(closest.map((o) => called(o.id)))}.</p>
-        <p>
-          {closest.length > 1 ? 'Each' : called(closest[0].id)} voted the same way as {called(person.id)} on {most} of the {took} votes {called(person.id)} took part in.{' '}
-          These are {rows.length} votes where members disagreed, not a full record. Most council votes are unanimous.
-        </p>
-      </div>
+      <div aria-live="polite"><Takeaways id={person.id} /></div>
+      <h3 className="path-title">Every vote, in order</h3>
+      <p className="lede">The line runs left when {called(person.id)}’s side won, right when it lost, and down the middle when they took no side.</p>
       <div className="path-head" aria-hidden="true"><span>Their side won</span><span>Their side lost</span></div>
       <ol className="path">
         {rows.map((v, i) => {

@@ -4,6 +4,7 @@ import { CityName } from '../../components/CityName'
 import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
 import { MemberVote } from '../../components/MemberVote'
+import { Takeaways } from '../../components/Takeaways'
 import { byCity, CITIES, cityClass, districtNumber, districtPath, fullName, meetings, membersOf, seatVote, slug, type City } from '../../lib/council'
 import { MAPS } from '../../lib/districts'
 import { LOOKUP } from '../../lib/links'
@@ -27,6 +28,8 @@ export default function District({ city, n }: { city: City; n: number }) {
           {districts.map((d, i) => <path key={i} className={i + 1 === n ? 'here' : undefined} d={d.shape} />)}
         </svg>
       </div>
+
+      <section aria-label="What to know"><Takeaways id={member.id} level="h2" /></section>
 
       <section aria-labelledby="seat">
         <h2 id="seat">How this seat voted</h2>
