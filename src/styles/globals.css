@@ -1095,3 +1095,4 @@ button.link { padding: 6px 0; font: inherit; font-weight: 700; color: var(--ink)
 @media (min-width: 761px) {
   .differ thead th { position: sticky; top: 0; z-index: 2; padding: 12px 20px 12px 0; background: #fff; box-shadow: 0 4px 0 var(--ink); }
 }
+@media (min-width: 761px) { .cover h1 { margin: 44px -22px 0; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.2; } }

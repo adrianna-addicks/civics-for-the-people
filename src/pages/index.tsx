@@ -41,7 +41,7 @@ export default function Home() {
       <div className="band cover">
         <div className="cover-art">
           <figure><Link href="/votes#san-antonio" aria-label="See San Antonio’s vote maps"><Sticker city="San Antonio" /><span className="map-name">San Antonio</span></Link></figure>
-          <h1><span>Oh, you just stumbled in?</span> <span>Stay. Learn something.</span></h1>
+          <h1><span>Oh, you just stumbled in?</span> <span>You’re here now.</span> <span>Might as well learn something.</span></h1>
           <figure><Link href="/votes#austin" aria-label="See Austin’s vote maps"><Sticker city="Austin" /><span className="map-name">Austin</span></Link></figure>
         </div>
         <h2><Link href="/patterns"><span className="say yes">Yes.</span> <span className="say no">No.</span> <span className="say what">Wait,&nbsp;What?</span></Link></h2>
