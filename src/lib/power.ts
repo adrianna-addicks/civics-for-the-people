@@ -5,6 +5,7 @@ export const STAFF = s('San Antonio charter, Articles III to V', 'https://librar
 export const CODE = s('San Antonio charter, Article II, City Council', 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH_ARTIICICO')
 const AUG26 = s('Austin charter draft, July 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478217')
 export const ATX2 = s('Austin charter, Article II, The Council', 'https://library.municode.com/tx/austin/codes/code_of_ordinances?nodeId=CH_ARTIITHCO')
+export const ATX5 = s('Austin charter, Article V, city manager', 'https://library.municode.com/tx/austin/codes/code_of_ordinances?nodeId=CH_ARTVADOR_S1THMA')
 export const ATX = s('Austin charter text, 2023 city copy', 'https://services.austintexas.gov/edims/document.cfm?id=426975')
 const FOX = s('Fox 7 Austin, Nov. 2026', 'https://www.fox7austin.com/news/2026-election-which-city-austin-propositions-passed-failed')
 const CLERK = s('Austin City Clerk, History of Council', 'https://www.austintexas.gov/clerk/programs/history-council')
@@ -23,6 +24,7 @@ export const DIFFER: [question: string, sa: string, austin: string][] = [
   ['Who draws the districts?', 'Council draws its own.', 'A commission of residents. Council can’t change its map.'],
   ['Who hires the city manager?', 'Council. It takes at least 67%, which is 8 of 11 votes.', 'Council, by majority. That is 6 of 11 votes.'],
   ['Who fires the city manager?', 'Council, by majority. The manager can ask for a public hearing first.', 'Council, by majority. After six months on the job, the manager can demand a hearing first.'],
+  ['Can a council member become city manager?', 'Never, even after leaving council.', 'Not until two years after their term ends.'],
   ['Who picks the city attorney?', 'The city manager recommends someone, and council confirms. The city manager can fire the attorney.', 'Council. Voters took this job away from the city manager in November 2026.'],
   ['Who can call a special meeting?', 'The mayor, the city manager or any three council members.', 'The mayor or any two council members.'],
   ['Who can fire the city auditor?', 'Council, by majority, at any time.', 'Council, by majority, every five years. Sooner takes three-fourths of council.'],
@@ -79,7 +81,7 @@ export const EVERYONE: Record<City, Source[]> = {
   Austin: [CLERK, s('Austin City Clerk, History of Mayors', 'https://www.austintexas.gov/clerk/programs/history-mayors')],
 }
 const CANVASS = s('Austin council transcript, official 2026 vote count', 'https://services.austintexas.gov/edims/document.cfm?id=485664')
-export const DIFFER_SOURCES = [CODE, STAFF, ATX2, ATX, AUG26, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
+export const DIFFER_SOURCES = [CODE, STAFF, ATX2, ATX5, ATX, AUG26, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
 export const SHELVED = s('Community Impact, Oct. 2026', 'https://communityimpact.com/east-austin/election/what-austin-voters-need-to-know-about-10-ballot-propositions-from-bonds-to-charter-changes/')
 export const CHARTERS: Record<City, string> = { 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
 
