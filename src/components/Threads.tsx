@@ -95,7 +95,7 @@ function Reading({ members, all, counted, topic, threshold }: { members: Officia
       const against = members.filter((m) => !top.includes(m.id) && counted.every((v) => { const mine = v.votes[m.id], theirs = v.votes[top[0]]; return (mine === 'yes' && theirs === 'no') || (mine === 'no' && theirs === 'yes') }))
       if (against.length) points.push(`${list(against.map((m) => called(m.id)))} voted against them every time.`)
     }
-    if (sets.length > 1) points.push(sets.length === 2 ? `So did a second group: ${list(sets[1].map(called))}.` : `${sets.length - 1} other groups did too. The largest is ${list(sets[1].map(called))}.`)
+    if (sets.length > 1) points.push(sets.length === 2 ? `A second group also voted alike that often: ${list(sets[1].map(called))}.` : `${sets.length - 1} other groups also voted alike that often. The largest is ${list(sets[1].map(called))}.`)
     if (topic) {
       const spread = top.flatMap((a, i) => top.slice(i + 1).map((b) => ({ a, b, ...agreement(a, b, all) }))).sort((x, y) => x.rate - y.rate)[0]
       if (spread.rate < 0.6) points.push(`That does not hold on everything. Across all subjects, ${called(spread.a)} and ${called(spread.b)} matched on only ${spread.same} of ${spread.shared} votes.`)
