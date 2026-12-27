@@ -75,8 +75,8 @@ export default function Votes() {
           <div className="about">
             <p>
               {sa
-                ? 'A vote is listed when members disagreed on the arena, the budget, data centers, the censure of the mayor or immigration, and a named roll call could be found.'
-                : 'A vote is listed when members disagreed on the budget, borrowing, housing, development or 911 dispatch, and a named roll call could be found.'}
+                ? 'A vote is listed when members disagreed on the arena, the budget, council rules, data centers, housing, the censure of the mayor or immigration, and a named roll call could be found.'
+                : 'A vote is listed when members disagreed on the budget, borrowing, council rules, housing, development or 911 dispatch, and a named roll call could be found.'}
               {' '}Votes at one meeting on the same subject with the same yes and no votes are listed once. Not every such vote has been added yet.
             </p>
             <p>

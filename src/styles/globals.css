@@ -72,7 +72,7 @@ header + section { margin-top: 64px; }
 .roll { width: 100%; margin-top: 12px; border-collapse: collapse; table-layout: fixed; }
 .roll th { font-weight: 400; text-align: left; }
 .roll .what { width: 300px; }
-.roll .result { width: 104px; padding-left: 14px; font-size: 15px; white-space: nowrap; }
+.roll .result { width: 104px; padding-left: 14px; font-size: 15px; }
 .roll thead th { position: sticky; top: 0; z-index: 1; background: var(--paper); vertical-align: bottom; }
 .who button { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; width: 100%; padding: 10px 0 8px; }
 .who .name { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 15px; line-height: 1.2; white-space: nowrap; }
@@ -866,3 +866,4 @@ main > .band:first-child h1 .slab { line-height: 1; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 @media (forced-colors: active) { .mark::before { forced-color-adjust: none; } }
+.agenda .plain + p { margin-top: 14px; }

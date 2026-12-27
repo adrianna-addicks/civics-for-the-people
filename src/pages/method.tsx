@@ -40,9 +40,9 @@ export default function Method() {
 
       <section aria-labelledby="choose">
         <h2 id="choose">How votes are chosen</h2>
-        <p>San Antonio votes are listed when members disagreed on the arena, the budget, data centers, the censure of the mayor or immigration, and a named roll call could be found. Austin votes are listed when members disagreed on the budget, borrowing, housing, development or 911 dispatch.</p>
-        <p>Votes at one meeting on the same subject with the same yes and no votes are listed once. San Antonio’s {sa.length} votes come from only {meetings(sa)} meetings, so they are not {sa.length} independent tests of anything.</p>
-        <p>Known gaps: two arena contracts passed 10–1 on May 7, 2026. The full roll calls have not been pulled, so they are not counted among the votes.</p>
+        <p>San Antonio votes are listed when members disagreed on the arena, the budget, council rules, data centers, housing, the censure of the mayor or immigration, and a named roll call could be found. Austin votes are listed when members disagreed on the budget, borrowing, council rules, housing, development or 911 dispatch.</p>
+        <p>Votes at one meeting on the same subject with the same yes and no votes are listed once. Votes on how to run a meeting, such as ending debate, are not listed. San Antonio’s {sa.length} votes come from only {meetings(sa)} meetings, so they are not {sa.length} independent tests of anything.</p>
+        <p>Known gaps: a second arena contract also passed 10–1 on May 7, 2026. Its full roll call has not been pulled, so it is not listed.</p>
         <p>Most council votes are unanimous. Looking only at the ones where they disagreed makes members seem more divided than they usually are.</p>
       </section>
 

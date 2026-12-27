@@ -46,7 +46,8 @@ export const seatVote = (v: Vote, id: string): Position => (v.temporary?.holds =
 
 export const kindOf = (p: Position) => (took(p) ? p : 'absent') as 'yes' | 'no' | 'abstain' | 'absent'
 
-export const result = (v: Vote) => `${v.passed ? 'Passed' : 'Failed'} ${v.tally.yes}\u2060–\u2060${v.tally.no}`
+/** A vote can fail with more yes than no votes, so those also say how many abstained. */
+export const result = (v: Vote) => `${v.passed ? 'Passed' : 'Failed'} ${v.tally.yes}\u2060–\u2060${v.tally.no}${!v.passed && v.tally.yes > v.tally.no && v.tally.abstain ? `, ${v.tally.abstain} abstained` : ''}`
 
 /** The magazine headline. The plain title is always shown with it. */
 export const headline = (v: Vote) => (headlines as Record<string, string>)[v.id] ?? v.title

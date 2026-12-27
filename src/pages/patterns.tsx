@@ -5,7 +5,7 @@ import { PairCard } from '../components/PairCard'
 import { Pattern } from '../components/Pattern'
 import { Sources } from '../components/Sources'
 import { CITIES, data, formatDate, result, type Vote } from '../lib/council'
-import { ACROSS, AFTER, KIND, PAIRS, type Kind } from '../lib/links-between'
+import { ACROSS, AFTER, AGENDA, KIND, PAIRS, type Kind } from '../lib/links-between'
 
 const find = (id: string) => data.votes.find((v) => v.id === id) as Vote
 const KINDS = Object.keys(KIND) as Kind[]
@@ -57,16 +57,34 @@ export default function Patterns() {
         <p className="note">“Not on file” means nothing was found yet. It does not mean the city did nothing.</p>
       </section>
 
+      <section aria-labelledby="agenda">
+        <h2 id="agenda">Can they go around the mayor?</h2>
+        <p className="lede">Yes, in both cities. If the mayor has not put something on the agenda, council members have a way to do it themselves.</p>
+        <div className="two">
+          {AGENDA.map((a) => (
+            <div key={a.city} className="panel agenda">
+              <h3>{a.city}</h3>
+              <p className="verdict">{a.who}</p>
+              <p>{a.text}</p>
+              <p><strong>{a.count}</strong></p>
+              {a.votes.length > 0 && <><p>Votes on this site that started this way:</p><ul className="plain">{a.votes.map((id) => <li key={id}><Link href={`/decisions/${id}`}>{find(id).title}</Link>, {result(find(id)).toLowerCase()}</li>)}</ul></>}
+              <Sources items={a.sources} />
+            </div>
+          ))}
+        </div>
+        <p className="note">The counts show how often San Antonio members used the memo, not why. Without an Austin count, this cannot say which council does it more.</p>
+      </section>
+
       <section aria-labelledby="across" className="band across">
         <h2 id="across">San Antonio next to Austin</h2>
         <ul>
           {ACROSS.map((x) => (
             <li key={x.subject} className="panel">
               <h3>{x.subject}</h3>
-              <p className="verdict">{x.same ? 'Same answer' : 'Opposite answers'}</p>
+              <p className="verdict">{x.same === null ? 'Not a clean match' : x.same ? 'Same answer' : 'Opposite answers'}</p>
               <div className="two">
                 {([['San Antonio', x.sa], ['Austin', x.au]] as const).map(([c, side]) => (
-                  <div key={c}><h4>{c}</h4><p>{side.text}</p><p className="date"><Link href={`/decisions/${side.vote}`}>{find(side.vote).title}</Link>. {result(find(side.vote))}.</p></div>
+                  <div key={c}><h4>{c}</h4><p>{side.text}</p>{side.vote && <p className="date"><Link href={`/decisions/${side.vote}`}>{find(side.vote).title}</Link>. {result(find(side.vote))}.</p>}{side.record && <Sources items={[side.record]} />}</div>
                 ))}
               </div>
               <p className="note">{x.note}</p>
