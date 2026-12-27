@@ -9,7 +9,8 @@ export function Deck() {
   const members = [...membersOf(city)].sort((x, y) => districtNumber(x) - districtNumber(y))
   return (
     <>
-      <p className="lede">They work for you. Ten represent a district, and {fullName(members[0])} is elected by the whole city. Each has one vote. The numbers count {byCity(city).length} votes where {city}’s members disagreed. “Other” means abstained, recused, away or not yet in the seat.</p>
+      <p className="lede">{city} is divided into 10 districts. Each district elects its own council member, and the whole city elects {fullName(members[0])}. That makes 11 people, with one vote each.</p>
+      <p className="lede">Each card shows how that person voted the {byCity(city).length} times members disagreed. “Other” means they did not vote yes or no. Tap a card to see each vote.</p>
       <div className="switch" role="group" aria-label="City">
         {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => setCity(c)}>{c}</button>)}
       </div>

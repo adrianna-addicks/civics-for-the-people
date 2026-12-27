@@ -68,7 +68,7 @@ export default function Home() {
       </section>
 
       <section aria-labelledby="seats" className="band lineup">
-        <h2 id="seats">Collect All Eleven</h2>
+        <h2 id="seats">Meet Your Council</h2>
         <Deck />
       </section>
 
