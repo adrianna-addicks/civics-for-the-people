@@ -7,7 +7,7 @@ import { data, formatDate } from '../lib/council'
 export const SITE = 'https://www.civicsforthepeople.org'
 export const EMAIL = 'hello@civicsforthepeople.org'
 
-const NAV = [['/districts', 'Districts'], ['/decisions', 'Decisions'], ['/votes', 'Vote maps'], ['/patterns', 'Patterns'], ['/quiz', 'Quiz'], ['/method', 'How we know']]
+const NAV = [['/districts', 'Districts'], ['/decisions', 'Decisions'], ['/votes', 'Vote maps'], ['/patterns', 'Patterns'], ['/power', 'Who runs it'], ['/quiz', 'Quiz'], ['/method', 'How we know']]
 
 interface Props { title: string; description: string; path: string; image?: string; children: ReactNode; className?: string }
 

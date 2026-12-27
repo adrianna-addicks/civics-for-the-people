@@ -58,6 +58,7 @@ export default function Home() {
         <h2 id="mayors">How often does each mayor get outvoted?</h2>
         <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
         <p className="note">Counts only the votes on this site, where members disagreed. San Antonio’s go back to June 2025 and Austin’s are nearly all from 2026, on different subjects, so compare with care. Most of the time, everyone votes the same way. <Link href="/patterns">See who matches and who doesn’t</Link></p>
+        <p><Link href="/power">Why a mayor can be outvoted: who runs each city</Link></p>
       </section>
 
       <section aria-labelledby="pairs">

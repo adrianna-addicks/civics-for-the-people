@@ -1022,3 +1022,47 @@ details.about-record { margin-top: 64px; }
   .stats.terms { grid-template-columns: 1fr 1fr; }
   .stats.terms dd { font-size: 21px; white-space: normal; }
 }
+/* Who runs the city */
+.chain { max-width: 900px; margin-top: 26px; list-style: none; }
+.chain li { position: relative; padding: 18px 22px 20px; background: #fff; border: 5px solid var(--ink); }
+.chain li + li { margin-top: 40px; }
+.chain li + li::before { content: ''; position: absolute; left: 34px; top: -34px; border: 14px solid transparent; border-top: 20px solid var(--ink); border-bottom: 0; }
+.chain h3, .cans h3 { font: italic 900 30px/1 var(--display); text-transform: uppercase; }
+.chain p { max-width: 62ch; margin-top: 8px; font-size: 18px; line-height: 1.4; }
+.chain .has-seats { background: var(--sky); }
+.seats11 { display: grid; grid-template-columns: 2fr repeat(10, 1fr); gap: 6px; margin-top: 16px; }
+.seats11 span { display: grid; place-items: center; height: 46px; background: #fff; border: 3px solid var(--ink); font: italic 900 17px/1 var(--display); }
+.seats11 .m { color: #fff; background: var(--ink); }
+.cans { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 900px; margin-top: 26px; }
+.cans > div { padding: 18px 22px 20px; background: var(--yellow); border: 5px solid var(--ink); }
+.cans > .cant { color: #fff; background: var(--ink); }
+.cans ul { margin-top: 10px; list-style: none; }
+.cans li { padding: 9px 0; font-size: 19px; font-weight: 700; line-height: 1.3; border-top: 2px solid currentColor; }
+.differ { width: 100%; max-width: 1072px; margin-top: 26px; border-collapse: collapse; }
+.differ th, .differ td { padding: 14px 20px 14px 0; text-align: left; vertical-align: top; font-size: 17px; line-height: 1.4; }
+.differ tr { border-bottom: 2px solid var(--ink); }
+.differ tbody th { width: 28%; font-size: 19px; font-weight: 800; line-height: 1.25; }
+.differ td { width: 36%; }
+.parts.two { grid-template-columns: 1fr 1fr; max-width: 480px; }
+.years { max-width: 900px; margin-top: 30px; list-style: none; }
+.years li { display: grid; grid-template-columns: 150px 1fr; gap: 24px; padding: 20px 0 22px; border-top: 3px solid var(--ink); }
+.years b { height: fit-content; padding: 4px 8px 7px; font: italic 900 36px/1 var(--display); text-align: center; background: var(--city); border: 4px solid var(--ink); }
+.years h3 { font: italic 900 25px/1.1 var(--display); }
+.years p { max-width: 62ch; margin-top: 6px; font-size: 18px; line-height: 1.45; }
+.years .sources { margin-top: 8px; font-size: 14px; }
+.everyone { max-width: 900px; margin-top: 14px; padding: 18px 22px; border: 5px solid var(--ink); background: var(--city); }
+.everyone h3 { font: italic 900 25px/1.1 var(--display); }
+.everyone .sources, .everyone .sources a { color: var(--ink); }
+@media (max-width: 760px) {
+  .seats11 { grid-template-columns: repeat(6, 1fr); }
+  .seats11 .m { grid-column: span 2; }
+  .cans { grid-template-columns: 1fr; }
+  .differ thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .differ tr, .differ tbody th, .differ td { display: block; width: auto; }
+  .differ tbody th { padding: 16px 0 2px; }
+  .differ td { padding: 6px 0 10px; }
+  .differ td::before { content: attr(data-city); display: block; width: fit-content; margin-bottom: 4px; padding: 1px 8px 2px; font: italic 900 14px/1.3 var(--display); text-transform: uppercase; background: var(--yellow); border: 2px solid var(--ink); }
+  .differ td[data-city='Austin']::before { background: var(--pink); }
+  .years li { grid-template-columns: 1fr; gap: 10px; }
+  .years b { font-size: 28px; width: fit-content; }
+}
