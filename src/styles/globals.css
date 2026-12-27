@@ -1044,10 +1044,10 @@ details.about-record { margin-top: 64px; }
 .differ tbody th { width: 28%; font-size: 19px; font-weight: 800; line-height: 1.25; }
 .differ td { width: 36%; }
 .parts.two { grid-template-columns: 1fr 1fr; max-width: 480px; }
-.years { max-width: 900px; margin-top: 30px; list-style: none; }
+.years { max-width: 900px; margin-top: 0; padding: 0 22px; list-style: none; }
 .years li { display: grid; grid-template-columns: 150px 1fr; gap: 24px; padding: 20px 0 22px; border-top: 3px solid var(--ink); }
 .years b { height: fit-content; padding: 4px 8px 7px; font: italic 900 36px/1 var(--display); text-align: center; background: var(--city); border: 4px solid var(--ink); }
-.years h3 { font: italic 900 25px/1.1 var(--display); }
+.years h4 { font: italic 900 25px/1.1 var(--display); }
 .years p { max-width: 62ch; margin-top: 6px; font-size: 18px; line-height: 1.45; }
 .years .sources { margin-top: 8px; font-size: 14px; }
 .everyone { max-width: 900px; margin-top: 14px; padding: 18px 22px; border: 5px solid var(--ink); background: var(--city); }
@@ -1067,3 +1067,19 @@ details.about-record { margin-top: 64px; }
   .years b { font-size: 28px; width: fit-content; }
 }
 .parts.two { gap: 0; } .parts.two button { width: 100%; margin: 0; }
+
+.era { max-width: 900px; margin-top: 16px; border: 5px solid var(--ink); }
+.era summary { display: flex; align-items: center; gap: 8px 18px; flex-wrap: wrap; padding: 14px 22px 16px; cursor: pointer; background: var(--city); list-style: none; }
+.era summary::-webkit-details-marker { display: none; }
+.era summary::after { content: '+'; margin-left: auto; font: 900 34px/1 var(--display); }
+.era[open] summary::after { content: '–'; }
+.era[open] summary { border-bottom: 5px solid var(--ink); }
+.era summary h3 { font: italic 900 28px/1.05 var(--display); text-transform: uppercase; }
+.era summary span { font-size: 18px; font-weight: 700; }
+.era .years li:first-child { border-top: 0; }
+.era .years b { background: #fff; }
+@media (max-width: 760px) { .era summary { padding: 12px 14px; } .era summary h3 { font-size: 22px; max-width: 12ch; } .era .years { padding: 0 14px; } }
+.era > summary { width: auto; max-width: none; margin: 0; color: var(--ink); text-decoration: none; }
+.era > summary * { color: var(--ink); text-decoration: none; }
+.era > summary::after { text-decoration: none; }
+@media (max-width: 760px) { .era > summary { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; } .era > summary h3 { max-width: none; } .era > summary span { grid-row: 2; } .era > summary::after { grid-column: 2; grid-row: 1 / 3; } }

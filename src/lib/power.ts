@@ -10,6 +10,8 @@ const LIBRARY = s('Austin Public Library, city records guide', 'https://library.
 const COURT = s('Overton v. City of Austin, federal appeals court, 1989', 'https://law.resource.org/pub/us/case/reporter/F2/871/871.F2d.529.87-1805.html')
 const STATESMAN = s('Austin American-Statesman archive', 'https://www.statesman.com/story/news/local/2018/08/08/from-the-archives-austin-faces-ghost-of-racial-history-in-city-council-contest/9977124007/')
 const TSHA = 'https://www.tshaonline.org/'
+const TEJANO = s('Texas State Historical Association, Tejano politics', TSHA + 'handbook/entries/tejano-politics')
+const COFFEE = s('Antonio Coffee, citing the Béxar Archives', 'https://theantoniocoffee.com/2020/04/governors-and-the-cabildo-clash-in-spanish-san-antonio/')
 const ALCALDES = s('City of San Antonio, mayors and alcaldes', 'https://www.sa.gov/Directory/Departments/OCC/Archives-Records/History/Mayors')
 const MYSA = s('MySA, 2015', 'https://www.mysanantonio.com/opinion/commentary/article/Bumpy-road-to-city-s-current-form-of-government-6223668.php')
 const CI21 = s('Community Impact, May 2021', 'https://communityimpact.com/austin/central-austin/city-county/2021/05/01/austin-may-1-election-see-the-results-from-all-eight-propositions/')
@@ -28,11 +30,16 @@ export interface Moment { year: string; head: string; text: string; sources: Sou
 
 export const HISTORY: Record<City, Moment[]> = {
   'San Antonio': [
-    { year: '1731', head: 'Texas’s first city government', text: 'Families from the Canary Islands settle San Fernando de Béxar, now San Antonio. On orders from Spain, the local captain appoints a council, called a cabildo. The council picks Juan Leal Goraz as alcalde, part mayor and part judge.', sources: [s('Texas State Historical Association', TSHA + 'handbook/entries/canary-islanders'), s('UTSA Institute of Texan Cultures', 'https://rrpress.utsa.edu/server/api/core/bitstreams/0de5f9de-9f2c-403f-bc83-51dd692ba1c7/content')] },
+    { year: '1731', head: 'Texas’s first city government', text: 'Families from the Canary Islands settle San Fernando de Béxar, now San Antonio. On orders from Spain, the local captain appoints a council, called a cabildo. All of its first members are Canary Islanders. The council picks Juan Leal Goraz as alcalde, part mayor and part judge.', sources: [s('Texas State Historical Association', TSHA + 'handbook/entries/canary-islanders'), s('UTSA Institute of Texan Cultures', 'https://rrpress.utsa.edu/server/api/core/bitstreams/0de5f9de-9f2c-403f-bc83-51dd692ba1c7/content')] },
+    { year: '1773', head: 'Council says no to the governor', text: 'Governor Ripperda orders council members to help rebuild the jail and barracks. They refuse, and he suspends them. Spain’s viceroy in Mexico puts them back. When a later governor makes a similar demand in 1785, he jails them, and that time the council loses.', sources: [COFFEE] },
+    { year: '1790', head: 'A fight over self-dealing', text: 'Members had voted for their own successors, and three were set to keep their seats. Governor Pacheco throws out the result, fines them and orders a new election. They refuse, and two members travel to Mexico to appeal. No record of the ruling has turned up, but both are back on council the next year.', sources: [COFFEE] },
+    { year: '1811', head: 'Revolt, then a junta', text: 'The town’s alcaldes, worried about losing their troops, back a retired captain, Juan Bautista de las Casas. He arrests the governor in January. In March, leading residents elect a 12-member junta, arrest Casas and return the town to Spain. The town is raised to the rank of city.', sources: [s('Texas State Historical Association, Casas Revolt', TSHA + 'handbook/entries/casas-revolt'), s('Juan Zambrano', TSHA + 'handbook/entries/zambrano-juan-jose-manuel-vicente'), s('San Fernando de Béxar', TSHA + 'handbook/entries/san-fernando-de-bexar')] },
+    { year: '1820', head: 'Council seats go to a vote', text: 'San Antonio remakes its council to follow a new Spanish constitution. It ends lifetime seats and calls for elections. Only a small share of men can vote.', sources: [s('Texas State Historical Association, ayuntamientos', TSHA + 'handbook/entries/ayuntamiento'), s('Texas State University library', 'https://digital.library.txst.edu/server/api/core/bitstreams/e0be5c1a-f217-4eba-ab94-834401f2bc36/content')] },
     { year: '1827', head: 'Mexico’s rules', text: 'Under Mexico, the council is called an ayuntamiento. A new state constitution says the alcalde must change every year, along with half the council. Members must be able to read and write and must have lived in the area three years.', sources: [s('Constitution of Coahuila and Texas, 1827', 'https://tarlton.law.utexas.edu/constitutions/coahuila-texas-1827-eng/title-2-executive-power')] },
     { year: '1834', head: 'Juan Seguín leads', text: 'Juan Seguín serves as alcalde. He goes on to fight for Texas independence and returns as mayor in 1841.', sources: [ALCALDES, s('Texas State Library', 'https://www.tsl.texas.gov/treasures/giants/seguin/seguin-01')] },
-    { year: '1837', head: 'A mayor and council', text: 'San Antonio becomes a city of the Republic of Texas, and John W. Smith is its first mayor. A mayor and council run it for the next 77 years.', sources: [MYSA, ALCALDES, s('City financial report, 2023', 'https://sanantonio.gov/Portals/0/Files/Finance/FY2023-AnnualComprehensiveFinancialReport.pdf')] },
+    { year: '1837', head: 'A mayor and council', text: 'San Antonio becomes a city of the Republic of Texas, and John W. Smith is its first mayor. Most members of the first council are Mexican American. A mayor and council run the city for the next 77 years.', sources: [TEJANO, MYSA, ALCALDES, s('City financial report, 2023', 'https://sanantonio.gov/Portals/0/Files/Finance/FY2023-AnnualComprehensiveFinancialReport.pdf')] },
     { year: '1842', head: 'Mayor Seguín is forced out', text: 'Rivals accuse Mayor Seguín of siding with Mexico. He resigns in April and flees with his family. San Antonio does not have another Mexican American mayor for 139 years.', sources: [s('Texas State Library', 'https://www.tsl.texas.gov/treasures/giants/seguin/somervell-houston-1.html'), s('KSAT, 2021', 'https://ksat.com/news/local/2021/04/08/did-you-know-the-first-city-council-in-texas-was-created-in-san-antonio')] },
+    { year: '1845', head: 'Mexican Americans lose their place', text: 'By 1845, Mexican Americans no longer hold most council seats. Of the 541 aldermen who serve from 1837 to 1904, 92 are Mexican American, and all but seven of those serve before 1867. That does not start to change much until the 1950s.', sources: [TEJANO] },
     { year: '1915', head: 'Commissioners take over', text: 'The city switches to a commission. It lasts until 1951.', sources: [MYSA] },
     { year: '1951', head: 'Voters hire a manager', text: 'Voters approve today’s charter by about 2 to 1. Nine council members, all elected citywide, pick the mayor from among themselves and hire a city manager.', sources: [MYSA] },
     { year: '1954', head: 'Recall and turnover', text: 'The mayor fires the second city manager in two years. Facing recall petitions, he and other members resign. Six replacements who were never elected take seats.', sources: [MYSA] },
@@ -68,3 +75,24 @@ export const EVERYONE: Record<City, Source[]> = {
   Austin: [CLERK, s('Austin City Clerk, History of Mayors', 'https://www.austintexas.gov/clerk/programs/history-mayors')],
 }
 export const DIFFER_SOURCES = [GUIDE, ATX, FOX]
+
+/** Timelines are grouped so nobody faces one long scroll. Each era starts at the year given. */
+export const ERAS: Record<City, { from: string; name: string }[]> = {
+  'San Antonio': [
+    { from: '1731', name: 'Under Spain' },
+    { from: '1827', name: 'Under Mexico' },
+    { from: '1837', name: 'Mayors, aldermen, commissioners' },
+    { from: '1951', name: 'Everyone elected citywide' },
+    { from: '1977', name: 'Ten districts' },
+  ],
+  Austin: [
+    { from: '1839', name: 'Mayors and aldermen' },
+    { from: '1909', name: 'Everyone elected citywide' },
+    { from: '2012', name: 'Ten districts' },
+  ],
+}
+export const erasOf = (city: City) => {
+  const all = HISTORY[city]
+  const at = ERAS[city].map((e) => all.findIndex((m) => m.year === e.from))
+  return ERAS[city].map((e, i) => ({ ...e, moments: all.slice(at[i], at[i + 1]) }))
+}

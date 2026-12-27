@@ -4,7 +4,7 @@ import { CityName } from '../components/CityName'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
 import { CITIES, cityClass, slug, type City } from '../lib/council'
-import { ATX, CODE, DIFFER, DIFFER_SOURCES, EVERYONE, GUIDE, HISTORY } from '../lib/power'
+import { ATX, CODE, DIFFER, DIFFER_SOURCES, erasOf, EVERYONE, GUIDE } from '../lib/power'
 
 export default function Power() {
   const [city, setCity] = useState<City>('San Antonio')
@@ -32,8 +32,8 @@ export default function Power() {
           <div><h3>Can</h3><ul><li>Run council meetings</li><li>Vote, once, like everyone else</li><li>Call a special meeting</li></ul></div>
           <div className="cant"><h3>Can’t</h3><ul><li>Veto what council passes</li><li>Pass anything without five more votes</li><li>Hire or fire department heads</li><li>Give orders to city staff</li></ul></div>
         </div>
-        <p className="lede">Austin’s charter says outright that the mayor has no veto. San Antonio’s doesn’t give the mayor one. <Link href="/#mayors">See how often each mayor gets outvoted</Link>.</p>
-        <Sources items={[GUIDE, CODE, ATX]} />
+        <p className="lede">Austin’s charter says outright that the mayor has no veto. San Antonio’s doesn’t give the mayor one. Austin’s also puts the mayor in charge of meetings. San Antonio’s mayor runs them too, but the charter’s section on the mayor doesn’t mention it. <Link href="/#mayors">See how often each mayor gets outvoted</Link>.</p>
+        <Sources items={[GUIDE, CODE, ATX, { label: 'Wikipedia, mayors of San Antonio', url: 'https://en.wikipedia.org/wiki/List_of_mayors_of_San_Antonio' }]} />
       </section>
 
       <section aria-labelledby="differ">
@@ -53,18 +53,20 @@ export default function Power() {
       <section aria-labelledby="history" className={cityClass(city)}>
         <h2 id="history">How each council got here</h2>
         <div className="parts two" role="group" aria-label="City">{CITIES.map((c) => <button key={c} aria-pressed={city === c} onClick={() => { setCity(c); window.history.replaceState(null, '', `#history-${slug(c)}`) }}>{c}</button>)}</div>
-        <ol className="years" aria-label={`History of the ${city} council`}>
-          {HISTORY[city].map((m) => (
-            <li key={m.year}><b>{m.year}</b><div><h3>{m.head}</h3><p>{m.text}</p><Sources items={m.sources} /></div></li>
-          ))}
-        </ol>
+        <p className="lede">Open an era to see what changed.</p>
+        {erasOf(city).map((e, i) => (
+          <details key={`${city}-${e.from}`} className="era" open={i === 0}>
+            <summary><h3>{e.name}</h3><span>{e.moments[0].year}{e.moments.length > 1 && ` to ${e.moments[e.moments.length - 1].year}`}</span></summary>
+            <ol className="years">{e.moments.map((m) => <li key={m.year}><b>{m.year}</b><div><h4>{m.head}</h4><p>{m.text}</p><Sources items={m.sources} /></div></li>)}</ol>
+          </details>
+        ))}
         <div className="everyone"><h3>Everyone who has served</h3><p>The city keeps the full list of names.</p><Sources items={EVERYONE[city]} /></div>
       </section>
 
       <section aria-labelledby="gaps">
         <h2 id="gaps">What this page leaves out</h2>
         <p>This is a summary of each charter, not the whole thing, and it is not legal advice. The San Antonio text comes from the city’s 2024 voter guide, with the changes voters approved. The Austin text is the city’s 2023 copy, with the changes voters approved in 2026.</p>
-        <p>The timelines cover the big turning points, not every election. The years between San Antonio’s first council in 1731 and Mexican rule are thin here.</p>
+        <p>The timelines cover the big turning points, not every election. For San Antonio’s years under Spain, the 1773 and 1790 stories come from a local historian’s reading of the original letters.</p>
         <p>See something wrong or missing? <Link href="/report">Tell us</Link>.</p>
       </section>
     </Layout>
