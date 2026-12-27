@@ -19,7 +19,7 @@ export default function Power() {
         <p className="lede">This is the same in San Antonio and Austin.</p>
         <ol className="chain">
           <li><h3>Voters</h3><p>Elect 10 council members, one per district, and a mayor citywide. Voters also have to approve any change to the charter.</p></li>
-          <li className="has-seats"><h3>Council</h3><p>Eleven people with one vote each. The mayor is one of them. Six votes pass most things.</p>
+          <li className="has-seats"><h3>Council</h3><p>Eleven people with one vote each. The mayor is one of them. Six votes pass most things. An emergency measure, which takes effect right away, needs eight.</p>
             <div className="seats11" role="img" aria-label="Eleven votes. One is the mayor’s.">{Array.from({ length: 11 }, (_, i) => <span key={i} className={i === 0 ? 'm' : undefined}>{i === 0 ? 'Mayor' : ''}</span>)}</div></li>
           <li><h3>City manager</h3><p>Hired by council, not elected. Runs the city day to day, writes the first draft of the budget, and hires and fires department heads.</p></li>
           <li><h3>City departments</h3><p>Police, streets, parks and the rest. They take orders from the city manager. Council members can’t give them any.</p></li>
@@ -33,7 +33,7 @@ export default function Power() {
           <div className="cant"><h3>Can’t</h3><ul><li>Veto what council passes</li><li>Pass anything without five more votes</li><li>Hire or fire department heads</li><li>Give orders to city staff</li></ul></div>
         </div>
         <p className="lede">Austin’s charter says outright that the mayor has no veto. San Antonio’s doesn’t give the mayor one. Austin’s also puts the mayor in charge of meetings. San Antonio’s mayor runs them too, but the charter’s section on the mayor doesn’t mention it. <Link href="/#mayors">See how often each mayor gets outvoted</Link>.</p>
-        <Sources items={[GUIDE, CODE, ATX, { label: 'Wikipedia, mayors of San Antonio', url: 'https://en.wikipedia.org/wiki/List_of_mayors_of_San_Antonio' }]} />
+        <Sources items={[CODE, GUIDE, ATX, { label: 'Wikipedia, mayors of San Antonio', url: 'https://en.wikipedia.org/wiki/List_of_mayors_of_San_Antonio' }]} />
       </section>
 
       <section aria-labelledby="differ">
@@ -67,7 +67,7 @@ export default function Power() {
 
       <section aria-labelledby="gaps">
         <h2 id="gaps">What this page leaves out</h2>
-        <p>This is a summary of each charter, not the whole thing, and it is not legal advice. The San Antonio text comes from the city’s 2024 voter guide, with the changes voters approved. The Austin text is the city’s 2023 copy, with the changes voters approved in 2026. A court stopped a charter vote planned for 2024, so nothing on that ballot took effect then.</p>
+        <p>This is a summary of each charter, not the whole thing, and it is not legal advice. What it says about San Antonio’s council was checked against the current charter on December 27, 2026. The parts on the city manager, recalls and term limits come from the city’s 2024 voter guide, with the changes voters approved. The Austin text is the city’s 2023 copy, with the changes voters approved in 2026. A court stopped a charter vote planned for 2024, so nothing on that ballot took effect then.</p>
         <Sources items={[SHELVED]} />
         <p>The timelines cover the big turning points, not every election. For San Antonio’s years under Spain, the 1773 and 1790 stories come from a local historian’s reading of the original letters.</p>
         <p>See something wrong or missing? <Link href="/report">Tell us</Link>.</p>

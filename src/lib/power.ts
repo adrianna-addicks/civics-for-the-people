@@ -2,7 +2,8 @@ import type { City, Source } from './council'
 
 const s = (label: string, url: string): Source => ({ label, url })
 export const GUIDE = s('San Antonio charter text, 2024 city voter guide', 'https://www.sa.gov/files/assets/main/v/1/occ/documents/voter-information-guide.pdf')
-export const CODE = s('San Antonio charter, online code', 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH_ARTIICICO_S10CICL')
+export const CODE = s('San Antonio charter, Article II, City Council', 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH_ARTIICICO')
+const AUG26 = s('Austin charter draft, July 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478217')
 export const ATX = s('Austin charter text, 2023 city copy', 'https://services.austintexas.gov/edims/document.cfm?id=426975')
 const FOX = s('Fox 7 Austin, Nov. 2026', 'https://www.fox7austin.com/news/2026-election-which-city-austin-propositions-passed-failed')
 const CLERK = s('Austin City Clerk, History of Council', 'https://www.austintexas.gov/clerk/programs/history-council')
@@ -23,6 +24,7 @@ export const DIFFER: [question: string, sa: string, austin: string][] = [
   ['Who picks the city attorney?', 'The city manager recommends someone. Council confirms.', 'Council. Voters took this job away from the city manager in November 2026.'],
   ['Who can call a special meeting?', 'The mayor, the city manager or any three council members.', 'The mayor or any two council members.'],
   ['How big is a recall petition?', 'Signatures from 10% of voters.', 'Signatures from 10% of voters in the area that member represents.'],
+  ['What if a seat opens up early?', 'With more than 120 days left, voters choose in a special election, and council can name someone to fill in. With less, council picks.', 'Voters choose in a special election, unless a regular one is within 90 days.'],
   ['How long can someone serve?', 'Two four-year terms. Members first elected before 2025 are held to eight years in all.', 'Two four-year terms in a row. A third takes signatures from 5% of voters.'],
 ]
 
@@ -45,7 +47,7 @@ export const HISTORY: Record<City, Moment[]> = {
     { year: '1954', head: 'Recall and turnover', text: 'The mayor fires the second city manager in two years. Facing recall petitions, he and other members resign. Six replacements who were never elected take seats.', sources: [MYSA] },
     { year: '1955', head: 'One group wins control', text: 'The Good Government League, backed by business leaders, wins the council elections and holds a majority until 1975. Henry B. Gonzalez wins on his own, without its support.', sources: [MYSA] },
     { year: '1963', head: 'Lila Cockrell joins', text: 'The League asks Lila Cockrell to be its first woman candidate for council. She serves about a decade.', sources: [s('Texas Public Radio, 2019', 'https://www.tpr.org/news/2019-08-29/friends-and-family-say-goodbye-to-lila-cockrell-san-antonios-first-woman-mayor'), s('San Antonio Report, 2019', 'https://sanantonioreport.org/san-antonio-political-pioneer-lila-cockrell-dies-at-97/')] },
-    { year: '1975', head: 'Voters pick the mayor', text: 'Lila Cockrell becomes the first mayor chosen directly by voters under this charter, and the first woman to hold the job. The League loses its majority and closes a year later.', sources: [s('San Antonio Report, 2020', 'https://sanantonioreport.org/from-one-pioneer-to-another-henry-cisneros-tribute-to-lila-cockrell/'), MYSA] },
+    { year: '1975', head: 'Voters pick the mayor', text: 'Lila Cockrell becomes the first mayor chosen directly by voters under this charter, and the first woman to hold the job. The charter change took effect with that April’s election. The League loses its majority and closes a year later.', sources: [CODE, s('San Antonio Report, 2020', 'https://sanantonioreport.org/from-one-pioneer-to-another-henry-cisneros-tribute-to-lila-cockrell/'), MYSA] },
     { year: '1977', head: 'Ten districts', text: 'Under pressure from the U.S. Justice Department, voters replace citywide seats with 10 districts and a citywide mayor. That year’s election puts five Hispanic members and one Black member on council.', sources: [MYSA, s('San Antonio Report, 2019', 'https://sanantonioreport.org/san-antonio-political-pioneer-lila-cockrell-dies-at-97/')] },
     { year: '1981', head: 'Mayor Cisneros', text: 'Henry Cisneros takes office as the first Mexican American mayor since Juan Seguín.', sources: [ALCALDES, s('KSAT, 2021', 'https://ksat.com/news/local/2021/04/08/did-you-know-the-first-city-council-in-texas-was-created-in-san-antonio')] },
     { year: '1991', head: 'Strict term limits', text: 'Voters limit members to two two-year terms in a lifetime.', sources: [MYSA] },
@@ -75,7 +77,7 @@ export const EVERYONE: Record<City, Source[]> = {
   Austin: [CLERK, s('Austin City Clerk, History of Mayors', 'https://www.austintexas.gov/clerk/programs/history-mayors')],
 }
 const CANVASS = s('Austin council transcript, official 2026 vote count', 'https://services.austintexas.gov/edims/document.cfm?id=485664')
-export const DIFFER_SOURCES = [GUIDE, ATX, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
+export const DIFFER_SOURCES = [CODE, GUIDE, ATX, AUG26, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
 export const SHELVED = s('Community Impact, Oct. 2026', 'https://communityimpact.com/east-austin/election/what-austin-voters-need-to-know-about-10-ballot-propositions-from-bonds-to-charter-changes/')
 export const CHARTERS: Record<City, string> = { 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX.url }
 
