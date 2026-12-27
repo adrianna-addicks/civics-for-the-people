@@ -80,6 +80,9 @@ export const membersOf = (city: City) => data.officials.filter((o) => o.city ===
 export const meetings = (votes: Vote[]) => new Set(votes.map((v) => v.date)).size
 export const districtNumber = (o: Official) => Number(o.seat.match(/District (\d+)/)?.[1] ?? 0)
 
+/** San Antonio's addresses came first, so they stay as plain numbers. */
+export const districtPath = (city: City, n: number) => `/districts/${city === 'Austin' ? 'austin-' : ''}${n}`
+
 export function sharedVotes(a: string, b: string, votes: Vote[]) {
   const both = votes.filter((v) => took(v.votes[a]) && took(v.votes[b]))
   return { same: both.filter((v) => v.votes[a] === v.votes[b]).length, shared: both.length, days: meetings(both) }

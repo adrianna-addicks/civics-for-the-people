@@ -1,27 +1,29 @@
 import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
+import { CityName } from '../../components/CityName'
 import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
 import { MemberVote } from '../../components/MemberVote'
-import { byCity, districtNumber, fullName, meetings, membersOf, seatVote, slug } from '../../lib/council'
+import { byCity, CITIES, cityClass, districtNumber, districtPath, fullName, meetings, membersOf, seatVote, slug, type City } from '../../lib/council'
 import { MAPS } from '../../lib/districts'
 import { LOOKUP } from '../../lib/links'
 
-export default function District({ n }: { n: number }) {
-  const member = membersOf('San Antonio').find((m) => districtNumber(m) === n)!
-  const votes = byCity('San Antonio')
-  const { box, districts } = MAPS['San Antonio']
+export default function District({ city, n }: { city: City; n: number }) {
+  const member = membersOf(city).find((m) => districtNumber(m) === n)!
+  const votes = byCity(city)
+  const { box, districts } = MAPS[city]
   return (
-    <Layout title={`District ${n}`} path={`/districts/${n}`} description={`How San Antonio’s District ${n} seat voted when council members disagreed, and who holds it.`}>
-      <div className="band district-head">
+    <Layout title={`${city} District ${n}`} path={districtPath(city, n)} description={`How ${city}’s District ${n} seat voted when council members disagreed, and who holds it.`}>
+      <div className={`band district-head ${cityClass(city)}`}>
         <div>
-          <p className="crumb"><Link href="/districts">Districts</Link> <span>San Antonio</span></p>
+          <p className="crumb"><Link href={city === 'Austin' ? '/districts#austin' : '/districts'}>Districts</Link> <CityName city={city} /></p>
           <h1>District {n}</h1>
-          <p className="intro">Represented by <Link href={`/members/${slug(member.id)}`}>{fullName(member)}</Link> on the 2025–2029 council.</p>
-          <p>Not your district? <a href={LOOKUP['San Antonio']} target="_blank" rel="noreferrer">Look up your address on the city’s site</a></p>
-          <CopyLink path={`/districts/${n}`} label={`Copy a link to District ${n}`} />
+          <p className="intro">Represented by <Link href={`/members/${slug(member.id)}`}>{fullName(member)}</Link>{city === 'San Antonio' && ' on the 2025–2029 council'}.</p>
+          {member.status && <p><strong>{member.status}</strong></p>}
+          <p>Not your district? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">Look up your address on the city’s site</a></p>
+          <CopyLink path={districtPath(city, n)} label={`Copy a link to District ${n}`} />
         </div>
-        <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="img" aria-label={`District ${n} on the San Antonio map`}>
+        <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="img" aria-label={`District ${n} on the ${city} map`}>
           {districts.map((d, i) => <path key={i} className={i + 1 === n ? 'here' : undefined} d={d.shape} />)}
         </svg>
       </div>
@@ -39,7 +41,7 @@ export default function District({ n }: { n: number }) {
         <ul className="plain gaps">
           <li><strong>City spending in District {n}.</strong> No district budget has been checked, so no figure is shown. Citywide spending is not the same as district spending.</li>
           <li><strong>Attendance at all meetings.</strong> Only the votes above are on file.</li>
-          <li><strong>Who held the seat before 2025.</strong></li>
+          <li><strong>Who held the seat before this member.</strong></li>
           <li><strong>Projects and upcoming votes in the district.</strong></li>
         </ul>
       </section>
@@ -47,5 +49,5 @@ export default function District({ n }: { n: number }) {
   )
 }
 
-export const getStaticPaths: GetStaticPaths = () => ({ paths: Array.from({ length: 10 }, (_, i) => ({ params: { n: `${i + 1}` } })), fallback: false })
-export const getStaticProps: GetStaticProps = ({ params }) => ({ props: { n: Number(params!.n) } })
+export const getStaticPaths: GetStaticPaths = () => ({ paths: CITIES.flatMap((c) => Array.from({ length: 10 }, (_, i) => ({ params: { n: districtPath(c, i + 1).split('/')[2] } }))), fallback: false })
+export const getStaticProps: GetStaticProps = ({ params }) => ({ props: { city: String(params!.n).startsWith('austin-') ? 'Austin' : 'San Antonio', n: Number(String(params!.n).replace('austin-', '')) } })

@@ -909,3 +909,6 @@ main > .band:first-child h1 .slab { line-height: 1; }
 .cover-art figure a { display: block; color: inherit; text-decoration: none; }
 .cover-art figure a:hover .sticker, .cover-art figure a:focus-visible .sticker { scale: 1.03; }
 .crumb { position: relative; z-index: 2; }
+.pick .pickmap path { fill: var(--city); stroke: var(--ink); stroke-linejoin: round; }
+.pick .pickmap path:hover { fill: var(--orange); }
+.district-head path.here { fill: var(--city); }

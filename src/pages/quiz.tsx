@@ -100,7 +100,7 @@ export default function Quiz() {
             </>
           ) : <p>You weren’t sure on any of them, so there is nothing to compare. That is a fair answer.</p>}
           <p><strong>What this can’t tell you.</strong> Five votes chosen because members disagreed say very little about who represents you well. This is not a voting guide.</p>
-          <p><Link href={city === 'Austin' ? '/votes#austin' : '/districts'}>Find your own district’s record</Link></p>
+          <p><Link href={city === 'Austin' ? '/districts#austin' : '/districts'}>Find your own district’s record</Link></p>
           <div className="answers">
             <button className="next" onClick={share}>{shared ? 'Link copied' : 'Send it to a neighbor'}</button>
             <button className="unsure" onClick={() => start(other)}>Now try {other}</button>

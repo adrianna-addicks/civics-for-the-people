@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'
-import { byCity, called, CITIES, cityClass, districtNumber, fullName, membersOf, slug, type City } from '../lib/council'
+import { byCity, called, CITIES, cityClass, districtNumber, districtPath, fullName, membersOf, slug, type City } from '../lib/council'
 import { MAPS } from '../lib/districts'
 import { CityName } from './CityName'
 import { links, Ring } from './Threads'
@@ -28,7 +28,7 @@ export function Maps() {
         <p className="panel-say">{member ? `District ${near}: ${fullName(member)}` : 'Tap your district to see how it voted.'}</p>
         <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="group" aria-label={`${city}’s ten council districts`}>
           {districts.map((d, i) => {
-            const n = i + 1, go = () => router.push(city === 'San Antonio' ? `/districts/${n}` : `/members/${slug(members.find((m) => districtNumber(m) === n)!.id)}`)
+            const n = i + 1, go = () => router.push(districtPath(city, n))
             return (
               <g key={n} role="link" tabIndex={0} aria-label={`District ${n}, ${fullName(members.find((m) => districtNumber(m) === n)!)}`}
                 onClick={go} onKeyDown={(e) => { if (e.key === 'Enter') go() }}

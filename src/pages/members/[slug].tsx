@@ -6,7 +6,7 @@ import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
 import { MemberVote } from '../../components/MemberVote'
 import { Sources } from '../../components/Sources'
-import { byCity, called, data, districtNumber, fullName, meetings, membersOf, seatLabel, sharedVotes, slug, strength, type Position } from '../../lib/council'
+import { byCity, called, data, districtNumber, districtPath, fullName, meetings, membersOf, seatLabel, sharedVotes, slug, strength, type Position } from '../../lib/council'
 
 export default function Member({ id }: { id: string }) {
   const m = data.officials.find((o) => o.id === id)!
@@ -22,9 +22,9 @@ export default function Member({ id }: { id: string }) {
     <Layout title={fullName(m)} path={`/members/${slug(id)}`} description={`How ${fullName(m)} voted when ${m.city} council members disagreed, what they said, and where to check it.`}>
       <div className="band plate">
         <div>
-          <p className="crumb"><Link href={m.city === 'Austin' ? '/votes#austin' : '/districts'}><CityName city={m.city} /></Link> <span>{seatLabel(m)}</span></p>
+          <p className="crumb"><Link href={m.city === 'Austin' ? '/districts#austin' : '/districts'}><CityName city={m.city} /></Link> <span>{seatLabel(m)}</span></p>
           <h1>{fullName(m)}</h1>
-          <p className="intro">Took part in {took} of {votes.length} {m.city} votes where members disagreed, from {meetings(votes)} meetings.{m.city === 'San Antonio' && d > 0 && <> <Link href={`/districts/${d}`}>See District {d}</Link></>}</p>
+          <p className="intro">Took part in {took} of {votes.length} {m.city} votes where members disagreed, from {meetings(votes)} meetings.{d > 0 && <> <Link href={districtPath(m.city, d)}>See District {d}</Link></>}</p>
         </div>
         <Card member={m} link={false} />
       </div>
