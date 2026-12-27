@@ -1066,3 +1066,4 @@ details.about-record { margin-top: 64px; }
   .years li { grid-template-columns: 1fr; gap: 10px; }
   .years b { font-size: 28px; width: fit-content; }
 }
+.parts.two { gap: 0; } .parts.two button { width: 100%; margin: 0; }
