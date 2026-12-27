@@ -34,6 +34,7 @@ export default function Patterns() {
           <div key={c} className={`topic by-city ${cityClass(c)}`}>
             <h3>{c}</h3>
             <ul className="pairs">{KINDS.flatMap((k) => PAIRS.filter((p) => p.city === c && p.kind === k)).map((p) => <PairCard key={p.a + p.b} pair={p} />)}</ul>
+            {!PAIRS.some((p) => p.city === c && p.kind === 'contradicts') && <p className="note">No clashes found among the {c} votes on this site so far.</p>}
           </div>
         ))}
         <p className="note">The labels are this site’s reading, not the city’s. They compare what decisions do, not why anyone voted. If one looks wrong, <Link href="/method#corrections">report it</Link>.</p>

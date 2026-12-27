@@ -14,6 +14,7 @@ const WORDS: [string, string][] = [
   ['Recuse', 'Stepping aside, usually because of a conflict of interest.'],
 ]
 const FIXES: [string, string][] = [
+  ['Clashes with', 'Three pairs were marked as clashes when they were not. Turning down 10 extra police officers does not clash with a budget that already had 49 planned, turning down extra building height does not clash with allowing some, and letting the Midtown tax zone end early was part of the same arena land deal that extended it. All three were removed.'],
   ['Arena land amendment', 'Mayor Jones’s reason for her no vote was missing, and the housing part was not credited to Kaur. Both were added from the September 10, 2026 minutes.'],
   ['Arena term sheet', 'Mungia’s reason was too short to explain his vote. It now includes his point that the city could still back out.'],
   ['District 2, August 2025', 'McKee-Rodriguez looked absent. A temporary member, Leo Castillo-Anguiano, held the seat that day.'],

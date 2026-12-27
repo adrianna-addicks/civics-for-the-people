@@ -13,7 +13,7 @@ import { PAIRS, type Pair } from '../lib/links-between'
 
 /** One of each kind, from both cities. */
 const pick = (a: string) => PAIRS.find((p) => p.a === a) as Pair
-const FEATURED = [pick('au-2026-08-12-911fund'), pick('sa-2026-09-17-police'), pick('sa-2026-10-29-dc')]
+const FEATURED = [pick('au-2026-08-12-911fund'), pick('sa-2026-06-11-bondplan'), pick('sa-2026-10-29-dc')]
 
 const MAYORS = data.officials.filter((o) => o.seat === 'Mayor').map((o) => ({ id: o.id, city: o.city, ...outvoted(o.id) }))
 const bothOutvoted = MAYORS.every((m) => m.lost * 2 > m.of)
