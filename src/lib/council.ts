@@ -30,6 +30,9 @@ export const seatLabel = (o: Official) => (o.seat === 'Mayor' ? 'Elected citywid
 
 export const CITIES: City[] = ['San Antonio', 'Austin']
 
+/** Sets the city's color for everything inside. */
+export const cityClass = (c: City) => (c === 'Austin' ? 'city-atx' : 'city-sa')
+
 export const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-')
 
 const took = (p: Position) => p === 'yes' || p === 'no' || p === 'abstain'

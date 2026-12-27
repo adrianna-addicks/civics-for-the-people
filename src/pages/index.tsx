@@ -1,20 +1,21 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useEffect } from 'react'
+import { CityName } from '../components/CityName'
 import { Sticker } from '../components/Cover'
 import { Deck } from '../components/Deck'
 import { DecisionRow } from '../components/DecisionRow'
 import { Layout } from '../components/Layout'
 import { Maps } from '../components/Maps'
 import { PairCard } from '../components/PairCard'
-import { byCity, called, CITIES, data, outvoted, slug } from '../lib/council'
+import { byCity, called, CITIES, cityClass, data, outvoted, slug } from '../lib/council'
 import { PAIRS, type Pair } from '../lib/links-between'
 
 /** One of each kind, from both cities. */
 const pick = (a: string) => PAIRS.find((p) => p.a === a) as Pair
 const FEATURED = [pick('au-2026-08-12-911fund'), pick('sa-2026-09-17-police'), pick('sa-2026-10-29-dc')]
 
-const MAYORS = data.officials.filter((o) => o.seat === 'Mayor').map((o) => ({ id: o.id, ...outvoted(o.id) }))
+const MAYORS = data.officials.filter((o) => o.seat === 'Mayor').map((o) => ({ id: o.id, city: o.city, ...outvoted(o.id) }))
 const bothOutvoted = MAYORS.every((m) => m.lost * 2 > m.of)
 
 export default function Home() {
@@ -39,7 +40,12 @@ export default function Home() {
         </div>
         <h2><Link href="/patterns"><span className="say yes">Yes.</span> <span className="say no">No.</span> <span className="say what">Wait,&nbsp;What?</span></Link></h2>
         <div className="cover-foot">
-          <p>In {data.votes.length} votes, council members disagreed. See who votes alike, and which decisions cancel each other out.</p>
+          <ul className="two-cities">
+            {CITIES.map((c) => (
+              <li key={c} className={cityClass(c)}><Link href={`/votes#${slug(c)}`}><b>{c}</b><span><strong>{byCity(c).length}</strong> votes where the council disagreed</span></Link></li>
+            ))}
+          </ul>
+          <p>Two cities, two councils. See who votes alike in each one, and which decisions cancel each other out.</p>
           <p className="go"><Link href="/patterns" className="primary">See the patterns</Link><Link href="/districts">Find your district</Link></p>
         </div>
       </div>
@@ -52,7 +58,7 @@ export default function Home() {
       {bothOutvoted && (
         <section aria-labelledby="mayors" className="pull">
           <h2 id="mayors">Both mayors get outvoted more often than not.</h2>
-          <dl>{MAYORS.map((m) => <div key={m.id}><dt><Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
+          <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
           <p className="note">Counts only votes where members disagreed. Most of the time, everyone votes the same way. <Link href="/patterns">See who matches and who doesn’t</Link></p>
         </section>
       )}
@@ -71,7 +77,7 @@ export default function Home() {
 
       <section aria-labelledby="recent">
         <h2 id="recent">They Didn’t All Agree</h2>
-        {CITIES.map((c) => <div key={c} className="topic"><h3>{c}</h3><ul className="entries">{byCity(c).slice(0, 2).map((v) => <DecisionRow key={v.id} vote={v} level="h4" />)}</ul></div>)}
+        {CITIES.map((c) => <div key={c} className={`topic by-city ${cityClass(c)}`}><h3>{c}</h3><ul className="entries">{byCity(c).slice(0, 2).map((v) => <DecisionRow key={v.id} vote={v} level="h4" />)}</ul></div>)}
         <p><Link href="/decisions">See every decision on file</Link></p>
       </section>
     </Layout>

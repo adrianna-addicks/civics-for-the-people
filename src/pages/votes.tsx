@@ -5,7 +5,7 @@ import { Members } from '../components/Members'
 import { MemberLine } from '../components/MemberLine'
 import { RollCall } from '../components/RollCall'
 import { Threads } from '../components/Threads'
-import { CITIES, data, formatDate, slug, type City } from '../lib/council'
+import { CITIES, cityClass, data, formatDate, slug, type City } from '../lib/council'
 
 
 export default function Votes() {
@@ -57,7 +57,7 @@ export default function Votes() {
         <header>
           <h1 className="sr">How city council votes in {city}</h1>
           <div className="cities" role="group" aria-label="City">
-            {CITIES.map((c) => <button key={c} aria-pressed={city === c} onClick={() => choose(c)}>{c}</button>)}
+            {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={city === c} onClick={() => choose(c)}>{c}</button>)}
           </div>
           <p className="intro">
             When {city}’s council members disagree, who stands together? Here are {votes.length} of those votes, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}, and what members said.

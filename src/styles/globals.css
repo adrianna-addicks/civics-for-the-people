@@ -867,3 +867,40 @@ main > .band:first-child h1 .slab { line-height: 1; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 @media (forced-colors: active) { .mark::before { forced-color-adjust: none; } }
 .agenda .plain + p { margin-top: 14px; }
+
+/* Two cities: San Antonio is always yellow, Austin is always pink */
+.city-sa { --city: var(--yellow); }
+.city-atx { --city: var(--pink); }
+.city-name { display: inline-block; width: fit-content; padding: 4px 12px 5px; font: italic 900 18px/1.1 var(--display); text-transform: uppercase; letter-spacing: 0; color: var(--ink); background: var(--city); border: 3px solid var(--ink); }
+.panel h3 .city-name { display: block; margin-bottom: 12px; }
+.pattern h3 .city-name, .agenda h3 .city-name { margin-bottom: 0; font-size: 28px; padding: 6px 16px 7px; }
+.by-city > h3 { padding: 12px 20px 13px; font-size: clamp(34px, 5vw, 54px); line-height: 1; background: var(--city); border: 5px solid var(--ink); }
+.by-city > h3 + * { margin-top: 20px; }
+.by-city + .by-city { margin-top: 76px; }
+.switch button[aria-pressed='true'], .mapped .switch button[aria-pressed='true'] { background: var(--city); border-color: var(--ink); }
+.mapped .switch button[aria-pressed='true'] { border-color: var(--city); }
+.cities button[aria-pressed='true'] { padding: 0 0.14em; background: var(--city); }
+.maps .pickmap path { fill: var(--city); }
+.maps .pickmap g:hover path, .maps .pickmap g:focus-visible path { fill: var(--orange); }
+.chit.passed { background: var(--city, var(--yellow)); }
+.negates .verb, .verb.negates { color: #fff; background: var(--ink); }
+.pair-city { grid-column: 1 / -1; padding: 14px 20px 0; }
+.pull dt { display: grid; justify-items: start; gap: 6px; }
+.crumb { align-items: center; }
+.two-cities { flex: 1 1 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; list-style: none; }
+.two-cities a { display: block; height: 100%; padding: 16px 20px 18px; color: var(--ink); background: var(--city); border: 5px solid var(--ink); text-decoration: none; }
+.two-cities b { display: block; font: italic 900 clamp(24px, 3.4vw, 40px)/1 var(--display); text-transform: uppercase; }
+.two-cities span { display: block; margin-top: 8px; font-size: 18px; font-weight: 700; line-height: 1.3; }
+.two-cities a:hover span, .two-cities a:focus-visible span { text-decoration: underline; }
+.cover-foot > .two-cities + p { flex: 1 1 420px; max-width: 40ch; font-size: 22px; font-weight: 800; line-height: 1.3; }
+@media (max-width: 720px) {
+  .two-cities { gap: 12px; }
+  .two-cities a { padding: 12px 12px 14px; border-width: 4px; }
+  .two-cities span { font-size: 16px; }
+  .cover-foot > .two-cities + p { flex-basis: 100%; }
+  .pair-city { padding: 12px 14px 0; }
+  .by-city > h3 { padding: 9px 14px 10px; }
+}
+.by-city .pair-city { display: none; }
+.maps .panel svg .dot { fill: var(--city); }
+.maps .panel svg .off .dot { fill: #fff; }

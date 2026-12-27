@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { CityName } from './CityName'
 import { byCity, called, meetings, membersOf, outvoted, sharedVotes, slug, type City } from '../lib/council'
 
 /** Plain counts for one council. Every figure is worked out from the roll calls, with the number behind it. */
@@ -15,7 +16,7 @@ export function Pattern({ city }: { city: City }) {
   const Pairs = ({ of }: { of: typeof pairs }) => <>{of.map((p) => <span key={p.m.id + p.n.id} className="line"><Name id={p.m.id} /> and <Name id={p.n.id} /> cast the same vote <b>{p.same} of {p.shared}</b> times.</span>)}</>
   return (
     <div className="panel pattern">
-      <h3>{city}</h3>
+      <h3><CityName city={city} /></h3>
       <dl>
         <div><dt>Closest match</dt><dd><Pairs of={at(best)} /></dd></div>
         <div><dt>Furthest apart</dt><dd><Pairs of={at(worst)} /></dd></div>

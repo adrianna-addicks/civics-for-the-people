@@ -1,10 +1,11 @@
 import Link from 'next/link'
+import { CityName } from '../components/CityName'
 import { CopyLink } from '../components/CopyLink'
 import { Layout } from '../components/Layout'
 import { PairCard } from '../components/PairCard'
 import { Pattern } from '../components/Pattern'
 import { Sources } from '../components/Sources'
-import { CITIES, data, formatDate, result, type Vote } from '../lib/council'
+import { CITIES, cityClass, data, formatDate, result, type Vote } from '../lib/council'
 import { ACROSS, AFTER, AGENDA, KIND, PAIRS, type Kind } from '../lib/links-between'
 
 const find = (id: string) => data.votes.find((v) => v.id === id) as Vote
@@ -30,7 +31,7 @@ export default function Patterns() {
         <p className="lede">Each box compares two votes by the same council on the same subject. The label in the middle tells you how they fit:</p>
         <dl className="kinds">{KINDS.map((k) => <div key={k}><dt className={`verb ${k}`}>{KIND[k].label}</dt><dd><strong>{KIND[k].means}</strong> {KIND[k].example}</dd></div>)}</dl>
         {CITIES.map((c) => (
-          <div key={c} className="topic">
+          <div key={c} className={`topic by-city ${cityClass(c)}`}>
             <h3>{c}</h3>
             <ul className="pairs">{KINDS.flatMap((k) => PAIRS.filter((p) => p.city === c && p.kind === k)).map((p) => <PairCard key={p.a + p.b} pair={p} />)}</ul>
           </div>
@@ -42,7 +43,7 @@ export default function Patterns() {
         <h2 id="after">What the city did next</h2>
         <p className="lede">A vote is a decision, not a result. Checked {formatDate(data.asOf)}.</p>
         {CITIES.map((c) => (
-          <div key={c} className="topic">
+          <div key={c} className={`topic by-city ${cityClass(c)}`}>
             <h3>{c}</h3>
             <ul className="after">
               {AFTER.filter((a) => a.city === c).map((a) => (
@@ -63,7 +64,7 @@ export default function Patterns() {
         <div className="two">
           {AGENDA.map((a) => (
             <div key={a.city} className="panel agenda">
-              <h3>{a.city}</h3>
+              <h3><CityName city={a.city} /></h3>
               <p className="verdict">{a.who}</p>
               <p>{a.text}</p>
               <p><strong>{a.count}</strong></p>
@@ -84,7 +85,7 @@ export default function Patterns() {
               <p className="verdict">{x.same === null ? 'Not a clean match' : x.same ? 'Same answer' : 'Opposite answers'}</p>
               <div className="two">
                 {([['San Antonio', x.sa], ['Austin', x.au]] as const).map(([c, side]) => (
-                  <div key={c}><h4>{c}</h4><p>{side.text}</p>{side.vote && <p className="date"><Link href={`/decisions/${side.vote}`}>{find(side.vote).title}</Link>. {result(find(side.vote))}.</p>}{side.record && <Sources items={[side.record]} />}</div>
+                  <div key={c}><h4><CityName city={c} /></h4><p>{side.text}</p>{side.vote && <p className="date"><Link href={`/decisions/${side.vote}`}>{find(side.vote).title}</Link>. {result(find(side.vote))}.</p>}{side.record && <Sources items={[side.record]} />}</div>
                 ))}
               </div>
               <p className="note">{x.note}</p>

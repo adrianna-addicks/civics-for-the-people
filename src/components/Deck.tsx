@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { useState } from 'react'
-import { byCity, CITIES, districtNumber, fullName, membersOf, type City } from '../lib/council'
+import { byCity, CITIES, cityClass, districtNumber, fullName, membersOf, type City } from '../lib/council'
 import { Card } from './Card'
 
 /** One card per council seat, for either city, plus one for the reader. */
@@ -11,7 +11,7 @@ export function Deck() {
     <>
       <p className="lede">They work for you. Ten represent a district, and {fullName(members[0])} is elected by the whole city. Each has one vote. The numbers count {byCity(city).length} votes where {city}’s members disagreed. “Other” means abstained, recused, away or not yet in the seat.</p>
       <div className="switch" role="group" aria-label="City">
-        {CITIES.map((c) => <button key={c} aria-pressed={c === city} onClick={() => setCity(c)}>{c}</button>)}
+        {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => setCity(c)}>{c}</button>)}
       </div>
       <ul className="deck">
         {members.map((m) => <li key={m.id}><Card member={m} /></li>)}

@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
-import { called, CITIES, data, fullName, membersOf, result, slug, type City, type Vote } from '../lib/council'
+import { called, CITIES, cityClass, data, fullName, membersOf, result, slug, type City, type Vote } from '../lib/council'
 
 type Pick = 'yes' | 'no' | 'unsure'
 interface Question { id: string; ask: string; background: string; money: string; pro: string; con: string }
@@ -55,7 +55,7 @@ export default function Quiz() {
     <Layout title="If you had a seat at City Hall" path="/quiz" image="/share-quiz.png" className="quiz" description="Five real council votes from San Antonio or Austin. Read both sides, cast your vote, then see what council did.">
       {at === 0 && !mine && (
         <div className="switch" role="group" aria-label="City">
-          {CITIES.map((c) => <button key={c} aria-pressed={c === city} onClick={() => start(c)}>{c}</button>)}
+          {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => start(c)}>{c}</button>)}
         </div>
       )}
       {!done ? (

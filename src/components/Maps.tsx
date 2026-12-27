@@ -1,8 +1,9 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'
-import { byCity, called, CITIES, districtNumber, fullName, membersOf, slug, type City } from '../lib/council'
+import { byCity, called, CITIES, cityClass, districtNumber, fullName, membersOf, slug, type City } from '../lib/council'
 import { MAPS } from '../lib/districts'
+import { CityName } from './CityName'
 import { links, Ring } from './Threads'
 
 const AT_LEAST = 80
@@ -19,11 +20,11 @@ export function Maps() {
   return (
     <>
     <div className="switch" role="group" aria-label="City">
-      {CITIES.map((c) => <button key={c} aria-pressed={c === city} onClick={() => { setCity(c); setWho(null); setNear(null) }}>{c}</button>)}
+      {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => { setCity(c); setWho(null); setNear(null) }}>{c}</button>)}
     </div>
-    <div className="maps">
+    <div className={`maps ${cityClass(city)}`}>
       <div className="panel">
-        <h3>Where you live</h3>
+        <h3><CityName city={city} /> Where you live</h3>
         <p className="panel-say">{member ? `District ${near}: ${fullName(member)}` : 'Tap your district to see how it voted.'}</p>
         <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="group" aria-label={`${city}’s ten council districts`}>
           {districts.map((d, i) => {
@@ -41,7 +42,7 @@ export function Maps() {
         <p><Link href={`/votes#${slug(city)}`}>See the map for every vote</Link></p>
       </div>
       <div className="panel">
-        <h3>Who votes alike</h3>
+        <h3><CityName city={city} /> Who votes alike</h3>
         <p className="panel-say" aria-live="polite">
           {who
             ? joined.length ? <>{called(who)} votes the same way as {joined.join(', ').replace(/, ([^,]+)$/, ' and $1')} at least {AT_LEAST}% of the time. <Link href={`/members/${slug(who)}`}>See the record</Link></> : <>No one here matches {called(who)} {AT_LEAST}% of the time. <Link href={`/members/${slug(who)}`}>See the record</Link></>

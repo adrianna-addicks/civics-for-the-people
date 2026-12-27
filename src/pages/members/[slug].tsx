@@ -1,6 +1,7 @@
 import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
 import { Card } from '../../components/Card'
+import { CityName } from '../../components/CityName'
 import { CopyLink } from '../../components/CopyLink'
 import { Layout } from '../../components/Layout'
 import { MemberVote } from '../../components/MemberVote'
@@ -21,7 +22,7 @@ export default function Member({ id }: { id: string }) {
     <Layout title={fullName(m)} path={`/members/${slug(id)}`} description={`How ${fullName(m)} voted when ${m.city} council members disagreed, what they said, and where to check it.`}>
       <div className="band plate">
         <div>
-          <p className="crumb"><Link href={m.city === 'Austin' ? '/votes#austin' : '/districts'}>{m.city}</Link> <span>{seatLabel(m)}</span></p>
+          <p className="crumb"><Link href={m.city === 'Austin' ? '/votes#austin' : '/districts'}><CityName city={m.city} /></Link> <span>{seatLabel(m)}</span></p>
           <h1>{fullName(m)}</h1>
           <p className="intro">Took part in {took} of {votes.length} {m.city} votes where members disagreed, from {meetings(votes)} meetings.{m.city === 'San Antonio' && d > 0 && <> <Link href={`/districts/${d}`}>See District {d}</Link></>}</p>
         </div>
