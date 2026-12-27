@@ -49,7 +49,7 @@ export default function Decision({ id }: { id: string }) {
 
       {pairsFor(id).length > 0 && (
         <section aria-labelledby="fits">
-          <h2 id="fits">Does it add up?</h2>
+          <h2 id="fits">How it fits with other votes</h2>
           <ul className="pairs">{pairsFor(id).map((p) => <PairCard key={p.a + p.b} pair={p} level="h3" />)}</ul>
           <p className="note">These labels compare what the decisions say and do, not why anyone voted. <Link href="/patterns">See every pair</Link></p>
         </section>

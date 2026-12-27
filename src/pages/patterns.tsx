@@ -12,14 +12,14 @@ const KINDS = Object.keys(KIND) as Kind[]
 
 export default function Patterns() {
   return (
-    <Layout title="Do the votes add up?" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions support, contradict or negate each other, and what each city did after the vote.">
+    <Layout title="Voting patterns" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions support, contradict or negate each other, and what each city did after the vote.">
       <div className="band">
-        <h1><span className="slab">Do the votes add up?</span></h1>
+        <h1><span className="slab">Who votes how</span></h1>
         <p className="intro">Councils decide one thing, then decide another. Some decisions back each other up. Some cancel each other out.</p>
       </div>
 
       <section aria-labelledby="pattern">
-        <h2 id="pattern">How each council votes</h2>
+        <h2 id="pattern">The short version</h2>
         <p className="lede">Split votes only. Most council votes are unanimous, so members agree more often than this shows.</p>
         <div className="two">{CITIES.map((c) => <Pattern key={c} city={c} />)}</div>
         <p><Link href="/votes">See it on the maps</Link></p>

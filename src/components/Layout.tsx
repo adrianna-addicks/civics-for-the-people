@@ -7,7 +7,7 @@ import { data, formatDate } from '../lib/council'
 export const SITE = 'https://civics-for-the-people-xfny.vercel.app'
 export const ISSUES = 'https://github.com/adrianna-addicks/civics-for-the-people/issues'
 
-const NAV = [['/districts', 'Districts'], ['/decisions', 'Decisions'], ['/votes', 'Vote maps'], ['/patterns', 'Do they add up?'], ['/quiz', 'Quiz'], ['/method', 'How we know']]
+const NAV = [['/districts', 'Districts'], ['/decisions', 'Decisions'], ['/votes', 'Vote maps'], ['/patterns', 'Patterns'], ['/quiz', 'Quiz'], ['/method', 'How we know']]
 
 interface Props { title: string; description: string; path: string; image?: string; children: ReactNode; className?: string }
 

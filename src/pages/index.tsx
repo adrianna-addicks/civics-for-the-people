@@ -37,10 +37,10 @@ export default function Home() {
           <h1>You live here. You should know how it works.</h1>
           <figure><Sticker city="Austin" /><figcaption>Austin</figcaption></figure>
         </div>
-        <h2><Link href="/patterns" className="slab">Do the Votes Add&nbsp;Up?</Link></h2>
+        <h2><Link href="/patterns"><span className="say yes">Yes.</span> <span className="say no">No.</span> <span className="say what">Wait,&nbsp;What?</span></Link></h2>
         <div className="cover-foot">
-          <p>Two councils. {data.votes.length} split votes. Some decisions back each other up. Some cancel each other out.</p>
-          <p className="go"><Link href="/patterns" className="primary">See what adds up</Link><Link href="/districts">Find your district</Link></p>
+          <p>Two councils. {data.votes.length} split votes. See who votes together, and which decisions cancel each other out.</p>
+          <p className="go"><Link href="/patterns" className="primary">See the patterns</Link><Link href="/districts">Find your district</Link></p>
         </div>
       </div>
 

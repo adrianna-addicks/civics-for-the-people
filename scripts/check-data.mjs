@@ -19,7 +19,7 @@ for (const vote of data.votes) {
   if (!vote.sources.length) errors.push(`${vote.id}: no source`)
 }
 
-// Every decision named on the "Do they add up?" page has to exist, in the right city.
+// Every decision named on the Patterns page has to exist, in the right city.
 const links = readFileSync(new URL('../src/lib/links-between.ts', import.meta.url), 'utf8')
 for (const [id] of links.matchAll(/\b(sa|au)-\d{4}-\d\d-\d\d-[a-z0-9-]+/g)) if (!data.votes.some((v) => v.id === id)) errors.push(`links-between.ts: no vote ${id}`)
 
