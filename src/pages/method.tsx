@@ -65,7 +65,7 @@ export default function Method() {
         <p><strong>Same standard for everyone.</strong> Every member and both mayors are checked the same way.</p>
         <p><strong>Facts, not opinion.</strong> This site records what happened. It does not endorse anyone or tell you how to vote.</p>
         <p><strong>Headlines.</strong> Each decision has a short headline and a plain title. The plain title always appears with it, and headlines should not take a side. If one does, report it.</p>
-        <p><strong>Supports, contradicts, negates.</strong> These labels compare what two decisions say and do. They are this site’s reading, not the city’s. They never describe a person or a motive, and a failed proposal can only be negated by what council passed instead.</p>
+        <p><strong>Backs up, clashes with, cancels out.</strong> These labels compare what two decisions say and do. They are this site’s reading, not the city’s. They never describe a person or a motive, and a failed idea is only marked “cancels out” when council passed something else in its place.</p>
         <p><strong>Paraphrase.</strong> Statements are shortened and reworded. Follow the source for the full record.</p>
         <p><strong>Right to respond.</strong> Anyone named here can ask for a correction or for added context. Use the link below.</p>
         <p><strong>Privacy.</strong> No account, no ads and no saved quiz answers.</p>

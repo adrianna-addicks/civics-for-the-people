@@ -12,7 +12,7 @@ import { PAIRS, type Pair } from '../lib/links-between'
 
 /** One of each kind, from both cities. */
 const pick = (a: string) => PAIRS.find((p) => p.a === a) as Pair
-const FEATURED = [pick('au-2026-05-28-policy'), pick('sa-2026-09-10-land'), pick('sa-2026-10-29-dc')]
+const FEATURED = [pick('au-2026-08-12-911fund'), pick('sa-2026-09-17-police'), pick('sa-2026-10-29-dc')]
 
 const MAYORS = data.officials.filter((o) => o.seat === 'Mayor').map((o) => ({ id: o.id, ...outvoted(o.id) }))
 const bothOutvoted = MAYORS.every((m) => m.lost * 2 > m.of)
@@ -58,7 +58,8 @@ export default function Home() {
       )}
 
       <section aria-labelledby="pairs">
-        <h2 id="pairs">Then They Voted Again</h2>
+        <h2 id="pairs">How One Vote Affects Another</h2>
+        <p className="lede">Read each one across, like a sentence.</p>
         <ul className="pairs">{FEATURED.map((p) => <PairCard key={p.a} pair={p} level="h3" />)}</ul>
         <p><Link href="/patterns">See all {PAIRS.length} pairs, and what each city did next</Link></p>
       </section>

@@ -2,29 +2,29 @@ import type { City, Source } from './council'
 
 /** How one decision bears on another. This is a reading of the text and results, never of anyone's motive. */
 export type Kind = 'supports' | 'contradicts' | 'negates'
-export const KIND: Record<Kind, { label: string; means: string }> = {
-  supports: { label: 'Supports', means: 'One decision carries the other forward.' },
-  contradicts: { label: 'Contradicts', means: 'The two decisions pull in different directions. Both can still stand.' },
-  negates: { label: 'Negates', means: 'One decision shuts the other out. Only one can stand.' },
+export const KIND: Record<Kind, { label: string; means: string; example: string }> = {
+  supports: { label: 'Backs up', means: 'Both votes point the same way.', example: 'Austin created an office to take over 911 calls, then voted to pay for it.' },
+  contradicts: { label: 'Clashes with', means: 'The votes point different ways, but both still count.', example: 'San Antonio stretched a tax zone to 2060, and voted the same day to let it end early.' },
+  negates: { label: 'Cancels out', means: 'Passing one ended the other idea.', example: 'San Antonio passed its 2027 budget, which ended a push to wait another week.' },
 }
 
-/** Reads left to right: `a` supports, contradicts or negates `b`. Both are vote ids. `b` is null when the other side was never its own vote on file, and `other` says what it was. */
-export interface Pair { city: City; kind: Kind; a: string; b: string | null; other?: string; why: string }
+/** Reads left to right as a sentence: `a` backs up, clashes with or cancels out `b`. Both are vote ids. `b` is null when the other side was never its own vote on file. `says` puts each side in plain words. */
+export interface Pair { city: City; kind: Kind; a: string; b: string | null; says: [string, string]; why: string }
 
 export const PAIRS: Pair[] = [
-  { city: 'San Antonio', kind: 'supports', a: 'sa-2025-08-21-termsheet', b: 'sa-2026-09-10-land', why: 'First the outline for a downtown arena. Then $60 million for the land to put it on.' },
-  { city: 'San Antonio', kind: 'supports', a: 'sa-2026-12-17-abolish', b: 'sa-2026-12-17-fourth', why: 'One is a message to Congress. The other sets policy for the city’s own police.' },
-  { city: 'San Antonio', kind: 'contradicts', a: 'sa-2026-09-10-land', b: 'sa-2026-09-10-amend', why: 'The land deal runs the Midtown tax zone to 2060. A change passed the same day lets it end sooner.' },
-  { city: 'San Antonio', kind: 'contradicts', a: 'sa-2026-09-17-police', b: 'sa-2026-09-17-budget', why: 'Council said no to 10 more patrol officers, then passed a budget with 49 new ones. Those were already planned: 27 for the airport, 22 shifted from park police.' },
-  { city: 'San Antonio', kind: 'negates', a: 'sa-2026-09-17-budget', b: 'sa-2026-09-17-delay', why: 'The delay would have bought a week to look for a 1.6% cut instead of a tax increase. Council passed the increase that day.' },
-  { city: 'San Antonio', kind: 'negates', a: 'sa-2026-10-29-dc', b: 'sa-2026-10-29-dc-whyte', why: 'The failed plan would have let some data centers skip a council vote. The one that passed lets none.' },
-  { city: 'San Antonio', kind: 'negates', a: 'sa-2025-08-21-termsheet', b: 'sa-2025-08-21-pause', why: 'Mayor Jones wanted an independent economic study first. Council approved the arena outline the same day.' },
-  { city: 'Austin', kind: 'supports', a: 'au-2026-05-28-policy', b: 'au-2026-08-04-bond', why: 'In May, council dropped a limit on debt payments. In August, it got a parks and libraries bond ready for the ballot.' },
-  { city: 'Austin', kind: 'supports', a: 'au-2026-05-07-homes', b: 'au-2026-07-23-fourunit', why: 'Two and three homes on a lot in May. Up to four attached homes in July. Both votes only started the rule writing.' },
-  { city: 'Austin', kind: 'supports', a: 'au-2026-08-12-911', b: 'au-2026-08-12-911fund', why: 'Council created an office to take over 911 calls, then cut $1.17 million elsewhere, partly from police, to fund it.' },
-  { city: 'Austin', kind: 'supports', a: 'au-2026-07-23-dogshead', b: 'au-2026-07-23-dogsplan', why: 'One vote drew the tax zone. The other approved the first plan for its money.' },
-  { city: 'Austin', kind: 'contradicts', a: 'au-2026-05-21-density', b: 'au-2026-05-21-height', why: 'Builders can go taller in exchange for affordable housing. A push for more height got five votes, and that was not enough.' },
-  { city: 'Austin', kind: 'negates', a: 'au-2026-08-12-reserves', b: null, other: 'A $326,321 cut to library contracts, proposed by Duchen', why: 'The cut was aimed at library contracts. Siegel’s amendment paid for them from reserves instead.' },
+  { city: 'San Antonio', kind: 'supports', a: 'sa-2026-09-10-land', b: 'sa-2025-08-21-termsheet', says: ['$60 million for arena land', 'The 2025 outline for an arena deal'], why: 'Council agreed to the outline first. A year later it approved money for the site.' },
+  { city: 'San Antonio', kind: 'supports', a: 'sa-2026-12-17-fourth', b: 'sa-2026-12-17-abolish', says: ['Setting policy on police and immigration agents', 'Asking Congress to abolish ICE'], why: 'One is a message to Congress. The other sets policy for the city’s own police.' },
+  { city: 'San Antonio', kind: 'contradicts', a: 'sa-2026-09-10-land', b: 'sa-2026-09-10-amend', says: ['Running a tax zone to 2060', 'Letting that zone end early'], why: 'The arena land deal stretched the Midtown tax zone from 2041 to 2060. A change passed the same day lets it end sooner.' },
+  { city: 'San Antonio', kind: 'contradicts', a: 'sa-2026-09-17-police', b: 'sa-2026-09-17-budget', says: ['Saying no to 10 more officers', 'Passing a budget with 49 new officers'], why: 'The 49 were already planned: 27 for the airport, and 22 shifted from park police. The 10 would have been extra.' },
+  { city: 'San Antonio', kind: 'negates', a: 'sa-2026-09-17-budget', b: 'sa-2026-09-17-delay', says: ['Passing the budget and tax increase', 'Waiting a week to look for cuts'], why: 'The delay would have bought a week to look for a 1.6% cut instead of a tax increase. Council passed the increase that day.' },
+  { city: 'San Antonio', kind: 'negates', a: 'sa-2026-10-29-dc', b: 'sa-2026-10-29-dc-whyte', says: ['A council vote on every data center', 'Letting some build without one'], why: 'Council had both plans in front of it the same day. The looser one failed by one vote.' },
+  { city: 'San Antonio', kind: 'negates', a: 'sa-2025-08-21-termsheet', b: 'sa-2025-08-21-pause', says: ['Approving the arena outline', 'Waiting for an independent study'], why: 'Mayor Jones wanted an independent economic study first. Council approved the arena outline the same day.' },
+  { city: 'Austin', kind: 'supports', a: 'au-2026-08-04-bond', b: 'au-2026-05-28-policy', says: ['Getting a parks and libraries bond ready', 'Dropping a limit on debt payments'], why: 'In May, council dropped a limit on debt payments. In August, it got a parks and libraries bond ready for the ballot.' },
+  { city: 'Austin', kind: 'supports', a: 'au-2026-07-23-fourunit', b: 'au-2026-05-07-homes', says: ['Starting rules for four attached homes', 'Starting rules for two and three homes on a lot'], why: 'Two and three homes on a lot in May. Up to four attached homes in July. Both votes only started the rule writing.' },
+  { city: 'Austin', kind: 'supports', a: 'au-2026-08-12-911fund', b: 'au-2026-08-12-911', says: ['Finding $1.17 million for a new 911 office', 'Creating that office'], why: 'The office is meant to take 911 calls out of the police department. The money came from cuts elsewhere, partly from police.' },
+  { city: 'Austin', kind: 'supports', a: 'au-2026-07-23-dogsplan', b: 'au-2026-07-23-dogshead', says: ['A first plan for the tax zone’s money', 'Creating the Dog’s Head tax zone'], why: 'In a tax zone, growth in tax revenue pays for projects inside its borders.' },
+  { city: 'Austin', kind: 'contradicts', a: 'au-2026-05-21-density', b: 'au-2026-05-21-height', says: ['Letting builders go taller', 'Saying no to even more height'], why: 'Builders can go taller in exchange for affordable housing. A push for more height got five votes, and that was not enough.' },
+  { city: 'Austin', kind: 'negates', a: 'au-2026-08-12-reserves', b: null, says: ['Paying for library contracts from reserves', 'A $326,321 cut to those contracts'], why: 'Duchen proposed the cut. Siegel’s amendment used reserves instead.' },
 ]
 
 export type Status = 'Done' | 'Under way' | 'Delayed' | 'Not finished' | 'Against advice' | 'Not on file'

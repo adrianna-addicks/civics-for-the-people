@@ -12,7 +12,7 @@ const KINDS = Object.keys(KIND) as Kind[]
 
 export default function Patterns() {
   return (
-    <Layout title="Voting patterns" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions support, contradict or negate each other, and what each city did after the vote.">
+    <Layout title="Voting patterns" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions back up, clash with or cancel out each other, and what each city did after the vote.">
       <div className="band">
         <h1><span className="slab">Who votes how</span></h1>
         <p className="intro">Councils decide one thing, then decide another. Some decisions back each other up. Some cancel each other out.</p>
@@ -26,8 +26,9 @@ export default function Patterns() {
       </section>
 
       <section aria-labelledby="pairs">
-        <h2 id="pairs">Then they voted again</h2>
-        <dl className="kinds">{KINDS.map((k) => <div key={k}><dt className={`verb ${k}`}>{KIND[k].label}</dt><dd>{KIND[k].means}</dd></div>)}</dl>
+        <h2 id="pairs">How one vote affects another</h2>
+        <p className="lede">Here are related votes, side by side. Read each pair across, like a sentence. There are three kinds:</p>
+        <dl className="kinds">{KINDS.map((k) => <div key={k}><dt className={`verb ${k}`}>{KIND[k].label}</dt><dd><strong>{KIND[k].means}</strong> {KIND[k].example}</dd></div>)}</dl>
         {CITIES.map((c) => (
           <div key={c} className="topic">
             <h3>{c}</h3>

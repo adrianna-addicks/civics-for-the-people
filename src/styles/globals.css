@@ -692,6 +692,7 @@ section > h2 + .maps { margin-top: 28px; }
 .lineup .switch { margin-top: 20px; }
 .mapped + section { margin-top: 130px; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+section > .lede + .kinds { margin-top: 26px; }
 section > .two, section > .pairs { margin-top: 28px; }
 .pattern dl { margin-top: 10px; }
 .pattern dl div { padding: 11px 0; border-top: 3px solid var(--ink); }
