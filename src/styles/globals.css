@@ -1091,3 +1091,7 @@ details.about-record { margin-top: 64px; }
 .differ .group { border-bottom-width: 5px; }
 button.link { padding: 6px 0; font: inherit; font-weight: 700; color: var(--ink); text-decoration: underline; background: none; border: 0; cursor: pointer; }
 .power-votes li { margin-top: 10px; }
+/* City names stay in view while the comparison table scrolls. On phones each answer carries its own label. */
+@media (min-width: 761px) {
+  .differ thead th { position: sticky; top: 0; z-index: 2; padding: 12px 20px 12px 0; background: #fff; box-shadow: 0 4px 0 var(--ink); }
+}
