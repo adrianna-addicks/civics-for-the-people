@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
-import { useEffect } from 'react'
+import { useEffect, type MouseEvent } from 'react'
 import { CityName } from '../components/CityName'
 import { Sticker } from '../components/Cover'
 import { Deck } from '../components/Deck'
@@ -29,12 +29,19 @@ export default function Home() {
     else if (hash === 'austin' || hash === 'san-antonio') router.replace(`/votes#${hash}`)
   }, [router])
 
+  /** Opens one vote at random. Without scripts, the link goes to the full list. */
+  const surprise = (e: MouseEvent) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return
+    e.preventDefault()
+    router.push(`/decisions/${data.votes[Math.floor(Math.random() * data.votes.length)].id}`)
+  }
+
   return (
     <Layout title="Civics for the People" path="/" description="How the San Antonio and Austin councils vote, who votes together, and whether their decisions support or contradict each other." className="home">
       <div className="band cover">
         <div className="cover-art">
           <figure><Link href="/votes#san-antonio" aria-label="See San Antonio’s vote maps"><Sticker city="San Antonio" /><span className="map-name">San Antonio</span></Link></figure>
-          <h1>You live here. <span>Know your local politics.</span></h1>
+          <h1><span>Oh, you just stumbled in?</span> <span>Stay. Learn something.</span></h1>
           <figure><Link href="/votes#austin" aria-label="See Austin’s vote maps"><Sticker city="Austin" /><span className="map-name">Austin</span></Link></figure>
         </div>
         <h2><Link href="/patterns"><span className="say yes">Yes.</span> <span className="say no">No.</span> <span className="say what">Wait,&nbsp;What?</span></Link></h2>
@@ -44,8 +51,8 @@ export default function Home() {
               <li key={c} className={cityClass(c)}><Link href={`/votes#${slug(c)}`}><b>{c}</b><span><strong>{byCity(c).length}</strong> votes where the council disagreed</span></Link></li>
             ))}
           </ul>
-          <p>Two cities, two councils. See who votes alike in each one, and how one decision affects the next.</p>
-          <p className="go"><Link href="/patterns" className="primary">See the patterns</Link><Link href="/districts">Find your district</Link></p>
+          <p>You live here. Know your local politics. {data.votes.length} council votes from two cities, right at your fingertips: who said yes, who said no, and how one decision affects the next.</p>
+          <p className="go"><Link href="/decisions" className="primary" onClick={surprise}>Surprise me</Link><Link href="/patterns">See the patterns</Link><Link href="/districts">Find your district</Link></p>
         </div>
       </div>
 
