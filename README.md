@@ -2,7 +2,7 @@
 
 How the San Antonio and Austin councils vote, who votes together, and whether one decision backs up, clashes with or was chosen instead of another.
 
-Live site: https://civics-for-the-people-xfny.vercel.app
+Live site: https://www.civicsforthepeople.org
 
 ## Pages
 

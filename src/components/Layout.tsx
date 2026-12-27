@@ -4,7 +4,7 @@ import { useRouter } from 'next/router'
 import type { ReactNode } from 'react'
 import { data, formatDate } from '../lib/council'
 
-export const SITE = 'https://civics-for-the-people-xfny.vercel.app'
+export const SITE = 'https://www.civicsforthepeople.org'
 export const ISSUES = 'https://github.com/adrianna-addicks/civics-for-the-people/issues'
 
 const NAV = [['/districts', 'Districts'], ['/decisions', 'Decisions'], ['/votes', 'Vote maps'], ['/patterns', 'Patterns'], ['/quiz', 'Quiz'], ['/method', 'How we know']]
