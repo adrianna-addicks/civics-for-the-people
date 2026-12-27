@@ -22,7 +22,7 @@ export function Pattern({ city }: { city: City }) {
         <div><dt>Furthest apart</dt><dd><Pairs of={at(worst)} /></dd></div>
         <div><dt>Most often outvoted</dt><dd><Name id={against[0].m.id} />, on <b>{against[0].n} of {against[0].of}</b> votes.</dd></div>
         <div><dt>The mayor</dt><dd><Name id={mayor.id} /> was outvoted on <b>{boss.n} of {boss.of}</b>.</dd></div>
-        <div><dt>Came down to one vote</dt><dd><b>{one} of {votes.length}</b>. It takes six yes votes to pass. These got exactly six, or fell short with five.</dd></div>
+        <div><dt>Came down to one vote</dt><dd><b>{one} of {votes.length}</b>. It takes six yes votes to pass. These got exactly six, or fell short with five, sometimes because others abstained.</dd></div>
       </dl>
       <p className="note">From {votes.length} votes where members disagreed, at {meetings(votes)} meetings. Pairs need at least 10 votes in common.</p>
     </div>

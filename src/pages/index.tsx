@@ -16,7 +16,6 @@ const pick = (a: string) => PAIRS.find((p) => p.a === a) as Pair
 const FEATURED = [pick('au-2026-08-12-911fund'), pick('sa-2026-06-11-bondplan'), pick('sa-2026-10-29-dc')]
 
 const MAYORS = data.officials.filter((o) => o.seat === 'Mayor').map((o) => ({ id: o.id, city: o.city, ...outvoted(o.id) }))
-const bothOutvoted = MAYORS.every((m) => m.lost * 2 > m.of)
 
 export default function Home() {
   const router = useRouter()
@@ -55,13 +54,11 @@ export default function Home() {
         <Maps />
       </section>
 
-      {bothOutvoted && (
-        <section aria-labelledby="mayors" className="pull">
-          <h2 id="mayors">Both mayors get outvoted more often than not.</h2>
-          <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
-          <p className="note">Counts only votes where members disagreed. Most of the time, everyone votes the same way. <Link href="/patterns">See who matches and who doesn’t</Link></p>
-        </section>
-      )}
+      <section aria-labelledby="mayors" className="pull">
+        <h2 id="mayors">How often does each mayor get outvoted?</h2>
+        <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
+        <p className="note">Counts only the votes on this site, where members disagreed. Some are still missing, so these numbers will change. Most of the time, everyone votes the same way. <Link href="/patterns">See who matches and who doesn’t</Link></p>
+      </section>
 
       <section aria-labelledby="pairs">
         <h2 id="pairs">Do These Votes Go Together?</h2>

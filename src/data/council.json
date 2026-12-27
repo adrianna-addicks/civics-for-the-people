@@ -102,8 +102,11 @@
    "name": "Natasha Harper-Madison",
    "city": "Austin",
    "seat": "District 1",
-   "status": "Leaving office. Misael Ramos won the seat in December 2026.",
-   "statusSource": null
+   "status": "Leaving office. Misael Ramos won the seat in December 2026, in unofficial results.",
+   "statusSource": {
+    "label": "KXAN, Dec. 12, 2026",
+    "url": "https://www.kxan.com/news/your-local-election-hq/austinites-vote-to-fill-three-city-council-seats-in-saturdays-runoff-elections/"
+   }
   },
   {
    "id": "Fuentes",
@@ -121,8 +124,11 @@
    "name": "José Velásquez",
    "city": "Austin",
    "seat": "District 3",
-   "status": "Re-elected December 2026.",
-   "statusSource": null
+   "status": "Re-elected December 2026, in unofficial results.",
+   "statusSource": {
+    "label": "KXAN, Dec. 12, 2026",
+    "url": "https://www.kxan.com/news/your-local-election-hq/austinites-vote-to-fill-three-city-council-seats-in-saturdays-runoff-elections/"
+   }
   },
   {
    "id": "Vela",
@@ -138,7 +144,10 @@
    "city": "Austin",
    "seat": "District 5",
    "status": "Re-elected December 2026 by 66 votes, in unofficial results.",
-   "statusSource": null
+   "statusSource": {
+    "label": "Austin American-Statesman, Dec. 2026",
+    "url": "https://www.statesman.com/news/politics/elections/article/austin-city-council-runoff-election-results-live-22572442.php"
+   }
   },
   {
    "id": "Laine",
@@ -162,7 +171,10 @@
    "city": "Austin",
    "seat": "District 8",
    "status": "Leaving office. Selena Xie won the seat in November 2026.",
-   "statusSource": null
+   "statusSource": {
+    "label": "KUT, Nov. 3, 2026",
+    "url": "https://www.kut.org/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026"
+   }
   },
   {
    "id": "Qadri",
@@ -170,7 +182,10 @@
    "city": "Austin",
    "seat": "District 9",
    "status": "Re-elected November 2026.",
-   "statusSource": null
+   "statusSource": {
+    "label": "Austin Current, Nov. 3, 2026",
+    "url": "https://austincurrent.org/2026/11/03/austin-tx-district-9-city-council-election-results-2026/"
+   }
   },
   {
    "id": "Duchen",
@@ -235,7 +250,7 @@
    "city": "Austin",
    "date": "2026-01-22",
    "title": "Office money: transfers and training",
-   "description": "Ellis’s change to a new policy on what council members can spend their office money on. It covered training, software, and moving money to city departments or other council offices.",
+   "description": "Ellis’s change to a new policy on council office money. It allows moving money to a city department if council approves, and bans moving it to another council office. It also covers training and software.",
    "outcome": "The change went into the policy.",
    "note": null,
    "passed": true,
@@ -279,7 +294,7 @@
    "city": "Austin",
    "date": "2026-01-22",
    "title": "Office money: drop the $50,000 cap",
-   "description": "Velásquez’s change to Laine’s amendment. It lets council offices carry unspent money into the next year, instead of capping it at $50,000.",
+   "description": "Velásquez’s change to Laine’s amendment. It lets council offices carry unspent money into the next year. The draft policy had capped that at $50,000.",
    "outcome": "The cap came out of the policy. Carried-over money can go to one-time costs, not permanent staff.",
    "note": null,
    "passed": true,
@@ -338,8 +353,8 @@
      "who": "Laine",
      "text": "Was not comfortable with Austin being an outlier.",
      "source": {
-      "label": "KUT, Jan. 23, 2026",
-      "url": "https://www.kut.org/austin/2026-01-23/austin-tx-city-council-member-spending-budget-spending-policy"
+      "label": "Community Impact",
+      "url": "https://communityimpact.com/north-central-austin/government/austin-council-members-unanimously-back-new-expense-guidelines-for-their-offices/"
      }
     },
     {
@@ -354,8 +369,8 @@
      "who": "Velásquez",
      "text": "Offices need flexibility.",
      "source": {
-      "label": "KUT, Jan. 23, 2026",
-      "url": "https://www.kut.org/austin/2026-01-23/austin-tx-city-council-member-spending-budget-spending-policy"
+      "label": "Community Impact",
+      "url": "https://communityimpact.com/north-central-austin/government/austin-council-members-unanimously-back-new-expense-guidelines-for-their-offices/"
      }
     }
    ],
@@ -416,7 +431,7 @@
    "city": "Austin",
    "date": "2026-05-07",
    "title": "Start rules for two- and three-unit homes",
-   "description": "Starts a code change to allow them wherever housing is allowed.",
+   "description": "Starts changes to the city’s building rules for two and three homes on a lot, in areas zoned for single-family or multifamily housing.",
    "outcome": "Passed. Staff can start writing the rules.",
    "note": "Fuentes was on parental leave.",
    "passed": true,
@@ -449,7 +464,7 @@
    "said": [],
    "short": "Two- and three-unit homes",
    "instrument": "Resolution",
-   "number": null,
+   "number": "20260507-026",
    "didNot": "It did not change the rules yet. It started the process of writing them.",
    "next": null,
    "conflict": null,
@@ -506,7 +521,7 @@
    "title": "Density bonus: extra height",
    "description": "Vela amendment on added height.",
    "outcome": "Failed 5-4, short of the votes needed.",
-   "note": "Fuentes was on parental leave.",
+   "note": "The minutes do not say how much height was proposed. Fuentes was on parental leave.",
    "passed": false,
    "tally": {
     "yes": 5,
@@ -547,10 +562,10 @@
    "id": "au-2026-05-28-policy",
    "city": "Austin",
    "date": "2026-05-28",
-   "title": "Loosen financial policies",
-   "description": "Alter motion, seconded by Siegel; dropped a limit tying debt service to about 20% of spending.",
+   "title": "Change the city’s debt policies",
+   "description": "Alter motion, seconded by Siegel. The Austin Independent reports it dropped a limit of about 20% of spending on debt payments.",
    "outcome": "Passed; cleared a hurdle to a 2026 bond election.",
-   "note": "An alternative from Duchen that kept stricter policies failed 2 to 7, with the same members on each side.",
+   "note": "A different version from Duchen failed 2 to 7, with the same members on each side. The minutes do not describe the debt limit; that comes from The Austin Independent.",
    "passed": true,
    "tally": {
     "yes": 7,
@@ -587,7 +602,7 @@
    ],
    "topic": "Budget",
    "said": [],
-   "short": "Looser money rules",
+   "short": "Debt policies",
    "instrument": "Motion",
    "number": null,
    "didNot": null,
@@ -677,7 +692,7 @@
    "city": "Austin",
    "date": "2026-07-23",
    "title": "Dog’s Head financing zone",
-   "description": "Creates Tax Increment Reinvestment Zone No. 21, which sets aside future tax growth for development.",
+   "description": "Creates Tax Increment Reinvestment Zone No. 21, which sets aside part of future tax growth for development.",
    "outcome": "Passed.",
    "note": "Fuentes was on parental leave.",
    "passed": true,
@@ -901,6 +916,10 @@
     {
      "label": "Austin Current, Nov. 3, 2026",
      "url": "https://austincurrent.org/2026/11/03/austin-election-bond-package-property-taxes/"
+    },
+    {
+     "label": "August 6, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=480200"
     }
    ],
    "topic": "Budget",
@@ -958,7 +977,7 @@
    "instrument": "Resolution",
    "number": "20260804-002",
    "didNot": "It did not call the election. It told the city manager to prepare the ordinance.",
-   "next": "Austin voters approved both bond measures on November 3, 2026, by about 60% each: $260 million for parks and $35 million for libraries. Those results are unofficial.",
+   "next": "On August 6, council voted 11–0 to call the election. Voters approved both measures on November 3, 2026, by about 60% each: $260 million for parks and $35 million for libraries. Those results are unofficial.",
    "conflict": null,
    "checked": "2026-12-25"
   },
@@ -1024,9 +1043,9 @@
    "city": "Austin",
    "date": "2026-08-12",
    "title": "Start moving 911 out of the police department",
-   "description": "Creates an office meant to take 911 call taking out of the police department.",
+   "description": "Creates an Office of Joint Emergency Communications and starts steps toward a 911 department outside the police.",
    "outcome": "Passed over objections from the police, fire and emergency medical chiefs.",
-   "note": null,
+   "note": "Two votes that day set up the office, a budget change and this resolution. Members voted the same way on both, so they appear once.",
    "passed": true,
    "tally": {
     "yes": 6,
@@ -1124,9 +1143,9 @@
      }
     }
    ],
-   "short": "Move 911",
-   "instrument": null,
-   "number": null,
+   "short": "New 911 office",
+   "instrument": "Resolution",
+   "number": "20260812-019",
    "didNot": "It did not move call takers that day. It set up the office and started the transition.",
    "next": "In September 2026 the city’s consultant recommended keeping 911 call taking inside the police department.",
    "conflict": null,
@@ -1138,8 +1157,8 @@
    "date": "2026-08-12",
    "title": "2026-27 budget",
    "description": "$6.6 billion budget.",
-   "outcome": "Adopted; about $400 more a year in taxes and fees for the average homeowner.",
-   "note": null,
+   "outcome": "Adopted. About $286 more a year for the typical homeowner: about $114 in property tax and $172 in fees and rates.",
+   "note": "This site first said $400, from a news story that was later corrected.",
    "passed": true,
    "tally": {
     "yes": 9,
@@ -1230,9 +1249,9 @@
    "city": "Austin",
    "date": "2026-08-12",
    "title": "2026-27 tax increase",
-   "description": "3.5% property tax increase.",
-   "outcome": "Adopted.",
-   "note": null,
+   "description": "Sets the property tax rate at about 58 cents per $100 of property value.",
+   "outcome": "Adopted. The city’s minutes call it effectively an 8.3% increase.",
+   "note": "The 3.5% often quoted in the news is the state’s limit on how much more a city can raise without an election. It is not how much this rate went up. Siegel was off the dais for this vote.",
    "passed": true,
    "tally": {
     "yes": 8,
@@ -1270,7 +1289,7 @@
    "number": "20260812-001",
    "didNot": null,
    "next": null,
-   "conflict": "News coverage calls this a 3.5% increase. The wording in the minutes appears to call it about 8.3%. The two figures have not been reconciled here.",
+   "conflict": null,
    "checked": "2026-12-25"
   },
   {
@@ -1278,7 +1297,7 @@
    "city": "Austin",
    "date": "2026-08-12",
    "title": "Cuts to fund the 911 office",
-   "description": "Siegel amendment, $1.17 million in reductions, part of it from police.",
+   "description": "Siegel amendment, $1.17 million in cuts toward the office’s $1.4 million cost. More than half came from the police budget.",
    "outcome": "Passed.",
    "note": null,
    "passed": true,
@@ -1521,7 +1540,7 @@
    "date": "2025-09-18",
    "title": "Rules for council members’ policy requests",
    "description": "Sets the rules for council consideration requests, the form members use to propose a new city policy.",
-   "outcome": "A request now needs exactly five signatures, and its status cannot be changed without a council vote.",
+   "outcome": "A request now needs exactly five signatures. A new mayor or council does not reset it, and the process cannot be changed without a council vote.",
    "note": "District 2 was held by a temporary member, Leo Castillo-Anguiano, who voted yes.",
    "passed": true,
    "tally": {
@@ -1584,7 +1603,7 @@
    "date": "2026-02-27",
    "title": "Censure of Mayor Jones",
    "description": "Formal reprimand over the mayor's confrontation with Kaur.",
-   "outcome": "Censured. Symbolic, though Mayor Jones agreed to leadership training and to step aside from the Governance Committee.",
+   "outcome": "Censured. Symbolic, though Mayor Jones agreed to leadership training and to step aside from the Governance Committee for three months.",
    "note": "Spears was one of five councilwomen who had asked the council to consider censure.",
    "passed": true,
    "tally": {
@@ -1673,7 +1692,7 @@
    ],
    "short": "Censure the mayor",
    "instrument": "Censure",
-   "number": null,
+   "number": "2026-02-27-0021R",
    "didNot": null,
    "next": null,
    "conflict": null,
@@ -1728,8 +1747,8 @@
    "city": "San Antonio",
    "date": "2026-05-07",
    "title": "Veterans’ housing vouchers: cover all landlords (May)",
-   "description": "Mayor Jones’s amendment to a new rule that bars landlords from turning away veterans because they pay with a federal housing voucher. It would have covered every landlord, not only those with five or more properties, and brought fines sooner.",
-   "outcome": "Failed. The narrower rule, for owners of five or more properties, passed 11–0 the same day.",
+   "description": "Mayor Jones’s amendment to a new rule that bars landlords from turning away veterans because they pay with a federal housing voucher. It would have covered every landlord, not only those renting out more than five units, and brought fines sooner.",
+   "outcome": "Failed. The narrower rule, for landlords with more than five units, passed 11–0 the same day.",
    "note": null,
    "passed": false,
    "tally": {
@@ -1785,7 +1804,7 @@
    "number": null,
    "didNot": "It did not stop the rule. The narrower version is in effect.",
    "next": "Mayor Jones brought the idea back in December 2026. It fell short again.",
-   "conflict": "The city’s vote sheet says this amendment “prevailed,” but it lists only four yes votes and seven no votes. The San Antonio Report says it failed. This site counts it as failed.",
+   "conflict": "The city’s vote sheet says this amendment “prevailed,” but it lists only four yes votes and seven no votes. The San Antonio Report says it failed. This site counts it as failed. Sources describe the cutoff differently. The ordinance says more than five units. The San Antonio Report says five or more properties. This site uses the ordinance.",
    "checked": null
   },
   {
@@ -2076,9 +2095,9 @@
    "city": "San Antonio",
    "date": "2026-09-10",
    "title": "Arena land purchase",
-   "description": "Spends $60 million in Midtown tax zone revenue on the former Institute of Texan Cultures site and extends the zone from 2041 to 2060.",
-   "outcome": "Passed; city cleared to negotiate the purchase from the University of Texas System.",
-   "note": null,
+   "description": "Lets the city borrow up to $60 million against the Midtown tax zone to buy the former Institute of Texan Cultures site, plus $10 million each for the zoo, the Botanical Garden and Brackenridge Park. Extends the zone from 2041 to 2060.",
+   "outcome": "Passed. The city can negotiate to buy the site from the University of Texas System. With financing, the land could cost more than $115 million over time.",
+   "note": "The land and the three cultural projects were one vote, so a no or an abstention was not only about the arena.",
    "passed": true,
    "tally": {
     "yes": 7,
@@ -2107,6 +2126,10 @@
     {
      "label": "Focus on San Antonio",
      "url": "https://focusonsanantonio.com/city-council-backs-plan-to-purchase-land-for-spurs-arena-but-not-without-opposition/"
+    },
+    {
+     "label": "KSAT, Sept. 11, 2026",
+     "url": "https://www.ksat.com/news/local/2026/09/11/council-approves-dollar60m-in-tirz-debt-to-buy-land-for-spurs-arena/"
     }
    ],
    "topic": "Arena",
@@ -2311,7 +2334,7 @@
    "city": "San Antonio",
    "date": "2026-09-17",
    "title": "Add 10 police officers",
-   "description": "Two budget amendments, one from Whyte and one from Spears.",
+   "description": "Two budget amendments. Whyte’s would have spent $1.6 million on 10 neighborhood officers. Spears’s would have spent about $1.16 million on 10 patrol officers.",
    "outcome": "Failed.",
    "note": "Both amendments failed 2 to 9 with the same votes, so they appear once.",
    "passed": false,
@@ -2371,7 +2394,7 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": "The budget adopted that day still added 49 officers: 27 for the new airport terminal and 22 positions shifted from the park police.",
+   "next": "The budget adopted that day included 49 officer positions: 27 for the new airport terminal and 22 moved over from the park police.",
    "conflict": null,
    "checked": "2026-12-26"
   },
@@ -2381,7 +2404,7 @@
    "date": "2026-09-17",
    "title": "2027 budget and tax increase",
    "description": "$4.4 billion budget with a 3.9% property tax rate increase, the first increase since 1992.",
-   "outcome": "Adopted. About $49 more a year for the average homestead; a second increase is planned for fiscal year 2028.",
+   "outcome": "Adopted. About $49 more a year for the average homestead, by KSAT’s count. A second increase is planned for fiscal year 2028.",
    "note": "Members voted the same way on the budget and both tax rate votes, so they appear once.",
    "passed": true,
    "tally": {
@@ -2611,7 +2634,7 @@
    "title": "Council approval of the bond leaders",
    "description": "Gives council the final say on the three people who lead the 2027 bond committees. Kaur and Viagran recommend names; the full council votes.",
    "outcome": "Passed. The choice moved from the mayor to the full council.",
-   "note": "The meeting was called with a three-signature memo.",
+   "note": "The meeting was called with a three-signature memo. Two days earlier, Mayor Jones had named Jim Perschbach, Jelynne LeBlanc Jamison and Mario Obledo Jr.",
    "passed": true,
    "tally": {
     "yes": 7,
@@ -2646,7 +2669,7 @@
    "said": [
     {
      "who": "Jones",
-     "text": "Had already appointed three qualified people.",
+     "text": "Had already named three people and read out their qualifications.",
      "source": {
       "label": "October 21, 2026 minutes",
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={54629799-31B9-4E8A-A51D-D43CF6F84D73}&DocTitle=City%20Council%20Meeting%20Minutes&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
@@ -2742,9 +2765,9 @@
    "city": "San Antonio",
    "date": "2026-10-29",
    "title": "Data centers: looser alternative",
-   "description": "Whyte's looser alternative, allowing some data centers by right in heavy industrial zones.",
+   "description": "The Zoning Commission’s version, moved by Whyte. It would have allowed some data centers automatically in heavy industrial areas.",
    "outcome": "Failed by one vote.",
-   "note": "Kaur and Viagran voted yes; Meza Gonzalez voted no.",
+   "note": null,
    "passed": false,
    "tally": {
     "yes": 5,
@@ -2769,6 +2792,10 @@
     {
      "label": "Data center ordinance and vote sheet",
      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={D5FEDAA1-99F5-4F13-A9E2-6074F654FA9B}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    },
+    {
+     "label": "Whyte news release, Oct. 29, 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/District-10-Councilman-Votes-Against-Proposed-Data-Center-Restrictions"
     }
    ],
    "topic": "Data centers",
@@ -2788,7 +2815,7 @@
    "title": "Data centers: council approval required",
    "description": "Galvan's rules requiring council approval for every new data center.",
    "outcome": "Passed. New data centers are barred over the Edwards Aquifer recharge zone.",
-   "note": "Galvan's original October 2025 request was joined by Districts 2, 4, 5 and 8.",
+   "note": null,
    "passed": true,
    "tally": {
     "yes": 9,
@@ -2821,6 +2848,14 @@
     {
      "label": "City of San Antonio",
      "url": "https://www.sa.gov/Directory/News-Releases/D6-Councilmember%E2%80%99s-Data-Center-Regulations-Approved-by-City-Council"
+    },
+    {
+     "label": "Whyte news release, Oct. 29, 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/District-10-Councilman-Votes-Against-Proposed-Data-Center-Restrictions"
+    },
+    {
+     "label": "KSAT, Oct. 29, 2026",
+     "url": "https://www.ksat.com/news/local/2026/10/29/san-antonio-restricts-data-centers-requires-council-approval-on-new-projects/"
     }
    ],
    "topic": "Data centers",
@@ -2832,11 +2867,19 @@
       "label": "Texas Public Radio",
       "url": "https://www.tpr.org/government-politics/2026-10-29/san-antonio-leaders-will-now-have-to-ok-every-new-data-center"
      }
+    },
+    {
+     "who": "Whyte",
+     "text": "Called it an overreach that sets no clear standard and leaves businesses unsure.",
+     "source": {
+      "label": "Whyte news release, Oct. 29, 2026",
+      "url": "https://www.sa.gov/Directory/News-Releases/District-10-Councilman-Votes-Against-Proposed-Data-Center-Restrictions"
+     }
     }
    ],
    "short": "Data center rules",
    "instrument": "Ordinance",
-   "number": null,
+   "number": "2026-10-29-0638",
    "didNot": null,
    "next": null,
    "conflict": null,
@@ -2849,7 +2892,7 @@
    "title": "Name the three bond leaders",
    "description": "Appoints Kevin Dinnin, Anita Fernandez and Dr. Sandi Wolff to lead the 2027 bond committees.",
    "outcome": "The three were appointed, effective immediately.",
-   "note": "A vote to end debate passed first, with the same yes and no votes.",
+   "note": "Mayor Jones had named three different people in October. A vote to end debate passed first, with the same yes and no votes.",
    "passed": true,
    "tally": {
     "yes": 9,
@@ -2874,6 +2917,10 @@
     {
      "label": "Ordinance 2026-11-05-0657",
      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={DAA60153-65EC-4FE9-AFB8-8CAD3343FCAE}&DocTitle=Ordinance%202026-11-05-0657&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    },
+    {
+     "label": "The Civic",
+     "url": "https://www.thecivic.com/p/san-antonio-city-council-limits-mayors"
     }
    ],
    "topic": "Council rules",
@@ -2891,7 +2938,7 @@
    "city": "San Antonio",
    "date": "2026-12-17",
    "title": "Police contact with immigration agents",
-   "description": "Two resolutions. One directs policy on officers’ contact with federal immigration agents. The other expands monthly police reports on that contact.",
+   "description": "Two resolutions. One asks city staff and police to write a policy on officers’ contact with federal immigration agents. The other expands monthly police reports on that contact.",
    "outcome": "Both passed.",
    "note": "McKee-Rodriguez, Castillo and Galvan submitted the first on Dec. 8. Members voted the same way on both, so they appear once.",
    "passed": true,
@@ -2948,7 +2995,7 @@
    "city": "San Antonio",
    "date": "2026-12-17",
    "title": "Call to abolish ICE",
-   "description": "Asks Congress to abolish Immigration and Customs Enforcement. Led by McKee-Rodriguez.",
+   "description": "Asks Congress to abolish Immigration and Customs Enforcement, and asks the city manager to recommend ways to strengthen local safeguards. Led by McKee-Rodriguez.",
    "outcome": "Passed; largely symbolic, since council has no authority over the agency.",
    "note": "McKee-Rodriguez, Viagran, Castillo, Galvan and Alderete Gavito filed the request on Dec. 8.",
    "passed": true,
@@ -2997,10 +3044,10 @@
     },
     {
      "who": "McKee-Rodriguez",
-     "text": "Debate was unnecessary because members’ positions were already known.",
+     "text": "It tells the federal government that this council wants the agency abolished, and it is one step in a series.",
      "source": {
-      "label": "Texas Public Radio",
-      "url": "https://www.tpr.org/government-politics/2026-12-17/san-antonio-city-council-approves-three-ice-opposition-resolutions-after-freezing-debate"
+      "label": "KSAT, Dec. 17, 2026",
+      "url": "https://www.ksat.com/news/local/2026/12/17/san-antonio-council-calls-to-abolish-ice-get-more-info-on-sapd-interactions-with-ice/"
      }
     },
     {
@@ -3025,9 +3072,9 @@
    "city": "San Antonio",
    "date": "2026-12-17",
    "title": "Veterans’ housing vouchers: cover all landlords (December)",
-   "description": "Mayor Jones’s second try at covering every landlord, including those with fewer than five properties.",
+   "description": "Mayor Jones’s second try at covering every landlord, including those with five units or fewer.",
    "outcome": "Failed. Five yes votes were not enough, because five members abstained and one voted no.",
-   "note": null,
+   "note": "Sources describe the cutoff differently. The ordinance says more than five units. The San Antonio Report says five or more properties. This site uses the ordinance.",
    "passed": false,
    "tally": {
     "yes": 5,
@@ -3060,6 +3107,10 @@
     {
      "label": "Yahoo News",
      "url": "https://www.yahoo.com/news/us/articles/san-antonio-leaders-no-expanding-215750785.html"
+    },
+    {
+     "label": "Ordinance 2026-05-07-0295",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={D304F27D-9D0E-446A-8A63-E53274528C16}&DocTitle=Ordinance%202026-05-07-0295&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
     }
    ],
    "topic": "Housing",
@@ -3084,7 +3135,7 @@
    "short": "Voucher rule for all, Dec.",
    "instrument": null,
    "number": null,
-   "didNot": "It did not change the May rule, which still covers owners of five or more properties.",
+   "didNot": "It did not change the May rule, which still covers landlords with more than five units.",
    "next": null,
    "conflict": null,
    "checked": null

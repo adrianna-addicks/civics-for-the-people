@@ -14,6 +14,15 @@ const WORDS: [string, string][] = [
   ['Recuse', 'Stepping aside, usually because of a conflict of interest.'],
 ]
 const FIXES: [string, string][] = [
+  ['Austin’s budget', 'The site said the average homeowner would pay about $400 more a year. The city’s figure is about $286. The $400 came from a news story that was later corrected.'],
+  ['Austin’s earlier bonds', 'The site said about 90% of recent bond money was unspent. That was wrong. The city had not yet reached its benchmark of having 90% spent.'],
+  ['Austin’s tax rate', 'The site called it a 3.5% increase. The minutes call it effectively 8.3%. The 3.5% is a state limit.'],
+  ['Austin’s eviction prevention vote', 'It passed 11–0, not 9–0, and it set a priority for housing money rather than moving any.'],
+  ['Veterans’ housing vouchers', 'The rule covers landlords with more than five units. The site said five or more properties.'],
+  ['Arena land', 'The page left out that the $60 million is borrowed, that it could cost more than $115 million with financing, and that three cultural projects were in the same vote.'],
+  ['Policy requests', 'The page said a request’s status cannot change without a council vote. The rule is that a new mayor or council does not reset it.'],
+  ['Quiz', 'Two San Antonio questions said no reason was on file for one side. There was one for each, and both were added. Abstentions no longer count as a mismatch with your answer.'],
+  ['The mayors', 'The home page said both mayors get outvoted more often than not. Some Austin votes are not listed yet, so it now shows the counts without that claim.'],
   ['Clashes with', 'Four pairs were marked as clashes when they were not. Turning down 10 extra police officers does not clash with a budget that already had 49 planned. The others were Austin’s building heights, the Midtown tax zone, and changing the June bond committee plan before voting it down. All four were removed.'],
   ['Backs up', 'Two pairs were removed. Setting local police policy does not back up asking Congress to abolish ICE, and Mayor Jones voted yes on one and no on the other. The two votes on veterans’ housing vouchers were repeat tries at the same idea.'],
   ['Cancels out', 'This label said passing one idea ended the other. In some cases the other had already been voted down. It is now “Instead of.”'],
@@ -49,6 +58,7 @@ export default function Method() {
         <p>San Antonio votes are listed when members disagreed on the arena, the budget, council rules, data centers, housing, the censure of the mayor or immigration, and a named roll call could be found. Austin votes are listed when members disagreed on the budget, borrowing, council rules, housing, development or 911 dispatch.</p>
         <p>Votes at one meeting on the same subject with the same yes and no votes are listed once. Votes on how to run a meeting, such as ending debate, are not listed. San Antonio’s {sa.length} votes come from only {meetings(sa)} meetings, so they are not {sa.length} independent tests of anything.</p>
         <p>Known gaps: a second arena contract also passed 10–1 on May 7, 2026. Its full roll call has not been pulled, so it is not listed.</p>
+        <p>In Austin, about a dozen votes where members disagreed are not listed yet. They come from budget changes on August 12, 2026, and from the July 23, August 4 and August 27 meetings. Mayor Watson cast the only no vote on several of them. Adding them would change how often each member is outvoted and who matches most.</p>
         <p>Most council votes are unanimous. Looking only at the ones where they disagreed makes members seem more divided than they usually are.</p>
       </section>
 
