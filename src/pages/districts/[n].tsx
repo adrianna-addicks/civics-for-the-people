@@ -6,7 +6,7 @@ import { Layout } from '../../components/Layout'
 import { MemberPicker } from '../../components/MemberPicker'
 import { MemberVote } from '../../components/MemberVote'
 import { Takeaways } from '../../components/Takeaways'
-import { byCity, CITIES, cityClass, districtNumber, districtPath, fullName, meetings, membersOf, seatVote, slug, type City } from '../../lib/council'
+import { byCity, CITIES, councilPath, districtCount, cityClass, districtNumber, districtPath, fullName, meetings, membersOf, seatVote, slug, type City } from '../../lib/council'
 import { MAPS } from '../../lib/districts'
 import { LOOKUP } from '../../lib/links'
 
@@ -18,7 +18,7 @@ export default function District({ city, n }: { city: City; n: number }) {
     <Layout title={`${city} District ${n}`} path={districtPath(city, n)} description={`How ${city}’s District ${n} seat voted when council members disagreed, and who holds it.`}>
       <div className={`band district-head ${cityClass(city)}`}>
         <div>
-          <p className="crumb"><Link className="all-members" href={city === 'Austin' ? '/districts#austin' : '/districts'}>All districts</Link> <CityName city={city} /></p>
+          <p className="crumb"><Link className="all-members" href={councilPath(city)}>All districts</Link> <CityName city={city} /></p>
           <h1>District {n}</h1>
           <p className="intro">Represented by <Link href={`/members/${slug(member.id)}`}>{fullName(member)}</Link>{city === 'San Antonio' && ' on the 2025–2029 council'}.</p>
           {member.status && <p><strong>{member.status}</strong></p>}
@@ -55,5 +55,8 @@ export default function District({ city, n }: { city: City; n: number }) {
   )
 }
 
-export const getStaticPaths: GetStaticPaths = () => ({ paths: CITIES.flatMap((c) => Array.from({ length: 10 }, (_, i) => ({ params: { n: districtPath(c, i + 1).split('/')[2] } }))), fallback: false })
-export const getStaticProps: GetStaticProps = ({ params }) => ({ props: { city: String(params!.n).startsWith('austin-') ? 'Austin' : 'San Antonio', n: Number(String(params!.n).replace('austin-', '')) } })
+export const getStaticPaths: GetStaticPaths = () => ({ paths: CITIES.flatMap((c) => Array.from({ length: districtCount(c) }, (_, i) => ({ params: { n: districtPath(c, i + 1).split('/')[2] } }))), fallback: false })
+export const getStaticProps: GetStaticProps = ({ params }) => {
+  const at = String(params!.n), city = CITIES.find((c) => at.startsWith(`${slug(c)}-`)) ?? 'San Antonio'
+  return { props: { city, n: Number(at.split('-').pop()) } }
+}

@@ -8,6 +8,13 @@ import { Threads } from '../components/Threads'
 import { CITIES, cityClass, data, formatDate, slug, type City } from '../lib/council'
 import { usePlace } from '../lib/place'
 
+const PICKED: Record<City, string> = {
+  'San Antonio': 'A vote is listed when members disagreed on the arena, the budget, borrowing, council rules and elections, data centers, housing, the censure of the mayor or immigration, and a named roll call could be found. Rezonings of a single property and ordinary contracts are left out.',
+  Austin: 'A vote is listed when members disagreed on the budget, borrowing, council rules, housing, development or 911 dispatch, and a named roll call could be found. Rezonings of a single property and ordinary contracts are left out.',
+  Midland: 'Every vote with at least one no in council’s posted minutes from January 14, 2025 to October 27, 2026 is here, whatever the subject. That is about 36 of roughly 700 recorded votes.',
+  Odessa: 'Every vote with at least one no in council’s posted minutes from November 26, 2024, when Mayor Hendrick’s council began meeting, to November 24, 2026 is here, whatever the subject. That is 19 of roughly 770 recorded votes.',
+}
+
 type View = 'map' | 'member' | 'alike' | 'roll'
 const VIEWS: [View, string, string][] = [
   ['map', 'Map', 'How each district voted'],
@@ -65,11 +72,10 @@ export default function Votes() {
 
   const votes = useMemo(() => data.votes.filter((v) => v.city === city).sort((a, b) => b.date.localeCompare(a.date)), [city])
   const members = useMemo(() => data.officials.filter((o) => o.city === city), [city])
-  const sa = city === 'San Antonio'
   const next = VIEWS[(VIEWS.findIndex(([w]) => w === view) + 1) % VIEWS.length]
 
   return (
-    <Layout title="Vote maps" path="/votes" description="When San Antonio and Austin council members disagree, who stands together? How each member voted, what they said, and where to check it.">
+    <Layout title="Vote maps" path="/votes" description="When council members in San Antonio, Austin, Midland and Odessa disagree, who stands together? How each member voted, what they said, and where to check it.">
         <header>
           <h1 className="sr">How city council votes in {city}</h1>
           <div className="cities" role="group" aria-label="City">
@@ -94,19 +100,14 @@ export default function Votes() {
         <details className="about-record">
           <summary><span>About this record</span></summary>
           <div className="about">
-            <p>
-              {sa
-                ? 'A vote is listed when members disagreed on the arena, the budget, borrowing, council rules and elections, data centers, housing, the censure of the mayor or immigration, and a named roll call could be found.'
-                : 'A vote is listed when members disagreed on the budget, borrowing, council rules, housing, development or 911 dispatch, and a named roll call could be found.'}
-              {' '}Votes at one meeting on the same subject with the same yes and no votes are listed once. Rezonings of a single property and ordinary contracts are left out.
-            </p>
+            <p>{PICKED[city]} Votes at one meeting on the same subject with the same yes and no votes are listed once.</p>
             <p>
               Most council votes are unanimous, so these make members look more divided than they usually are. They cannot measure who holds power.
-              {!sa && <> In 2026, Austin’s council agreed on all but 99 of 1,372 votes, according to <a href="https://austincurrent.org/2026/12/17/austin-council-meeting-consensus-2026-watson-adler/" target="_blank" rel="noreferrer">Austin Current</a>.</>}
+              {city === 'Austin' && <> In 2026, Austin’s council agreed on all but 99 of 1,372 votes, according to <a href="https://austincurrent.org/2026/12/17/austin-council-meeting-consensus-2026-watson-adler/" target="_blank" rel="noreferrer">Austin Current</a>.</>}
             </p>
             <p>Two members agree when both vote yes, both vote no or both abstain. Absences do not count. Voting alike does not show that members worked together.</p>
-            <p>Votes come from city minutes and vote sheets.{sa && ' The December 17, 2026 votes come from news coverage until the city posts its minutes.'} Statements are paraphrased; follow the source for the full record.</p>
-            <p>District shapes are simplified from the city’s boundary file.{!sa && ' Austin’s file credits Citygate GIS, the Travis County Clerk and the City of Austin.'}</p>
+            <p>Votes come from city minutes and vote sheets.{city === 'San Antonio' && ' The December 17, 2026 votes come from news coverage until the city posts its minutes.'} Statements are paraphrased; follow the source for the full record.</p>
+            <p>District shapes are simplified from the city’s boundary file.{city === 'Austin' && ' Austin’s file credits Citygate GIS, the Travis County Clerk and the City of Austin.'}</p>
             <p>Updated {formatDate(data.asOf)}. <Link href="/report">Report an error</Link></p>
           </div>
         </details>

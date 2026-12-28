@@ -24,11 +24,11 @@
   main[data-phone='one'] > *:not([data-open]) { display: none; }
   main[data-phone='one'] > [data-open] { margin-top: 12px; }
   main[data-phone='one'] h2 { overflow-wrap: anywhere; }
-  html[data-city='san-antonio'] main[data-phone='one'] .by-city.city-atx, html[data-city='austin'] main[data-phone='one'] .by-city.city-sa { display: none; }
+  html[data-city='san-antonio'] main[data-phone='one'] .by-city:not(.city-sa), html[data-city='austin'] main[data-phone='one'] .by-city:not(.city-atx), html[data-city='midland'] main[data-phone='one'] .by-city:not(.city-mid), html[data-city='odessa'] main[data-phone='one'] .by-city:not(.city-ode) { display: none; }
 
   .phone-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; padding: 10px 14px; background: var(--ink); }
   .phone-bar > a { padding: 8px 4px; font: italic 900 27px/1 var(--display); text-transform: uppercase; text-decoration: none; color: var(--yellow); }
-  .phone-bar > div { display: flex; border: 3px solid #fff; }
+  .phone-bar select { min-height: 48px; padding: 4px 12px 6px; font: italic 900 19px/1 var(--display); color: var(--ink); background: var(--city, #fff); border: 3px solid #fff; border-radius: 0; }
   .phone-bar button { min-height: 48px; padding: 4px 11px 6px; font: italic 900 17px/1 var(--display); color: #fff; background: var(--ink); border: 0; }
   .phone-bar button[aria-pressed='true'] { color: var(--ink); background: var(--city); }
   html:not([data-city]) .phone-bar.at-home, html:not([data-city]) .phone .known, html[data-city] .phone .ask { display: none; }
@@ -51,7 +51,7 @@
   .ask .scrawl { position: absolute; right: 0; bottom: 0; padding: 7px 12px 9px; color: var(--ink); font: 400 min(6.4vw, 30px)/1 var(--marker); letter-spacing: 0; text-transform: none; background: var(--pink); transform: rotate(-3deg); }
   .ask .line { margin: 30px 0 28px; font: 400 23px/1.25 var(--marker); transform: rotate(-1.5deg); }
   .big-two { display: grid; gap: 14px; margin-top: 16px; }
-  .big-two button { min-height: 92px; padding: 10px 18px 14px; font: italic 900 34px/1 var(--display); text-align: left; color: var(--ink); background: var(--city); border: 5px solid var(--ink); }
+  .big-two button { min-height: 76px; padding: 10px 18px 14px; font: italic 900 34px/1 var(--display); text-align: left; color: var(--ink); background: var(--city); border: 5px solid var(--ink); }
   .surprise { display: block; width: 100%; text-align: center; min-height: 68px; margin-top: 12px; font: italic 900 25px/1 var(--display); color: var(--ink); background: var(--orange); border: 5px solid var(--ink); }
   .numbers { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
   .numbers button { display: flex; align-items: center; gap: 10px; min-width: 0; min-height: 68px; padding: 6px 10px 8px; text-align: left; color: var(--ink); background: var(--city); border: 5px solid var(--ink); }

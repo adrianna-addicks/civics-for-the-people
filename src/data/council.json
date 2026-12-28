@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-26",
+ "asOf": "2026-12-28",
  "officials": [
   {
    "id": "Jones",
@@ -192,6 +192,118 @@
    "name": "Marc Duchen",
    "city": "Austin",
    "seat": "District 10",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Blong",
+   "name": "Lori Blong",
+   "city": "Midland",
+   "seat": "Mayor",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Stubbs",
+   "name": "Brian Stubbs",
+   "city": "Midland",
+   "seat": "District 1",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Norman",
+   "name": "John Norman",
+   "city": "Midland",
+   "seat": "District 2",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Ladd",
+   "name": "Jack Ladd",
+   "city": "Midland",
+   "seat": "District 3",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Stretcher Burkes",
+   "name": "Amy Stretcher Burkes",
+   "city": "Midland",
+   "seat": "District 4",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Poole",
+   "name": "Robin Poole",
+   "city": "Midland",
+   "seat": "At-Large",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Burkholder",
+   "name": "John Burkholder",
+   "city": "Midland",
+   "seat": "At-Large",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Hendrick",
+   "name": "Cal Hendrick",
+   "city": "Odessa",
+   "seat": "Mayor",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Mitchell",
+   "name": "Eddie Mitchell",
+   "city": "Odessa",
+   "seat": "District 1",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Thompson",
+   "name": "Steve Thompson",
+   "city": "Odessa",
+   "seat": "District 2",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Pierce",
+   "name": "Richard Pierce",
+   "city": "Odessa",
+   "seat": "District 3",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Kennedy",
+   "name": "Dallas Kennedy",
+   "city": "Odessa",
+   "seat": "District 4",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Hanie",
+   "name": "Chris Hanie",
+   "city": "Odessa",
+   "seat": "District 5",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Stoker",
+   "name": "Craig Stoker",
+   "city": "Odessa",
+   "seat": "At-Large",
    "status": null,
    "statusSource": null
   }
@@ -5279,6 +5391,2186 @@
    "instrument": null,
    "number": null,
    "didNot": "It did not change the May rule, which still covers landlords with more than five units.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-02-11-bakery",
+   "city": "Midland",
+   "date": "2025-02-11",
+   "title": "Development money for a local bakery",
+   "description": "An agreement between the Midland Development Corporation, which the city created to bring in jobs, and Flour Child Baked Goods.",
+   "outcome": "Approved the agreement. The minutes do not give the amount.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "absent",
+    "Stretcher Burkes": "yes",
+    "Poole": "no",
+    "Burkholder": "no"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Feb. 11, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=805,plainText=false)"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [
+    {
+     "who": "Poole",
+     "text": "Wanted deals like this to go through the Midland Entrepreneurial Challenge so more businesses could be helped.",
+     "source": {
+      "label": "Midland council minutes, Feb. 11, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=805,plainText=false)"
+     }
+    },
+    {
+     "who": "Burkholder",
+     "text": "Said he supports small business but also wanted to see an economic benefit for the city.",
+     "source": {
+      "label": "Midland council minutes, Feb. 11, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=805,plainText=false)"
+     }
+    },
+    {
+     "who": "Stubbs",
+     "text": "Spoke in support of small businesses in Midland.",
+     "source": {
+      "label": "Midland council minutes, Feb. 11, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=805,plainText=false)"
+     }
+    },
+    {
+     "who": "Norman",
+     "text": "Said the city needs to invest in its own communities.",
+     "source": {
+      "label": "Midland council minutes, Feb. 11, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=805,plainText=false)"
+     }
+    }
+   ],
+   "short": "Money for a bakery",
+   "instrument": "Motion",
+   "number": "018-2025",
+   "didNot": null,
+   "next": "In May 2025, council approved a revised agreement.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-03-18-parking",
+   "city": "Midland",
+   "date": "2025-03-18",
+   "title": "Hire a company to run downtown parking",
+   "description": "A one-year contract with ACE Parking for downtown parking and a mobile app, up to $285,950, with up to five one-year renewals.",
+   "outcome": "Awarded the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "no",
+    "Stretcher Burkes": "yes",
+    "Poole": "yes",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, March 18, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=832,plainText=false)"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [],
+   "short": "Downtown parking company",
+   "instrument": "Resolution",
+   "number": "2025-040",
+   "didNot": null,
+   "next": "In January 2026, council passed the rules for metered and timed parking.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-04-22-cinergy",
+   "city": "Midland",
+   "date": "2025-04-22",
+   "title": "Incentive deal for a Cinergy entertainment center",
+   "description": "An agreement to give Cinergy some money back if it meets set goals. It would expand and reopen a vacant building at 4915 Loop 250 as an entertainment center of more than 100,000 square feet.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "yes",
+    "Stretcher Burkes": "no",
+    "Poole": "no",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, April 22, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=859,plainText=false)"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Cinergy incentive deal",
+   "instrument": "Resolution",
+   "number": "2025-061",
+   "didNot": "It did not pay anything up front. Staff said the company has to meet its goals first.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-04-22-ports",
+   "city": "Midland",
+   "date": "2025-04-22",
+   "title": "Join the Ports to Plains highway group",
+   "description": "A membership in the Ports to Plains Alliance, which pushes for Interstate 27 to be extended through the area. Payment of $80,100.",
+   "outcome": "Approved joining and paying.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "yes",
+    "Stretcher Burkes": "no",
+    "Poole": "no",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, April 22, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=859,plainText=false)"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [],
+   "short": "Join highway group",
+   "instrument": "Motion",
+   "number": "040-2025",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-04-22-holdridge",
+   "city": "Midland",
+   "date": "2025-04-22",
+   "title": "Rezone land by Highway 191 for light industry",
+   "description": "Changes 15 acres near Holdridge Road from regional retail to light industrial. Staff tied the request to limits on building near the airport.",
+   "outcome": "Passed the rezoning on its first vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "no",
+    "Stretcher Burkes": "yes",
+    "Poole": "yes",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, April 22, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=859,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Highway 191 rezoning",
+   "instrument": "Ordinance",
+   "number": "10615",
+   "didNot": "It was the first of two votes the city takes on most ordinances.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-05-27-bigspring",
+   "city": "Midland",
+   "date": "2025-05-27",
+   "title": "Rezone Big Spring and Solomon for retail",
+   "description": "Changes about 5.6 acres at North Big Spring Street and Solomon Lane from office to regional retail, for Kent Companies.",
+   "outcome": "Passed the rezoning on its final vote.",
+   "note": "The first vote, on April 22, 2025, came out the same way. In April, four neighbors spoke against it, two of them citing traffic.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "no",
+    "Stretcher Burkes": "yes",
+    "Poole": "yes",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, May 27, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=897,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Big Spring and Solomon rezoning",
+   "instrument": "Ordinance",
+   "number": "10618",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-05-27-bakery",
+   "city": "Midland",
+   "date": "2025-05-27",
+   "title": "Let the bakery expand anywhere in Midland",
+   "description": "Changes the Flour Child agreement so the expansion can happen anywhere in the city, not at one address. Job and investment requirements stayed the same.",
+   "outcome": "Approved the revised agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "yes",
+    "Stretcher Burkes": "yes",
+    "Poole": "no",
+    "Burkholder": "no"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, May 27, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=897,plainText=false)"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Bakery deal, revised",
+   "instrument": "Motion",
+   "number": "051-2025",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-07-22-mdcwait",
+   "city": "Midland",
+   "date": "2025-07-22",
+   "title": "Wait on the development corporation’s budget",
+   "description": "A motion to put off approving the 2025-26 budget of the Midland Development Corporation.",
+   "outcome": "Put the budget off to a later meeting.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "no",
+    "Norman": "yes",
+    "Ladd": "no",
+    "Stretcher Burkes": "yes",
+    "Poole": "absent",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, July 22, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=960,plainText=false)"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [
+    {
+     "who": "Burkholder",
+     "text": "Asked for more time to review the budget.",
+     "source": {
+      "label": "Midland council minutes, July 22, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=960,plainText=false)"
+     }
+    }
+   ],
+   "short": "Wait on development budget",
+   "instrument": "Motion to postpone",
+   "number": "2025-091",
+   "didNot": null,
+   "next": "Council approved the budget on August 12, 2025.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-08-12-mdc",
+   "city": "Midland",
+   "date": "2025-08-12",
+   "title": "Approve the development corporation’s budget",
+   "description": "The 2025-26 budget for the Midland Development Corporation, which the city created to bring in jobs.",
+   "outcome": "Approved the budget.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "yes",
+    "Stretcher Burkes": "yes",
+    "Poole": "no",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Aug. 12, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=990,plainText=false)"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [
+    {
+     "who": "Poole",
+     "text": "Would rather vote on each item than on the whole budget. Raised concerns about the downtown hotel and how the corporation’s board operates.",
+     "source": {
+      "label": "Midland council minutes, Aug. 12, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=990,plainText=false)"
+     }
+    },
+    {
+     "who": "Burkholder",
+     "text": "Said he was now comfortable with his understanding of the budget.",
+     "source": {
+      "label": "Midland council minutes, Aug. 12, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=990,plainText=false)"
+     }
+    }
+   ],
+   "short": "Development budget",
+   "instrument": "Resolution",
+   "number": "2025-091",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-08-12-drilling",
+   "city": "Midland",
+   "date": "2025-08-12",
+   "title": "Five oil and gas wells near Highway 349",
+   "description": "Permits for Pioneer Natural Resources to drill five wells inside the city, east of State Highway 349, without a road repair agreement.",
+   "outcome": "Approved the permits.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "no",
+    "Ladd": "yes",
+    "Stretcher Burkes": "yes",
+    "Poole": "yes",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Aug. 12, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=990,plainText=false)"
+    }
+   ],
+   "topic": "Oil and gas",
+   "said": [],
+   "short": "Five wells",
+   "instrument": "Resolution",
+   "number": "2025-112",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-08-26-fairgrounds",
+   "city": "Midland",
+   "date": "2025-08-26",
+   "title": "Change the plan for homes at Fairgrounds and Firewheel",
+   "description": "Changes the housing plan for 302 acres at North Fairgrounds and Firewheel roads.",
+   "outcome": "Passed the change on its first vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "yes",
+    "Stretcher Burkes": "no",
+    "Poole": "yes",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Aug. 26, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1008,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Blong",
+     "text": "Voted for it but was deeply concerned. Said turning it down would keep the smaller lot sizes.",
+     "source": {
+      "label": "Midland council minutes, Aug. 26, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1008,plainText=false)"
+     }
+    },
+    {
+     "who": "Burkholder",
+     "text": "Said lots need to be larger and he did not want more planned developments like this.",
+     "source": {
+      "label": "Midland council minutes, Aug. 26, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1008,plainText=false)"
+     }
+    },
+    {
+     "who": "Poole",
+     "text": "Said the builder, Betenbough, had been very willing to work with the city.",
+     "source": {
+      "label": "Midland council minutes, Aug. 26, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1008,plainText=false)"
+     }
+    }
+   ],
+   "short": "Fairgrounds housing plan",
+   "instrument": "Ordinance",
+   "number": "10661",
+   "didNot": "It was the first of two votes the city takes on most ordinances.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-08-26-misd",
+   "city": "Midland",
+   "date": "2025-08-26",
+   "title": "Help pay for roads and drainage at two new high schools",
+   "description": "Agreements with Midland ISD for public improvements around the new Midland High and Midland Lee High campuses. Up to $11.5 million for one and $6.6 million for the other.",
+   "outcome": "Approved both agreements, up to about $18.1 million in all.",
+   "note": "The two agreements passed 4 to 3 with the same votes, so they appear once.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "yes",
+    "Stretcher Burkes": "no",
+    "Poole": "no",
+    "Burkholder": "no"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Aug. 26, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1008,plainText=false)"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [
+    {
+     "who": "Poole",
+     "text": "Said it came down to honesty and living within your means, and the cost belonged in the school bond. Warned it would set a precedent.",
+     "source": {
+      "label": "Midland council minutes, Aug. 26, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1008,plainText=false)"
+     }
+    },
+    {
+     "who": "Burkholder",
+     "text": "Agreed the cost should have been handled in the school bond.",
+     "source": {
+      "label": "Midland council minutes, Aug. 26, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1008,plainText=false)"
+     }
+    },
+    {
+     "who": "Blong",
+     "text": "Also said it should have been in the school bond. Valued the “not to exceed” limit in the deal.",
+     "source": {
+      "label": "Midland council minutes, Aug. 26, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1008,plainText=false)"
+     }
+    }
+   ],
+   "short": "High school infrastructure",
+   "instrument": "Resolution",
+   "number": "2025-120 and 2025-121",
+   "didNot": "It approved a limit. It does not show how much has been spent.",
+   "next": "In January 2026, council raised drainage fees. City staff said $13.5 million of this project would be paid from fees over three years.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-09-23-drilling",
+   "city": "Midland",
+   "date": "2025-09-23",
+   "title": "Twelve oil and gas wells inside the city",
+   "description": "Permits for COG Operating to drill one well and Pioneer Natural Resources to drill 11, inside the city, without road repair agreements.",
+   "outcome": "Approved all three sets of permits.",
+   "note": "Three votes came out the same way, so they appear once. Staff said the trucks would not use city streets.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "no",
+    "Ladd": "yes",
+    "Stretcher Burkes": "yes",
+    "Poole": "absent",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Sept. 23, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=115,plainText=false)"
+    }
+   ],
+   "topic": "Oil and gas",
+   "said": [
+    {
+     "who": "Ladd",
+     "text": "Worried that drilling in this area could leave the city with no room to grow.",
+     "source": {
+      "label": "Midland council minutes, Sept. 23, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=115,plainText=false)"
+     }
+    },
+    {
+     "who": "Norman",
+     "text": "Explained to council why he votes no on drilling in the city. The minutes do not record the reason.",
+     "source": {
+      "label": "Midland council minutes, Sept. 23, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=115,plainText=false)"
+     }
+    }
+   ],
+   "short": "Twelve wells",
+   "instrument": "Resolution",
+   "number": "2025-130, 2025-131 and 2025-132",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-09-23-crestgate",
+   "city": "Midland",
+   "date": "2025-09-23",
+   "title": "Rezone Crestfield and Loop 250 for retail",
+   "description": "Changes a lot at Crestfield Street and West Loop 250 North from planned housing to regional retail.",
+   "outcome": "Passed the rezoning on its first vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "no",
+    "Stretcher Burkes": "yes",
+    "Poole": "absent",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Sept. 23, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=115,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Ladd",
+     "text": "Wanted to stay consistent on how land there is used, and to hear from the developers first.",
+     "source": {
+      "label": "Midland council minutes, Sept. 23, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=115,plainText=false)"
+     }
+    }
+   ],
+   "short": "Crestfield rezoning",
+   "instrument": "Ordinance",
+   "number": "10671",
+   "didNot": "It was the first of two votes the city takes on most ordinances.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2025-10-28-gladiola",
+   "city": "Midland",
+   "date": "2025-10-28",
+   "title": "Allow a smaller lot on Gladiola Avenue",
+   "description": "A special exception to the minimum lot size for one acre on Gladiola Avenue.",
+   "outcome": "Passed the exception on its first vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "absent",
+    "Stretcher Burkes": "yes",
+    "Poole": "yes",
+    "Burkholder": "no"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Oct. 28, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2005,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Burkholder",
+     "text": "Passed along residents’ concerns.",
+     "source": {
+      "label": "Midland council minutes, Oct. 28, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2005,plainText=false)"
+     }
+    },
+    {
+     "who": "Poole",
+     "text": "Clarified that the zoning stays the same and no mobile homes could go there.",
+     "source": {
+      "label": "Midland council minutes, Oct. 28, 2025",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2005,plainText=false)"
+     }
+    }
+   ],
+   "short": "Gladiola lot size",
+   "instrument": "Ordinance",
+   "number": "10685",
+   "didNot": "It did not change the zoning. It was the first of two votes the city takes on most ordinances.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-01-13-meters",
+   "city": "Midland",
+   "date": "2026-01-13",
+   "title": "New rules for metered and timed parking",
+   "description": "Sets rules for metered and time-limited parking, with fines up to $500, starting February 1, 2026.",
+   "outcome": "Passed the rules on their final vote.",
+   "note": "The first vote, on December 16, 2025, also had one no, from Ladd. Mayor Blong was away that day.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "no",
+    "Stretcher Burkes": "yes",
+    "Poole": "absent",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Jan. 13, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3087,plainText=false)"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [],
+   "short": "Parking meter rules",
+   "instrument": "Ordinance",
+   "number": "10699",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-01-13-offenders",
+   "city": "Midland",
+   "date": "2026-01-13",
+   "title": "Wait on limits for where sex offenders can live",
+   "description": "A motion to put off rules barring sex offenders from living within 1,500 feet of places where children gather, or entering those places.",
+   "outcome": "Put the ordinance off.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "no",
+    "Ladd": "yes",
+    "Stretcher Burkes": "yes",
+    "Poole": "absent",
+    "Burkholder": "no"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Jan. 13, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3087,plainText=false)"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [
+    {
+     "who": "Ladd",
+     "text": "Said judges had concerns, including how it would be enforced.",
+     "source": {
+      "label": "Midland council minutes, Jan. 13, 2026",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3087,plainText=false)"
+     }
+    },
+    {
+     "who": "Stubbs",
+     "text": "Said the rules are needed but should be done right the first time.",
+     "source": {
+      "label": "Midland council minutes, Jan. 13, 2026",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3087,plainText=false)"
+     }
+    },
+    {
+     "who": "Blong",
+     "text": "Wanted to make sure it was done correctly.",
+     "source": {
+      "label": "Midland council minutes, Jan. 13, 2026",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3087,plainText=false)"
+     }
+    }
+   ],
+   "short": "Wait on sex offender rules",
+   "instrument": "Motion to postpone",
+   "number": "10709",
+   "didNot": "It did not reject the rules. It delayed the final vote.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-01-13-drilling",
+   "city": "Midland",
+   "date": "2026-01-13",
+   "title": "One oil and gas well near Briarwood",
+   "description": "A permit for Continental Resources to drill one well north of Briarwood Avenue and west of Golden Gate Drive.",
+   "outcome": "Approved the permit.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "no",
+    "Ladd": "yes",
+    "Stretcher Burkes": "yes",
+    "Poole": "absent",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Jan. 13, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3087,plainText=false)"
+    }
+   ],
+   "topic": "Oil and gas",
+   "said": [],
+   "short": "One well near Briarwood",
+   "instrument": "Resolution",
+   "number": "2026-007",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-01-27-drilling",
+   "city": "Midland",
+   "date": "2026-01-27",
+   "title": "Three oil and gas wells near Mockingbird",
+   "description": "Permits for Firebird Energy II to drill three wells south of Mockingbird Lane and east of Holiday Hill Road.",
+   "outcome": "Approved the permits.",
+   "note": "The minutes say Mayor Blong had no legal conflict but chose to recuse herself.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "recused",
+    "Stubbs": "yes",
+    "Norman": "no",
+    "Ladd": "yes",
+    "Stretcher Burkes": "yes",
+    "Poole": "yes",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Jan. 27, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3097,plainText=false)"
+    }
+   ],
+   "topic": "Oil and gas",
+   "said": [],
+   "short": "Three wells near Mockingbird",
+   "instrument": "Resolution",
+   "number": "2026-014",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-01-27-drainage",
+   "city": "Midland",
+   "date": "2026-01-27",
+   "title": "Raise drainage fees",
+   "description": "Raises the monthly drainage fee. The lowest home rate goes from $1.20 to $2.94 a month and the highest from $3.40 to $8.33.",
+   "outcome": "Passed the increase on its final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "yes",
+    "Stretcher Burkes": "yes",
+    "Poole": "no",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Jan. 27, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3097,plainText=false)"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [
+    {
+     "who": "Poole",
+     "text": "Voted no to be consistent with her vote against the school district agreement.",
+     "source": {
+      "label": "Midland council minutes, Jan. 27, 2026",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3097,plainText=false)"
+     }
+    },
+    {
+     "who": "Stretcher Burkes",
+     "text": "Said the fee would come back to council and every attempt would be made to lower it.",
+     "source": {
+      "label": "Midland council minutes, Jan. 27, 2026",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3097,plainText=false)"
+     }
+    }
+   ],
+   "short": "Raise drainage fees",
+   "instrument": "Ordinance",
+   "number": "10708",
+   "didNot": null,
+   "next": "Council said the fee would come back for review in 12 to 18 months.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-03-24-atlanta",
+   "city": "Midland",
+   "date": "2026-03-24",
+   "title": "Give up parts of South Atlanta Street",
+   "description": "Ends the city’s use of about six-tenths of an acre of South Atlanta Street, so the land goes to the owners next to it.",
+   "outcome": "Passed both ordinances on their final votes.",
+   "note": "Both passed with the same votes, so they appear once. Residents objected because a member of the development corporation’s board was tied to the land. Mayor Blong said the owner is a church, not its pastor.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "absent",
+    "Stretcher Burkes": "no",
+    "Poole": "yes",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, March 24, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3190,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Stretcher Burkes",
+     "text": "Said the fee for the land should not be waived entirely.",
+     "source": {
+      "label": "Midland council minutes, March 24, 2026",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3190,plainText=false)"
+     }
+    },
+    {
+     "who": "Poole",
+     "text": "Said the city could have been more open about it, but she had no problem with what the applicant was doing.",
+     "source": {
+      "label": "Midland council minutes, March 24, 2026",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3190,plainText=false)"
+     }
+    }
+   ],
+   "short": "South Atlanta Street",
+   "instrument": "Ordinance",
+   "number": "10722 and 10723",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-05-12-marienfeld",
+   "city": "Midland",
+   "date": "2026-05-12",
+   "title": "Rezone two downtown lots on Marienfeld",
+   "description": "Changes two lots on South Marienfeld Street from central business to commercial.",
+   "outcome": "Passed the rezoning on its final vote.",
+   "note": "The first vote, on April 28, 2026, also had one no, from Stretcher Burkes.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "yes",
+    "Stretcher Burkes": "no",
+    "Poole": "yes",
+    "Burkholder": "absent"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, May 12, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3339,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Marienfeld rezoning",
+   "instrument": "Ordinance",
+   "number": "10760",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-05-12-solomon",
+   "city": "Midland",
+   "date": "2026-05-12",
+   "title": "Allow new homes at A Street and Mockingbird",
+   "description": "Changes two lots at North A Street and Mockingbird Lane from large-lot rural to planned housing.",
+   "outcome": "Passed on its first vote, with added conditions: a four-way stop and construction traffic kept to Mockingbird.",
+   "note": "Residents spoke on both sides, most of them against it.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "yes",
+    "Stretcher Burkes": "no",
+    "Poole": "no",
+    "Burkholder": "absent"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, May 12, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3339,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Homes at A and Mockingbird",
+   "instrument": "Ordinance",
+   "number": "10764",
+   "didNot": "It was the first of two votes the city takes on most ordinances.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-07-21-restroom",
+   "city": "Midland",
+   "date": "2026-07-21",
+   "title": "Build a restroom and concession stand at the sports complex",
+   "description": "Buys a prefabricated restroom, concession and storage building for the Scharbauer Sports Complex. $722,887, plus $75,000 for related costs.",
+   "outcome": "Approved the purchase.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "yes",
+    "Stretcher Burkes": "no",
+    "Poole": "yes",
+    "Burkholder": "no"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, July 21, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5429,plainText=false)"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [],
+   "short": "Sports complex restroom",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-08-11-drilling",
+   "city": "Midland",
+   "date": "2026-08-11",
+   "title": "Twenty oil and gas wells near Garfield and Loop 250",
+   "description": "Permits for Permian Deep Rock Oil to drill 20 wells inside the city, east of Garfield Street and south of West Loop 250 North.",
+   "outcome": "Approved the permits.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "no",
+    "Ladd": "yes",
+    "Stretcher Burkes": "yes",
+    "Poole": "yes",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Aug. 11, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6444,plainText=false)"
+    }
+   ],
+   "topic": "Oil and gas",
+   "said": [
+    {
+     "who": "Norman",
+     "text": "Pointed out that these permits are for drilling inside city limits. He made the motion to approve, then voted no.",
+     "source": {
+      "label": "Midland council minutes, Aug. 11, 2026",
+      "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6444,plainText=false)"
+     }
+    }
+   ],
+   "short": "Twenty wells",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": null,
+   "next": "In October 2026, council approved nine more wells for the same company nearby.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-10-13-drilling",
+   "city": "Midland",
+   "date": "2026-10-13",
+   "title": "Twelve more wells near Loop 250",
+   "description": "Permits for Petroplex Energy to drill three wells near Lamesa Road and Permian Deep Rock Oil to drill nine near Garfield Street, plus a road repair agreement.",
+   "outcome": "Approved the permits and the road agreement.",
+   "note": "Three votes came out the same way, so they appear once. Two residents spoke against the wells.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "no",
+    "Ladd": "yes",
+    "Stretcher Burkes": "yes",
+    "Poole": "yes",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Oct. 13, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6583,plainText=false)"
+    }
+   ],
+   "topic": "Oil and gas",
+   "said": [],
+   "short": "Twelve more wells",
+   "instrument": "Resolution",
+   "number": "2026-142, 2026-143 and 2026-145",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "mi-2026-10-13-occidental",
+   "city": "Midland",
+   "date": "2026-10-13",
+   "title": "Allow new homes at Occidental Parkway",
+   "description": "Changes the Renew Life Church lot on Occidental Parkway from apartments to planned housing.",
+   "outcome": "Passed the rezoning on its first vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Blong": "yes",
+    "Stubbs": "yes",
+    "Norman": "yes",
+    "Ladd": "yes",
+    "Stretcher Burkes": "no",
+    "Poole": "yes",
+    "Burkholder": "yes"
+   },
+   "sources": [
+    {
+     "label": "Midland council minutes, Oct. 13, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6583,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Occidental Parkway homes",
+   "instrument": "Ordinance",
+   "number": "10812",
+   "didNot": "It was the first of two votes the city takes on most ordinances.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "od-2024-11-26-severance",
+   "city": "Odessa",
+   "date": "2024-11-26",
+   "title": "Refuse to pay the former city manager’s severance",
+   "description": "Two motions to cancel about $700,000 the previous council had ordered paid to former City Manager John Beckmeyer.",
+   "outcome": "Council said it would not pay, and took back the earlier order.",
+   "note": "Both motions passed with the same votes, so they appear once. This was one of the first meetings under Mayor Hendrick.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "yes",
+    "Mitchell": "yes",
+    "Thompson": "yes",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "absent",
+    "Stoker": "yes"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, Nov. 26, 2024",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_11262024-773"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "Former manager’s severance",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "yes"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "od-2025-01-28-settlement",
+   "city": "Odessa",
+   "date": "2025-01-28",
+   "title": "Settle a lawsuit for $60,000",
+   "description": "Settles a lawsuit against the city for $60,000.",
+   "outcome": "Approved the settlement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "yes",
+    "Mitchell": "yes",
+    "Thompson": "yes",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "no",
+    "Stoker": "yes"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, Jan. 28, 2025",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_01282025-792"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "$60,000 settlement",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "absent"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "od-2025-04-08-minerals",
+   "city": "Odessa",
+   "date": "2025-04-08",
+   "title": "Seek offers to drill for city-owned oil and gas",
+   "description": "Asks companies for offers to lease oil and gas the city owns underground. A lawyer for the city said the area runs under homes.",
+   "outcome": "Approved asking for offers.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "yes",
+    "Mitchell": "no",
+    "Thompson": "yes",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "yes",
+    "Stoker": "yes"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, April 8, 2025",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_04082025-822"
+    }
+   ],
+   "topic": "Oil and gas",
+   "said": [
+    {
+     "who": "Mitchell",
+     "text": "Pointed out that much of the area runs under neighborhoods.",
+     "source": {
+      "label": "Odessa council minutes, April 8, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_04082025-822"
+     }
+    },
+    {
+     "who": "Thompson",
+     "text": "Said it could bring in more money.",
+     "source": {
+      "label": "Odessa council minutes, April 8, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_04082025-822"
+     }
+    }
+   ],
+   "short": "Lease city oil and gas",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not approve a lease or a well.",
+   "next": null,
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "yes"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "od-2025-05-13-vouchers",
+   "city": "Odessa",
+   "date": "2025-05-13",
+   "title": "Turn down $10,000 for spay and neuter vouchers",
+   "description": "A motion to say no to Fix West Texas, which asked for $10,000 to match a grant for spaying and neutering pets.",
+   "outcome": "Turned down the request.",
+   "note": "A yes vote here meant turning the money down.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "absent",
+    "Mitchell": "yes",
+    "Thompson": "yes",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "yes",
+    "Stoker": "no"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, May 13, 2025",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_05132025-837"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Stoker",
+     "text": "Said the vouchers would add to the city’s services, not replace them.",
+     "source": {
+      "label": "Odessa council minutes, May 13, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_05132025-837"
+     }
+    },
+    {
+     "who": "Thompson",
+     "text": "Said the group had more income than expenses and the city takes care of its own animals.",
+     "source": {
+      "label": "Odessa council minutes, May 13, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_05132025-837"
+     }
+    }
+   ],
+   "short": "Decline pet vouchers",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "yes"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "od-2025-05-27-speed",
+   "city": "Odessa",
+   "date": "2025-05-27",
+   "title": "Raise the speed limit on Highway 385 to 65",
+   "description": "Sets the speed limit on Highway 385 at 65 miles an hour.",
+   "outcome": "Approved the change.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "yes",
+    "Mitchell": "no",
+    "Thompson": "no",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "yes",
+    "Stoker": "yes"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, May 27, 2025",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_05272025-844"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Highway 385 speed limit",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "yes"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "od-2025-06-10-triplex",
+   "city": "Odessa",
+   "date": "2025-06-10",
+   "title": "Allow 33 triplex homes at Clements and Dixie, first vote",
+   "description": "Rezones about three acres at East Clements Street and South Dixie Boulevard for 33 homes in triplex buildings.",
+   "outcome": "Passed on its first vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "no",
+    "Mitchell": "yes",
+    "Thompson": "yes",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "yes",
+    "Stoker": "yes"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, June 10, 2025",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_06102025-850"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Stoker",
+     "text": "Said the city needs more housing.",
+     "source": {
+      "label": "Odessa council minutes, June 10, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_06102025-850"
+     }
+    },
+    {
+     "who": "Mitchell",
+     "text": "Supported the change but did not want workforce housing. Said the land had been empty for years.",
+     "source": {
+      "label": "Odessa council minutes, June 10, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_06102025-850"
+     }
+    },
+    {
+     "who": "Hendrick",
+     "text": "Said Odessa needs housing, but he respected the homeowners who objected.",
+     "source": {
+      "label": "Odessa council minutes, June 10, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_06102025-850"
+     }
+    },
+    {
+     "who": "Thompson",
+     "text": "Had concerns about keeping up the landscaping.",
+     "source": {
+      "label": "Odessa council minutes, June 10, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_06102025-850"
+     }
+    }
+   ],
+   "short": "Triplex homes, first vote",
+   "instrument": "Ordinance",
+   "number": null,
+   "didNot": "It still needed a second vote.",
+   "next": "Two weeks later it failed.",
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "yes"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "od-2025-06-24-triplex",
+   "city": "Odessa",
+   "date": "2025-06-24",
+   "title": "Allow 33 triplex homes at Clements and Dixie, final vote",
+   "description": "The second vote on rezoning about three acres for 33 homes in triplex buildings.",
+   "outcome": "Failed, so the zoning stayed the same.",
+   "note": "Five of seven voted yes, but enough nearby owners had objected that it needed a larger majority. State law sets that at three-fourths of council, which is six of seven.",
+   "passed": false,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "no",
+    "Mitchell": "yes",
+    "Thompson": "yes",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "yes",
+    "Stoker": "yes"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, June 24, 2025",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_06242025-854"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Thompson",
+     "text": "Called it a good project.",
+     "source": {
+      "label": "Odessa council minutes, June 24, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_06242025-854"
+     }
+    },
+    {
+     "who": "Mitchell",
+     "text": "Called it a good project.",
+     "source": {
+      "label": "Odessa council minutes, June 24, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_06242025-854"
+     }
+    }
+   ],
+   "short": "Triplex homes, final vote",
+   "instrument": "Ordinance",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "yes"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "no"
+    }
+   ],
+   "needed": 6
+  },
+  {
+   "id": "od-2025-09-23-tax",
+   "city": "Odessa",
+   "date": "2025-09-23",
+   "title": "Set the 2025-26 property tax rate",
+   "description": "Sets the property tax rate at 47.07 cents for each $100 a property is worth.",
+   "outcome": "Adopted the rate on its final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "yes",
+    "Mitchell": "yes",
+    "Thompson": "yes",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "no",
+    "Stoker": "yes"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, Sept. 23, 2025",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_09232025-893"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Hanie",
+     "text": "Asked why taxes should go up when the city was earning interest in the bank. Said higher costs are hard on teachers and others.",
+     "source": {
+      "label": "Odessa council minutes, Sept. 23, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_09232025-893"
+     }
+    },
+    {
+     "who": "Thompson",
+     "text": "Preferred small increases as costs rise.",
+     "source": {
+      "label": "Odessa council minutes, Sept. 23, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_09232025-893"
+     }
+    },
+    {
+     "who": "Stoker",
+     "text": "Called it a catch-up year, and said raises were needed to hire and keep staff.",
+     "source": {
+      "label": "Odessa council minutes, Sept. 23, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_09232025-893"
+     }
+    },
+    {
+     "who": "Mitchell",
+     "text": "Said Odessa was behind and supported a small increase.",
+     "source": {
+      "label": "Odessa council minutes, Sept. 23, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_09232025-893"
+     }
+    },
+    {
+     "who": "Hendrick",
+     "text": "Said the budget could be cut if people did not want certain services.",
+     "source": {
+      "label": "Odessa council minutes, Sept. 23, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_09232025-893"
+     }
+    }
+   ],
+   "short": "2025-26 tax rate",
+   "instrument": "Ordinance",
+   "number": null,
+   "didNot": null,
+   "next": "In September 2026, council set the 2026-27 rate at 47.16 cents. Everyone present voted yes.",
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "absent"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "od-2025-10-14-halfway",
+   "city": "Odessa",
+   "date": "2025-10-14",
+   "title": "Add staff housing at a halfway house",
+   "description": "Changes a permit so a storage building at a halfway house off Southeast Loop 338 can become housing for employees.",
+   "outcome": "Passed on its first vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "yes",
+    "Mitchell": "no",
+    "Thompson": "yes",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "yes",
+    "Stoker": "yes"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, Oct. 14, 2025",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_10142025-900"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Halfway house staff housing",
+   "instrument": "Ordinance",
+   "number": null,
+   "didNot": "It still needed a second vote.",
+   "next": null,
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "absent"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "od-2026-01-13-church",
+   "city": "Odessa",
+   "date": "2026-01-13",
+   "title": "Zone land on Billy Hext Road for a church",
+   "description": "Would zone about five acres on Billy Hext Road for Grace Christian Fellowship. Staff said the church wanted to add parking.",
+   "outcome": "Failed, so the land was not zoned.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "yes",
+    "Mitchell": "no",
+    "Thompson": "no",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "no",
+    "Stoker": "yes"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, Jan. 13, 2026",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_01132026-927"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Billy Hext Road zoning",
+   "instrument": "Ordinance",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "no"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "od-2026-02-24-workforce",
+   "city": "Odessa",
+   "date": "2026-02-24",
+   "title": "Allow workforce housing on East Pearl Street",
+   "description": "A permit for workforce housing on East Pearl Street. It lasts two years and can be extended.",
+   "outcome": "Passed on its final vote.",
+   "note": "The first vote, on February 10, 2026, also had one no, from Stoker. Staff said then that it would allow 21 units.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "yes",
+    "Mitchell": "yes",
+    "Thompson": "absent",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "yes",
+    "Stoker": "no"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, Feb. 24, 2026",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_02242026-944"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Stoker",
+     "text": "At the first vote, asked for a separate discussion of zoning and short-term rentals.",
+     "source": {
+      "label": "Odessa council minutes, Feb. 24, 2026",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_02242026-944"
+     }
+    }
+   ],
+   "short": "Pearl Street workforce housing",
+   "instrument": "Ordinance",
+   "number": "2026-04",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "yes"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "od-2026-05-12-odc",
+   "city": "Odessa",
+   "date": "2026-05-12",
+   "title": "Take $15 million from the development corporation for city projects",
+   "description": "An agreement for the Odessa Development Corporation to put $15 million toward city construction projects.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "yes",
+    "Mitchell": "no",
+    "Thompson": "yes",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "yes",
+    "Stoker": "yes"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, May 12, 2026",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_05122026-974"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "$15 million for projects",
+   "instrument": "Resolution",
+   "number": "2026R-57",
+   "didNot": "It approved the funding. It does not show how much has been spent.",
+   "next": null,
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Gilbert Vasquez",
+     "seat": "District 3",
+     "holds": "Pierce",
+     "vote": "yes"
+    },
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "od-2026-10-13-rates",
+   "city": "Odessa",
+   "date": "2026-10-13",
+   "title": "Raise water, sewer and trash rates",
+   "description": "Raises water, sewer, trash and stormwater rates for 2026-27. Staff proposed 3%. Seniors and people with disabilities who have small meters pay no increase.",
+   "outcome": "Approved the increase.",
+   "note": "The District 3 seat was empty. Votes on the rates on September 16 and 22, 2026 also had one no, from Stoker.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "yes",
+    "Mitchell": "yes",
+    "Thompson": "yes",
+    "Pierce": "before",
+    "Kennedy": "before",
+    "Hanie": "yes",
+    "Stoker": "no"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, Oct. 13, 2026 (find the date in the list)",
+     "url": "https://docspublished.io/cityofodessa"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Stoker",
+     "text": "Said people who use more water should pay more, and industrial rates should be higher than home rates.",
+     "source": {
+      "label": "Odessa council minutes, Oct. 13, 2026 (find the date in the list)",
+      "url": "https://docspublished.io/cityofodessa"
+     }
+    }
+   ],
+   "short": "Raise utility rates",
+   "instrument": "Ordinance",
+   "number": "2026-33",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null,
+   "former": [
+    {
+     "name": "Greg Connell",
+     "seat": "District 4",
+     "holds": "Kennedy",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "od-2026-11-24-retail",
+   "city": "Odessa",
+   "date": "2026-11-24",
+   "title": "Allow stores at 87th Street and Loop 338",
+   "description": "Rezones land at East 87th Street and Northeast Loop 338 for stores. Council asked about traffic and how drivers would get in.",
+   "outcome": "Passed on its first vote.",
+   "note": "This was the first recorded disagreement after Pierce and Kennedy joined council.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Hendrick": "yes",
+    "Mitchell": "no",
+    "Thompson": "yes",
+    "Pierce": "yes",
+    "Kennedy": "yes",
+    "Hanie": "yes",
+    "Stoker": "yes"
+   },
+   "sources": [
+    {
+     "label": "Odessa council minutes, Nov. 24, 2026 (find the date in the list)",
+     "url": "https://docspublished.io/cityofodessa"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "87th and Loop 338 stores",
+   "instrument": "Ordinance",
+   "number": null,
+   "didNot": null,
    "next": null,
    "conflict": null,
    "checked": null

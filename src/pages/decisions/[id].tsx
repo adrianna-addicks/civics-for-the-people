@@ -9,7 +9,7 @@ import { Paddles } from '../../components/Paddles'
 import { Reasons } from '../../components/Reasons'
 import { Scoreboard } from '../../components/Scoreboard'
 import { Sources } from '../../components/Sources'
-import { called, data, EVIDENCE, evidenceOf, formatDate, headline, membersOf, result, slug, type Vote } from '../../lib/council'
+import { called, data, EVIDENCE, evidenceOf, formatDate, headline, heldBy, membersOf, standIn, result, slug, type Vote } from '../../lib/council'
 import { pairsFor } from '../../lib/links-between'
 
 const KIND: Record<string, string> = {
@@ -25,7 +25,7 @@ export default function Decision({ id }: { id: string }) {
   const vote = data.votes.find((v) => v.id === id) as Vote
   const members = membersOf(vote.city)
   const same = data.votes.filter((v) => v.city === vote.city && v.date === vote.date && v.topic === vote.topic && v.id !== id)
-  const away = members.filter((m) => !['yes', 'no', 'abstain'].includes(vote.votes[m.id]) && vote.temporary?.holds !== m.id)
+  const away = members.filter((m) => !['yes', 'no', 'abstain'].includes(vote.votes[m.id]) && !standIn(vote, m.id) && vote.votes[m.id] !== 'before')
   const e = evidenceOf(vote)
   return (
     <Layout title={headline(vote) === vote.title ? vote.title : `${headline(vote)}: ${vote.title}`} path={`/decisions/${id}`} description={`${vote.description} ${result(vote)}, ${formatDate(vote.date)}. Who voted for it, why, and what happened next.`} phone={<PhoneVote vote={vote} />}>
@@ -43,7 +43,7 @@ export default function Decision({ id }: { id: string }) {
       <section aria-labelledby="who">
         <h2 id="who">Who voted for it, and why</h2>
         <div className="stage"><Paddles vote={vote} members={members} /></div>
-        {vote.temporary && <p>{vote.temporary.seat} was held that day by a temporary member, {vote.temporary.name}.</p>}
+        {heldBy(vote).map((s) => <p key={s}>{s}</p>)}
         {away.length > 0 && <p>Did not vote: {away.map((m) => `${called(m.id)} (${vote.votes[m.id]})`).join(', ')}. That is not a no vote.{away.some((m) => vote.votes[m.id] === 'recused') && ' Recused means a member stepped aside from the vote, usually because of a conflict of interest.'}</p>}
         {vote.note && <p>{vote.note}</p>}
         <Reasons vote={vote} members={members} />

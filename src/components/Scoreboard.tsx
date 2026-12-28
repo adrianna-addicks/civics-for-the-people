@@ -1,9 +1,9 @@
 import { Badge } from './Badge'
-import { formatDate, type Vote } from '../lib/council'
+import { formatDate, kindOf, membersOf, seatVote, type Vote } from '../lib/council'
 
 /** Every decision gets a scoreboard: the count, the result, what it did, what it didn't, and what came next. */
 export function Scoreboard({ vote }: { vote: Vote }) {
-  const didNotVote = 11 - vote.tally.yes - vote.tally.no - vote.tally.abstain
+  const didNotVote = membersOf(vote.city).filter((m) => { const p = seatVote(vote, m.id); return kindOf(p) === 'absent' && p !== 'before' }).length
   const others: [string, number][] = [['Abstained', vote.tally.abstain], ['Did not vote', didNotVote]]
   return (
     <div className="board">

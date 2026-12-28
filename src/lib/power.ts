@@ -40,7 +40,12 @@ export const DIFFER: { group: string; rows: [question: string, sa: string, austi
 
 export interface Moment { year: string; head: string; text: string; sources: Source[] }
 
-export const HISTORY: Record<City, Moment[]> = {
+/** The two cities whose histories are written so far. */
+export const TIMED = ['San Antonio', 'Austin'] as const
+export type Timed = (typeof TIMED)[number]
+export const isTimed = (c: City | null): c is Timed => TIMED.some((x) => x === c)
+
+export const HISTORY: Record<Timed, Moment[]> = {
   'San Antonio': [
     { year: '1731', head: 'Texas’s first city government', text: 'Families from the Canary Islands settle San Fernando de Béxar, now San Antonio. On orders from Spain, the local captain appoints a council, called a cabildo. All of its first members are Canary Islanders. The council picks Juan Leal Goraz as alcalde, part mayor and part judge.', sources: [s('Texas State Historical Association', TSHA + 'handbook/entries/canary-islanders'), s('UTSA Institute of Texan Cultures', 'https://rrpress.utsa.edu/server/api/core/bitstreams/0de5f9de-9f2c-403f-bc83-51dd692ba1c7/content')] },
     { year: '1772', head: 'Council says no to the governor', text: 'Governor Ripperda orders council members to help rebuild the jail and barracks. They refuse, and he suspends them. In 1773 the viceroy, Spain’s top official in Mexico, puts them back. When a later governor makes a similar demand in 1785, he jails them, and that time the council loses.', sources: [COFFEE] },
@@ -82,17 +87,17 @@ export const HISTORY: Record<City, Moment[]> = {
   ],
 }
 
-export const EVERYONE: Record<City, Source[]> = {
+export const EVERYONE: Record<Timed, Source[]> = {
   'San Antonio': [ALCALDES, s('City of San Antonio, elected officials', 'https://www.sa.gov/Directory/Departments/OCC/Archives-Records/History/Elected-Officials')],
   Austin: [CLERK, s('Austin City Clerk, History of Mayors', 'https://www.austintexas.gov/clerk/programs/history-mayors')],
 }
 const CANVASS = s('Austin council transcript, official 2026 vote count', 'https://services.austintexas.gov/edims/document.cfm?id=485664')
 export const DIFFER_SOURCES = [CODE, STAFF, ATX2, ATX5, ATX, AUG26, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
 export const SHELVED = s('Community Impact, Oct. 2026', 'https://communityimpact.com/east-austin/election/what-austin-voters-need-to-know-about-10-ballot-propositions-from-bonds-to-charter-changes/')
-export const CHARTERS: Record<City, string> = { 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
+export const CHARTERS: Record<City, string> = { Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
 
 /** Timelines are grouped so nobody faces one long scroll. Each era starts at the year given. */
-export const ERAS: Record<City, { from: string; start?: string; to: string; name: string }[]> = {
+export const ERAS: Record<Timed, { from: string; start?: string; to: string; name: string }[]> = {
   'San Antonio': [
     { from: '1731', to: '1821', name: 'Under Spain' },
     { from: '1827', start: '1821', to: '1836', name: 'Under Mexico' },
@@ -106,7 +111,7 @@ export const ERAS: Record<City, { from: string; start?: string; to: string; name
     { from: '2012', start: '2015', to: 'today', name: 'Ten districts' },
   ],
 }
-export const erasOf = (city: City) => {
+export const erasOf = (city: Timed) => {
   const all = HISTORY[city]
   const at = ERAS[city].map((e) => all.findIndex((m) => m.year === e.from))
   return ERAS[city].map((e, i) => ({ ...e, id: `${slug(city)}-${e.from}`, moments: all.slice(at[i], at[i + 1]) }))
@@ -119,3 +124,25 @@ export const MAYOR_SOURCES = [
   s('SAWS board, City of San Antonio', 'https://www.saspeakup.com/'),
   s('Wikipedia, mayors of San Antonio', 'https://en.wikipedia.org/wiki/List_of_mayors_of_San_Antonio'),
 ]
+
+/** Midland and Odessa, side by side. Both also hire a city manager to run the city. */
+export const WEST: { group: string; rows: [question: string, midland: string, odessa: string][] }[] = [
+  { group: 'Your district and your vote', rows: [
+    ['Who sits on council?', 'A mayor, four district members, and two members elected by the whole city.', 'A mayor, five district members, and one member elected by the whole city.'],
+    ['How does someone win?', 'The most votes wins, even if it is less than half. There are no runoffs.', 'It takes more than half the votes. If no one gets that, the top two face off again.'],
+    ['How long is a term?', 'Three years.', 'Four years.'],
+    ['How long can someone serve?', 'Three terms in a row.', 'Eight years on council and eight years as mayor, counted separately.'],
+    ['Can voters remove a member early?', 'Yes, with signatures from 20% of the city’s voters. Half of those signing must swear they voted for that person.', 'Yes. In November 2026, voters lowered the number of signatures it takes. The new number has not been confirmed here.'],
+  ] },
+  { group: 'The mayor', rows: [
+    ['Does the mayor vote?', 'Yes, once, like everyone else.', 'Yes, once, like everyone else.'],
+    ['Can the mayor veto?', 'No. The charter says so.', 'No. The charter says so.'],
+    ['What does the job pay?', 'Up to $75 a month. Council members get $10 a meeting, up to $25 a month.', 'It was capped at $100 a month. In November 2026, voters let council set pay up to $4,000 a month for the mayor and $2,000 for members.'],
+  ] },
+  { group: 'Running the city', rows: [
+    ['Who hires and fires the city manager?', 'Council. It also decides how much power the manager gets.', 'Council.'],
+    ['How many votes does it take to pass something?', 'More than half of the members there. At least four of the seven must show up.', 'More than half of the members there. At least four of the seven must show up.'],
+    ['How many times does council vote on a new law?', 'Usually twice, at two meetings.', 'Once, now. Voters dropped the rule requiring two votes in November 2026.'],
+  ] },
+]
+export const WEST_SOURCES = [s('Midland city charter', 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter'), s('Odessa city charter, Article V', 'https://ecode360.com/39848739'), s('Odessa charter propositions, Nov. 2026', 'https://www.odessa-tx.gov/DocumentCenter/View/22045'), s('Odessa council minutes, Nov. 17, 2026, official vote count (find the date in the list)', 'https://docspublished.io/cityofodessa')]

@@ -9,23 +9,23 @@ import { MemberPicker } from '../../components/MemberPicker'
 import { MemberVote } from '../../components/MemberVote'
 import { Takeaways } from '../../components/Takeaways'
 import { Sources } from '../../components/Sources'
-import { byCity, called, data, districtNumber, districtPath, fullName, meetings, membersOf, seatLabel, sharedVotes, slug, strength, type Position } from '../../lib/council'
+import { byCity, called, councilPath, standIn, data, districtNumber, districtPath, fullName, meetings, membersOf, seatLabel, sharedVotes, slug, strength, type Position } from '../../lib/council'
 
 export default function Member({ id }: { id: string }) {
   const m = data.officials.find((o) => o.id === id)!
   const votes = byCity(m.city)
-  const n = (p: Position) => votes.filter((v) => v.votes[id] === p && v.temporary?.holds !== id).length
-  const notSeated = votes.filter((v) => v.temporary?.holds === id).length
+  const n = (p: Position) => votes.filter((v) => v.votes[id] === p && !standIn(v, id)).length
+  const notSeated = votes.filter((v) => standIn(v, id)).length
   const took = n('yes') + n('no') + n('abstain')
   const topics = [...new Set(votes.map((v) => v.topic ?? 'Other'))]
-  const pairs = membersOf(m.city).filter((o) => o.id !== id).map((o) => ({ o, ...sharedVotes(id, o.id, votes) })).sort((a, b) => b.same / b.shared - a.same / a.shared || b.shared - a.shared)
+  const pairs = membersOf(m.city).filter((o) => o.id !== id).map((o) => ({ o, ...sharedVotes(id, o.id, votes) })).filter((p) => p.shared > 0).sort((a, b) => b.same / b.shared - a.same / a.shared || b.shared - a.shared)
   const d = districtNumber(m)
-  const counts: [string, number][] = [['Voted yes', n('yes')], ['Voted no', n('no')], ['Abstained', n('abstain')], ['Recused', n('recused')], ['On leave', n('on leave')], ['Absent', n('absent')], ['Seat held by someone else', notSeated]]
+  const counts: [string, number][] = [['Voted yes', n('yes')], ['Voted no', n('no')], ['Abstained', n('abstain')], ['Recused', n('recused')], ['On leave', n('on leave')], ['Absent', n('absent')], ['Seat held by someone else', notSeated], ['Seat empty, not on council yet', n('before')]]
   return (
     <Layout title={fullName(m)} path={`/members/${slug(id)}`} description={`How ${fullName(m)} voted when ${m.city} council members disagreed, what they said, and where to check it.`} phone={<PhoneMember id={id} />}>
       <div className="band plate">
         <div>
-          <p className="crumb"><Link className="all-members" href={m.city === 'Austin' ? '/districts#austin' : '/districts'}>All council members</Link> <CityName city={m.city} /> <span>{seatLabel(m)}</span></p>
+          <p className="crumb"><Link className="all-members" href={councilPath(m.city)}>All council members</Link> <CityName city={m.city} /> <span>{seatLabel(m)}</span></p>
           <h1>{fullName(m)}</h1>
           <p className="intro">Took part in {took} of {votes.length} {m.city} votes where members disagreed, from {meetings(votes)} meetings.{d > 0 && <> <Link href={districtPath(m.city, d)}>See District {d}</Link></>}</p>
         </div>

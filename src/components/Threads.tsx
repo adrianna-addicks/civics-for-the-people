@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { agreement, called, fullName, seatLabel, type Official, type Vote } from '../lib/council'
+import { agreement, called, enough, fullName, seatLabel, type Official, type Vote } from '../lib/council'
 
 interface Props {
   members: Official[]
@@ -15,7 +15,7 @@ const R = 196
 /** Pairs of members who cast the same vote at least `threshold` percent of the time. */
 export function links(members: Official[], votes: Vote[], threshold: number) {
   return members.flatMap((m, i) => members.slice(i + 1).map((n) => ({ a: m.id, b: n.id, ...agreement(m.id, n.id, votes) })))
-    .filter((p) => p.shared > 0 && p.rate * 100 >= threshold)
+    .filter((p) => p.shared >= enough(votes) && p.rate * 100 >= threshold)
 }
 
 /** The ring map. Used on the front page and on the vote maps page. */
@@ -78,14 +78,16 @@ export function groups(members: Official[], pairs: { a: string; b: string }[]) {
   return found.sort((a, b) => b.length - a.length)
 }
 
-const TOPIC: Record<string, string> = { Arena: 'the arena', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch' }
+const TOPIC: Record<string, string> = { 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', Arena: 'the arena', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch' }
 
 /** Says in words what the lines show. Counts only, never why. */
 function Reading({ members, all, counted, topic, threshold }: { members: Official[]; all: Vote[]; counted: Vote[]; topic: string | null; threshold: number }) {
   const pairs = links(members, counted, threshold), sets = groups(members, pairs)
   const about = topic ? `${counted.length} votes on ${TOPIC[topic] ?? topic}` : `${counted.length} votes`
   const often = threshold === 100 ? 'every time' : `at least ${threshold}% of the time`
-  const alone = members.filter((m) => !pairs.some((p) => p.a === m.id || p.b === m.id))
+  const took = (id: string) => counted.filter((v) => ['yes', 'no', 'abstain'].includes(v.votes[id])).length
+  const fresh = members.filter((m) => took(m.id) < enough(counted))
+  const alone = members.filter((m) => !fresh.includes(m) && !pairs.some((p) => p.a === m.id || p.b === m.id))
   const top = sets[0], points: string[] = []
   if (!pairs.length) points.push(`No two members voted the same way ${often} on these ${about}. Move the slider left to see more lines.`)
   else if (!top) points.push(`Only pairs, no groups. ${pairs.length === 1 ? 'One pair' : `${pairs.length} pairs`} voted the same way ${often} on these ${about}.`)
@@ -102,7 +104,7 @@ function Reading({ members, all, counted, topic, threshold }: { members: Officia
     }
   }
   if (pairs.length && alone.length && alone.length < 5) points.push(`No one matched ${list(alone.map((m) => called(m.id)))} that often here.`)
-  return <div className="says" aria-live="polite"><h3>What this shows</h3><ul>{points.map((p) => <li key={p}>{p}</li>)}</ul><p className="note">Votes someone missed are left out.{topic && counted.length < 10 && ` With only ${counted.length} votes, treat this as a hint, not proof.`}</p></div>
+  return <div className="says" aria-live="polite"><h3>What this shows</h3><ul>{points.map((p) => <li key={p}>{p}</li>)}</ul><p className="note">Votes someone missed are left out.{fresh.length > 0 && ` Not enough votes yet to compare ${list(fresh.map((m) => called(m.id)))}.`}{topic && counted.length < 10 && ` With only ${counted.length} votes, treat this as a hint, not proof.`}</p></div>
 }
 
 export function Threads({ members, votes, selected, onSelect }: Props) {

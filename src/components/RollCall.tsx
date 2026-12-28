@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { Fragment } from 'react'
-import { agreement, called, formatDate, fullName, result, type Official, type Vote } from '../lib/council'
+import { agreement, called, formatDate, describe, fullName, result, standIn, type Official, type Vote } from '../lib/council'
 import { CopyLink } from './CopyLink'
 import { Reasons } from './Reasons'
 import { SixLine } from './SixLine'
@@ -26,14 +26,14 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
       <p className="lede" aria-live="polite">
         {person
           ? <>Compared with {fullName(person)}. The number under each name is how often they voted the same way. Faded votes differ from {called(person.id)}’s. <button className="text" onClick={() => onSelect(null)}>Clear</button></>
-          : 'Mayor first, then by district. Choose a name to compare everyone with that person. Choose a vote to read what it did and what members said.'}
+          : 'Mayor first, then by district, then anyone elected citywide. Choose a name to compare everyone with that person. Choose a vote to read what it did and what members said.'}
       </p>
       <ul className="legend" aria-hidden="true">
         <li><i className="mark yes" />Yes</li>
         <li><i className="mark no" />No</li>
         <li><i className="mark abstain" />Abstained</li>
-        <li><i className="mark absent" />Did not vote: away, on leave or recused</li>
-        {votes.some((v) => v.temporary) && <li><i className="temp">T</i>Seat held by a temporary member</li>}
+        <li><i className="mark absent" />Did not vote: away, on leave, recused or not on council yet</li>
+        {votes.some((v) => v.temporary || v.former) && <li><i className="temp">T</i>Someone else held the seat then</li>}
       </ul>
 
       {pick}
@@ -69,12 +69,12 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
                   </th>
                   {members.map((m) => {
                     const p = v.votes[m.id]
-                    const temp = v.temporary?.holds === m.id ? v.temporary : null
+                    const temp = standIn(v, m.id)
                     const kind = p === 'yes' || p === 'no' || p === 'abstain' ? p : 'absent'
                     const faded = selected && kind !== 'absent' && p !== v.votes[selected]
                     return (
-                      <td key={m.id} className={faded ? 'cell faded' : 'cell'} title={temp ? `Seat held that day by ${temp.name}, a temporary member, who voted ${temp.vote}` : `${called(m.id)}: ${p}`}>
-                        {temp ? <i className="temp" aria-hidden="true">T</i> : <i className={`mark ${kind}`} aria-hidden="true" />}<span className="sr">{temp ? `Seat held by ${temp.name}, who voted ${temp.vote}` : p}</span>
+                      <td key={m.id} className={faded ? 'cell faded' : 'cell'} title={temp ? `Seat held that day by ${temp.name}${temp.as}, who voted ${temp.vote}` : `${called(m.id)}: ${describe(p)}`}>
+                        {temp ? <i className="temp" aria-hidden="true">T</i> : <i className={`mark ${kind}`} aria-hidden="true" />}<span className="sr">{temp ? `Seat held by ${temp.name}, who voted ${temp.vote}` : describe(p)}</span>
                       </td>
                     )
                   })}

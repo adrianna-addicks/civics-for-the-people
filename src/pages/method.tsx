@@ -41,11 +41,15 @@ export default function Method() {
       <section aria-labelledby="choose">
         <h2 id="choose">How votes are chosen</h2>
         <p>San Antonio votes are listed when members disagreed on the arena, the budget, borrowing, council rules and elections, data centers, housing, the censure of the mayor or immigration, and a named roll call could be found. Austin votes are listed when members disagreed on the budget, borrowing, council rules, housing, development or 911 dispatch. Changes to the city charter count as council rules.</p>
-        <p>In both cities, rezonings of a single property, land condemnations, and ordinary contracts and grants are left out. A vote needs at least one yes and one no, so votes with only an abstention are left out too.</p>
+        <p>In San Antonio and Austin, rezonings of a single property, land condemnations, and ordinary contracts and grants are left out. A vote needs at least one yes and one no, so votes with only an abstention are left out too.</p>
+        <p>Midland and Odessa disagree so rarely that every vote with at least one no is listed, whatever the subject. That includes rezonings and contracts, so their lists are not picked the same way as the other two. When an ordinance came up twice and the same people voted no, only the last vote is listed.</p>
         <p>Votes at one meeting on the same subject with the same yes and no votes are listed once. Votes on how to run a meeting, such as ending debate, are not listed. San Antonio’s {sa.length} votes come from only {meetings(sa)} meetings, so they are not {sa.length} independent tests of anything.</p>
         <p>For San Antonio, the posted minutes of regular and special meetings since Mayor Jones took office on June 18, 2025 were searched for votes that fit these rules. For October 29 and November 5 and 17, 2026, the full minutes are not posted, so each ordinance and resolution the archive showed was read instead. Two numbers from November 5 could not be found. Work sessions, zoning sessions and committees were not searched.</p>
         <p>For Austin, the posted minutes of the 2026 regular, budget and special meetings were searched the same way. Only one 2025 meeting is covered.</p>
-        <p>Known gaps: neither city’s December 2026 minutes are posted. The only December votes here are three from San Antonio, taken from news coverage. The two cities’ lists cover different subjects and different months, so be careful comparing totals.</p>
+        <p>For Midland, all posted council minutes from January 14, 2025 to October 27, 2026 were searched. About 36 of roughly 700 recorded votes had a no, and they appear here as {byCity('Midland').length} entries. Minutes for November 17 and December 15, 2026 are not posted.</p>
+        <p>For Odessa, all posted council minutes from November 26, 2024 to November 24, 2026 were searched. 19 of roughly 770 recorded votes had a no, and they appear here as {byCity('Odessa').length} entries. On June 23, 2026, a motion to pull a $3 million road item failed, but the minutes do not say who voted which way, so it is not listed. Minutes for December 8, 2026 are not posted.</p>
+        <p>In Midland and Odessa, votes that drew only abstentions are left out. Most of those were members stepping aside from one item.</p>
+        <p>Known gaps: San Antonio’s and Austin’s December 2026 minutes are not posted. The only December votes here are three from San Antonio, taken from news coverage. The cities’ lists cover different subjects and different months, so be careful comparing totals.</p>
         <p>Some San Antonio votes where members disagreed are on subjects this site does not list. They include water rates (June 18 and October 8, 2026), the police union contract (September 10, 2026), a Taser contract (October 15, 2026), a marketing contract (August 6, 2026), a Fiesta event agreement (April 9, 2026), a nomination to the appraisal board (October 2, 2025) and rules on abandoned animals (September 11, 2025).</p>
         <p>Most council votes are unanimous. Looking only at the ones where they disagreed makes members seem more divided than they usually are.</p>
       </section>
@@ -66,7 +70,7 @@ export default function Method() {
 
       <section aria-labelledby="rules">
         <h2 id="rules">Rules this site follows</h2>
-        <p><strong>Same standard for everyone.</strong> Every member and both mayors are checked the same way.</p>
+        <p><strong>Same standard for everyone.</strong> Every member and every mayor is checked the same way.</p>
         <p><strong>Facts, not opinion.</strong> This site records what happened. It does not endorse anyone or tell you how to vote.</p>
         <p><strong>Headlines.</strong> Each decision has a short headline and a plain title. The plain title always appears with it, and headlines should not take a side. If one does, report it.</p>
         <p><strong>Backs up, clashes with, instead of.</strong> These labels compare what two decisions say and do. They are this site’s reading, not the city’s. They never describe a person or a motive. “Clashes with” is only used when council reversed itself on much the same question. “Instead of” is only used when council had two choices and passed one.</p>

@@ -7,7 +7,7 @@ const REST: [string, string, string][] = [
   ['/patterns', 'How one vote leads to another', 'Which decisions back each other up, and which clash'],
   ['/votes', 'Vote maps', 'See any vote on a map of the districts'],
   ['/quiz', 'Take the quiz', 'Five real votes. What would you have done?'],
-  ['/districts', 'Find a district', 'Every council member in both cities'],
+  ['/districts', 'Find a district', 'Every council member in all four cities'],
   ['/#full', 'The big front page', 'Maps, trading cards and matchups'],
   ['/method', 'How we know', 'Where these records come from'],
   ['/report', 'Report an error', 'Tell us if something is wrong'],

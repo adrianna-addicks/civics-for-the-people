@@ -1,4 +1,4 @@
-import { called, describe, formatDate, kindOf, seatVote, type Official, type Vote } from '../lib/council'
+import { called, describe, formatDate, kindOf, seatVote, standIn, type Official, type Vote } from '../lib/council'
 import { Said } from './Said'
 import { useShorter } from './Shorter'
 import { Takeaways } from './Takeaways'
@@ -55,9 +55,9 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen, part, o
           const p = v.votes[person.id]
           const sided = p === 'yes' || p === 'no'
           const reason = v.said.find((s) => s.who === person.id)
-          const temp = v.temporary?.holds === person.id ? v.temporary : null
+          const temp = standIn(v, person.id)
           const withThem = members.filter((m) => m.id !== person.id && kindOf(p) !== 'absent' && seatVote(v, m.id) === p)
-            .map((m) => (v.temporary?.holds === m.id ? `${v.temporary.name} (temporary)` : called(m.id)))
+            .map((m) => { const t = standIn(v, m.id); return t ? `${t.name}${t.as && ' (temporary)'}` : called(m.id) })
           return (
             <li key={v.id}>
               <div className="track" aria-hidden="true">

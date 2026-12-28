@@ -12,6 +12,13 @@ const CBS = s('CBS Austin, Dec. 2026', 'https://cbsaustin.com/news/local/austin-
 const KSAT21 = s('KSAT, June 2021', 'https://www.ksat.com/news/local/2021/06/16/meet-the-new-san-antonio-city-council/')
 const bio = (d: number) => s('City of San Antonio biography', `https://www.sa.gov/Directory/Departments/Mayor-Council/City-Council/D${d}/Biography`)
 
+const mid = (n: number) => s('City of Midland biography', `https://www.midlandtexas.gov/directory.aspx?EID=${n}`)
+const ode = (n: number) => s('City of Odessa biography', `https://www.odessa-tx.gov/directory.aspx?EID=${n}`)
+const MID26 = s('City of Midland, Jan. 2026', 'https://www.midlandtexas.gov/m/newsflash/home/detail/1843')
+const MID25 = s('First Alert 7, Jan. 2025', 'https://www.firstalert7.com/2025/01/14/midland-city-council-members-sworn-new-term/')
+const OD24 = s('Odessa American, Nov. 2024', 'https://www.oaoa.com/local-news/the-squad-swept-out-of-office-by-newcomers/')
+const OD26 = s('KMID, Nov. 2026', 'https://www.yourbasin.com/odessa/odessa-city-council-members-sworn/')
+
 const END = 'Dec. 2029'
 const third = { since: 'June 2021', term: 'Third', ends: END, left: '0', note: 'Reaches the limit for council members in 2029. The mayor’s office is counted separately, so running for mayor is still allowed.' }
 const second = { since: 'June 2023', term: 'Second', ends: END, left: '1', note: 'Could win one more term, but would serve only two years of it before reaching the eight-year limit.' }
@@ -42,12 +49,36 @@ export const TERMS: Record<string, Term> = {
   Ellis: { before: 'Worked in environmental policy.', since: 'Jan. 2019', term: 'Second', ends: 'Jan. 6, 2027', left: '0', note: 'Leaving after two terms. Tried to run for a third, but the petition fell 62 signatures short. Selena Xie won the seat.', sources: [s('KUT, Nov. 2022', 'https://www.kut.org/2022-11-08/austin-city-council-2022-general-election-results'), s('Austin Current, Sept. 2026', 'https://austincurrent.org/2026/09/28/austin-citycouncil-paigeellis-government-term-limits/')] },
   Qadri: { before: 'Community advocate and political campaign worker.', since: 'Jan. 2023', term: 'First', ends: 'Jan. 6, 2027', left: '1', note: 'Already won the next term, which starts Jan. 6, 2027. That will be the second in a row, and the last without a petition.', sources: [s('City of Austin', 'https://austintexas.gov/node/35977'), s('Axios Austin, Nov. 2026', 'https://www.axios.com/local/austin/2026/11/04/austin-2026-city-council-election-results')] },
   Duchen: { before: 'Worked in tech and for political organizations.', since: 'Jan. 2025', term: 'First', ends: 'Jan. 2029', left: '1', note: 'Can run for one more four-year term.', sources: [KUT24] },
+
+  Blong: { before: 'Co-owner of an oil and gas services company. Council member for three years before becoming mayor.', since: 'Jan. 2023', term: 'Second', ends: 'Jan. 2029', left: 'Unclear', unsure: true, note: 'It’s unclear if another term is allowed. The limit is three terms in a row. This is the second as mayor, but the third in a row counting the one on council, and the charter does not say whether those are counted together.', sources: [MID26, s('NewsWest 9, Jan. 2020', 'https://www.newswest9.com/article/news/local/as-seen-on-tv/midland-city-council-members/513-d1025e76-b8d5-4512-ba95-ca8864e0e3dc')] },
+  Stubbs: { before: 'Mechanical engineer. President of Air Compressor Solutions in Odessa.', since: 'Jan. 2025', term: 'First', ends: 'Jan. 2028', left: '2', note: 'Can run for two more three-year terms in a row.', sources: [mid(203), MID25] },
+  Norman: { before: 'Football coach. Co-founded an athletic training company for kids.', since: 'Jan. 2020', term: 'Second full', ends: 'Jan. 2028', left: 'Unclear', unsure: true, note: 'It’s unclear if another term is allowed. The limit is three three-year terms in a row. First won a special election in 2019 for a shorter term, then full terms in 2021 and 2024. By this site’s reading, the short one does not count, so one more would be allowed.', sources: [mid(11), MID25] },
+  Ladd: { before: 'Attorney. Former staff member for a U.S. senator and a state representative.', since: 'Jan. 2020', term: 'Third', ends: 'Jan. 2029', left: '0', note: 'In the third term in a row, which is the limit.', sources: [mid(7), MID26] },
+  'Stretcher Burkes': { before: 'Has a degree in human resources from Texas A&M. The city’s biography does not list a job.', since: 'Jan. 2023', term: 'Second', ends: 'Jan. 2029', left: '1', note: 'Can run for one more three-year term in a row.', sources: [mid(14), MID26] },
+  Poole: { before: 'Worked in banking and in oil and gas.', since: 'Jan. 2022', term: 'Second', ends: 'Jan. 2028', left: '1', note: 'Can run for one more three-year term in a row.', sources: [s('NewsWest 9, July 2019', 'https://www.newswest9.com/article/news/third-candidate-joins-race-for-midland-city-council-district-3/513-15f9cf3e-45ca-4d9e-baea-6e3f19416370'), MID25] },
+  Burkholder: { before: 'Worked in retail, then oil and gas. Runs his family’s ranch company. Served on the planning and zoning board.', since: 'Jan. 2025', term: 'First', ends: 'Jan. 2028', left: '2', note: 'Can run for two more three-year terms in a row.', sources: [mid(204), MID25] },
+
+  Hendrick: { before: 'Trial attorney and mediator.', since: 'Nov. 2024', term: 'First', ends: 'Nov. 2028', left: '1', note: 'Can run for one more four-year term. The limit is eight years as mayor.', sources: [ode(226), s('Odessa American, Nov. 2024', 'https://www.oaoa.com/local-news/packed-house-welcomes-new-city-council/')] },
+  Mitchell: { before: 'Owner of Ed and Tom’s barbecue restaurant.', since: 'Nov. 2024', term: 'First', ends: 'Nov. 2028', left: '1', note: 'Can run for one more four-year term.', sources: [ode(228), OD24] },
+  Thompson: { before: 'Ran an insurance consulting business until he retired in 2013.', since: 'Nov. 2020', term: 'Second', ends: 'Nov. 2028', left: '0', note: 'Reaches the eight-year limit for council members in 2028. Time as mayor is counted separately.', sources: [ode(92), OD24] },
+  Pierce: { before: 'Plumber for more than 50 years.', since: 'Nov. 2026', term: 'First', ends: 'Nov. 2030', left: '1', note: 'Can run for one more four-year term.', sources: [s('KMID, Nov. 2026', 'https://www.yourbasin.com/news/your-local-election-hq/richard-pierce-odessa-district-3/'), OD26] },
+  Kennedy: { before: 'Special education teacher and Army veteran.', since: 'Nov. 2026', term: 'First', ends: 'Nov. 2030', left: '1', note: 'Can run for one more four-year term. No one ran against him in 2026.', sources: [s('Odessa American, July 2026', 'https://www.oaoa.com/local-news/dallas-kennedy-wants-council-seat/'), OD26] },
+  Hanie: { before: 'Business development and industrial sales.', since: 'Nov. 2022', term: 'Second', ends: 'Nov. 2030', left: '0', note: 'Reaches the eight-year limit for council members in 2030. Time as mayor is counted separately.', sources: [ode(172), OD26] },
+  Stoker: { before: 'Executive director of Meals on Wheels Odessa when elected.', since: 'Nov. 2024', term: 'First', ends: 'Nov. 2028', left: '1', note: 'Can run for one more four-year term.', sources: [ode(227), OD24] },
 }
 
 export const LIMITS: Record<City, { text: string; sources: Source[] }> = {
   'San Antonio': {
     text: 'Members can serve eight years. Terms used to be two years long. Voters made them four years in 2024, and terms already served still count. Time as mayor is counted separately. Council later moved the next election to November 2029, with the new term starting that December.',
     sources: [s('City charter, Section 20', 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH_ARTIIIMUEL'), s('Resolution 2025-12-18-0048R', 'https://webapp9.sanantonio.gov/FileNetArchive/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D.pdf')],
+  },
+  Midland: {
+    text: 'Members can win three three-year terms in a row. The charter does not say whether time on council counts toward time as mayor.',
+    sources: [s('Midland city charter', 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter')],
+  },
+  Odessa: {
+    text: 'Members can serve eight years on council and eight years as mayor, counted separately. Terms are four years. In November 2026, voters also said that time spent filling in for someone who left may not count.',
+    sources: [s('Odessa city charter, Article V', 'https://ecode360.com/39848739'), s('Odessa charter propositions, Nov. 2026', 'https://www.odessa-tx.gov/DocumentCenter/View/22045'), s('Odessa council minutes, Nov. 17, 2026, official vote count (find the date in the list)', 'https://docspublished.io/cityofodessa')],
   },
   Austin: {
     text: 'Members can win two four-year terms in a row. To run for a third, they need signatures from 5% of the voters they represent. Finishing more than two years of someone else’s term counts as one. Where it’s unclear how a term counts, the page says so.',

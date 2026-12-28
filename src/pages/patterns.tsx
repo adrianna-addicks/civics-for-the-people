@@ -21,10 +21,10 @@ const DOORS = [
 
 export default function Patterns() {
   return (
-    <Layout title="How one vote leads to another" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions back each other up, clash, or were chosen over something else, and what each city did after the vote." doors={DOORS} lead="Some decisions back each other up. Some clash. See how they connect and what the city did next.">
+    <Layout title="How one vote leads to another" path="/patterns" image="/share-patterns.png" description="Which council decisions in San Antonio, Austin, Midland and Odessa back each other up, clash, or were chosen over something else, and what each city did after the vote." doors={DOORS} lead="Some decisions back each other up. Some clash. See how they connect and what the city did next.">
       <div className="band">
         <h1><span className="slab">How one vote leads to another</span></h1>
-        <p className="intro">Some decisions back each other up. Some clash. See how they connect, what the city did next, and how the two cities compare.</p>
+        <p className="intro">Some decisions back each other up. Some clash. See how they connect, what the city did next, and how San Antonio and Austin compare.</p>
       </div>
 
       <section aria-labelledby="pattern">
@@ -51,7 +51,7 @@ export default function Patterns() {
       <section aria-labelledby="after">
         <h2 id="after">What the city did next</h2>
         <p className="lede">A vote is a decision, not a result. Checked {formatDate(data.asOf)}.</p>
-        {CITIES.map((c) => (
+        {CITIES.filter((c) => AFTER.some((a) => a.city === c)).map((c) => (
           <div key={c} className={`topic by-city ${cityClass(c)}`}>
             <h3>{c}</h3>
             <ul className="after">
@@ -64,12 +64,12 @@ export default function Patterns() {
             </ul>
           </div>
         ))}
-        <p className="note">“Not on file” means nothing was found yet. It does not mean the city did nothing.</p>
+        <p className="note">Midland and Odessa follow-ups have not been checked yet. “Not on file” means nothing was found yet. It does not mean the city did nothing.</p>
       </section>
 
       <section aria-labelledby="agenda">
         <h2 id="agenda">Can they go around the mayor?</h2>
-        <p className="lede">Yes, in both cities. If the mayor has not put something on the agenda, council members have a way to do it themselves.</p>
+        <p className="lede">Yes, in San Antonio and Austin. Midland’s and Odessa’s rules have not been checked yet. If the mayor has not put something on the agenda, council members have a way to do it themselves.</p>
         <div className="two">
           {AGENDA.map((a) => (
             <div key={a.city} className="panel agenda">

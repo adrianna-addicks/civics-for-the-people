@@ -10,8 +10,8 @@ for (const vote of data.votes) {
   for (const id of roster) if (!listed.includes(id)) errors.push(`${vote.id}: no vote for ${id}`)
   for (const id of listed) if (!roster.includes(id)) errors.push(`${vote.id}: ${id} is not on this council`)
 
-  // Two 2025 tallies include a temporary District 2 member who is not on the roster.
-  const cast = [...Object.values(vote.votes), vote.temporary?.vote]
+  // Tallies include anyone who held a seat that day but is not on the roster now.
+  const cast = [...Object.values(vote.votes), vote.temporary?.vote, ...(vote.former ?? []).map((f) => f.vote)]
   for (const key of ['yes', 'no', 'abstain'])
     if (vote.tally[key] !== cast.filter((v) => v === key).length) errors.push(`${vote.id}: roll call does not match the tally for ${key}`)
   if (!vote.short) errors.push(`${vote.id}: no short title`)
@@ -21,7 +21,7 @@ for (const vote of data.votes) {
 
 // Every decision named on the Patterns page has to exist, in the right city.
 const links = readFileSync(new URL('../src/lib/links-between.ts', import.meta.url), 'utf8')
-for (const [id] of links.matchAll(/\b(sa|au)-\d{4}-\d\d-\d\d-[a-z0-9-]+/g)) if (!data.votes.some((v) => v.id === id)) errors.push(`links-between.ts: no vote ${id}`)
+for (const [id] of links.matchAll(/\b(sa|au|mi|od)-\d{4}-\d\d-\d\d-[a-z0-9-]+/g)) if (!data.votes.some((v) => v.id === id)) errors.push(`links-between.ts: no vote ${id}`)
 
 if (errors.length) {
   console.error(errors.join('\n'))

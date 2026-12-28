@@ -10,7 +10,7 @@ const Context = createContext<Place>({ city: null, members: {}, member: null, se
 export const usePlace = () => useContext(Context)
 
 /** Runs before the page is drawn, so a returning reader never sees the first question flash by. */
-export const EARLY = `try{var p=JSON.parse(localStorage.getItem('${KEY}'));if(p&&p.city)document.documentElement.dataset.city=p.city==='Austin'?'austin':'san-antonio'}catch(e){}`
+export const EARLY = `try{var p=JSON.parse(localStorage.getItem('${KEY}'));if(p&&p.city)document.documentElement.dataset.city=p.city.toLowerCase().replace(' ','-')}catch(e){}`
 
 export function PlaceProvider({ children }: { children: ReactNode }) {
   const [saved, setSaved] = useState<Saved>({ city: null, members: {} })

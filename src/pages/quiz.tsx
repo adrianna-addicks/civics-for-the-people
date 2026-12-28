@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
-import { called, CITIES, cityClass, data, fullName, membersOf, result, slug, type City, type Vote } from '../lib/council'
+import { called, CITIES, councilPath, cityClass, data, fullName, membersOf, result, slug, type City, type Vote } from '../lib/council'
 import { usePlace } from '../lib/place'
 
 type Pick = 'yes' | 'no' | 'unsure'
@@ -15,6 +15,20 @@ const QUESTIONS: Record<City, Question[]> = {
   { id: 'sa-2026-09-17-budget', ask: 'Adopt the 2027 budget, with a higher property tax rate?', background: 'The city faced a shortfall. This was the first increase in the property tax rate since 1992.', money: 'A $4.4 billion budget. About $49 more a year for the average homestead, by KSAT’s count.', pro: 'Cuts would fall hardest on low-income residents, and losing services would cost everyone in the end.', con: 'The increase squeezed the middle class on top of higher fees, and moving some costs could have shrunk the shortfall.' },
   { id: 'sa-2026-09-17-police', ask: 'Add 10 police officers by cutting other programs and raising some fees?', background: 'Two similar budget amendments failed with the same votes. They are counted once here.', money: 'One version cost $1.6 million. The other cost about $1.16 million.', pro: 'More officers were a priority worth moving money for.', con: 'Adding officers this way was not strategic.' },
   { id: 'sa-2026-12-17-abolish', ask: 'Ask Congress to abolish Immigration and Customs Enforcement?', background: 'This was a resolution, which states a position. Council has no authority over the agency.', money: 'No city money was involved in the resolution as reported.', pro: 'It tells the federal government what this council wants, and it is one step in a longer effort.', con: 'The agency should be reformed rather than abolished, and that work belongs to Congress.' },
+ ],
+ Midland: [
+  { id: 'mi-2025-08-26-misd', ask: 'Help pay for roads and drainage at two new high schools?', background: 'Midland ISD was building two high school campuses. The city was asked to help pay for public improvements around them. City staff said the school district, as the developer, would be responsible if the city said no.', money: 'Up to about $18.1 million from the city.', pro: 'The city is growing, and roads and drainage around the campuses have to be ready.', con: 'The cost belonged in the school bond, and paying it now sets a precedent.' },
+  { id: 'mi-2026-01-27-drainage', ask: 'Raise the monthly drainage fee?', background: 'Staff said roads and storm drains badly need work. Part of the new money would go toward the high school project.', money: 'The lowest home rate goes from $1.20 to $2.94 a month. The highest goes from $3.40 to $8.33.', pro: 'Neglect is catching up with the city, and this money can only be used for drainage.', con: 'It adds a hardship for taxpayers, and some of it pays for the school agreement.' },
+  { id: 'mi-2025-04-22-cinergy', ask: 'Offer Cinergy a deal to reopen a vacant building?', background: 'Cinergy would expand an empty building on Loop 250 into a second Midland entertainment center.', money: 'Money goes back to the company only if it meets set goals. The minutes do not give an amount.', pro: 'It reuses a vacant building with no up-front risk to the city.', con: 'Two members voted no. The minutes do not record their reasons.' },
+  { id: 'mi-2025-08-12-mdc', ask: 'Approve the development corporation’s budget?', background: 'The city created the Midland Development Corporation to bring in jobs. Council had put this vote off three weeks earlier.', money: 'The minutes do not give the total.', pro: 'Staff said its commitments are paid out over a decade and covered by expected income.', con: 'Some wanted to vote on each item, not the whole budget, and had concerns about the downtown hotel deal.' },
+  { id: 'mi-2026-10-13-drilling', ask: 'Let companies drill 12 more wells inside the city?', background: 'The wells are near Loop 250. Council also approved a road repair agreement with one of the companies.', money: 'No cost figure is on file.', pro: 'Six members voted yes. The minutes do not record their reasons.', con: 'Two residents spoke against it. The minutes do not give details.' },
+ ],
+ Odessa: [
+  { id: 'od-2025-09-23-tax', ask: 'Set the property tax rate at 47.07 cents?', background: 'The rate is per $100 of property value and pays for city services and debt in 2025-26.', money: 'About $471 a year on $100,000 of taxable value.', pro: 'Costs are rising, small increases are easier to manage, and raises help the city keep staff.', con: 'The city was earning interest on its savings, and higher taxes are hard on teachers and others.' },
+  { id: 'od-2026-10-13-rates', ask: 'Raise water, sewer and trash rates?', background: 'Seniors and people with disabilities who have small meters would pay no increase.', money: 'Staff proposed 3%.', pro: 'Steady small increases keep up with the cost of the system.', con: 'People and industries that use the most water should pay more of it.' },
+  { id: 'od-2025-06-24-triplex', ask: 'Allow 33 triplex homes at Clements and Dixie?', background: 'It passed 6–1 two weeks earlier. Because enough nearby owners objected, the final vote needed six of seven.', money: 'The owner put the project at $5 million, with no city money.', pro: 'Odessa needs more housing, and the land had never been built on.', con: 'Neighbors worried about parking and wanted single-family homes.' },
+  { id: 'od-2025-04-08-minerals', ask: 'Ask companies for offers to drill for oil and gas the city owns?', background: 'The city owns the rights underground. A lawyer for the city said the area runs under homes and that rules protect the water supply.', money: 'It could bring in money. No figure is on file.', pro: 'It is a possible source of more money for the city.', con: 'A lot of the area is under neighborhoods.' },
+  { id: 'od-2026-02-24-workforce', ask: 'Allow workforce housing on East Pearl Street?', background: 'The permit lasts two years and can be extended. Staff said it would allow 21 units.', money: 'No cost figure is on file.', pro: 'Staff said it met the city’s rules, and a two-year limit lets council check back.', con: 'One member voted no, after asking for a wider talk about zoning and short-term rentals.' },
  ],
  Austin: [
   { id: 'au-2026-08-04-bond', ask: 'Get a parks and libraries bond ready for the November ballot?', background: 'City financial staff had suggested waiting until 2028, because the city had not yet spent 90% of the money from earlier bonds. Voters would have the final say.', money: 'Two measures totaling $295 million. A bond is borrowed money, repaid through property taxes.', pro: 'Parks need the money, and East Austin is especially short of libraries.', con: 'Residents are already carrying enough cost, and waiting would protect the public’s trust.' },
@@ -38,9 +52,9 @@ export default function Quiz() {
   useEffect(() => { if (started.current) heading.current?.focus(); started.current = true }, [at])
 
   const { city: home } = usePlace()
-  useEffect(() => { if (window.location.hash === '#austin') setCity('Austin'); else if (home && at === 0 && !picks.length) setCity(home) }, [home]) // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { const at0 = CITIES.find((c) => window.location.hash === `#${slug(c)}`); if (at0) setCity(at0); else if (home && at === 0 && !picks.length) setCity(home) }, [home]) // eslint-disable-line react-hooks/exhaustive-deps
   const start = (c: City) => { setCity(c); setPicks([]); setAt(0); setShared(false); window.history.replaceState(null, '', `#${slug(c)}`) }
-  const other = CITIES.find((c) => c !== city)!
+  const other = CITIES[(CITIES.indexOf(city) + 1) % CITIES.length]
 
   const done = at === questions.length
   const q = questions[Math.min(at, questions.length - 1)]
@@ -54,7 +68,7 @@ export default function Quiz() {
   }
 
   return (
-    <Layout title="If you had a seat at City Hall" path="/quiz" image="/share-quiz.png" className="quiz" description="Five real council votes from San Antonio or Austin. Read both sides, cast your vote, then see what council did.">
+    <Layout title="If you had a seat at City Hall" path="/quiz" image="/share-quiz.png" className="quiz" description="Five real council votes from San Antonio, Austin, Midland or Odessa. Read both sides, cast your vote, then see what council did.">
       {at === 0 && !mine && (
         <div className="switch" role="group" aria-label="City">
           {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => start(c)}>{c}</button>)}
@@ -102,7 +116,7 @@ export default function Quiz() {
             </>
           ) : <p>You weren’t sure on any of them, so there is nothing to compare. That is a fair answer.</p>}
           <p><strong>What this can’t tell you.</strong> Five votes chosen because members disagreed say very little about who represents you well. This is not a voting guide.</p>
-          <p><Link href={city === 'Austin' ? '/districts#austin' : '/districts'}>Find your own district’s record</Link></p>
+          <p><Link href={councilPath(city)}>Find your own district’s record</Link></p>
           <div className="answers">
             <button className="next" onClick={share}>{shared ? 'Link copied' : 'Send it to a neighbor'}</button>
             <button className="unsure" onClick={() => start(other)}>Now try {other}</button>

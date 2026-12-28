@@ -5,23 +5,24 @@ import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
 import { CITIES, cityClass, slug, type City } from '../lib/council'
 import { usePlace } from '../lib/place'
-import { ATX2, ATX5, CHARTERS, CHIEFS, CODE, DIFFER, DIFFER_SOURCES, erasOf, EVERYONE, MAYOR_SOURCES, SHELVED, STAFF } from '../lib/power'
+import { ATX2, ATX5, CHARTERS, CHIEFS, CODE, DIFFER, DIFFER_SOURCES, erasOf, EVERYONE, MAYOR_SOURCES, SHELVED, STAFF, isTimed, TIMED, WEST, WEST_SOURCES, type Timed } from '../lib/power'
 
 const DOORS = [
   { id: 'chain', name: 'Who’s in charge?', says: 'Voters, council, city manager' },
   { id: 'mayor', name: 'What can a mayor do?', says: 'And what they can’t' },
   { id: 'differ', name: 'San Antonio vs. Austin', says: 'Where the rules differ' },
+  { id: 'west', name: 'Midland and Odessa', says: 'Same idea, seven votes instead of eleven' },
   { id: 'history', name: 'How council changed', says: 'From 1731 in San Antonio, 1839 in Austin' },
   { id: 'read', name: 'Read the charters', says: 'The real thing, for both cities' },
   { id: 'gaps', name: 'What’s missing here', says: 'And how it was checked' },
 ]
 
 export default function Power() {
-  const [city, setCity] = useState<City>('San Antonio')
+  const [city, setCity] = useState<Timed>('San Antonio')
   // #history-austin picks a city. #austin-1909 picks a city and opens that era.
   useEffect(() => {
     const hash = window.location.hash.slice(1)
-    const c = CITIES.find((x) => hash === `history-${slug(x)}` || erasOf(x).some((e) => e.id === hash))
+    const c = TIMED.find((x) => hash === `history-${slug(x)}` || erasOf(x).some((e) => e.id === hash))
     if (!c) return
     setCity(c)
     requestAnimationFrame(() => {
@@ -31,19 +32,19 @@ export default function Power() {
     })
   }, [])
   const { city: home, setCity: remember } = usePlace()
-  useEffect(() => { if (home && !/^#(history-|austin|san-antonio)/.test(window.location.hash)) setCity(home) }, [home])
+  useEffect(() => { if (isTimed(home) && !/^#(history-|austin|san-antonio)/.test(window.location.hash)) setCity(home) }, [home])
   const openAll = () => document.querySelectorAll<HTMLDetailsElement>('details.era').forEach((d) => { d.open = true })
   useEffect(() => { window.addEventListener('beforeprint', openAll); return () => window.removeEventListener('beforeprint', openAll) }, [])
   return (
-    <Layout title="Who runs the city?" path="/power" description="What the city charters of San Antonio and Austin say about who holds power, and how each council came to be." doors={DOORS} lead={<>Not the mayor alone. Council decides, and a city manager it hired carries it out. If you want a rule changed, start with <Link href="/districts">your council member</Link>.</>}>
+    <Layout title="Who runs the city?" path="/power" description="What the city charters of San Antonio, Austin, Midland and Odessa say about who holds power, and how each council came to be." doors={DOORS} lead={<>Not the mayor alone. Council decides, and a city manager it hired carries it out. If you want a rule changed, start with <Link href="/districts">your council member</Link>.</>}>
       <h1>Who runs the city?</h1>
-      <p className="intro">Not the mayor alone. Council decides. A city manager, hired by council, carries it out. So if you want a rule changed, start with <Link href="/districts">your council member</Link>. They have one of the 11 votes.</p>
+      <p className="intro">Not the mayor alone. Council decides. A city manager, hired by council, carries it out. So if you want a rule changed, start with <Link href="/districts">your council member</Link>. Each member has one vote, and so does the mayor.</p>
       <p className="lede">These rules come from each city’s charter, which works like a constitution.</p>
-      <nav className="jump" aria-label="On this page"><a href="#chain">Who’s in charge</a><a href="#mayor">What a mayor can do</a><a href="#differ">San Antonio vs. Austin</a><a href="#history">History</a></nav>
+      <nav className="jump" aria-label="On this page"><a href="#chain">Who’s in charge</a><a href="#mayor">What a mayor can do</a><a href="#differ">San Antonio vs. Austin</a><a href="#west">Midland and Odessa</a><a href="#history">History</a></nav>
 
       <section aria-labelledby="chain">
         <h2 id="chain">Who’s in charge of whom</h2>
-        <p className="lede">This is the same in San Antonio and Austin.</p>
+        <p className="lede">This is the same in San Antonio and Austin. Midland and Odessa work much the same way with seven votes. <a href="#west">See their rules</a>.</p>
         <ol className="chain">
           <li><h3>Voters</h3><p>Elect 10 council members, one per district, and a mayor citywide. Voters also have to approve any change to the charter. They can collect signatures to pass or undo many city laws, though not all. San Antonio leaves out taxes, spending and zoning, for example. They can also vote a member out early, called a recall. It starts with signatures from 10% of the voters that member represents.</p></li>
           <li className="has-seats"><h3>Council</h3><p>Eleven people with one vote each. The mayor is one of them. Six votes pass most things. An emergency law, which takes effect right away, needs eight. Council also picks a few officials itself, such as the city clerk and the auditor.</p>
@@ -73,22 +74,38 @@ export default function Power() {
       </section>
 
       <section aria-labelledby="differ">
-        <h2 id="differ">Where the two cities differ</h2>
+        <h2 id="differ">Where San Antonio and Austin differ</h2>
         <table className="differ" role="table">
-          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th>{CITIES.map((c) => <th scope="col" role="columnheader" key={c} className={cityClass(c)}><CityName city={c} /></th>)}</tr></thead>
+          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th>{TIMED.map((c) => <th scope="col" role="columnheader" key={c} className={cityClass(c)}><CityName city={c} /></th>)}</tr></thead>
           {DIFFER.map((g) => (
             <tbody role="rowgroup" key={g.group}>
               <tr role="row" className="group"><th scope="rowgroup" role="rowheader" colSpan={3}>{g.group}</th></tr>
-              {g.rows.map(([q, ...cells]) => <tr role="row" key={q}><th scope="row" role="rowheader">{q}</th>{cells.map((x, i) => <td role="cell" key={CITIES[i]} data-city={CITIES[i]}>{x}</td>)}</tr>)}
+              {g.rows.map(([q, ...cells]) => <tr role="row" key={q}><th scope="row" role="rowheader">{q}</th>{cells.map((x, i) => <td role="cell" key={TIMED[i]} data-city={TIMED[i]}>{x}</td>)}</tr>)}
             </tbody>
           ))}
         </table>
         <Sources items={DIFFER_SOURCES} />
       </section>
 
+      <section aria-labelledby="west">
+        <h2 id="west">Midland and Odessa</h2>
+        <p className="lede">Both have seven people on council, with one vote each. The mayor is one of them. Council hires a city manager to run the city.</p>
+        <table className="differ" role="table">
+          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th>{(['Midland', 'Odessa'] as const).map((c) => <th scope="col" role="columnheader" key={c} className={cityClass(c)}><CityName city={c} /></th>)}</tr></thead>
+          {WEST.map((g) => (
+            <tbody role="rowgroup" key={g.group}>
+              <tr role="row" className="group"><th scope="rowgroup" role="rowheader" colSpan={3}>{g.group}</th></tr>
+              {g.rows.map(([q, m, o]) => <tr role="row" key={q}><th scope="row" role="rowheader">{q}</th><td role="cell" data-city="Midland">{m}</td><td role="cell" data-city="Odessa">{o}</td></tr>)}
+            </tbody>
+          ))}
+        </table>
+        <Sources items={WEST_SOURCES} />
+      </section>
+
       <section aria-labelledby="history" className={cityClass(city)}>
         <h2 id="history">How each council changed over time</h2>
-        <div className="parts two" role="group" aria-label="City">{CITIES.map((c) => <button key={c} aria-pressed={city === c} onClick={() => { setCity(c); remember(c); window.history.replaceState(null, '', `#history-${slug(c)}`) }}>{c}</button>)}</div>
+        <p className="lede">San Antonio and Austin so far. Midland’s and Odessa’s histories are not written yet.</p>
+        <div className="parts two" role="group" aria-label="City">{TIMED.map((c) => <button key={c} aria-pressed={city === c} onClick={() => { setCity(c); remember(c); window.history.replaceState(null, '', `#history-${slug(c)}`) }}>{c}</button>)}</div>
         <p className="lede">Tap a time period to see what changed. <button className="link" onClick={openAll}>Open them all</button></p>
         {erasOf(city).map((e) => (
           <details key={e.id} id={e.id} className="era">
@@ -101,13 +118,14 @@ export default function Power() {
 
       <section aria-labelledby="read">
         <h2 id="read">Read the charters yourself</h2>
-        <ul className="plain">{CITIES.map((c) => <li key={c}><a href={CHARTERS[c]}>{c}’s charter</a>{c === 'Austin' ? ', in the city’s online code. It doesn’t show the November 2026 changes yet' : ', in the city’s online code'}</li>)}</ul>
+        <ul className="plain">{CITIES.map((c) => <li key={c}><a href={CHARTERS[c]}>{c}’s charter</a>{c === 'Midland' ? ', on the city’s website' : c === 'San Antonio' ? ', in the city’s online code' : ', in the city’s online code. It doesn’t show the November 2026 changes yet'}</li>)}</ul>
       </section>
 
       <section aria-labelledby="gaps">
         <h2 id="gaps">What this page leaves out</h2>
         <p>This is a summary of each charter, not the whole thing, and it is not legal advice. The San Antonio parts were checked against the current charter, Articles II to V, on December 27, 2026. What it says about Austin’s council and city manager was checked against Articles II and V that same day. The Austin parts on recalls and the city auditor come from the city’s 2023 copy, with the changes voters approved in 2026. A court stopped a charter vote planned for 2024, so nothing on that ballot took effect then.</p>
         <Sources items={[SHELVED]} />
+        <p>The Midland and Odessa parts come from each city’s posted charter, read on December 28, 2026. Midland’s copy is marked revised in 1996, so later changes could be missing. For Odessa, the changes voters approved in November 2026 come from the city’s own ballot summary and official vote count.</p>
         <p>The timelines cover the big turning points, not every election. For San Antonio’s years under Spain, the 1772 and 1790 stories come from a local historian’s reading of the original letters.</p>
         <p>See something wrong or missing? <Link href="/report">Tell us</Link>.</p>
       </section>

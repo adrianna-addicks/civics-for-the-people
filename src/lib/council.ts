@@ -1,8 +1,8 @@
 import raw from '../data/council.json'
 import headlines from '../data/headlines.json'
 
-export type City = 'San Antonio' | 'Austin'
-export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave'
+export type City = 'San Antonio' | 'Austin' | 'Midland' | 'Odessa'
+export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave' | 'before'
 export interface Source { label: string; url: string }
 export interface Official { id: string; name: string; city: City; seat: string; status: string | null; statusSource: Source | null }
 export interface Statement { who: string; text: string; source: Source }
@@ -10,6 +10,10 @@ export interface Vote {
   id: string; city: City; date: string; topic: string | null; title: string; short: string; description: string
   /** Someone who held a seat that day but is not on today's council. */
   temporary?: { name: string; seat: string; holds: string; vote: Position }
+  /** People who held a seat that day and have since been replaced. `holds` is whoever has the seat now. */
+  former?: { name: string; seat: string; holds: string; vote: Position }[]
+  /** Yes votes required, when it is not the usual number. */
+  needed?: number
   outcome: string; note: string | null; passed: boolean; official: boolean
   tally: { yes: number; no: number; abstain: number }
   /** What kind of action this was, when the record says. */
@@ -26,12 +30,13 @@ const isMayor = (id: string) => data.officials.find((o) => o.id === id)?.seat ==
 /** Names as shown on the page. A mayor always carries the title. */
 export const called = (id: string) => (isMayor(id) ? `Mayor ${id}` : id)
 export const fullName = (o: Official) => (o.seat === 'Mayor' ? `Mayor ${o.name}` : o.name)
-export const seatLabel = (o: Official) => (o.seat === 'Mayor' ? 'Elected citywide' : o.seat)
+export const seatLabel = (o: Official) => (o.seat === 'Mayor' ? 'Elected citywide' : o.seat === 'At-Large' ? 'At-large, elected citywide' : o.seat)
+export const isAtLarge = (o: Official) => o.seat === 'At-Large'
 
-export const CITIES: City[] = ['San Antonio', 'Austin']
+export const CITIES: City[] = ['San Antonio', 'Austin', 'Midland', 'Odessa']
 
 /** Sets the city's color for everything inside. */
-export const cityClass = (c: City) => (c === 'Austin' ? 'city-atx' : 'city-sa')
+export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Midland: 'city-mid', Odessa: 'city-ode' })[c]
 
 export const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-')
 
@@ -44,8 +49,15 @@ export function agreement(a: string, b: string, votes: Vote[]) {
   return { same, shared: shared.length, rate: shared.length ? same / shared.length : 0 }
 }
 
+/** Whoever sat in this member's seat that day, if it was someone else. */
+export function standIn(v: Vote, id: string) {
+  if (v.temporary?.holds === id) return { ...v.temporary, as: ', a temporary member' }
+  const f = v.former?.find((x) => x.holds === id)
+  return f ? { ...f, as: '' } : null
+}
+
 /** How a seat voted, counting whoever held it that day. */
-export const seatVote = (v: Vote, id: string): Position => (v.temporary?.holds === id ? v.temporary.vote : v.votes[id])
+export const seatVote = (v: Vote, id: string): Position => standIn(v, id)?.vote ?? v.votes[id]
 
 export const kindOf = (p: Position) => (took(p) ? p : 'absent') as 'yes' | 'no' | 'abstain' | 'absent'
 
@@ -56,7 +68,7 @@ export const result = (v: Vote) => `${v.passed ? 'Passed' : 'Failed'} ${v.tally.
 export const headline = (v: Vote) => (headlines as Record<string, string>)[v.id] ?? v.title
 
 export const describe = (p: Position) =>
-  ({ yes: 'Voted yes', no: 'Voted no', abstain: 'Abstained', absent: 'Did not vote', recused: 'Recused', 'on leave': 'On leave' })[p]
+  ({ yes: 'Voted yes', no: 'Voted no', abstain: 'Abstained', absent: 'Did not vote', recused: 'Recused', 'on leave': 'On leave', before: 'Not on council yet' })[p]
 
 export function formatDate(iso: string) {
   const [y, m, d] = iso.split('-').map(Number)
@@ -81,7 +93,14 @@ export const meetings = (votes: Vote[]) => new Set(votes.map((v) => v.date)).siz
 export const districtNumber = (o: Official) => Number(o.seat.match(/District (\d+)/)?.[1] ?? 0)
 
 /** San Antonio's addresses came first, so they stay as plain numbers. */
-export const districtPath = (city: City, n: number) => `/districts/${city === 'Austin' ? 'austin-' : ''}${n}`
+export const districtPath = (city: City, n: number) => `/districts/${city === 'San Antonio' ? '' : `${slug(city)}-`}${n}`
+/** The page that lists everyone on one council. */
+export const councilPath = (city: City) => (city === 'San Antonio' ? '/districts' : `/districts#${slug(city)}`)
+export const districtCount = (city: City) => membersOf(city).filter((o) => districtNumber(o)).length
+
+/** Yes votes it took to pass. San Antonio and Austin need six of eleven. Midland and Odessa need more than half of those voting. */
+export const needed = (v: Vote) => v.needed ?? (membersOf(v.city).length === 11 ? 6 : Math.floor((v.tally.yes + v.tally.no + v.tally.abstain) / 2) + 1)
+export const byOne = (v: Vote) => v.tally.yes === needed(v) - (v.passed ? 0 : 1)
 
 export function sharedVotes(a: string, b: string, votes: Vote[]) {
   const both = votes.filter((v) => took(v.votes[a]) && took(v.votes[b]))
@@ -95,3 +114,12 @@ export function outvoted(id: string) {
   const cast = byCity(city).filter((v) => v.votes[id] === 'yes' || v.votes[id] === 'no')
   return { lost: cast.filter((v) => (v.votes[id] === 'yes') !== v.passed).length, of: cast.length }
 }
+
+/** One sentence for each seat that someone else held on the day of a vote. */
+export const heldBy = (v: Vote) => [
+  ...(v.temporary ? [`${v.temporary.seat} was held that day by a temporary member, ${v.temporary.name}.`] : []),
+  ...(v.former ?? []).map((f) => `${f.seat} was held then by ${f.name}, who has since left council.`),
+]
+
+/** Votes two members need in common before they are compared: five, or half of a short list. */
+export const enough = (votes: Vote[]) => Math.min(5, Math.ceil(votes.length / 2))

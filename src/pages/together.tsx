@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { useEffect, useMemo, useState } from 'react'
 import { Layout } from '../components/Layout'
 import { Threads } from '../components/Threads'
-import { byCity, called, CITIES, cityClass, data, describe, formatDate, membersOf, sharedVotes, slug, type City, type Vote } from '../lib/council'
+import { enough, byCity, called, CITIES, cityClass, data, describe, formatDate, membersOf, sharedVotes, slug, type City, type Vote } from '../lib/council'
 import { usePlace } from '../lib/place'
 
 const took = (p?: string) => p === 'yes' || p === 'no' || p === 'abstain'
@@ -49,13 +49,14 @@ export default function Together() {
   const topics = [...new Set(all.map((v) => v.topic).filter((t): t is string => !!t))]
   const votes = topic ? all.filter((v) => v.topic === topic) : all
   const row = members.filter((m) => m.id !== who).map((m) => ({ id: m.id, ...sharedVotes(who, m.id, votes) })).sort((a, b) => (percent(b) ?? -1) - (percent(a) ?? -1) || b.shared - a.shared)
-  const rated = row.filter((r) => r.shared > 0)
+  const few = row.filter((r) => r.shared > 0 && r.shared < enough(votes)), all1 = few.length > 0 && row.every((r) => r.shared < enough(votes))
+  const rated = all1 ? few : row.filter((r) => r.shared >= enough(votes))
   const rate = (r: { same: number; shared: number }) => r.same / r.shared
   const most = rated.filter((r) => rate(r) === rate(rated[0])), least = rated.filter((r) => rate(r) === rate(rated[rated.length - 1]))
   const about = topic ? `votes on ${topic === '911 dispatch' ? topic : topic.toLowerCase()}` : 'votes'
 
   return (
-    <Layout title="Who votes together?" path="/together" className={`together ${cityClass(city)}`} description="Pick a San Antonio or Austin council member and see who usually votes the same way, who doesn’t, and which votes they split on.">
+    <Layout title="Who votes together?" path="/together" className={`together ${cityClass(city)}`} description="Pick a council member in San Antonio, Austin, Midland or Odessa and see who usually votes the same way, who doesn’t, and which votes they split on.">
       <h1>Who votes together?</h1>
       <div className="switch" role="group" aria-label="City">{CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => { start(c); remember(c); window.history.replaceState(window.history.state, '', window.location.pathname) }}>{c}</button>)}</div>
 
@@ -65,8 +66,8 @@ export default function Together() {
       </section>
 
       <section aria-labelledby="answer" className="answer">
-        <h2 id="answer" aria-live="polite">{rated.length === 0 ? <>{called(who)} did not take a position on any of these votes.</> : most.length === rated.length ? <>{called(who)} matched everyone equally often on these votes.</> : <><span>{called(who)} votes most like <b>{names(most.map((r) => r.id))}</b>.</span> <span>Least like <b>{names(least.map((r) => r.id))}</b>.</span></>}</h2>
-        <p className="only"><label>Count <select value={topic ?? ''} onChange={(e) => { setTopic(e.target.value || null); setOther(null) }}><option value="">all {all.length} votes</option>{topics.map((t) => <option key={t} value={t}>only {t === '911 dispatch' ? t : t.toLowerCase()} ({all.filter((v) => v.topic === t).length})</option>)}</select></label>{votes.length < 10 && <span> A small number, so treat this as a hint, not proof.</span>}</p>
+        <h2 id="answer" aria-live="polite">{rated.length === 0 ? <>{called(who)} did not take a position on any of these votes.</> : all1 ? <>{called(who)} has only {rated[0].shared === 1 ? 'one vote' : `${Math.max(...rated.map((r) => r.shared))} votes`} here so far. Too early to say.</> : most.length === rated.length ? <>{called(who)} matched everyone equally often on these votes.</> : <><span>{called(who)} votes most like <b>{names(most.map((r) => r.id))}</b>.</span> <span>Least like <b>{names(least.map((r) => r.id))}</b>.</span></>}</h2>
+        <p className="only"><label>Count <select value={topic ?? ''} onChange={(e) => { setTopic(e.target.value || null); setOther(null) }}><option value="">all {all.length} votes</option>{topics.map((t) => <option key={t} value={t}>only {t.toLowerCase()} ({all.filter((v) => v.topic === t).length})</option>)}</select></label>{votes.length < 10 && <span> A small number, so treat this as a hint, not proof.</span>}</p>
         {rated.length > 0 && <><p className="duo-key"><span><i className="yes-same" /> Times they voted the same</span> <span><i className="not-same" /> Times they voted differently</span></p>
         <p className="hint">Click any name to see the votes.</p></>}
         {GROUPS.map(([name, fits]) => { const group = rated.filter((r) => fits(rate(r) * 100)); return group.length > 0 && (
@@ -87,6 +88,7 @@ export default function Together() {
             ) })}</ul>
           </div>
         ) })}
+        {few.length > 0 && !all1 && <p className="note">Not enough votes together yet to compare with {names(few.map((r) => r.id))}.</p>}
         <p className="note">Counts only {about} where council members disagreed, because most council votes are unanimous. Votes either one missed are left out. An abstention matches only another abstention. Voting alike does not show that people worked together.</p>
       </section>
 
@@ -98,7 +100,7 @@ export default function Together() {
             <thead><tr><td />{members.map((m) => <th scope="col" key={m.id}><span>{called(m.id)}</span></th>)}</tr></thead>
             <tbody>{members.map((m) => <tr key={m.id}><th scope="row">{called(m.id)}</th>{members.map((n) => {
               if (m.id === n.id) return <td key={n.id} className="self" aria-label="Same person" />
-              const s = sharedVotes(m.id, n.id, all), p = percent(s)
+              const s = sharedVotes(m.id, n.id, all), p = s.shared < enough(all) ? null : percent(s)
               return <td key={n.id}>{p === null ? <span className="none">–</span> : <button style={{ background: shade(p), color: p >= 60 ? '#fff' : '#15121c' }} title={`${called(m.id)} and ${called(n.id)}: ${s.same} of ${s.shared}`} aria-label={`${called(m.id)} and ${called(n.id)}, same vote ${s.same} of ${s.shared} times`} onClick={() => compare(m.id, n.id)}>{p}</button>}</td>
             })}</tr>)}</tbody>
           </table></div>

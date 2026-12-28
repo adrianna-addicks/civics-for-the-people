@@ -1,12 +1,12 @@
 import Link from 'next/link'
-import { describe, formatDate, kindOf, result, type Position, type Vote } from '../lib/council'
+import { describe, formatDate, kindOf, result, standIn, type Position, type Vote } from '../lib/council'
 import { Paddle, WORD } from './Paddles'
 
 /** One member on one decision. A vote with a reason on file gets a paddle and the reason; one without gets a single slim row.
  *  `seat` shows the seat's vote even when a temporary member cast it. These use the plain title, not the headline. */
 export function MemberVote({ vote, id, seat }: { vote: Vote; id: string; seat?: Position }) {
   const Title = seat ? 'h3' : 'h4'
-  const temp = vote.temporary?.holds === id ? vote.temporary : null
+  const temp = standIn(vote, id)
   const said = temp ? [] : vote.said.filter((s) => s.who === id)
   const position = seat ?? vote.votes[id]
   const away = temp && !seat
@@ -20,7 +20,7 @@ export function MemberVote({ vote, id, seat }: { vote: Vote; id: string; seat?: 
       <p className={`tag ${away ? 'absent' : kindOf(position)}`}>{spoken}<span aria-hidden="true">{word}</span></p>
       <div>
         {title}
-        <p>{vote.description}{temp && (seat ? ` Cast by ${temp.name}, a temporary member.` : ` ${temp.name}, a temporary member, held the seat.`)}</p>
+        <p>{vote.description}{temp && (seat ? ` Cast by ${temp.name}${temp.as || ', who held the seat then'}.` : ` ${temp.name}${temp.as}${temp.as && ','} held the seat.`)}</p>
         <p className="date">{formatDate(vote.date)}. {outcome}.</p>
       </div>
     </li>

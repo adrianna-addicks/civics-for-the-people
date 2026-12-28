@@ -29,7 +29,7 @@ export function Maps() {
       <div className="panel">
         <h3><CityName city={city} /> Where you live</h3>
         <p className="panel-say">{member ? `District ${near}: ${fullName(member)}` : 'Tap your district to see how it voted.'}</p>
-        <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="group" aria-label={`${city}’s ten council districts`}>
+        <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="group" aria-label={`${city}’s council districts`}>
           {districts.map((d, i) => {
             const n = i + 1, go = () => router.push(districtPath(city, n))
             return (
