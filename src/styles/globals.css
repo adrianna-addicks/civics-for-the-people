@@ -1210,4 +1210,19 @@ main.together > section:first-of-type { margin-top: 26px; }
 }
 
 .answer .hint { margin-top: 14px; }
-@media (min-width: 1001px) { .masthead:not(.cover-top) nav a { padding: 11px 11px 13px; font-size: 18px; } }
+
+/* Inside pages: logo on black, then the same white strip of joined buttons as the front page.
+   The page you are on hangs down from the black bar. Yellow stays San Antonio's color. */
+@media (min-width: 761px) {
+  .masthead:not(.cover-top) { border-bottom: 5px solid var(--ink); }
+  .masthead:not(.cover-top) .masthead-in { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 14px; padding-bottom: 0; }
+  .masthead:not(.cover-top) .wordmark { align-self: flex-start; }
+  .masthead:not(.cover-top) nav { flex-wrap: nowrap; gap: 0; background: #fff; box-shadow: 0 0 0 100vmax #fff; clip-path: inset(0 -100vmax); border-inline: 4px solid var(--ink); }
+  .masthead:not(.cover-top) nav a { flex: 1 1 auto; justify-content: center; padding: 15px 12px 18px; font-size: 21px; white-space: nowrap; color: var(--ink); transition: background 0.12s; }
+  .masthead:not(.cover-top) nav a + a { border-left: 4px solid var(--ink); }
+  .masthead:not(.cover-top) nav a[aria-current] { color: #fff; background: var(--ink); }
+  .masthead:not(.cover-top) nav a:hover, .masthead:not(.cover-top) nav a:focus-visible { color: var(--ink); background: var(--orange); text-decoration: none; }
+  .masthead:not(.cover-top) nav a:focus-visible { outline: 4px solid var(--ink); outline-offset: -10px; }
+}
+@media (min-width: 761px) and (max-width: 1000px) { .masthead:not(.cover-top) nav a { padding: 13px 8px 15px; font-size: 17px; } }
+@media (prefers-reduced-motion: reduce) { .masthead nav a { transition: none; } }
