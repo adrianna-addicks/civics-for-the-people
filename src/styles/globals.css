@@ -1257,3 +1257,47 @@ main .cities button { font-size: clamp(28px, 3.9vw, 50px); }
 .fold .name { font: italic 900 24px/1.1 var(--display); }
 .fold .how { margin-left: auto; font-size: 16px; }
 .fold .entries { margin: 0 0 24px 38px; }
+
+/* Pick your city */
+.cover .hey { max-width: none; font: 400 clamp(20px, 2.15vw, 27px)/1.2 var(--marker); transform: rotate(-1.5deg); transform-origin: left; }
+.cover h1 { margin: 22px 0 0; font: italic 900 clamp(54px, 9.6vw, 112px)/0.92 var(--display); letter-spacing: -0.03em; text-align: left; text-transform: uppercase; transform: none; }
+.pick-city { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); align-items: center; gap: 28px 40px; margin-top: 14px; }
+.pick-city h2 { margin: 26px 0 0; font: italic 900 24px/1 var(--display); letter-spacing: 0; text-align: left; text-transform: none; transform: none; }
+.texas { display: block; width: 100%; overflow: visible; }
+.texas .edge { fill: var(--ink); stroke: var(--ink); stroke-width: 15; stroke-linejoin: round; }
+.texas .land { fill: #fff; stroke: #fff; stroke-width: 6; stroke-linejoin: round; }
+.texas text { font: 400 17px/1 var(--marker); fill: var(--ink); }
+.texas .soon circle { fill: #fff; stroke: #6a6477; stroke-width: 1.8; stroke-dasharray: 2.4 2; }
+.texas .soon text { font: 600 11.5px/1 Barlow, sans-serif; fill: #5d5769; }
+.texas .pin { cursor: pointer; }
+.texas .pin circle { fill: var(--city); stroke: var(--ink); stroke-width: 3; }
+.texas .pin .hit { fill: transparent; stroke: none; }
+.texas .pin:hover circle:not(.hit) { fill: var(--rust); }
+.city-list { display: grid; gap: 12px; list-style: none; }
+.city-list a { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 18px; padding: 15px 20px 16px; color: var(--ink); background: var(--city); border: 5px solid var(--ink); text-decoration: none; box-shadow: 6px 6px 0 var(--ink); }
+.city-list a:hover, .city-list a:focus-visible { transform: translate(3px, 3px); box-shadow: 3px 3px 0 var(--ink); }
+.city-list b { font: italic 900 clamp(25px, 2.7vw, 33px)/1 var(--display); text-transform: uppercase; }
+.city-list span { font-size: 16px; font-weight: 700; }
+.soon-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; list-style: none; }
+.soon-list li { padding: 5px 12px; font-weight: 700; border: 2px dashed var(--ink); }
+.shout { padding-top: 40px; padding-bottom: 60px; background: var(--sky); }
+.shout .yell { font: italic 900 min(12.1vw, 140px)/0.88 var(--display); letter-spacing: -0.03em; text-transform: uppercase; }
+.shout .yell a { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 16px; text-decoration: none; transform: rotate(-3deg); }
+
+.shout + section { margin-top: 0; padding-top: 100px; }
+.city-select { position: relative; display: inline-flex; flex-direction: column; min-width: 250px; background: var(--city); border: 4px solid var(--ink); }
+.city-select span { padding: 8px 16px 0; font-size: 14px; font-weight: 700; color: var(--ink); }
+.city-select select { width: 100%; padding: 0 44px 9px 16px; font: italic 900 27px/1.15 var(--display); color: var(--ink); background: transparent; border: 0; appearance: none; cursor: pointer; }
+.city-select::after { content: ''; position: absolute; right: 18px; bottom: 20px; width: 10px; height: 10px; border: solid var(--ink); border-width: 0 4px 4px 0; transform: rotate(45deg); pointer-events: none; }
+.city-select:focus-within { outline: 4px solid var(--rust); outline-offset: 3px; }
+.city-top { display: grid; grid-template-columns: minmax(0, 1fr) 380px; align-items: center; gap: 40px; padding-top: 44px; padding-bottom: 54px; background: var(--sky); }
+.city-top .switch { margin: 0 0 26px; }
+.city-top h1 { font: italic 900 clamp(60px, 9.4vw, 116px)/0.88 var(--display); letter-spacing: -0.03em; text-transform: uppercase; }
+.city-top .intro { max-width: 46ch; margin-top: 24px; font-weight: 600; }
+.city-home .starts { margin-top: 60px; }
+.city-home .mapped { background: var(--ink); }
+.city-list.many { grid-template-columns: 1fr 1fr; } .city-list.many span { font-size: 14px; }
+@media (max-width: 760px) {
+  .pick-city, .city-top { grid-template-columns: minmax(0, 1fr); }
+  .phone .soon-line { margin-top: 20px; font-size: 17px; font-weight: 600; }
+}

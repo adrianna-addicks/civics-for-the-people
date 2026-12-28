@@ -1,0 +1,75 @@
+import type { GetStaticPaths, GetStaticProps } from 'next'
+import Link from 'next/link'
+import { useRouter } from 'next/router'
+import { useEffect } from 'react'
+import { Sticker } from '../../components/Cover'
+import { Deck } from '../../components/Deck'
+import { DecisionRow } from '../../components/DecisionRow'
+import { Doors, Layout } from '../../components/Layout'
+import { Maps } from '../../components/Maps'
+import { PairCard } from '../../components/PairCard'
+import { PhoneHome } from '../../components/Phone'
+import { CitySwitch } from '../../components/PickCity'
+import { byCity, called, CITIES, cityClass, cityPath, data, formatDate, meetings, membersOf, outvoted, slug, type City } from '../../lib/council'
+import { PAIRS } from '../../lib/links-between'
+import { usePlace } from '../../lib/place'
+
+/** One city's front page. Opening it makes that city the reader's, so every other page follows. */
+export default function CityHome({ city }: { city: City }) {
+  const router = useRouter(), { setCity } = usePlace()
+  useEffect(() => { setCity(city) }, [city]) // eslint-disable-line react-hooks/exhaustive-deps
+  const votes = byCity(city), members = membersOf(city), mayor = members[0], lost = outvoted(mayor.id), pairs = PAIRS.filter((p) => p.city === city)
+  const draw = (c: City | null) => { const of = c ? byCity(c) : data.votes; router.push(`/decisions/${of[Math.floor(Math.random() * of.length)].id}`) }
+  return (
+    <Layout title={city} path={cityPath(city)} description={`Who sits on the ${city} city council, how they vote, who votes together, and who runs the city.`} className={`city-home ${cityClass(city)}`} phone={<PhoneHome surprise={draw} />}>
+      <div className="band city-top">
+        <div>
+          <CitySwitch city={city} onPick={(c) => router.push(cityPath(c))} />
+          <h1>{city}</h1>
+          <p className="intro">{members.length} people on council. {votes.length} votes where they didn’t all agree, from {meetings(votes)} meetings between {formatDate(votes[votes.length - 1].date)} and {formatDate(votes[0].date)}.</p>
+        </div>
+        <Sticker city={city} />
+      </div>
+
+      <section aria-labelledby="start" className="starts">
+        <h2 id="start">What do you want to know?</h2>
+        <Doors />
+      </section>
+
+      <section aria-labelledby="recent">
+        <h2 id="recent">They didn’t all agree</h2>
+        <ul className="entries">{votes.slice(0, 4).map((v) => <DecisionRow key={v.id} vote={v} level="h3" />)}</ul>
+        <p><Link href="/decisions">See all {votes.length} {city} votes</Link></p>
+      </section>
+
+      <section aria-labelledby="maps" className="band mapped">
+        <h2 id="maps">Get on the map</h2>
+        <Maps key={city} city={city} />
+      </section>
+
+      <section aria-labelledby="mayor" className="pull">
+        <h2 id="mayor">How often does the mayor get outvoted?</h2>
+        <dl><div><dt><Link href={`/members/${slug(mayor.id)}`}>{called(mayor.id)}</Link></dt><dd>{lost.lost} of {lost.of}</dd></div></dl>
+        <p className="note">Counts only the votes on this site, where members disagreed. Most of the time, everyone votes the same way.</p>
+        <p><Link href="/power">Why a mayor can be outvoted</Link></p>
+      </section>
+
+      <section aria-labelledby="seats" className="band lineup">
+        <h2 id="seats">Meet your council</h2>
+        <Deck city={city} />
+      </section>
+
+      {pairs.length > 0 && (
+        <section aria-labelledby="pairs">
+          <h2 id="pairs">Do these votes go together?</h2>
+          <p className="lede">Each box compares two votes by this council. Some back each other up. Some don’t.</p>
+          <ul className="pairs">{pairs.slice(0, 2).map((p) => <PairCard key={p.a + p.b} pair={p} level="h3" />)}</ul>
+          <p><Link href="/patterns">See every pair, and what each city did next</Link></p>
+        </section>
+      )}
+    </Layout>
+  )
+}
+
+export const getStaticPaths: GetStaticPaths = () => ({ paths: CITIES.map((c) => ({ params: { city: slug(c) } })), fallback: false })
+export const getStaticProps: GetStaticProps = ({ params }) => ({ props: { city: CITIES.find((c) => slug(c) === params!.city)! } })

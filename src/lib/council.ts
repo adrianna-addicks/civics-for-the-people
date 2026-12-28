@@ -38,6 +38,9 @@ export const CITIES: City[] = ['San Antonio', 'Austin', 'Midland', 'Odessa']
 /** Sets the city's color for everything inside. */
 export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Midland: 'city-mid', Odessa: 'city-ode' })[c]
 
+/** A city's own front page. */
+export const cityPath = (c: City) => `/cities/${slug(c)}`
+
 export const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-')
 
 const took = (p: Position) => p === 'yes' || p === 'no' || p === 'abstain'

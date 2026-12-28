@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
 import { called, CITIES, councilPath, cityClass, data, fullName, membersOf, result, slug, type City, type Vote } from '../lib/council'
+import { CitySwitch } from '../components/PickCity'
 import { usePlace } from '../lib/place'
 
 type Pick = 'yes' | 'no' | 'unsure'
@@ -70,9 +71,7 @@ export default function Quiz() {
   return (
     <Layout title="If you had a seat at City Hall" path="/quiz" image="/share-quiz.png" className="quiz" description="Five real council votes from San Antonio, Austin, Midland or Odessa. Read both sides, cast your vote, then see what council did.">
       {at === 0 && !mine && (
-        <div className="switch" role="group" aria-label="City">
-          {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => start(c)}>{c}</button>)}
-        </div>
+        <CitySwitch city={city} onPick={start} />
       )}
       {!done ? (
         <>

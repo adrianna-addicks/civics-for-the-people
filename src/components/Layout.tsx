@@ -11,10 +11,10 @@ export const EMAIL = 'hello@civicsforthepeople.org'
 /** The same five choices everywhere, in words that say what is inside. `also` lists pages that belong under each one. */
 const NAV: { href: string; label: string; ask: string; says: string; also: string[] }[] = [
   { href: '/districts', label: 'Council members', ask: 'Who is my council member?', says: 'Find your district and how they vote', also: ['/members'] },
-  { href: '/decisions', label: 'The votes', ask: 'What did they vote on?', says: 'Every decision where members disagreed', also: [] },
+  { href: '/decisions', label: 'The votes', ask: 'What did they vote on?', says: 'Every decision where members disagreed', also: ['/votes'] },
   { href: '/together', label: 'Who votes together', ask: 'Who votes together?', says: 'Compare any two members', also: [] },
   { href: '/power', label: 'Who runs the city', ask: 'Who runs the city?', says: 'Hint: not the mayor alone', also: [] },
-  { href: '/more', label: 'More', ask: 'More', says: '', also: ['/votes', '/patterns', '/quiz', '/method', '/report'] },
+  { href: '/more', label: 'More', ask: 'More', says: '', also: ['/patterns', '/quiz', '/method', '/report'] },
 ]
 
 /** Big plain choices for the computer pages. `not` leaves out the page you are on. */
@@ -91,7 +91,7 @@ export function Layout({ title, description, path, image = '/share.png', childre
       {short && mode !== 'short' && <p className="phone-back"><a href="#start">Back</a></p>}
       <main id="main" ref={main} className={className} data-phone={mode}>{children}</main>
       {mode === 'one' && <p className="phone-next">{next && doors!.some((d) => d.id === open) ? <a href={`#${next.id}`}>Next: {next.name}</a> : <a href="#start">{doors ? 'Back to the list' : 'Back to the short version'}</a>}</p>}
-      {path !== '/' && path !== '/more' && <aside className="keep-going" aria-labelledby="keep-going"><h2 id="keep-going">Where to next?</h2><Doors not={here?.href} /></aside>}
+      {path !== '/' && path !== '/more' && !path.startsWith('/cities') && <aside className="keep-going" aria-labelledby="keep-going"><h2 id="keep-going">Where to next?</h2><Doors not={here?.href} /></aside>}
       <footer><div className="footer-in">
         <p>Run by Adrianna Addicks, a San Antonio resident. Records updated {formatDate(data.asOf)}.</p>
         <p><Link href="/method">How we know</Link> <Link href="/report">Report an error</Link></p>

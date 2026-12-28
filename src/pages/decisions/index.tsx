@@ -3,6 +3,7 @@ import { DecisionRow } from '../../components/DecisionRow'
 import { PhoneVotes } from '../../components/Phone'
 import { Layout } from '../../components/Layout'
 import { topicsOf, byCity, CITIES, cityClass, formatDate, type City } from '../../lib/council'
+import { CitySwitch } from '../../components/PickCity'
 import { usePlace } from '../../lib/place'
 
 export default function Decisions() {
@@ -18,9 +19,7 @@ export default function Decisions() {
     <Layout title="What did they vote on?" path="/decisions" description="Every council vote on file where members disagreed: what it did, who voted for it, and what happened next." phone={<PhoneVotes />}>
       <h1>What did they vote on?</h1>
       <p className="intro">Votes where council members disagreed, newest first. Open one to see what it did, what it did not do, and what happened next.</p>
-      <div className="switch" role="group" aria-label="City">
-        {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => { setCity(c); setTopic(null); remember(c) }}>{c}</button>)}
-      </div>
+      <CitySwitch city={city} onPick={(c) => { setCity(c); setTopic(null); remember(c) }} />
       <div className="topics" role="group" aria-label="Subject">
         {[null, ...topics].map((t) => <button key={t ?? 'all'} aria-pressed={t === topic} onClick={() => setTopic(t)}>{t ?? 'All subjects'}</button>)}
       </div>

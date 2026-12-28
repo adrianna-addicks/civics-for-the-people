@@ -8,7 +8,8 @@ Live site: https://www.civicsforthepeople.org
 
 | Address | What it does |
 |---|---|
-| `/` | Starting points, by question |
+| `/` | Pick your city: a Texas map and a button for each city. New cities go in `CITIES`; ones on the way are listed in `src/lib/texas.ts` |
+| `/cities/austin` | One city’s front page. Opening it sets the reader’s city everywhere |
 | `/districts`, `/districts/7` | Find a district, and see how its seat voted |
 | `/members/kaur` | One person's record: taking part, votes by subject, who voted the same way |
 | `/decisions`, `/decisions/<id>` | What a vote did, what it did not do, who voted for it and why, what happened next |
@@ -52,6 +53,8 @@ Pushing `main` deploys to Vercel. Pushing any other branch makes a separate prev
 ## Removed
 
 The Spurs arena case file (`/arena`) and the arena timeline were removed on December 26, 2026, at the owner's request, so the site could focus on voting patterns in both cities. The arena votes themselves are still on file. The old pages are in git history at commit 321c441.
+
+On December 28, 2026, the front page became “Pick your city.” The district map, the member cards and the newest votes moved from there to each city’s own page. Nothing was dropped. The rows of city buttons became one menu, so the site can hold many more cities.
 
 ## License
 

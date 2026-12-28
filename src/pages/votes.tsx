@@ -6,6 +6,7 @@ import { MemberLine, type Part } from '../components/MemberLine'
 import { RollCall } from '../components/RollCall'
 import { Threads } from '../components/Threads'
 import { CITIES, cityClass, data, formatDate, slug, type City } from '../lib/council'
+import { CitySwitch } from '../components/PickCity'
 import { usePlace } from '../lib/place'
 
 const PICKED: Record<City, string> = {
@@ -78,9 +79,7 @@ export default function Votes() {
     <Layout title="Vote maps" path="/votes" description="When council members in San Antonio, Austin, Midland and Odessa disagree, who stands together? How each member voted, what they said, and where to check it.">
         <header>
           <h1 className="sr">How city council votes in {city}</h1>
-          <div className="cities" role="group" aria-label="City">
-            {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={city === c} onClick={() => choose(c)}>{c}</button>)}
-          </div>
+          <CitySwitch className="cities" city={city} onPick={choose} />
           <p className="intro">
             When {city}’s council members disagree, who stands together? Here are {votes.length} of those votes, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}, and what members said.
           </p>

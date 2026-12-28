@@ -1,8 +1,9 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'
-import { topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtNumber, formatDate, fullName, headline, membersOf, result, seatLabel, seatVote, slug, type City, type Vote } from '../lib/council'
+import { cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtNumber, formatDate, fullName, headline, membersOf, result, seatLabel, seatVote, slug, type City, type Vote } from '../lib/council'
 import { LOOKUP } from '../lib/links'
+import { COMING } from '../lib/texas'
 import { usePlace } from '../lib/place'
 import { takeaways } from '../lib/takeaways'
 import { TERMS } from '../lib/terms'
@@ -20,7 +21,8 @@ export function PhoneBar({ home }: { home: boolean }) {
   const pick = (c: City) => {
     setCity(c)
     // These pages belong to one city, so switching goes back to that city's list.
-    if (router.pathname.includes('[')) router.push(router.pathname.startsWith('/decisions') ? '/decisions' : '/districts')
+    if (router.pathname.startsWith('/cities')) router.push(cityPath(c))
+    else if (router.pathname.includes('[')) router.push(router.pathname.startsWith('/decisions') ? '/decisions' : '/districts')
   }
   return (
     <div className={home ? 'phone-bar at-home' : 'phone-bar'}>
@@ -34,10 +36,10 @@ export function PhoneBar({ home }: { home: boolean }) {
 export function PhoneTabs() {
   const at = useRouter().pathname
   const tabs: [string, string, boolean][] = [
-    ['/', 'Home', at === '/'],
+    ['/', 'Home', at === '/' || at.startsWith('/cities')],
     ['/districts', 'Members', at.startsWith('/members') || at.startsWith('/districts')],
-    ['/decisions', 'Votes', at.startsWith('/decisions')],
-    ['/more', 'More', !['/', '/members', '/districts', '/decisions'].some((p) => at === p || (p !== '/' && at.startsWith(p)))],
+    ['/decisions', 'Votes', at.startsWith('/decisions') || at.startsWith('/votes')],
+    ['/more', 'More', !['/', '/members', '/districts', '/decisions', '/cities', '/votes'].some((p) => at === p || (p !== '/' && at.startsWith(p)))],
   ]
   return <nav className="phone-tabs" aria-label="Main">{tabs.map(([href, name, on]) => <Link key={name} href={href} aria-current={on ? 'page' : undefined}>{name}</Link>)}</nav>
 }
@@ -50,8 +52,9 @@ export function PhoneHome({ surprise }: { surprise: (city: City | null) => void 
       <div className="ask">
         <p className="wordmark"><span>Civics</span> <span className="scrawl">for the People</span></p>
         <p className="line">Oh, you just stumbled in? You’re here now. Might as well learn something.</p>
-        <h1>Where do you live?</h1>
+        <h1>Pick your city</h1>
         <div className="big-two">{CITIES.map((c) => <button key={c} className={cityClass(c)} onClick={() => choose(c)}>{c}</button>)}</div>
+        <p className="soon-line"><b>Coming next:</b> {COMING.map((c) => c.name).join(', ')}</p>
       </div>
       <div className={`known ${city ? cityClass(city) : ''}`}>
         <h1>What do you want to know?</h1>
@@ -68,7 +71,7 @@ export function PhoneHome({ surprise }: { surprise: (city: City | null) => void 
 
 export function PhoneDistricts() {
   const { city, member, setMember, setCity } = usePlace(), router = useRouter()
-  if (!city) return <><h1>Where do you live?</h1><div className="big-two">{CITIES.map((c) => <button key={c} className={cityClass(c)} onClick={() => setCity(c)}>{c}</button>)}</div></>
+  if (!city) return <><h1>Pick your city</h1><div className="big-two">{CITIES.map((c) => <button key={c} className={cityClass(c)} onClick={() => setCity(c)}>{c}</button>)}</div></>
   const members = membersOf(city), mayor = members[0]
   const me = official(member)
   // The first pick is saved as your own. After that you are only looking around.

@@ -1,20 +1,16 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
-import { useEffect, useState } from 'react'
-import { byCity, called, CITIES, cityClass, districtNumber, districtPath, fullName, membersOf, slug, type City } from '../lib/council'
+import { useState } from 'react'
+import { byCity, called, cityClass, districtNumber, districtPath, fullName, membersOf, slug, type City } from '../lib/council'
 import { MAPS } from '../lib/districts'
-import { usePlace } from '../lib/place'
 import { CityName } from './CityName'
 import { links, Ring } from './Threads'
 
 const AT_LEAST = 80
 
-/** Both maps on the front page: where you live, and who votes alike. One switch changes both. */
-export function Maps() {
+/** Both maps for one city: where you live, and who votes alike. */
+export function Maps({ city }: { city: City }) {
   const router = useRouter()
-  const [city, setCity] = useState<City>('San Antonio')
-  const { city: home, setCity: remember } = usePlace()
-  useEffect(() => { if (home) setCity(home) }, [home])
   const members = membersOf(city), votes = byCity(city), { box, districts } = MAPS[city]
   const [near, setNear] = useState<number | null>(null)
   const [who, setWho] = useState<string | null>(null)
@@ -22,9 +18,6 @@ export function Maps() {
   const joined = links(members, votes, AT_LEAST).filter((p) => p.a === who || p.b === who).map((p) => called(p.a === who ? p.b : p.a))
   return (
     <>
-    <div className="switch" role="group" aria-label="City">
-      {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => { setCity(c); remember(c); setWho(null); setNear(null) }}>{c}</button>)}
-    </div>
     <div className={`maps ${cityClass(city)}`}>
       <div className="panel">
         <h3><CityName city={city} /> Where you live</h3>

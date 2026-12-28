@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import { PhoneDistricts } from '../../components/Phone'
 import { Layout } from '../../components/Layout'
 import { CITIES, cityClass, councilPath, isAtLarge, districtNumber, districtPath, fullName, membersOf, slug, type City } from '../../lib/council'
+import { CitySwitch } from '../../components/PickCity'
 import { MAPS } from '../../lib/districts'
 import { usePlace } from '../../lib/place'
 import { LOOKUP } from '../../lib/links'
@@ -27,9 +28,7 @@ export default function Districts() {
     <Layout title="Find your district" path="/districts" description="Council districts in San Antonio, Austin, Midland and Odessa: who holds each seat and how it voted." phone={<PhoneDistricts />}>
       <h1>Find your district</h1>
       <p className="intro">Tap the map or pick a number. Not sure? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">Look up your address on the city’s site</a>, then come back.</p>
-      <div className="switch" role="group" aria-label="City">
-        {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => choose(c)}>{c}</button>)}
-      </div>
+      <CitySwitch city={city} onPick={choose} />
       <div className={`pick ${cityClass(city)}`}>
         <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="img" aria-label={`Map of ${city}’s council districts. The list beside it has the same links.`}>
           {districts.map((d, i) => <path key={i} d={d.shape} onClick={() => router.push(districtPath(city, i + 1))}><title>{`District ${i + 1}`}</title></path>)}

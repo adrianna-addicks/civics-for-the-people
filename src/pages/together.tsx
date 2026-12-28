@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Layout } from '../components/Layout'
 import { Threads } from '../components/Threads'
 import { topicsOf, enough, byCity, called, CITIES, cityClass, data, describe, formatDate, membersOf, sharedVotes, slug, type City, type Vote } from '../lib/council'
+import { CitySwitch } from '../components/PickCity'
 import { usePlace } from '../lib/place'
 
 const took = (p?: string) => p === 'yes' || p === 'no' || p === 'abstain'
@@ -58,7 +59,7 @@ export default function Together() {
   return (
     <Layout title="Who votes together?" path="/together" className={`together ${cityClass(city)}`} description="Pick a council member in San Antonio, Austin, Midland or Odessa and see who usually votes the same way, who doesn’t, and which votes they split on.">
       <h1>Who votes together?</h1>
-      <div className="switch" role="group" aria-label="City">{CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => { start(c); remember(c); window.history.replaceState(window.history.state, '', window.location.pathname) }}>{c}</button>)}</div>
+      <CitySwitch city={city} onPick={(c) => { start(c); remember(c); window.history.replaceState(window.history.state, '', window.location.pathname) }} />
 
       <section aria-labelledby="pick">
         <h2 id="pick">Pick a council member</h2>
