@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { agreement, called, enough, fullName, seatLabel, type Official, type Vote } from '../lib/council'
+import { topicsOf, agreement, called, enough, fullName, seatLabel, type Official, type Vote } from '../lib/council'
 
 interface Props {
   members: Official[]
@@ -78,7 +78,7 @@ export function groups(members: Official[], pairs: { a: string; b: string }[]) {
   return found.sort((a, b) => b.length - a.length)
 }
 
-const TOPIC: Record<string, string> = { 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', Arena: 'the arena', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch' }
+const TOPIC: Record<string, string> = { 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', Arena: 'the arena', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates' }
 
 /** Says in words what the lines show. Counts only, never why. */
 function Reading({ members, all, counted, topic, threshold }: { members: Official[]; all: Vote[]; counted: Vote[]; topic: string | null; threshold: number }) {
@@ -111,7 +111,7 @@ export function Threads({ members, votes, selected, onSelect }: Props) {
   const [topic, setTopic] = useState<string | null>(null)
   const [threshold, setThreshold] = useState(80)
 
-  const topics = [...new Set(votes.map((v) => v.topic).filter((t): t is string => !!t))]
+  const topics = topicsOf(votes)
   const counted = topic ? votes.filter((v) => v.topic === topic) : votes
 
   const shown = links(members, counted, threshold)

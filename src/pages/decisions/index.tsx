@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { DecisionRow } from '../../components/DecisionRow'
 import { PhoneVotes } from '../../components/Phone'
 import { Layout } from '../../components/Layout'
-import { byCity, CITIES, cityClass, formatDate, type City } from '../../lib/council'
+import { topicsOf, byCity, CITIES, cityClass, formatDate, type City } from '../../lib/council'
 import { usePlace } from '../../lib/place'
 
 export default function Decisions() {
@@ -11,7 +11,7 @@ export default function Decisions() {
   const { city: home, setCity: remember } = usePlace()
   useEffect(() => { if (home) { setCity(home); setTopic(null) } }, [home])
   const all = byCity(city)
-  const topics = [...new Set(all.map((v) => v.topic).filter((t): t is string => !!t))]
+  const topics = topicsOf(all)
   const [every, setEvery] = useState(false)
   const shown = topic ? all.filter((v) => v.topic === topic) : all
   return (

@@ -9,7 +9,7 @@ import { MemberPicker } from '../../components/MemberPicker'
 import { MemberVote } from '../../components/MemberVote'
 import { Takeaways } from '../../components/Takeaways'
 import { Sources } from '../../components/Sources'
-import { byCity, called, councilPath, standIn, data, districtNumber, districtPath, fullName, meetings, membersOf, seatLabel, sharedVotes, slug, strength, type Position } from '../../lib/council'
+import { byCity, called, councilPath, standIn, data, districtNumber, districtPath, fullName, meetings, membersOf, seatLabel, sharedVotes, slug, strength, topicsOf, type Position } from '../../lib/council'
 
 export default function Member({ id }: { id: string }) {
   const m = data.officials.find((o) => o.id === id)!
@@ -17,7 +17,7 @@ export default function Member({ id }: { id: string }) {
   const n = (p: Position) => votes.filter((v) => v.votes[id] === p && !standIn(v, id)).length
   const notSeated = votes.filter((v) => standIn(v, id)).length
   const took = n('yes') + n('no') + n('abstain')
-  const topics = [...new Set(votes.map((v) => v.topic ?? 'Other'))]
+  const topics = [...topicsOf(votes), ...(votes.some((v) => !v.topic) ? ['Other'] : [])]
   const pairs = membersOf(m.city).filter((o) => o.id !== id).map((o) => ({ o, ...sharedVotes(id, o.id, votes) })).filter((p) => p.shared > 0).sort((a, b) => b.same / b.shared - a.same / a.shared || b.shared - a.shared)
   const d = districtNumber(m)
   const counts: [string, number][] = [['Voted yes', n('yes')], ['Voted no', n('no')], ['Abstained', n('abstain')], ['Recused', n('recused')], ['On leave', n('on leave')], ['Absent', n('absent')], ['Seat held by someone else', notSeated], ['Seat empty, not on council yet', n('before')]]
@@ -44,14 +44,19 @@ export default function Member({ id }: { id: string }) {
 
       <section aria-labelledby="record">
         <h2 id="record">Votes by subject</h2>
-        {topics.map((t) => (
-          <div key={t} className="topic">
-            <h3>{t}</h3>
-            <ul className="entries">
-              {votes.filter((v) => (v.topic ?? 'Other') === t).map((v) => <MemberVote key={v.id} vote={v} id={id} />)}
-            </ul>
-          </div>
-        ))}
+        <p className="lede">Open a subject to see each vote.</p>
+        <div className="folds">
+          {topics.map((t) => {
+            const of = votes.filter((v) => (v.topic ?? 'Other') === t), c = (p: Position) => of.filter((v) => v.votes[id] === p && !standIn(v, id)).length
+            const rest = of.length - c('yes') - c('no')
+            return (
+              <details key={t} className="fold">
+                <summary><span className="name">{t}</span> <span className="how">{of.length} {of.length === 1 ? 'vote' : 'votes'}: {c('yes')} yes, {c('no')} no{rest > 0 && `, ${rest} neither`}</span></summary>
+                <ul className="entries">{of.map((v) => <MemberVote key={v.id} vote={v} id={id} />)}</ul>
+              </details>
+            )
+          })}
+        </div>
         <p className="note">Statements are paraphrased.</p>
       </section>
 

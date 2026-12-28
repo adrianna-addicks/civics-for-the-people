@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react'
-import type { Vote } from '../lib/council'
+import { topicsOf, type Vote } from '../lib/council'
 
 /** Trims a long list of votes by subject, then to the newest few, with a button for the rest. `keep` is always shown. */
 export function useShorter(votes: Vote[], first: number, keep: string | null = null) {
   const [topic, setTopic] = useState<string | null>(null)
   const [all, setAll] = useState(false)
-  const topics = [...new Set(votes.map((v) => v.topic).filter((t): t is string => !!t))]
+  const topics = topicsOf(votes)
   // A link straight to one vote has to be able to find it.
   useEffect(() => {
     if (!keep) return

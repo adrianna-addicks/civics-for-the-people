@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'
-import { byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtNumber, formatDate, fullName, headline, membersOf, result, seatLabel, seatVote, slug, type City, type Vote } from '../lib/council'
+import { topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtNumber, formatDate, fullName, headline, membersOf, result, seatLabel, seatVote, slug, type City, type Vote } from '../lib/council'
 import { LOOKUP } from '../lib/links'
 import { usePlace } from '../lib/place'
 import { takeaways } from '../lib/takeaways'
@@ -91,7 +91,7 @@ export function PhoneDistricts() {
 export function PhoneVotes() {
   const { city: home } = usePlace(), city = home ?? 'San Antonio'
   const [topic, setTopic] = useState<string | null>(null)
-  const all = byCity(city), topics = [...new Set(all.map((v) => v.topic).filter((t): t is string => !!t))]
+  const all = byCity(city), topics = topicsOf(all)
   const on = topic && topics.includes(topic) ? topic : null
   return (
     <div className={cityClass(city)}>
@@ -145,7 +145,7 @@ export function PhoneVote({ vote }: { vote: Vote }) {
 export function PhoneMember({ id }: { id: string }) {
   const { member, setMember, setCity } = usePlace(), m = official(id)!, t = TERMS[id], { stands, facts } = takeaways(id)
   const council = membersOf(m.city), after = council[(council.indexOf(m) + 1) % council.length]
-  const votes = byCity(m.city), subjects = [...new Set(votes.map((v) => v.topic ?? 'Other'))]
+  const votes = byCity(m.city), subjects = [...topicsOf(votes), ...(votes.some((v) => !v.topic) ? ['Other'] : [])]
   return (
     <div className={cityClass(m.city)}>
       <Link className="back top" onClick={() => setCity(m.city)} href={councilPath(m.city)}>All council members</Link>

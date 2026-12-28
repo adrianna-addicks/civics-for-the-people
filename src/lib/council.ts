@@ -123,3 +123,10 @@ export const heldBy = (v: Vote) => [
 
 /** Votes two members need in common before they are compared: five, or half of a short list. */
 export const enough = (votes: Vote[]) => Math.min(5, Math.ceil(votes.length / 2))
+
+/** Subjects in a list of votes, the busiest first. */
+export function topicsOf(votes: Vote[]): string[] {
+  const n = new Map<string, number>()
+  for (const v of votes) if (v.topic) n.set(v.topic, (n.get(v.topic) ?? 0) + 1)
+  return [...n].sort((a, b) => b[1] - a[1]).map(([t]) => t)
+}

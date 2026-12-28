@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { useEffect, useMemo, useState } from 'react'
 import { Layout } from '../components/Layout'
 import { Threads } from '../components/Threads'
-import { enough, byCity, called, CITIES, cityClass, data, describe, formatDate, membersOf, sharedVotes, slug, type City, type Vote } from '../lib/council'
+import { topicsOf, enough, byCity, called, CITIES, cityClass, data, describe, formatDate, membersOf, sharedVotes, slug, type City, type Vote } from '../lib/council'
 import { usePlace } from '../lib/place'
 
 const took = (p?: string) => p === 'yes' || p === 'no' || p === 'abstain'
@@ -46,7 +46,7 @@ export default function Together() {
   }
 
   const members = membersOf(city), all = useMemo(() => byCity(city), [city])
-  const topics = [...new Set(all.map((v) => v.topic).filter((t): t is string => !!t))]
+  const topics = topicsOf(all)
   const votes = topic ? all.filter((v) => v.topic === topic) : all
   const row = members.filter((m) => m.id !== who).map((m) => ({ id: m.id, ...sharedVotes(who, m.id, votes) })).sort((a, b) => (percent(b) ?? -1) - (percent(a) ?? -1) || b.shared - a.shared)
   const few = row.filter((r) => r.shared > 0 && r.shared < enough(votes)), all1 = few.length > 0 && row.every((r) => r.shared < enough(votes))

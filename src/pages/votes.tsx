@@ -9,8 +9,8 @@ import { CITIES, cityClass, data, formatDate, slug, type City } from '../lib/cou
 import { usePlace } from '../lib/place'
 
 const PICKED: Record<City, string> = {
-  'San Antonio': 'A vote is listed when members disagreed on the arena, the budget, borrowing, council rules and elections, data centers, housing, the censure of the mayor or immigration, and a named roll call could be found. Rezonings of a single property and ordinary contracts are left out.',
-  Austin: 'A vote is listed when members disagreed on the budget, borrowing, council rules, housing, development or 911 dispatch, and a named roll call could be found. Rezonings of a single property and ordinary contracts are left out.',
+  'San Antonio': 'Every vote with at least one no since Mayor Jones took office in June 2025 is here, whatever the subject, as far as the city has posted its records. That is about 80 of roughly 1,450 recorded votes.',
+  Austin: 'Every vote with at least one no in council’s posted minutes from January 2025 to November 19, 2026 is here, whatever the subject. That is about 180 of roughly 3,300 recorded votes.',
   Midland: 'Every vote with at least one no in council’s posted minutes from January 14, 2025 to October 27, 2026 is here, whatever the subject. That is about 36 of roughly 700 recorded votes.',
   Odessa: 'Every vote with at least one no in council’s posted minutes from November 26, 2024, when Mayor Hendrick’s council began meeting, to November 24, 2026 is here, whatever the subject. That is 19 of roughly 770 recorded votes.',
 }

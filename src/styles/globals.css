@@ -1245,3 +1245,15 @@ main.together > section:first-of-type { margin-top: 26px; }
 main .cities { gap: 8px 18px; }
 main .cities button { font-size: clamp(28px, 3.9vw, 50px); }
 @media (min-width: 761px) { .paddles:not(:has(li:nth-child(8))) { grid-template-columns: repeat(7, minmax(0, 1fr)); max-width: 860px; margin-inline: auto; } }
+
+/* A member's votes, one fold per subject. */
+.folds { border-top: 3px solid var(--ink); margin-top: 20px; }
+.fold { border-bottom: 3px solid var(--ink); }
+.fold summary { display: flex; align-items: baseline; gap: 16px; width: 100%; min-height: 60px; margin: 0; padding: 16px 0; color: var(--ink); text-decoration: none; list-style: none; }
+.fold summary::-webkit-details-marker { display: none; }
+.fold summary::before { content: '+'; width: 22px; font: 900 26px/1 var(--display); }
+.fold[open] summary::before { content: '–'; }
+.fold summary:hover .name { text-decoration: underline; text-decoration-thickness: 3px; }
+.fold .name { font: italic 900 24px/1.1 var(--display); }
+.fold .how { margin-left: auto; font-size: 16px; }
+.fold .entries { margin: 0 0 24px 38px; }
