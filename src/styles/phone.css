@@ -53,10 +53,13 @@
   .big-two { display: grid; gap: 14px; margin-top: 16px; }
   .big-two button { min-height: 92px; padding: 10px 18px 14px; font: italic 900 34px/1 var(--display); text-align: left; color: var(--ink); background: var(--city); border: 5px solid var(--ink); }
   .surprise { display: block; width: 100%; text-align: center; min-height: 68px; margin-top: 12px; font: italic 900 25px/1 var(--display); color: var(--ink); background: var(--orange); border: 5px solid var(--ink); }
-  .numbers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
-  .numbers button { min-height: 84px; text-align: center; font: italic 900 42px/1 var(--display); color: var(--ink); background: var(--city); border: 5px solid var(--ink); }
+  .numbers { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+  .numbers button { display: flex; align-items: center; gap: 10px; min-width: 0; min-height: 68px; padding: 6px 10px 8px; text-align: left; color: var(--ink); background: var(--city); border: 5px solid var(--ink); }
+  .numbers b { flex: none; min-width: 24px; font: italic 900 34px/1 var(--display); }
+  .numbers span:not(.sr) { min-width: 0; font-size: 17px; font-weight: 800; line-height: 1.1; overflow-wrap: anywhere; }
+  .numbers small { display: block; font-size: 15px; font-weight: 600; }
   .numbers button[aria-pressed='true'] { color: #fff; background: var(--ink); }
-  .numbers button:last-child { grid-column: 1 / -1; }
+  .phone .back.top { margin: 0 0 18px; }
 
   .came-out, .mine { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 14px; margin: 18px 0 0; padding: 14px 16px 16px; border: 5px solid var(--ink); }
   .came-out b, .mine b { font: italic 900 32px/1 var(--display); text-transform: uppercase; }
@@ -85,3 +88,4 @@
   .quick dt, .usual dt { font-size: 17px; font-weight: 600; line-height: 1.2; } .quick dd { margin: 6px 0 0; font: italic 900 24px/1 var(--display); }
   .usual div { padding: 10px 0; border-top: 2px solid var(--ink); } .usual dd { margin: 3px 0 0; font-size: 20px; font-weight: 800; line-height: 1.25; }
 }
+@media (max-width: 760px) { main[data-phone] .picker { display: none; } main[data-phone='full'] .picker { display: block; } }

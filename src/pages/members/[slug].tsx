@@ -5,6 +5,7 @@ import { CityName } from '../../components/CityName'
 import { CopyLink } from '../../components/CopyLink'
 import { PhoneMember } from '../../components/Phone'
 import { Layout } from '../../components/Layout'
+import { MemberPicker } from '../../components/MemberPicker'
 import { MemberVote } from '../../components/MemberVote'
 import { Takeaways } from '../../components/Takeaways'
 import { Sources } from '../../components/Sources'
@@ -24,12 +25,13 @@ export default function Member({ id }: { id: string }) {
     <Layout title={fullName(m)} path={`/members/${slug(id)}`} description={`How ${fullName(m)} voted when ${m.city} council members disagreed, what they said, and where to check it.`} phone={<PhoneMember id={id} />}>
       <div className="band plate">
         <div>
-          <p className="crumb"><Link href={m.city === 'Austin' ? '/districts#austin' : '/districts'}><CityName city={m.city} /></Link> <span>{seatLabel(m)}</span></p>
+          <p className="crumb"><Link className="all-members" href={m.city === 'Austin' ? '/districts#austin' : '/districts'}>All council members</Link> <CityName city={m.city} /> <span>{seatLabel(m)}</span></p>
           <h1>{fullName(m)}</h1>
           <p className="intro">Took part in {took} of {votes.length} {m.city} votes where members disagreed, from {meetings(votes)} meetings.{d > 0 && <> <Link href={districtPath(m.city, d)}>See District {d}</Link></>}</p>
         </div>
         <Card member={m} link={false} />
       </div>
+      <MemberPicker city={m.city} on={id} />
       {m.status && <div className="status"><p>{m.status}</p>{m.statusSource && <Sources items={[m.statusSource]} />}</div>}
 
       <section aria-label="What to know"><Takeaways id={id} level="h2" /></section>

@@ -1198,3 +1198,15 @@ main.together > section[aria-labelledby='all'] { margin-top: 26px; }
 @media (min-width: 761px) and (max-width: 1000px) { .cover-top nav a { padding: 13px 8px 15px; font-size: 17px; } }
 @media (prefers-reduced-motion: reduce) { .cover-top nav a { transition: none; } }
 @media (min-width: 761px) { .cover-top nav a { justify-content: center; } .cover-top nav a:hover { text-decoration: none; } }
+
+/* Everyone else, on every member's page */
+.picker { margin-top: 92px; }
+.picker p { font: italic 900 24px/1 var(--display); }
+.picker .faces { margin-top: 12px; }
+.faces a { padding: 7px 13px 10px; font: italic 900 20px/1.05 var(--display); color: var(--ink); text-decoration: none; background: #fff; border: 4px solid var(--ink); }
+.faces a:hover { background: #f0eef5; }
+.faces a[aria-current] { background: var(--city); }
+.picker + section, .picker + .status { margin-top: 44px; }
+.all-members { display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px 10px; font: italic 900 18px/1 var(--display); color: var(--ink); text-decoration: none; background: #fff; border: 4px solid var(--ink); }
+.all-members::before { content: ''; width: 9px; height: 9px; border: solid var(--ink); border-width: 0 0 4px 4px; transform: rotate(45deg); }
+.all-members:hover { background: var(--orange); }

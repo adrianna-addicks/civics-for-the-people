@@ -10,7 +10,7 @@ export const EMAIL = 'hello@civicsforthepeople.org'
 
 /** The same five choices everywhere, in words that say what is inside. `also` lists pages that belong under each one. */
 const NAV: { href: string; label: string; ask: string; says: string; also: string[] }[] = [
-  { href: '/districts', label: 'Your member', ask: 'Who is my council member?', says: 'Find your district and how they vote', also: ['/members'] },
+  { href: '/districts', label: 'Council members', ask: 'Who is my council member?', says: 'Find your district and how they vote', also: ['/members'] },
   { href: '/decisions', label: 'The votes', ask: 'What did they vote on?', says: 'Every decision where members disagreed', also: [] },
   { href: '/together', label: 'Who votes together', ask: 'Who votes together?', says: 'Compare any two members', also: [] },
   { href: '/power', label: 'Who runs the city', ask: 'Who runs the city?', says: 'Hint: not the mayor alone', also: [] },
