@@ -1,7 +1,7 @@
 import raw from '../data/council.json'
 import headlines from '../data/headlines.json'
 
-export type City = 'San Antonio' | 'Austin' | 'Midland' | 'Odessa'
+export type City = 'San Antonio' | 'Austin' | 'Houston' | 'Midland' | 'Odessa'
 export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave' | 'before'
 export interface Source { label: string; url: string }
 export interface Official { id: string; name: string; city: City; seat: string; status: string | null; statusSource: Source | null }
@@ -30,13 +30,13 @@ const isMayor = (id: string) => data.officials.find((o) => o.id === id)?.seat ==
 /** Names as shown on the page. A mayor always carries the title. */
 export const called = (id: string) => (isMayor(id) ? `Mayor ${id}` : id)
 export const fullName = (o: Official) => (o.seat === 'Mayor' ? `Mayor ${o.name}` : o.name)
-export const seatLabel = (o: Official) => (o.seat === 'Mayor' ? 'Elected citywide' : o.seat === 'At-Large' ? 'At-large, elected citywide' : o.seat)
-export const isAtLarge = (o: Official) => o.seat === 'At-Large'
+export const seatLabel = (o: Official) => (o.seat === 'Mayor' ? 'Elected citywide' : isAtLarge(o) ? `${o.seat.replace('At-Large', 'At-large').replace(' Position', ', position')}, elected citywide` : o.seat)
+export const isAtLarge = (o: Official) => o.seat.startsWith('At-Large')
 
-export const CITIES: City[] = ['San Antonio', 'Austin', 'Midland', 'Odessa']
+export const CITIES: City[] = ['San Antonio', 'Austin', 'Houston', 'Midland', 'Odessa']
 
 /** Sets the city's color for everything inside. */
-export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Midland: 'city-mid', Odessa: 'city-ode' })[c]
+export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Houston: 'city-hou', Midland: 'city-mid', Odessa: 'city-ode' })[c]
 
 /** A city's own front page. */
 export const cityPath = (c: City) => `/cities/${slug(c)}`
@@ -93,15 +93,18 @@ export const EVIDENCE: Record<Evidence, { label: string; means: string }> = {
 export const byCity = (city: City) => data.votes.filter((v) => v.city === city).sort((a, b) => b.date.localeCompare(a.date))
 export const membersOf = (city: City) => data.officials.filter((o) => o.city === city)
 export const meetings = (votes: Vote[]) => new Set(votes.map((v) => v.date)).size
-export const districtNumber = (o: Official) => Number(o.seat.match(/District (\d+)/)?.[1] ?? 0)
+/** Houston names its districts by letter. They are counted the same way here, A as 1. */
+export const districtNumber = (o: Official) => { const at = o.seat.match(/^District (\w+)/)?.[1]; return !at ? 0 : /\d/.test(at) ? Number(at) : at.charCodeAt(0) - 64 }
+/** What the district is called: 3 in most cities, C in Houston. */
+export const districtName = (city: City, n: number) => (city === 'Houston' ? String.fromCharCode(64 + n) : String(n))
 
 /** San Antonio's addresses came first, so they stay as plain numbers. */
-export const districtPath = (city: City, n: number) => `/districts/${city === 'San Antonio' ? '' : `${slug(city)}-`}${n}`
+export const districtPath = (city: City, n: number) => `/districts/${city === 'San Antonio' ? '' : `${slug(city)}-`}${districtName(city, n).toLowerCase()}`
 /** The page that lists everyone on one council. */
 export const councilPath = (city: City) => (city === 'San Antonio' ? '/districts' : `/districts#${slug(city)}`)
 export const districtCount = (city: City) => membersOf(city).filter((o) => districtNumber(o)).length
 
-/** Yes votes it took to pass. San Antonio and Austin need six of eleven. Midland and Odessa need more than half of those voting. */
+/** Yes votes it took to pass. San Antonio and Austin need six of eleven. Houston, Midland and Odessa need more than half of those there. */
 export const needed = (v: Vote) => v.needed ?? (membersOf(v.city).length === 11 ? 6 : Math.floor((v.tally.yes + v.tally.no + v.tally.abstain) / 2) + 1)
 export const byOne = (v: Vote) => v.tally.yes === needed(v) - (v.passed ? 0 : 1)
 

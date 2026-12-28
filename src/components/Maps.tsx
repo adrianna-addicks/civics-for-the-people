@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'
-import { byCity, called, cityClass, districtNumber, districtPath, fullName, membersOf, slug, type City } from '../lib/council'
+import { byCity, called, cityClass, districtName, districtNumber, districtPath, fullName, membersOf, slug, type City } from '../lib/council'
 import { MAPS } from '../lib/districts'
 import { CityName } from './CityName'
 import { links, Ring } from './Threads'
@@ -21,19 +21,19 @@ export function Maps({ city }: { city: City }) {
     <div className={`maps ${cityClass(city)}`}>
       <div className="panel">
         <h3><CityName city={city} /> Where you live</h3>
-        <p className="panel-say">{member ? `District ${near}: ${fullName(member)}` : 'Tap your district to see how it voted.'}</p>
+        <p className="panel-say">{member ? `District ${districtName(city, near)}: ${fullName(member)}` : 'Tap your district to see how it voted.'}</p>
         <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="group" aria-label={`${city}’s council districts`}>
           {districts.map((d, i) => {
             const n = i + 1, go = () => router.push(districtPath(city, n))
             return (
-              <g key={n} role="link" tabIndex={0} aria-label={`District ${n}, ${fullName(members.find((m) => districtNumber(m) === n)!)}`}
+              <g key={n} role="link" tabIndex={0} aria-label={`District ${districtName(city, n)}, ${fullName(members.find((m) => districtNumber(m) === n)!)}`}
                 onClick={go} onKeyDown={(e) => { if (e.key === 'Enter') go() }}
                 onMouseEnter={() => setNear(n)} onMouseLeave={() => setNear(null)} onFocus={() => setNear(n)} onBlur={() => setNear(null)}>
                 <path d={d.shape} />
               </g>
             )
           })}
-          {districts.map((d, i) => <text key={i} x={d.x} y={d.y + 5} aria-hidden="true">{i + 1}</text>)}
+          {districts.map((d, i) => <text key={i} x={d.x} y={d.y + 5} aria-hidden="true">{districtName(city, i + 1)}</text>)}
         </svg>
         <p><Link href={`/votes#${slug(city)}-map`}>See the map for every vote</Link></p>
       </div>

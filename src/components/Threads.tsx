@@ -45,7 +45,7 @@ export function Ring({ members, votes, threshold, selected, onSelect }: Props & 
       {members.map((m) => {
         const p = at[m.id]
         const words = m.id.includes('-') ? m.id.split(/(?<=-)/) : called(m.id).split(' ')
-        const anchor = p.cos > 0.2 ? 'start' : p.cos < -0.2 ? 'end' : 'middle'
+        const anchor = p.cos > 0.15 ? 'start' : p.cos < -0.15 ? 'end' : 'middle'
         const x = anchor === 'middle' ? 0 : Math.sign(p.cos) * 23
         const top = anchor === 'middle' ? (p.sin < 0 ? -30 - (words.length - 1) * 20 : 42) : 6 - (words.length - 1) * 10
         const toggle = () => onSelect(selected === m.id ? null : m.id)
@@ -78,7 +78,7 @@ export function groups(members: Official[], pairs: { a: string; b: string }[]) {
   return found.sort((a, b) => b.length - a.length)
 }
 
-const TOPIC: Record<string, string> = { 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', Arena: 'the arena', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates' }
+const TOPIC: Record<string, string> = { 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', Arena: 'the arena', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats' }
 
 /** Says in words what the lines show. Counts only, never why. */
 function Reading({ members, all, counted, topic, threshold }: { members: Official[]; all: Vote[]; counted: Vote[]; topic: string | null; threshold: number }) {

@@ -12,6 +12,7 @@ import { usePlace } from '../lib/place'
 const PICKED: Record<City, string> = {
   'San Antonio': 'Every vote with at least one no since Mayor Jones took office in June 2025 is here, whatever the subject, as far as the city has posted its records. That is about 80 of roughly 1,450 recorded votes.',
   Austin: 'Every vote with at least one no in council’s posted minutes from January 2025 to November 19, 2026 is here, whatever the subject. That is about 180 of roughly 3,300 recorded votes.',
+  Houston: 'Every vote with at least one no in council’s posted minutes from January 2, 2024, when Mayor Whitmire’s council took office, to December 9, 2026 is here, whatever the subject. That is about 100 of roughly 5,700 recorded votes. Votes on changes to the yearly budget and building plan are missing, because the minutes do not say who voted which way.',
   Midland: 'Every vote with at least one no in council’s posted minutes from January 14, 2025 to October 27, 2026 is here, whatever the subject. That is about 36 of roughly 700 recorded votes.',
   Odessa: 'Every vote with at least one no in council’s posted minutes from November 26, 2024, when Mayor Hendrick’s council began meeting, to November 24, 2026 is here, whatever the subject. That is 19 of roughly 770 recorded votes.',
 }
@@ -76,7 +77,7 @@ export default function Votes() {
   const next = VIEWS[(VIEWS.findIndex(([w]) => w === view) + 1) % VIEWS.length]
 
   return (
-    <Layout title="Vote maps" path="/votes" description="When council members in San Antonio, Austin, Midland and Odessa disagree, who stands together? How each member voted, what they said, and where to check it.">
+    <Layout title="Vote maps" path="/votes" description="When council members in Texas cities disagree, who stands together? How each member voted, what they said, and where to check it.">
         <header>
           <h1 className="sr">How city council votes in {city}</h1>
           <CitySwitch className="cities" city={city} onPick={choose} />

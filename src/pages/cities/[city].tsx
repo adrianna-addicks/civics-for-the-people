@@ -33,7 +33,7 @@ export default function CityHome({ city }: { city: City }) {
 
       <section aria-labelledby="start" className="starts">
         <h2 id="start">What do you want to know?</h2>
-        <Doors />
+        <Doors city={city} />
       </section>
 
       <section aria-labelledby="recent">

@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { byCity, districtNumber, fullName, isAtLarge, slug, standIn, type Official, type Position } from '../lib/council'
+import { byCity, districtName, districtNumber, fullName, isAtLarge, slug, standIn, type Official, type Position } from '../lib/council'
 import { MAPS } from '../lib/districts'
 
 /** The outline of one district, or of the whole city for a mayor, cropped to fill its frame. */
@@ -23,7 +23,7 @@ export function Card({ member, link = true }: { member: Official; link?: boolean
   const yes = count('yes'), no = count('no'), rest = votes.length - yes - no
   const inside = (
     <>
-      <span className="card-top"><b>{n || (isAtLarge(member) ? 'AL' : 'M')}</b><span>{n ? `District ${n}` : isAtLarge(member) ? 'At-large, the whole city' : 'Mayor, the whole city'}</span></span>
+      <span className="card-top"><b>{n ? districtName(member.city, n) : isAtLarge(member) ? 'AL' : 'M'}</b><span>{n ? `District ${districtName(member.city, n)}` : isAtLarge(member) ? 'At-large, the whole city' : 'Mayor, the whole city'}</span></span>
       <span className="card-art"><Shape member={member} /></span>
       <span className="card-name">{fullName(member)}</span>
       {link && <span className="card-stats"><span>Yes <b>{yes}</b></span><span>No <b>{no}</b></span><span>Other <b>{rest}</b></span></span>}

@@ -18,8 +18,8 @@ const NAV: { href: string; label: string; ask: string; says: string; also: strin
 ]
 
 /** Big plain choices for the computer pages. `not` leaves out the page you are on. */
-export function Doors({ not }: { not?: string }) {
-  return <ul className="doors in-row">{NAV.filter((n) => n.href !== '/more' && n.href !== not).map((n) => <li key={n.href}><Link href={n.href}><span>{n.ask}<small>{n.says}</small></span></Link></li>)}</ul>
+export function Doors({ not, city }: { not?: string; city?: string }) {
+  return <ul className="doors in-row">{NAV.filter((n) => n.href !== '/more' && n.href !== not).map((n) => <li key={n.href}><Link href={city === 'Houston' && n.href === '/power' ? '/power#houston' : n.href}><span>{n.ask}<small>{city === 'Houston' && n.href === '/power' ? 'Hint: here, it’s the mayor' : n.says}</small></span></Link></li>)}</ul>
 }
 
 interface Props { title: string; description: string; path: string; image?: string; children: ReactNode; className?: string

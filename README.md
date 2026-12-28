@@ -1,6 +1,6 @@
 # Civics for the People
 
-How the San Antonio and Austin councils vote, who votes together, and whether one decision backs up, clashes with or was chosen instead of another.
+How city councils in San Antonio, Austin, Houston, Midland and Odessa vote, who votes together, and whether one decision backs up, clashes with or was chosen instead of another.
 
 Live site: https://www.civicsforthepeople.org
 
@@ -21,6 +21,8 @@ Live site: https://www.civicsforthepeople.org
 | `/together` | Compare any two members: bars, a grid of every pair, and the web. `#castillo` opens a member, `#castillo+galvan` a pair |
 | `/more` | The phone menu. Phones (760px and under) get their own view: `src/components/Phone.tsx`, `src/styles/phone.css`, `src/lib/place.tsx` |
 | `/report` | How to report an error, by email |
+
+Houston's districts are letters. `districtNumber` counts them (A is 1) and `districtName` turns the number back into what people see.
 
 Older links such as `/#sa-2026-08-17-ballot` and `/#member-galvan` still work.
 

@@ -19,6 +19,12 @@ const MID25 = s('First Alert 7, Jan. 2025', 'https://www.firstalert7.com/2025/01
 const OD24 = s('Odessa American, Nov. 2024', 'https://www.oaoa.com/local-news/the-squad-swept-out-of-office-by-newcomers/')
 const OD26 = s('KMID, Nov. 2026', 'https://www.yourbasin.com/odessa/odessa-city-council-members-sworn/')
 
+const houb = (d: string) => s('City of Houston biography', `https://www.houstontx.gov/council/${d}/about`)
+const HOUC = s('Houston city charter, Article V, Section 6a', 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH_ARTVOFEL')
+const HOU20 = s('City of Houston, Jan. 2020', 'https://houstontx.gov/police/nr/2019/nov/nr111819-1')
+const hou1 = { since: 'Jan. 2024', term: 'First', ends: 'Jan. 2028', left: '1', note: 'Can run for one more four-year term.' }
+const hou2 = { since: 'Jan. 2020', term: 'Second', ends: 'Jan. 2028', left: '0', note: 'In a second term, which is the limit for this office. Running for mayor or city controller is still allowed.' }
+
 const END = 'Dec. 2029'
 const third = { since: 'June 2021', term: 'Third', ends: END, left: '0', note: 'Reaches the limit for council members in 2029. The mayor’s office is counted separately, so running for mayor is still allowed.' }
 const second = { since: 'June 2023', term: 'Second', ends: END, left: '1', note: 'Could win one more term, but would serve only two years of it before reaching the eight-year limit.' }
@@ -50,6 +56,24 @@ export const TERMS: Record<string, Term> = {
   Qadri: { before: 'Community advocate and political campaign worker.', since: 'Jan. 2023', term: 'First', ends: 'Jan. 6, 2027', left: '1', note: 'Already won the next term, which starts Jan. 6, 2027. That will be the second in a row, and the last without a petition.', sources: [s('City of Austin', 'https://austintexas.gov/node/35977'), s('Axios Austin, Nov. 2026', 'https://www.axios.com/local/austin/2026/11/04/austin-2026-city-council-election-results')] },
   Duchen: { before: 'Worked in tech and for political organizations.', since: 'Jan. 2025', term: 'First', ends: 'Jan. 2029', left: '1', note: 'Can run for one more four-year term.', sources: [KUT24] },
 
+  Whitmire: { before: 'Attorney. State representative for 10 years, then state senator for 40.', since: 'Jan. 2024', term: 'First', ends: 'Jan. 2028', left: '1', note: 'Can run for one more four-year term.', sources: [s('City of Houston biography', 'https://houstontx.gov/mayor/bio'), HOUC] },
+  Peck: { ...hou2, before: 'Worked for state and city officials who represented District A.', sources: [houb('a'), HOUC] },
+  Jackson: { ...hou2, since: 'Dec. 2020', before: 'Mortgage lender, then an advocate for changing how the justice system treats children.', note: 'Took office almost a year late because a court fight held up the runoff. That term still counts, because she served more than half of it, so this one is the last in this office.', sources: [houb('b'), s('Ballotpedia', 'https://ballotpedia.org/Tarsha_Jackson'), HOUC] },
+  Panzarella: { before: 'Renewable energy developer and neighborhood leader in Fourth Ward.', since: 'May 2026', term: 'Finishing another member’s', ends: 'Jan. 2028', left: '2', note: 'Won a special election after Abbie Kamin left to run for county attorney. Serving less than half a term does not count toward the limit, so two full terms are still allowed.', sources: [houb('c'), s('Community Impact, July 2026', 'https://communityimpact.com/houston/heights-river-oaks-montrose/government/2026/07/02/qa-get-to-know-new-district-c-council-member-joe-panzarella'), HOUC] },
+  'Evans-Shabazz': { ...hou2, before: 'Teacher and Houston ISD evaluation specialist. Chaired the Houston Community College board.', sources: [houb('d'), HOU20, HOUC] },
+  Flickinger: { ...hou1, before: 'Owner of a family machine business. Worked 27 years as a logistics executive.', sources: [houb('e'), HOUC] },
+  Thomas: { ...hou2, before: 'Led nonprofits. Served a term on the Alief ISD school board.', sources: [s('City of Houston biography', 'https://houstontx.gov/council/f/about.html'), s('Ballotpedia', 'https://ballotpedia.org/Tiffany_Thomas'), HOUC] },
+  Huffman: { before: 'Prosecutor, then a lawyer for the Houston Police Officers’ Union.', since: 'Feb. 2022', term: 'First full', ends: 'Jan. 2028', left: '1', note: 'Can run for one more four-year term. First won a special election and served just under two years of another member’s term. The charter counts a term only if someone serves at least half of it.', sources: [s('City of Houston biography', 'https://www.houstontx.gov/council/g/'), HOUC] },
+  'Mario Castillo': { ...hou1, before: 'Worked in public health. Former chief of staff for the District H office.', sources: [houb('h'), HOUC] },
+  Martinez: { ...hou1, before: 'Worked for nonprofits and in local government.', sources: [houb('i'), HOUC] },
+  Pollard: { ...hou2, before: 'Attorney. Played professional basketball overseas.', sources: [houb('j'), HOU20, HOUC] },
+  'Castex-Tatum': { before: 'Director of constituent services for the District K office. Served on the San Marcos City Council.', since: 'May 2018', term: 'Second full', ends: 'Jan. 2028', left: '0', note: 'In a second full term, which is the limit for this office. The part of another member’s term served from 2018 does not count.', sources: [s('City of Houston biography', 'https://houstontx.gov/council/k/index.html'), s('Defender Network, May 2018', 'https://defendernetwork.com/news/local-state/martha-castex-tatum-wins-district-k-council-seat/'), HOUC] },
+  Ramirez: { ...hou1, before: 'Prosecutor for the Harris County District Attorney from 1989 to 2016.', sources: [houb('1'), HOUC] },
+  Davis: { ...hou1, before: 'Pastor and Army veteran.', sources: [houb('2'), HOUC] },
+  Carter: { ...hou1, before: 'Senior vice president for the Houston Astros and head of the team’s foundation.', sources: [houb('3'), HOUC] },
+  Salinas: { before: 'Trial attorney.', since: 'Jan. 2026', term: 'Finishing another member’s', ends: 'Jan. 2028', left: 'Unclear', unsure: true, note: 'It’s unclear if one more term is allowed or two. The charter counts a term if someone serves at least half of it. Salinas took office January 6, 2026, days after the halfway point.', sources: [houb('4'), s('Ballotpedia', 'https://ballotpedia.org/Alejandra_Salinas'), HOUC] },
+  Alcorn: { ...hou2, before: 'Longtime City Hall staff member who worked on budgets and flood recovery.', sources: [houb('5'), HOU20, HOUC] },
+
   Blong: { before: 'Co-owner of an oil and gas services company. Council member for three years before becoming mayor.', since: 'Jan. 2023', term: 'Second', ends: 'Jan. 2029', left: 'Unclear', unsure: true, note: 'It’s unclear if another term is allowed. The limit is three terms in a row. This is the second as mayor, but the third in a row counting the one on council, and the charter does not say whether those are counted together.', sources: [MID26, s('NewsWest 9, Jan. 2020', 'https://www.newswest9.com/article/news/local/as-seen-on-tv/midland-city-council-members/513-d1025e76-b8d5-4512-ba95-ca8864e0e3dc')] },
   Stubbs: { before: 'Mechanical engineer. President of Air Compressor Solutions in Odessa.', since: 'Jan. 2025', term: 'First', ends: 'Jan. 2028', left: '2', note: 'Can run for two more three-year terms in a row.', sources: [mid(203), MID25] },
   Norman: { before: 'Football coach. Co-founded an athletic training company for kids.', since: 'Jan. 2020', term: 'Second full', ends: 'Jan. 2028', left: 'Unclear', unsure: true, note: 'It’s unclear if another term is allowed. The limit is three three-year terms in a row. First won a special election in 2019 for a shorter term, then full terms in 2021 and 2024. By this site’s reading, the short one does not count, so one more would be allowed.', sources: [mid(11), MID25] },
@@ -68,6 +92,10 @@ export const TERMS: Record<string, Term> = {
 }
 
 export const LIMITS: Record<City, { text: string; sources: Source[] }> = {
+  Houston: {
+    text: 'Members can win two four-year terms in the same office. Council member, mayor and city controller are separate offices. Finishing someone else’s term counts only if it lasts at least half the term. Where it’s unclear how a term counts, the page says so.',
+    sources: [HOUC],
+  },
   'San Antonio': {
     text: 'Members can serve eight years. Terms used to be two years long. Voters made them four years in 2024, and terms already served still count. Time as mayor is counted separately. Council later moved the next election to November 2029, with the new term starting that December.',
     sources: [s('City charter, Section 20', 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH_ARTIIIMUEL'), s('Resolution 2025-12-18-0048R', 'https://webapp9.sanantonio.gov/FileNetArchive/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D.pdf')],

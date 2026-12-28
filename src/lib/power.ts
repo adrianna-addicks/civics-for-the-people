@@ -94,7 +94,7 @@ export const EVERYONE: Record<Timed, Source[]> = {
 const CANVASS = s('Austin council transcript, official 2026 vote count', 'https://services.austintexas.gov/edims/document.cfm?id=485664')
 export const DIFFER_SOURCES = [CODE, STAFF, ATX2, ATX5, ATX, AUG26, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
 export const SHELVED = s('Community Impact, Oct. 2026', 'https://communityimpact.com/east-austin/election/what-austin-voters-need-to-know-about-10-ballot-propositions-from-bonds-to-charter-changes/')
-export const CHARTERS: Record<City, string> = { Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
+export const CHARTERS: Record<City, string> = { Houston: 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH', Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
 
 /** Timelines are grouped so nobody faces one long scroll. Each era starts at the year given. */
 export const ERAS: Record<Timed, { from: string; start?: string; to: string; name: string }[]> = {
@@ -123,6 +123,35 @@ export const MAYOR_SOURCES = [
   s('CPS Energy board', 'https://www.cpsenergy.com/trustees'),
   s('SAWS board, City of San Antonio', 'https://www.saspeakup.com/'),
   s('Wikipedia, mayors of San Antonio', 'https://en.wikipedia.org/wiki/List_of_mayors_of_San_Antonio'),
+]
+
+const HOU5 = s('Houston charter, Article V, elections', 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH_ARTVOFEL')
+const HOU6 = s('Houston charter, Article VI, the mayor', 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH_ARTVITHMA')
+const HOU7 = s('Houston charter, Article VII, City Council', 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH_ARTVIICICO')
+const HOU7A = s('Houston charter, Article VII-a, recall', 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH_ARTVII-AREOF')
+export const HOUSTON_SOURCES = [HOU5, HOU6, HOU7, HOU7A]
+/** Houston has no city manager, so it gets its own answers. */
+export const HOUSTON: { group: string; rows: [question: string, answer: string][] }[] = [
+  { group: 'The mayor', rows: [
+    ['Who runs the city day to day?', 'The mayor. There is no city manager.'],
+    ['Who picks the people who run departments?', 'The mayor picks them, and council has to approve. The mayor can fire them without asking council.'],
+    ['Does the mayor vote?', 'Yes, once, like everyone else.'],
+    ['Can the mayor veto?', 'No. The charter says so.'],
+    ['Who writes the budget?', 'The mayor writes the first draft. Council can change it and has to pass it.'],
+  ] },
+  { group: 'Council', rows: [
+    ['Who sits on council?', 'A mayor, 11 district members, and five members elected by the whole city. Districts go by letter, A to K.'],
+    ['How many votes does it take to pass something?', 'More than half of the members there. With all 17, that is nine.'],
+    ['Who decides what council votes on?', 'Mostly the mayor. Since 2023, any three members can add an item in writing.'],
+    ['Can council give orders to city staff?', 'No. Members have to go through the mayor.'],
+    ['Can council remove the mayor?', 'Yes, for misconduct or neglect, after a public hearing. It takes two-thirds of council members.'],
+  ] },
+  { group: 'Your vote', rows: [
+    ['How does someone win?', 'It takes more than half the votes. If no one gets that, there is a runoff.'],
+    ['How long can someone serve?', 'Two four-year terms in the same office. Part of someone else’s term counts only if it is at least half.'],
+    ['Can voters remove a member early?', 'Yes, with enough signatures. The number is 25% of the votes cast in the last mayor’s race, counted in that member’s district or citywide.'],
+    ['Who watches the money?', 'A city controller, elected separately by the whole city.'],
+  ] },
 ]
 
 /** Midland and Odessa, side by side. Both also hire a city manager to run the city. */

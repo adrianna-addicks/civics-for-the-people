@@ -7,6 +7,7 @@ export const TEXAS = 'M111.8 3.5L201.5 3.5L201.5 71.2L203.6 70.6L210.2 77.2L219.
 export const PINS: { city: City; x: number; y: number; tag: [number, number]; end?: boolean }[] = [
   { city: 'San Antonio', x: 246.6, y: 250.6, tag: [-42, 22] },
   { city: 'Austin', x: 269, y: 220.9, tag: [10, -3] },
+  { city: 'Houston', x: 339.7, y: 238.7, tag: [-9, 5], end: true },
   { city: 'Midland', x: 139.4, y: 160.5, tag: [9, -6] },
   { city: 'Odessa', x: 130.7, y: 165.8, tag: [-8, 17], end: true },
 ]
@@ -15,7 +16,6 @@ export const PINS: { city: City; x: number; y: number; tag: [number, number]; en
 export const COMING: { name: string; x: number; y: number; tag: [number, number]; end?: boolean }[] = [
   { name: 'Fort Worth', x: 281.2, y: 134, tag: [-8, 4], end: true },
   { name: 'Dallas', x: 297, y: 133.3, tag: [8, 4] },
-  { name: 'Houston', x: 339.7, y: 238.7, tag: [-8, 4], end: true },
   { name: 'El Paso', x: 7.8, y: 168.9, tag: [9, 4] },
   { name: 'Laredo', x: 216.1, y: 317.2, tag: [8, -5] },
   { name: 'Rio Grande Valley', x: 261.2, y: 366.4, tag: [40, 0] },

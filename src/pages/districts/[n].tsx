@@ -6,26 +6,26 @@ import { Layout } from '../../components/Layout'
 import { MemberPicker } from '../../components/MemberPicker'
 import { MemberVote } from '../../components/MemberVote'
 import { Takeaways } from '../../components/Takeaways'
-import { byCity, CITIES, councilPath, districtCount, cityClass, districtNumber, districtPath, fullName, meetings, membersOf, seatVote, slug, type City } from '../../lib/council'
+import { byCity, CITIES, councilPath, districtCount, cityClass, districtName, districtNumber, districtPath, fullName, meetings, membersOf, seatVote, slug, type City } from '../../lib/council'
 import { MAPS } from '../../lib/districts'
 import { LOOKUP } from '../../lib/links'
 
 export default function District({ city, n }: { city: City; n: number }) {
   const member = membersOf(city).find((m) => districtNumber(m) === n)!
-  const votes = byCity(city)
+  const votes = byCity(city), name = districtName(city, n)
   const { box, districts } = MAPS[city]
   return (
-    <Layout title={`${city} District ${n}`} path={districtPath(city, n)} description={`How ${city}’s District ${n} seat voted when council members disagreed, and who holds it.`}>
+    <Layout title={`${city} District ${name}`} path={districtPath(city, n)} description={`How ${city}’s District ${name} seat voted when council members disagreed, and who holds it.`}>
       <div className={`band district-head ${cityClass(city)}`}>
         <div>
           <p className="crumb"><Link className="all-members" href={councilPath(city)}>All districts</Link> <CityName city={city} /></p>
-          <h1>District {n}</h1>
+          <h1>District {name}</h1>
           <p className="intro">Represented by <Link href={`/members/${slug(member.id)}`}>{fullName(member)}</Link>{city === 'San Antonio' && ' on the 2025–2029 council'}.</p>
           {member.status && <p><strong>{member.status}</strong></p>}
           <p>Not your district? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">Look up your address on the city’s site</a></p>
-          <CopyLink path={districtPath(city, n)} label={`Copy a link to District ${n}`} />
+          <CopyLink path={districtPath(city, n)} label={`Copy a link to District ${name}`} />
         </div>
-        <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="img" aria-label={`District ${n} on the ${city} map`}>
+        <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="img" aria-label={`District ${name} on the ${city} map`}>
           {districts.map((d, i) => <path key={i} className={i + 1 === n ? 'here' : undefined} d={d.shape} />)}
         </svg>
       </div>
@@ -45,7 +45,7 @@ export default function District({ city, n }: { city: City; n: number }) {
       <section aria-labelledby="missing">
         <h2 id="missing">What this page doesn’t have yet</h2>
         <ul className="plain gaps">
-          <li><strong>City spending in District {n}.</strong> No district budget has been checked, so no figure is shown. Citywide spending is not the same as district spending.</li>
+          <li><strong>City spending in District {name}.</strong> No district budget has been checked, so no figure is shown. Citywide spending is not the same as district spending.</li>
           <li><strong>Attendance at all meetings.</strong> Only the votes above are on file.</li>
           <li><strong>Who held the seat before this member.</strong></li>
           <li><strong>Projects and upcoming votes in the district.</strong></li>
@@ -58,5 +58,6 @@ export default function District({ city, n }: { city: City; n: number }) {
 export const getStaticPaths: GetStaticPaths = () => ({ paths: CITIES.flatMap((c) => Array.from({ length: districtCount(c) }, (_, i) => ({ params: { n: districtPath(c, i + 1).split('/')[2] } }))), fallback: false })
 export const getStaticProps: GetStaticProps = ({ params }) => {
   const at = String(params!.n), city = CITIES.find((c) => at.startsWith(`${slug(c)}-`)) ?? 'San Antonio'
-  return { props: { city, n: Number(at.split('-').pop()) } }
+  const last = at.split('-').pop()!
+  return { props: { city, n: /\d/.test(last) ? Number(last) : last.charCodeAt(0) - 96 } }
 }

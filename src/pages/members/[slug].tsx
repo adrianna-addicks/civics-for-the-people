@@ -9,7 +9,7 @@ import { MemberPicker } from '../../components/MemberPicker'
 import { MemberVote } from '../../components/MemberVote'
 import { Takeaways } from '../../components/Takeaways'
 import { Sources } from '../../components/Sources'
-import { byCity, called, councilPath, standIn, data, districtNumber, districtPath, fullName, meetings, membersOf, seatLabel, sharedVotes, slug, strength, topicsOf, type Position } from '../../lib/council'
+import { byCity, called, councilPath, standIn, data, districtName, districtNumber, districtPath, fullName, meetings, membersOf, seatLabel, sharedVotes, slug, strength, topicsOf, type Position } from '../../lib/council'
 
 export default function Member({ id }: { id: string }) {
   const m = data.officials.find((o) => o.id === id)!
@@ -27,7 +27,7 @@ export default function Member({ id }: { id: string }) {
         <div>
           <p className="crumb"><Link className="all-members" href={councilPath(m.city)}>All council members</Link> <CityName city={m.city} /> <span>{seatLabel(m)}</span></p>
           <h1>{fullName(m)}</h1>
-          <p className="intro">Took part in {took} of {votes.length} {m.city} votes where members disagreed, from {meetings(votes)} meetings.{d > 0 && <> <Link href={districtPath(m.city, d)}>See District {d}</Link></>}</p>
+          <p className="intro">Took part in {took} of {votes.length} {m.city} votes where members disagreed, from {meetings(votes)} meetings.{d > 0 && <> <Link href={districtPath(m.city, d)}>See District {districtName(m.city, d)}</Link></>}</p>
         </div>
         <Card member={m} link={false} />
       </div>

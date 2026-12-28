@@ -306,6 +306,142 @@
    "seat": "At-Large",
    "status": null,
    "statusSource": null
+  },
+  {
+   "id": "Whitmire",
+   "name": "John Whitmire",
+   "city": "Houston",
+   "seat": "Mayor",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Peck",
+   "name": "Amy Peck",
+   "city": "Houston",
+   "seat": "District A",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Jackson",
+   "name": "Tarsha Jackson",
+   "city": "Houston",
+   "seat": "District B",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Panzarella",
+   "name": "Joe Panzarella",
+   "city": "Houston",
+   "seat": "District C",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Evans-Shabazz",
+   "name": "Carolyn Evans-Shabazz",
+   "city": "Houston",
+   "seat": "District D",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Flickinger",
+   "name": "Fred Flickinger",
+   "city": "Houston",
+   "seat": "District E",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Thomas",
+   "name": "Tiffany D. Thomas",
+   "city": "Houston",
+   "seat": "District F",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Huffman",
+   "name": "Mary Nan Huffman",
+   "city": "Houston",
+   "seat": "District G",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Mario Castillo",
+   "name": "Mario Castillo",
+   "city": "Houston",
+   "seat": "District H",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Martinez",
+   "name": "Joaquin Martinez",
+   "city": "Houston",
+   "seat": "District I",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Pollard",
+   "name": "Edward Pollard",
+   "city": "Houston",
+   "seat": "District J",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Castex-Tatum",
+   "name": "Martha Castex-Tatum",
+   "city": "Houston",
+   "seat": "District K",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Ramirez",
+   "name": "Julian Ramirez",
+   "city": "Houston",
+   "seat": "At-Large Position 1",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Davis",
+   "name": "Willie Davis",
+   "city": "Houston",
+   "seat": "At-Large Position 2",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Carter",
+   "name": "Twila Carter",
+   "city": "Houston",
+   "seat": "At-Large Position 3",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Salinas",
+   "name": "Alejandra Salinas",
+   "city": "Houston",
+   "seat": "At-Large Position 4",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Alcorn",
+   "name": "Sallie Alcorn",
+   "city": "Houston",
+   "seat": "At-Large Position 5",
+   "status": null,
+   "statusSource": null
   }
  ],
  "votes": [
@@ -12431,6 +12567,5871 @@
    "next": null,
    "conflict": null,
    "checked": null
+  },
+  {
+   "id": "hou-2024-02-14-repaving",
+   "city": "Houston",
+   "date": "2024-02-14",
+   "title": "Close out a street repaving contract",
+   "description": "Accepts repaving work by Main Lane Industries in districts B, C and I. The final cost was $2,919,618.90, about 2.7% less than the contract.",
+   "outcome": "Accepted the work and the final cost.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Feb. 14, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240213.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Street repaving payment",
+   "instrument": "Motion",
+   "number": "2024-0117",
+   "didNot": "It accepted finished work and set the last payment. It did not start a new project.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-02-21-denverharbor",
+   "city": "Houston",
+   "date": "2024-02-21",
+   "title": "Close out the Denver Harbor center renovation",
+   "description": "Accepts renovation work by The Gonzalez Group at the Denver Harbor Multi-Service Center. The final cost was $2,197,056.65, about 5.3% more than the contract.",
+   "outcome": "Accepted the work and the final cost.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 7,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "no",
+    "Pollard": "no",
+    "Castex-Tatum": "absent",
+    "Ramirez": "yes",
+    "Davis": "no",
+    "Carter": "no",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Feb. 21, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240220.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Denver Harbor center",
+   "instrument": "Motion",
+   "number": "2024-0133",
+   "didNot": "It accepted finished work and set the last payment. It did not start a new project.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-02-21-portwait",
+   "city": "Houston",
+   "date": "2024-02-21",
+   "title": "Wait a week to fill a Port of Houston seat",
+   "description": "A motion to put off choosing a Port of Houston commissioner for one week.",
+   "outcome": "Turned down the wait.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 7,
+    "no": 9,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "no",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "no",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "no",
+    "Pollard": "no",
+    "Castex-Tatum": "absent",
+    "Ramirez": "yes",
+    "Davis": "no",
+    "Carter": "no",
+    "Salinas": "before",
+    "Alcorn": "no"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Feb. 21, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240220.pdf"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Wait on a port seat",
+   "instrument": "Motion to postpone",
+   "number": "2024-0140",
+   "didNot": null,
+   "next": "Council confirmed a commissioner the same day. The only nominee in the minutes is Thomas Jones.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-03-20-childcare",
+   "city": "Houston",
+   "date": "2024-03-20",
+   "title": "Property tax break for child care centers",
+   "description": "Lets qualifying child care centers skip some city property tax, starting with the 2024 tax year.",
+   "outcome": "Passed the tax break.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "no",
+    "Mario Castillo": "absent",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "yes",
+    "Carter": "no",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, March 20, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240319.pdf"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Child care tax break",
+   "instrument": "Ordinance",
+   "number": "2024-0146",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-03-20-chairs",
+   "city": "Houston",
+   "date": "2024-03-20",
+   "title": "Longer warranty for training simulator chairs",
+   "description": "Buys an extended warranty on simulator chairs used by Houston Public Works, from Technical Laboratory Systems, for $152,180.",
+   "outcome": "Approved the purchase.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "absent",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, March 20, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240319.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Simulator chair warranty",
+   "instrument": "Motion",
+   "number": "2024-0211",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-04-03-traffic",
+   "city": "Houston",
+   "date": "2024-04-03",
+   "title": "Send a neighborhood traffic plan back to committee",
+   "description": "A proposal to change the rules for slowing traffic in neighborhoods. This vote was on sending it back to the Proposition A Committee, which reviews ideas that council members put on the agenda themselves.",
+   "outcome": "Sent the proposal back to committee.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "no",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "no",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, April 3, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240402.pdf"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Neighborhood traffic plan",
+   "instrument": "Motion to refer",
+   "number": "2024-0252",
+   "didNot": "It did not decide whether the rules should change.",
+   "next": "The next week, council sent another member proposal, on parking meters, to the same committee.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-04-10-meters",
+   "city": "Houston",
+   "date": "2024-04-10",
+   "title": "Send a parking meter plan back to committee",
+   "description": "A proposal to change parking meter rules. This vote was on sending it back to the Proposition A Committee.",
+   "outcome": "Sent the proposal back to committee.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "no",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "no",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, April 10, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240409.pdf"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Parking meter plan",
+   "instrument": "Motion to refer",
+   "number": "2024-0266",
+   "didNot": "It did not decide whether the rules should change.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-05-22-districtd",
+   "city": "Houston",
+   "date": "2024-05-22",
+   "title": "No objection to affordable apartments in District D",
+   "description": "Tells the state that the city does not object to affordable rental housing planned in District D. The developers were seeking tax credits that help pay for it.",
+   "outcome": "Passed the resolution.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, May 22, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240521.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "District D apartments",
+   "instrument": "Resolution",
+   "number": "2024-0015",
+   "didNot": "It did not give the projects city money.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-05-22-i45",
+   "city": "Houston",
+   "date": "2024-05-22",
+   "title": "Sell land to the state for the I-45 project",
+   "description": "Sells 126,627 square feet of city land to the Texas Department of Transportation for $261,051. The state wants it to rebuild part of I-45 between downtown and Beltway 8.",
+   "outcome": "Approved the sale.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "no",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, May 22, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240521.pdf"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "I-45 land sale",
+   "instrument": "Ordinance",
+   "number": "2024-0369",
+   "didNot": null,
+   "next": "Council voted on two more I-45 land sales, in November 2024 and January 2025.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-06-12-firebonds",
+   "city": "Houston",
+   "date": "2024-06-12",
+   "title": "Borrow $650 million for firefighters’ back pay",
+   "description": "Lets the city sell up to $650 million in bonds to settle a long legal fight over firefighters’ pay. A bond is borrowed money, paid back with interest.",
+   "outcome": "Approved the bonds.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "absent",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, June 12, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240611.pdf"
+    },
+    {
+     "label": "City of Houston, June 2024",
+     "url": "https://houstontx.gov/moc/2024/june-update"
+    },
+    {
+     "label": "Community Impact, June 12, 2024",
+     "url": "https://communityimpact.com/houston/bellaire-meyerland-west-university/government/2024/06/12/houston-city-council-approves-issuing-bonds-for-650m-firefighter-settlement"
+    },
+    {
+     "label": "Houston Landing, June 2024",
+     "url": "https://houstonlanding.org/city-council-oks-1-5b-firefighter-settlement-and-contract-now-they-have-to-pay-for-it/"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Pollard",
+     "text": "Wanted voters to decide on the bonds in November.",
+     "source": {
+      "label": "Community Impact, June 12, 2024",
+      "url": "https://communityimpact.com/houston/bellaire-meyerland-west-university/government/2024/06/12/houston-city-council-approves-issuing-bonds-for-650m-firefighter-settlement"
+     }
+    },
+    {
+     "who": "Thomas",
+     "text": "Wanted voters to decide on the bonds in November.",
+     "source": {
+      "label": "Community Impact, June 12, 2024",
+      "url": "https://communityimpact.com/houston/bellaire-meyerland-west-university/government/2024/06/12/houston-city-council-approves-issuing-bonds-for-650m-firefighter-settlement"
+     }
+    },
+    {
+     "who": "Huffman",
+     "text": "Said it was unclear how the city would pay for the deal, and that voters should approve the bonds.",
+     "source": {
+      "label": "Houston Landing, June 2024",
+      "url": "https://houstonlanding.org/city-council-oks-1-5b-firefighter-settlement-and-contract-now-they-have-to-pay-for-it/"
+     }
+    }
+   ],
+   "short": "Firefighter back pay bonds",
+   "instrument": "Ordinance",
+   "number": "2024-0444",
+   "didNot": "It did not approve the settlement or the new labor contract. Those came a week later.",
+   "next": "Council approved the settlement and contract the next week with no one against. City officials put the total cost near $1.5 billion over 30 years with interest.",
+   "conflict": "The minutes list Castex-Tatum as away that day, which makes the vote 13–3. The city’s announcement and news reports said 14–3. This page follows the minutes.",
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-06-26-stormfund",
+   "city": "Houston",
+   "date": "2024-06-26",
+   "title": "Use $23 million in savings for storm recovery",
+   "description": "Moves $23 million from a city savings fund to pay for recovery from the May 2024 storms. The city planned to ask FEMA to pay it back.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 7,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "no",
+    "Martinez": "no",
+    "Pollard": "no",
+    "Castex-Tatum": "no",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "no"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, June 26, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240625.pdf"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Storm recovery money",
+   "instrument": "Ordinance",
+   "number": "2024-0495",
+   "didNot": "It did not guarantee that FEMA would pay the city back.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-07-17-artscap",
+   "city": "Houston",
+   "date": "2024-07-17",
+   "title": "Lower the spending limit on a public art contract",
+   "description": "Flickinger’s change to a contract with the Houston Arts Alliance, which manages the city’s public art. It cut the limit from $25 million to $15 million unless council raises it later.",
+   "outcome": "Approved the lower limit. The contract then passed.",
+   "note": "The minutes give no motion number for this vote.",
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "absent",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "absent"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, July 17, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240716.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Public art contract limit",
+   "instrument": "Motion to amend",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-08-14-hauler",
+   "city": "Houston",
+   "date": "2024-08-14",
+   "title": "Send a trash hauler’s permit to committee",
+   "description": "K & S Construction Services asked to haul commercial waste in the city. This vote was on sending the request to the Public Safety Committee.",
+   "outcome": "Sent it to committee.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Aug. 14, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240813.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Trash hauler permit",
+   "instrument": "Motion to refer",
+   "number": "2024-0619",
+   "didNot": null,
+   "next": "The company’s permit passed its last vote on August 28, 2024, with no one against.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-08-14-nlc",
+   "city": "Houston",
+   "date": "2024-08-14",
+   "title": "Pay National League of Cities dues",
+   "description": "Renews Houston’s yearly membership in the National League of Cities for $51,410.",
+   "outcome": "Approved the dues.",
+   "note": "Mayor Whitmire was out of the room.",
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "absent",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Aug. 14, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240813.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "League of Cities dues",
+   "instrument": "Motion",
+   "number": "2024-0636",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-08-21-policesuv",
+   "city": "Houston",
+   "date": "2024-08-21",
+   "title": "Buy 21 police SUVs",
+   "description": "Buys 21 Ford Explorers for the police department for $842,310.",
+   "outcome": "Approved the purchase.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "absent",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Aug. 21, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240820.pdf"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "21 police SUVs",
+   "instrument": "Motion",
+   "number": "2024-0663",
+   "didNot": null,
+   "next": "In May 2025, council approved more police vehicles, with the same member voting no.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-09-11-decorwait",
+   "city": "Houston",
+   "date": "2024-09-11",
+   "title": "Send airport holiday decorations back to staff",
+   "description": "A plan to add $182,306.95 to a contract with Always in Season for seasonal decorations at the airports. This vote was on sending it back to the mayor’s staff.",
+   "outcome": "Sent it back.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Sept. 11, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240910.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Airport decorations, take one",
+   "instrument": "Motion to refer",
+   "number": "2024-0700",
+   "didNot": null,
+   "next": "A smaller version passed four weeks later.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-09-11-iahshop",
+   "city": "Houston",
+   "date": "2024-09-11",
+   "title": "Close out an airport vehicle shop",
+   "description": "Accepts work by J. E. Dunn Construction on a vehicle maintenance building at Bush Intercontinental. The final cost was $23,448,956.75, about 0.8% more than the contract.",
+   "outcome": "Accepted the work and the final cost.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "no",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Sept. 11, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240910.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Airport vehicle shop",
+   "instrument": "Motion",
+   "number": "2024-0701",
+   "didNot": "It accepted finished work and set the last payment. It did not start a new project.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-09-11-mud589",
+   "city": "Houston",
+   "date": "2024-09-11",
+   "title": "Allow a new utility district in District B",
+   "description": "Lets a new utility district form on about 178 acres. It can borrow money to put in water, sewer and drainage lines.",
+   "outcome": "Approved the district.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Sept. 11, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240910.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "New utility district",
+   "instrument": "Ordinance",
+   "number": "2024-0681",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-09-25-braswell",
+   "city": "Houston",
+   "date": "2024-09-25",
+   "title": "Protect the Braswell Building",
+   "description": "Makes the Braswell Building at 5613 Almeda Road a protected landmark.",
+   "outcome": "Approved the landmark.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Sept. 25, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20240924.pdf"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Braswell Building landmark",
+   "instrument": "Ordinance",
+   "number": "2024-0716",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-02-familyplanning",
+   "city": "Houston",
+   "date": "2024-10-02",
+   "title": "Accept money for family planning clinics",
+   "description": "An agreement with Every Body Texas that brings federal Title X family planning money to city health clinics.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 2, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241001.pdf"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Family planning grant",
+   "instrument": "Ordinance",
+   "number": "2024-0746",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-09-terminald",
+   "city": "Houston",
+   "date": "2024-10-09",
+   "title": "Close out Terminal D renovations",
+   "description": "Accepts work by Manhattan Construction on Terminal D at Bush Intercontinental. The final cost was $50,114,661.80, about 1.3% less than the contract.",
+   "outcome": "Accepted the work and the final cost.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 9, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241008.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Terminal D renovations",
+   "instrument": "Motion",
+   "number": "2024-0769",
+   "didNot": "It accepted finished work and set the last payment. It did not start a new project.",
+   "next": null,
+   "conflict": "The minutes say Pollard voted no, “balance voting no,” and also that the motion passed. Both can’t be right. This page reads the rest as yes votes, because the motion passed.",
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-09-noriega",
+   "city": "Houston",
+   "date": "2024-10-09",
+   "title": "Nominate Melissa Noriega to the appraisal board",
+   "description": "Puts Melissa Meisgeier Noriega up for a seat on the Harris Central Appraisal District board. The district sets the property values that taxes are based on.",
+   "outcome": "Approved the nomination.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 9, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241008.pdf"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Appraisal board nominee",
+   "instrument": "Resolution",
+   "number": "2024-0041",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-09-decor",
+   "city": "Houston",
+   "date": "2024-10-09",
+   "title": "Pay for airport holiday decorations",
+   "description": "Adds $158,258.98 to the contract with Always in Season for seasonal decorations at the airports.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 9, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241008.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Airport decorations, take two",
+   "instrument": "Ordinance",
+   "number": "2024-0767",
+   "didNot": null,
+   "next": "This was about $24,000 less than the plan council sent back in September.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-09-wcid158",
+   "city": "Houston",
+   "date": "2024-10-09",
+   "title": "Let a water district add 468 acres",
+   "description": "Lets Harris County Water Control and Improvement District No. 158 take in 468.48 more acres.",
+   "outcome": "Approved the added land.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "no",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 9, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241008.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Water district adds land",
+   "instrument": "Ordinance",
+   "number": "2024-0772",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-09-sports",
+   "city": "Houston",
+   "date": "2024-10-09",
+   "title": "Fill three Sports Authority seats",
+   "description": "Confirms the mayor’s picks for the Harris County-Houston Sports Authority board: Christopher Newport, Nomaan Husain and John Arnold.",
+   "outcome": "Confirmed all three.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "absent",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 9, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241008.pdf"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Sports Authority seats",
+   "instrument": "Motion",
+   "number": "2024-0774",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-16-sewerrobots",
+   "city": "Houston",
+   "date": "2024-10-16",
+   "title": "Close out robot sewer inspections",
+   "description": "Accepts work by RedZone Robotics, which used robots to check large sewer pipes. The final cost was $1,915,407.15, about 2.1% more than the contract.",
+   "outcome": "Accepted the work and the final cost.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "no",
+    "Pollard": "absent",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 16, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241015.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Robot sewer inspections",
+   "instrument": "Motion",
+   "number": "2024-0784",
+   "didNot": "It accepted finished work and set the last payment. It did not start a new project.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-16-rivas",
+   "city": "Houston",
+   "date": "2024-10-16",
+   "title": "Close out street and drainage repairs",
+   "description": "Accepts work by J. Rivas Construction on streets and drainage in six districts. The final cost was $4,056,333.74, about 1.4% more than the contract.",
+   "outcome": "Accepted the work and the final cost.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "absent",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 16, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241015.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Street and drainage repairs",
+   "instrument": "Motion",
+   "number": "2024-0787",
+   "didNot": "It accepted finished work and set the last payment. It did not start a new project.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-16-ey",
+   "city": "Houston",
+   "date": "2024-10-16",
+   "title": "Spend more on an Ernst & Young study of the city",
+   "description": "Raises the limit on a consulting contract from $580,000 to $1.35 million. Ernst & Young was looking at how city government works.",
+   "outcome": "Approved the higher limit.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "absent",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 16, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241015.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Ernst & Young study",
+   "instrument": "Motion",
+   "number": "2024-0792",
+   "didNot": null,
+   "next": "In March 2025, council approved nearly $4 million more in follow-up work.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-23-ariza",
+   "city": "Houston",
+   "date": "2024-10-23",
+   "title": "Support tax-free apartments at Ariza Park Row",
+   "description": "Backs Ariza Park Row, an affordable apartment project in District A. A public nonprofit would own it, so it could skip property taxes.",
+   "outcome": "Passed the resolution.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "no",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "absent",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "no",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 23, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241022.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Ariza Park Row apartments",
+   "instrument": "Resolution",
+   "number": "2024-0044",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-23-orem",
+   "city": "Houston",
+   "date": "2024-10-23",
+   "title": "Support tax-free apartments at Orem Circle",
+   "description": "Backs Orem Circle Apartments, an affordable project in District D. A public nonprofit would own it, so it could skip property taxes.",
+   "outcome": "Passed the resolution.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 23, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241022.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Orem Circle apartments",
+   "instrument": "Resolution",
+   "number": "2024-0045",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-30-hgac",
+   "city": "Houston",
+   "date": "2024-10-30",
+   "title": "Renew membership in the regional council",
+   "description": "Pays $92,183.20 to stay in the Houston-Galveston Area Council, a group of local governments that plans roads and other regional projects.",
+   "outcome": "Approved the dues.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "absent",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "absent",
+    "Davis": "yes",
+    "Carter": "absent",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 30, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241029.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Regional council dues",
+   "instrument": "Motion",
+   "number": "2024-0827",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-30-sewerrepairs",
+   "city": "Houston",
+   "date": "2024-10-30",
+   "title": "Close out three sewer contracts",
+   "description": "Accepts finished sewer work by Vadnais Trenchless Services, at $15.2 million, and PM Construction & Rehab, at $5.4 million and $5 million. Each cost between 0.9% and 3.3% more than its contract.",
+   "outcome": "Accepted the work and the final costs.",
+   "note": "Three votes came out the same way, so they appear once.",
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "absent",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "absent",
+    "Davis": "yes",
+    "Carter": "absent",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 30, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241029.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Three sewer contracts",
+   "instrument": "Motion",
+   "number": "2024-0833, 2024-0834 and 2024-0835",
+   "didNot": "It accepted finished work and set the last payment. It did not start a new project.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-30-rushmore",
+   "city": "Houston",
+   "date": "2024-10-30",
+   "title": "Loan for The Rushmore apartments",
+   "description": "A city loan, using federal housing money, to help build The Rushmore, an apartment project at 800 Highway 6 South in District G.",
+   "outcome": "Turned down the loan.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 9,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "no",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "absent",
+    "Flickinger": "no",
+    "Thomas": "absent",
+    "Huffman": "no",
+    "Mario Castillo": "no",
+    "Martinez": "no",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "absent",
+    "Davis": "no",
+    "Carter": "absent",
+    "Salinas": "before",
+    "Alcorn": "no"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 30, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241029.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Rushmore apartments loan",
+   "instrument": "Ordinance",
+   "number": "2024-0824",
+   "didNot": null,
+   "next": "Three weeks later, council took it up again and approved the same loan with no one against.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-10-30-sewercleaning",
+   "city": "Houston",
+   "date": "2024-10-30",
+   "title": "Close out a sewer cleaning contract",
+   "description": "Accepts sewer cleaning and camera inspections by Specialized Maintenance Services. The final cost was $6,191,001.73, about 2.9% less than the contract.",
+   "outcome": "Accepted the work and the final cost.",
+   "note": "Seven of the 17 members were away for this vote.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "absent",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "absent",
+    "Martinez": "absent",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "absent",
+    "Davis": "yes",
+    "Carter": "absent",
+    "Salinas": "before",
+    "Alcorn": "absent"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 30, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241029.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Sewer cleaning contract",
+   "instrument": "Motion",
+   "number": "2024-0840",
+   "didNot": "It accepted finished work and set the last payment. It did not start a new project.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-11-06-appraisal",
+   "city": "Houston",
+   "date": "2024-11-06",
+   "title": "Cast Houston’s votes for the appraisal board",
+   "description": "Casts the city’s votes for a seat on the Harris Central Appraisal District board, which oversees the property values that taxes are based on.",
+   "outcome": "Cast the city’s votes. The minutes do not name who got them.",
+   "note": "The minutes note Plummer as absent on the votes just before this one and say nothing about her here, so she is not counted.",
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "absent",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Nov. 6, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241106.pdf"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Appraisal board votes",
+   "instrument": "Resolution",
+   "number": "2024-0049",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-11-20-i45",
+   "city": "Houston",
+   "date": "2024-11-20",
+   "title": "Sell more land for the I-45 project",
+   "description": "Sells the state rights to 215,309 square feet along Buffalo Bayou for $613,631, to rebuild part of I-45.",
+   "outcome": "Approved the sale.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "absent",
+    "Martinez": "absent",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Nov. 20, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241119.pdf"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "I-45 land sale, second",
+   "instrument": "Ordinance",
+   "number": "2024-0904",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-12-11-tahoes",
+   "city": "Houston",
+   "date": "2024-12-11",
+   "title": "Buy two Tahoes for emergency managers",
+   "description": "Buys two Chevrolet Tahoes for the Office of Emergency Management for $177,000.",
+   "outcome": "Approved the purchase.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 11, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241210.pdf"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Two emergency Tahoes",
+   "instrument": "Motion",
+   "number": "2024-0926",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-12-11-abatement",
+   "city": "Houston",
+   "date": "2024-12-11",
+   "title": "Tax break for a manufacturing plant",
+   "description": "A tax abatement agreement with Integra Mission Critical, Wayfair and Prologis for a manufacturing plant in District B. An abatement lets a company skip some property tax for a while.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 11, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241210.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Integra tax break",
+   "instrument": "Ordinance",
+   "number": "2024-0978",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-12-11-fifthwait",
+   "city": "Houston",
+   "date": "2024-12-11",
+   "title": "Send the Fifth Ward tax zone budget back",
+   "description": "A motion to send the Fifth Ward tax zone’s budget back to the mayor’s staff. In a tax zone, growth in property taxes stays in the area to pay for projects there.",
+   "outcome": "Failed on a tie.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 8,
+    "no": 8,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "no",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "no",
+    "Mario Castillo": "no",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "no",
+    "Salinas": "before",
+    "Alcorn": "no"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 11, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241210.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Fifth Ward budget, send back",
+   "instrument": "Motion to refer",
+   "number": "2024-0929",
+   "didNot": null,
+   "next": "Council approved the budget minutes later.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-12-11-fifth",
+   "city": "Houston",
+   "date": "2024-12-11",
+   "title": "Approve the Fifth Ward tax zone budget",
+   "description": "The 2025 budget and five-year project list for the Fifth Ward tax zone, where growth in property taxes stays in the area.",
+   "outcome": "Approved the budget.",
+   "note": "Mayor Whitmire voted no and was outvoted.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "no",
+    "Peck": "no",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "absent",
+    "Huffman": "absent",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "no",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 11, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241210.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Fifth Ward tax zone budget",
+   "instrument": "Ordinance",
+   "number": "2024-0979",
+   "didNot": null,
+   "next": "The zone’s next budget passed in February 2026 with one no.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-12-11-upperkirby",
+   "city": "Houston",
+   "date": "2024-12-11",
+   "title": "Approve the Upper Kirby tax zone budget",
+   "description": "The 2025 budget and five-year project list for the Upper Kirby tax zone, where growth in property taxes stays in the area.",
+   "outcome": "Approved the budget.",
+   "note": "The minutes mark Thomas and Huffman away for the vote just before this one and do not say if they came back, so they are not counted.",
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "absent",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 11, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241210.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Upper Kirby tax zone budget",
+   "instrument": "Ordinance",
+   "number": "2024-0980",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-12-11-abstinence",
+   "city": "Houston",
+   "date": "2024-12-11",
+   "title": "Accept a state grant for abstinence education",
+   "description": "An agreement with the state for a sexual risk avoidance program run by the Houston Health Department.",
+   "outcome": "Approved the grant.",
+   "note": "The minutes mark Thomas and Huffman away for the vote just before this one and do not say if they came back, so they are not counted.",
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "absent",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 11, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241210.pdf"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Abstinence education grant",
+   "instrument": "Ordinance",
+   "number": "2024-0981",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2024-12-18-streetdesign",
+   "city": "Houston",
+   "date": "2024-12-18",
+   "title": "Pay for early street designs",
+   "description": "Hires Cobb, Fendley & Associates to draw up early designs for street projects. The city set aside $1.1 million.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "absent",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "absent",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 18, 2024",
+     "url": "https://www.houstontx.gov/citysec/agenda/2024/20241217.pdf"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Early street designs",
+   "instrument": "Ordinance",
+   "number": "2024-1017",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-01-29-i45",
+   "city": "Houston",
+   "date": "2025-01-29",
+   "title": "Sell land by White Oak Bayou for I-45",
+   "description": "Sells the state rights to 81,465 square feet along White Oak Bayou for $142,564, to rebuild part of I-45.",
+   "outcome": "Approved the sale.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 7,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "no",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "no",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "absent",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Jan. 29, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250128.pdf"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "I-45 land sale, third",
+   "instrument": "Ordinance",
+   "number": "2025-0055",
+   "didNot": null,
+   "next": "This was the closest of three votes on I-45 land. The first two passed 11–4 and 13–1.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-01-29-certify",
+   "city": "Houston",
+   "date": "2025-01-29",
+   "title": "Study how the city certifies small businesses",
+   "description": "Hires Landing Advisors for up to $91,200 to look at how the city certifies businesses owned by women and people of color.",
+   "outcome": "Approved the study.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "absent",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Jan. 29, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250128.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Business certification study",
+   "instrument": "Motion",
+   "number": "2025-0058",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-02-05-calendar",
+   "city": "Houston",
+   "date": "2025-02-05",
+   "title": "Change the dates of some council meetings",
+   "description": "Changes which council meetings get moved or postponed.",
+   "outcome": "Passed the change.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Feb. 5, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250204.pdf"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Council meeting dates",
+   "instrument": "Ordinance",
+   "number": "2025-0090",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-02-12-credits",
+   "city": "Houston",
+   "date": "2025-02-12",
+   "title": "Back a list of affordable apartment projects",
+   "description": "Supports several affordable apartment projects that were seeking state tax credits, and takes one, Fairway at Fuqua, off the main list.",
+   "outcome": "Passed the list without Fairway at Fuqua.",
+   "note": "Three votes came out the same way, so they appear once.",
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "absent",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Feb. 12, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250211.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Affordable apartment list",
+   "instrument": "Motion and resolutions",
+   "number": "2025-0106, 2025-0007 and 2025-0008",
+   "didNot": "It did not award the tax credits. The state does that.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-02-12-fuqua",
+   "city": "Houston",
+   "date": "2025-02-12",
+   "title": "Take Fairway at Fuqua off a second list",
+   "description": "Some projects need the city’s approval because they sit within two miles of another new one. This vote took Fairway at Fuqua off that list and put it off.",
+   "outcome": "Took the project off the list.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "absent",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Feb. 12, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250211.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Fairway at Fuqua",
+   "instrument": "Motion to amend",
+   "number": "2025-0107",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-02-12-port",
+   "city": "Houston",
+   "date": "2025-02-12",
+   "title": "Pick a Port of Houston commissioner right away",
+   "description": "A motion to choose between two nominees for the Port of Houston commission that day, Robert Gallegos and Roland Garcia.",
+   "outcome": "Agreed to choose that day.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "no",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "no",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "absent",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Feb. 12, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250211.pdf"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Vote now on a port seat",
+   "instrument": "Motion",
+   "number": "2025-0111",
+   "didNot": null,
+   "next": "Council then picked Garcia, 10 to 6. Those votes were cast by name, not yes or no, so they are not counted here.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-02-26-climate",
+   "city": "Houston",
+   "date": "2025-02-26",
+   "title": "Give one office the lead on climate plans",
+   "description": "Adds duties to the Office of Recovery and Resilience, including running the city’s climate action plan and reporting on it every year.",
+   "outcome": "Added the duties.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "absent",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "absent",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Feb. 26, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250225.pdf"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Climate office duties",
+   "instrument": "Motion to amend",
+   "number": "2025-0132",
+   "didNot": null,
+   "next": "The full ordinance then passed with no one against.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-02-26-wcid119",
+   "city": "Houston",
+   "date": "2025-02-26",
+   "title": "Let a water district add 27 acres",
+   "description": "Lets Harris County Water Control and Improvement District No. 119 take in 26.6 more acres.",
+   "outcome": "Approved the added land.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "absent",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "absent",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Feb. 26, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250225.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Water district adds 27 acres",
+   "instrument": "Ordinance",
+   "number": "2025-0162",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-03-26-ey",
+   "city": "Houston",
+   "date": "2025-03-26",
+   "title": "Hire Ernst & Young for 18 more months",
+   "description": "Up to $3,995,000 for Ernst & Young to follow up on its study of the city and change how the city buys things.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, March 26, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250325.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Ernst & Young, 18 months",
+   "instrument": "Motion",
+   "number": "2025-0206",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-03-26-lawyers",
+   "city": "Houston",
+   "date": "2025-03-26",
+   "title": "Add money for outside lawyers",
+   "description": "Adds $537,000 to the city’s contract with the law firm Husch Blackwell.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 16,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, March 26, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250325.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Outside lawyers",
+   "instrument": "Ordinance",
+   "number": "2025-0244",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-04-02-norfolk",
+   "city": "Houston",
+   "date": "2025-04-02",
+   "title": "Make a Norfolk Street lot commercial",
+   "description": "A request to change the lot at 2041 Norfolk, in District C, to a commercial lot.",
+   "outcome": "Turned down the change.",
+   "note": "Mayor Whitmire voted yes and was outvoted.",
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 13,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "no",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "no",
+    "Flickinger": "no",
+    "Thomas": "no",
+    "Huffman": "no",
+    "Mario Castillo": "no",
+    "Martinez": "no",
+    "Pollard": "no",
+    "Castex-Tatum": "no",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "no",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, April 2, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250401.pdf"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Norfolk Street lot",
+   "instrument": "Ordinance",
+   "number": "2025-0269",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-04-16-auctions",
+   "city": "Houston",
+   "date": "2025-04-16",
+   "title": "Keep selling lost property online",
+   "description": "Gives PropertyRoom.com one more year to sell property left with the police and at the airports, until April 21, 2026.",
+   "outcome": "Approved the extra year.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, April 16, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250415.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Lost property auctions",
+   "instrument": "Ordinance",
+   "number": "2025-0320",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-05-21-policecars",
+   "city": "Houston",
+   "date": "2025-05-21",
+   "title": "Buy more police vehicles",
+   "description": "Buys 119 Ford police vehicles for $7,465,239.77, plus Tahoes, Explorers, pickups and other vehicles for about $1.14 million.",
+   "outcome": "Approved both purchases.",
+   "note": "Two votes came out the same way, so they appear once.",
+   "passed": true,
+   "tally": {
+    "yes": 16,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, May 21, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250520.pdf"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "More police vehicles",
+   "instrument": "Motion",
+   "number": "2025-0395 and 2025-0397",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-06-04-budget",
+   "city": "Houston",
+   "date": "2025-06-04",
+   "title": "Adopt the 2026 budget",
+   "description": "The city’s $7 billion budget for the year starting July 1, 2025.",
+   "outcome": "Adopted the budget, with some changes.",
+   "note": "Council also voted on changes offered by members. The minutes do not say who voted which way on those, so they are not listed.",
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, June 4, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250603.pdf"
+    },
+    {
+     "label": "City of Houston, June 4, 2025",
+     "url": "https://www.houstontx.gov/moc/2025/fy2026-budget-passed"
+    },
+    {
+     "label": "Community Impact, June 5, 2025",
+     "url": "https://communityimpact.com/houston/bellaire-meyerland-west-university/government/2025/06/05/houston-approves-new-7b-budget-despite-protesters-opposition"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2026 budget",
+   "instrument": "Ordinance",
+   "number": "2025-0478",
+   "didNot": "It planned spending. It does not show what was spent.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-06-25-software",
+   "city": "Houston",
+   "date": "2025-06-25",
+   "title": "Set aside money for budget software",
+   "description": "Sets aside $4.5 million for a new system to plan the city budget.",
+   "outcome": "Approved the money.",
+   "note": "The minutes list Carter both as present and as out of town that day, so she is not counted.",
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "absent",
+    "Mario Castillo": "no",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "yes",
+    "Carter": "absent",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, June 25, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250624.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Budget software money",
+   "instrument": "Ordinance",
+   "number": "2025-0570",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-06-25-vendor",
+   "city": "Houston",
+   "date": "2025-06-25",
+   "title": "Buy the budget software",
+   "description": "Up to $5,479,628.49 over five years for budgeting software from Vertosoft.",
+   "outcome": "Approved the purchase.",
+   "note": "The minutes list Carter both as present and as out of town that day, so she is not counted.",
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "absent",
+    "Mario Castillo": "no",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "absent",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, June 25, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250624.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Budget software contract",
+   "instrument": "Motion",
+   "number": "2025-0480",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-07-09-evening",
+   "city": "Houston",
+   "date": "2025-07-09",
+   "title": "Hold one evening council meeting a month",
+   "description": "Moves public comment to the evening on the last Tuesday of each month. It started in August 2025 and was set to end that December unless council renewed it.",
+   "outcome": "Passed the change.",
+   "note": "Setting the August start date and passing the change came out the same way, so they appear once.",
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "absent",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "no",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, July 9, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250708.pdf"
+    },
+    {
+     "label": "Houstonia, July 2025",
+     "url": "https://www.houstoniamag.com/articles/houston-city-council-meetings-july-2025"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Evening meetings",
+   "instrument": "Motion and ordinance",
+   "number": "2025-0503 and 2025-0604",
+   "didNot": null,
+   "next": "In December 2025, council turned down fewer evening meetings and then passed new meeting times with no one against.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-07-16-sidewalks",
+   "city": "Houston",
+   "date": "2025-07-16",
+   "title": "Ban sitting or lying on some sidewalks all day",
+   "description": "Houston already banned sitting or lying on sidewalks in some areas from 7 a.m. to 11 p.m. This made it all day and night in downtown and East Downtown.",
+   "outcome": "Passed the change.",
+   "note": "Kamin, who has since left council, voted no. She worried it would push homeless people to other parts of the city.",
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "absent",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, July 16, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250715.pdf"
+    },
+    {
+     "label": "Community Impact, July 16, 2025",
+     "url": "https://communityimpact.com/houston/heights-river-oaks-montrose/government/2025/07/16/houston-bans-public-sleeping-in-downtown-east-end-areas-247"
+    }
+   ],
+   "topic": "Homelessness",
+   "said": [
+    {
+     "who": "Carter",
+     "text": "Said it would help keep people from dying on the street.",
+     "source": {
+      "label": "Community Impact, July 16, 2025",
+      "url": "https://communityimpact.com/houston/heights-river-oaks-montrose/government/2025/07/16/houston-bans-public-sleeping-in-downtown-east-end-areas-247"
+     }
+    }
+   ],
+   "short": "All-day sidewalk ban",
+   "instrument": "Ordinance",
+   "number": "2025-0605",
+   "didNot": null,
+   "next": "In November 2025, council added part of the East End.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-07-16-dresscode",
+   "city": "Houston",
+   "date": "2025-07-16",
+   "title": "New rules for club dress codes",
+   "description": "Sets rules for dance halls that turn people away over how they are dressed.",
+   "outcome": "Passed the rules.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "no",
+    "Mario Castillo": "absent",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "absent",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, July 16, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250715.pdf"
+    },
+    {
+     "label": "Houstonia, July 2025",
+     "url": "https://www.houstoniamag.com/articles/houston-city-council-meetings-july-2025"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [
+    {
+     "who": "Huffman",
+     "text": "Called it government overreach.",
+     "source": {
+      "label": "Houstonia, July 2025",
+      "url": "https://www.houstoniamag.com/articles/houston-city-council-meetings-july-2025"
+     }
+    },
+    {
+     "who": "Flickinger",
+     "text": "Suggested that people who face discrimination should sue.",
+     "source": {
+      "label": "Houstonia, July 2025",
+      "url": "https://www.houstoniamag.com/articles/houston-city-council-meetings-july-2025"
+     }
+    },
+    {
+     "who": "Pollard",
+     "text": "Said it would set clear expectations and protect people from being turned away unfairly.",
+     "source": {
+      "label": "Houstonia, July 2025",
+      "url": "https://www.houstoniamag.com/articles/houston-city-council-meetings-july-2025"
+     }
+    }
+   ],
+   "short": "Club dress codes",
+   "instrument": "Ordinance",
+   "number": "2025-0619",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-08-13-stormhousing",
+   "city": "Houston",
+   "date": "2025-08-13",
+   "title": "Put more storm recovery money into housing",
+   "description": "Houston’s plan for $314.6 million in federal money after the 2024 windstorm and Hurricane Beryl. Thomas’ change doubled the housing share from $50 million to $100 million by taking from backup power projects.",
+   "outcome": "Doubled the housing money, then approved the plan.",
+   "note": "Two votes came out the same way, so they appear once.",
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "no",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "absent",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Aug. 13, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250812.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Storm money for housing",
+   "instrument": "Motion to amend and ordinance",
+   "number": "Motion 2025-0569 and Ordinance 2025-0569",
+   "didNot": "It sent the plan to Washington. It does not show what was spent.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-08-13-lobbyist",
+   "city": "Houston",
+   "date": "2025-08-13",
+   "title": "Hire a lobbyist in Washington",
+   "description": "Up to $1,337,400 for the law firm Akin Gump to speak for Houston in Washington, for two years with a third possible.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "absent",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Aug. 13, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250812.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Washington lobbyist",
+   "instrument": "Ordinance",
+   "number": "2025-0691",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-08-20-billboard",
+   "city": "Houston",
+   "date": "2025-08-20",
+   "title": "Decide a sign company’s appeal",
+   "description": "SignAd appealed after the city said no to a sign at 11700 Wilcrest Drive.",
+   "outcome": "Passed the motion on the appeal. The minutes do not say whether that upheld the city’s decision.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "absent",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Aug. 20, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250819.pdf"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Wilcrest sign appeal",
+   "instrument": "Motion",
+   "number": "2025-0608",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-08-27-medians",
+   "city": "Houston",
+   "date": "2025-08-27",
+   "title": "Ban standing or sitting on narrow medians",
+   "description": "Bans sitting, standing or walking on street medians six feet wide or less, and on divided roads with no median.",
+   "outcome": "Passed the ban.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "absent",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "absent",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Aug. 27, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250826.pdf"
+    },
+    {
+     "label": "Community Impact, Aug. 27, 2025",
+     "url": "https://communityimpact.com/houston/heights-river-oaks-montrose/government/2025/08/27/houston-passes-a-ban-on-pedestrians-standing-sitting-on-medians"
+    }
+   ],
+   "topic": "Homelessness",
+   "said": [],
+   "short": "Narrow median ban",
+   "instrument": "Ordinance",
+   "number": "2025-0755",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-09-10-houstonfirst",
+   "city": "Houston",
+   "date": "2025-09-10",
+   "title": "Fill four Houston First seats",
+   "description": "Confirms the mayor’s four picks for the board of Houston First, which runs the convention center and promotes tourism.",
+   "outcome": "Confirmed all four.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "absent",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Sept. 10, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250909.pdf"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Houston First seats",
+   "instrument": "Motion",
+   "number": "2025-0635",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-10-15-polk",
+   "city": "Houston",
+   "date": "2025-10-15",
+   "title": "Close streets for the convention center",
+   "description": "Gives up and sells parts of Polk Street and six other streets near the convention center, as Houston First asked.",
+   "outcome": "Approved it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 15, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20251014.pdf"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Convention center streets",
+   "instrument": "Motion",
+   "number": "2025-0700",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-10-15-taxrate",
+   "city": "Houston",
+   "date": "2025-10-15",
+   "title": "Keep the property tax rate the same",
+   "description": "Sets the 2025 property tax rate at about 52 cents per $100 of taxable value, the same as the year before.",
+   "outcome": "Set the rate.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "no"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 15, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20251014.pdf"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2025 property tax rate",
+   "instrument": "Ordinance",
+   "number": "2025-0859",
+   "didNot": "The same rate can still mean a bigger bill if a home’s value goes up.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-10-29-tml",
+   "city": "Houston",
+   "date": "2025-10-29",
+   "title": "Pay Texas Municipal League dues",
+   "description": "Renews Houston’s yearly membership in the Texas Municipal League for $103,925.",
+   "outcome": "Approved the dues.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "absent",
+    "Thomas": "absent",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "absent"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 29, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20251028.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Municipal League dues",
+   "instrument": "Motion",
+   "number": "2025-0765",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-10-29-hub",
+   "city": "Houston",
+   "date": "2025-10-29",
+   "title": "Buy a building for a homeless center",
+   "description": "Buys a former shelter in East Downtown for $16 million, to turn it into a center for homeless people.",
+   "outcome": "Approved the purchase.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "absent"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 29, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20251028.pdf"
+    },
+    {
+     "label": "Defender Network, 2025",
+     "url": "https://defendernetwork.com/news/local-state/houston-super-hub-homelessness/"
+    }
+   ],
+   "topic": "Homelessness",
+   "said": [
+    {
+     "who": "Pollard",
+     "text": "Worried about the cost and the project’s long-term effects.",
+     "source": {
+      "label": "Defender Network, 2025",
+      "url": "https://defendernetwork.com/news/local-state/houston-super-hub-homelessness/"
+     }
+    },
+    {
+     "who": "Carter",
+     "text": "Called it a step, not the finish line.",
+     "source": {
+      "label": "Defender Network, 2025",
+      "url": "https://defendernetwork.com/news/local-state/houston-super-hub-homelessness/"
+     }
+    }
+   ],
+   "short": "Homeless center building",
+   "instrument": "Ordinance",
+   "number": "2025-0904",
+   "didNot": "It paid for the building. It did not cover the cost of running it.",
+   "next": "Two weeks later, council added the area around it to the sidewalk ban.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-11-12-eastend",
+   "city": "Houston",
+   "date": "2025-11-12",
+   "title": "Add the East End to the sidewalk ban",
+   "description": "Adds the area around Chartres, Buffalo Bayou, 75th and Capitol to the places where sitting or lying on sidewalks is banned.",
+   "outcome": "Added the area.",
+   "note": "The minutes say Mayor Whitmire left before this vote.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "absent",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "absent",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "absent",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Nov. 12, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20251112.pdf"
+    },
+    {
+     "label": "Houstonia, Nov. 2025",
+     "url": "https://www.houstoniamag.com/news-and-city-life/2025/11/houston-city-council-november-2025"
+    }
+   ],
+   "topic": "Homelessness",
+   "said": [],
+   "short": "East End sidewalk ban",
+   "instrument": "Ordinance",
+   "number": "2025-0960",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-12-03-invest",
+   "city": "Houston",
+   "date": "2025-12-03",
+   "title": "Approve the city’s investment policy",
+   "description": "Sets the rules for how Houston invests its cash.",
+   "outcome": "Approved the policy.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "absent",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 3, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20251202.pdf"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Investment policy",
+   "instrument": "Resolution",
+   "number": "2025-0044",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "absent"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-12-03-historic",
+   "city": "Houston",
+   "date": "2025-12-03",
+   "title": "Tax breaks for five historic homes",
+   "description": "Property tax breaks for historic sites at 4158 Meyerwood, 4411 Dallas, 807 Arlington, 509 Teetshorn and 2 Waverly Court.",
+   "outcome": "Approved all five.",
+   "note": "Five votes came out the same way, so they appear once.",
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "absent",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 3, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20251202.pdf"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Historic home tax breaks",
+   "instrument": "Ordinance",
+   "number": "2025-0993 to 2025-0997",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-12-10-apartments",
+   "city": "Houston",
+   "date": "2025-12-10",
+   "title": "Send apartment inspection rules back to staff",
+   "description": "A plan to inspect apartment buildings the city considers high risk. This vote sent it back to the mayor’s staff for more work.",
+   "outcome": "Sent it back.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 16,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 10, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20251209.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Apartment inspection rules",
+   "instrument": "Motion to refer",
+   "number": "2025-0854",
+   "didNot": "It did not turn the idea down.",
+   "next": "Council passed apartment inspection rules on May 6, 2026, with no one against.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2025-12-10-nightmeetings",
+   "city": "Houston",
+   "date": "2025-12-10",
+   "title": "Cut evening meetings to four a year",
+   "description": "Flickinger’s change to a plan for when council meets. It would have held evening public sessions once every three months, starting at 5 p.m.",
+   "outcome": "Turned down the change.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 8,
+    "no": 9,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "no",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "no",
+    "Martinez": "no",
+    "Pollard": "no",
+    "Castex-Tatum": "no",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "before",
+    "Alcorn": "no"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 10, 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20251209.pdf"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Fewer evening meetings",
+   "instrument": "Motion to amend",
+   "number": "2025-0855",
+   "didNot": null,
+   "next": "Council then passed the original plan for meeting times with no one against.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    },
+    {
+     "name": "Letitia Plummer",
+     "seat": "At-Large Position 4",
+     "holds": "Salinas",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2026-01-07-repairs",
+   "city": "Houston",
+   "date": "2026-01-07",
+   "title": "$30 million in repair and demolition contracts",
+   "description": "Up to $30 million for Brown & Root, HCG Management and Intercom Environmental to do construction, asbestos and demolition work for Houston Public Works.",
+   "outcome": "Approved the contracts.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 7,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "no",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "no",
+    "Alcorn": "no"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Jan. 7, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260106.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "$30 million repair contracts",
+   "instrument": "Motion",
+   "number": "2026-0005",
+   "didNot": "It approved a limit. It does not show what was spent.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2026-02-18-nrg",
+   "city": "Houston",
+   "date": "2026-02-18",
+   "title": "Nominate NRG for a state jobs program",
+   "description": "Backs NRG Energy, based downtown, for the state’s enterprise program. That program can give companies sales tax refunds for investing and keeping jobs.",
+   "outcome": "Approved the nomination.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "yes",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Feb. 18, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260218.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "NRG state program",
+   "instrument": "Resolution",
+   "number": "2026-0005",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2026-02-18-fifth",
+   "city": "Houston",
+   "date": "2026-02-18",
+   "title": "Approve the Fifth Ward tax zone’s 2026 budget",
+   "description": "The 2026 budget and five-year project list for the Fifth Ward tax zone, where growth in property taxes stays in the area.",
+   "outcome": "Approved the budget.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "no",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "yes",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Feb. 18, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260218.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Fifth Ward 2026 budget",
+   "instrument": "Ordinance",
+   "number": "2026-0137",
+   "didNot": null,
+   "next": "The year before, the zone’s budget drew five noes.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2026-04-08-ice",
+   "city": "Houston",
+   "date": "2026-04-08",
+   "title": "Limit how long police hold people for ICE",
+   "description": "Police had been told to wait 30 minutes for immigration agents when someone they stopped had a civil immigration warrant. This ended the wait and requires regular reports on contacts with ICE.",
+   "outcome": "Passed the limits.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "no",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "no",
+    "Carter": "no",
+    "Salinas": "yes",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, April 8, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260407.pdf"
+    },
+    {
+     "label": "Axios Houston, April 8, 2026",
+     "url": "https://www.axios.com/local/houston/2026/04/08/houston-ice-police-cooperation"
+    },
+    {
+     "label": "ABC13, April 22, 2026",
+     "url": "https://abc13.com/post/houston-city-council-vote-revised-ice-proposal-risk-losing-114-million-public-safety-funding-state/18941451/"
+    }
+   ],
+   "topic": "Immigration",
+   "said": [
+    {
+     "who": "Salinas",
+     "text": "Said it keeps officers on solving crime, not waiting on ICE. Said it was not everything supporters wanted.",
+     "source": {
+      "label": "Axios Houston, April 8, 2026",
+      "url": "https://www.axios.com/local/houston/2026/04/08/houston-ice-police-cooperation"
+     }
+    }
+   ],
+   "short": "Police and ICE",
+   "instrument": "Ordinance",
+   "number": "2026-0284",
+   "didNot": null,
+   "next": "Governor Greg Abbott threatened to pull about $114 million in state money. Two weeks later, council changed the ordinance.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2026-04-22-icechair",
+   "city": "Houston",
+   "date": "2026-04-22",
+   "title": "Override the mayor’s ruling on the ICE vote",
+   "description": "Members can usually delay an item for a week by “tagging” it. Mayor Whitmire did not allow that on changes to the ICE ordinance. Kamin asked council to overrule him.",
+   "outcome": "Let the mayor’s ruling stand.",
+   "note": "The minutes describe it as overriding the chair on the amendment. The detail about tagging comes from news coverage.",
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 13,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "no",
+    "Peck": "no",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "no",
+    "Flickinger": "no",
+    "Thomas": "no",
+    "Huffman": "no",
+    "Mario Castillo": "no",
+    "Martinez": "no",
+    "Pollard": "yes",
+    "Castex-Tatum": "no",
+    "Ramirez": "no",
+    "Davis": "no",
+    "Carter": "no",
+    "Salinas": "yes",
+    "Alcorn": "no"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, April 22, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260421.pdf"
+    },
+    {
+     "label": "Texas Standard, April 2026",
+     "url": "https://texasstandard.org/stories/houston-city-council-ice-policy-abbott-revision/"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Override the mayor on ICE",
+   "instrument": "Motion",
+   "number": "2026-0217",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "hou-2026-04-22-icechange",
+   "city": "Houston",
+   "date": "2026-04-22",
+   "title": "Change the ICE ordinance after a state threat",
+   "description": "Removes language saying a civil immigration warrant alone is not enough for police to hold someone. The governor had threatened to pull about $114 million in public safety money.",
+   "outcome": "Passed the change.",
+   "note": "Kamin, who has since left council, voted no. She asked what the state would want next if council gave in.",
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "no",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, April 22, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260421.pdf"
+    },
+    {
+     "label": "Texas Standard, April 2026",
+     "url": "https://texasstandard.org/stories/houston-city-council-ice-policy-abbott-revision/"
+    },
+    {
+     "label": "ABC13, April 22, 2026",
+     "url": "https://abc13.com/post/houston-city-council-vote-revised-ice-proposal-risk-losing-114-million-public-safety-funding-state/18941451/"
+    },
+    {
+     "label": "Associated Press, April 22, 2026",
+     "url": "https://www.opb.org/article/2026/04/22/houston-changes-ordinance-limiting-cooperation-with-ice-after-pressure-from-governor/"
+    }
+   ],
+   "topic": "Immigration",
+   "said": [
+    {
+     "who": "Whitmire",
+     "text": "Said it upholds the Fourth Amendment and protects the city’s funding.",
+     "source": {
+      "label": "Texas Standard, April 2026",
+      "url": "https://texasstandard.org/stories/houston-city-council-ice-policy-abbott-revision/"
+     }
+    },
+    {
+     "who": "Huffman",
+     "text": "Said the change had to satisfy the governor so the money could come.",
+     "source": {
+      "label": "Texas Standard, April 2026",
+      "url": "https://texasstandard.org/stories/houston-city-council-ice-policy-abbott-revision/"
+     }
+    },
+    {
+     "who": "Salinas",
+     "text": "Called it the governor’s amendment.",
+     "source": {
+      "label": "Texas Standard, April 2026",
+      "url": "https://texasstandard.org/stories/houston-city-council-ice-policy-abbott-revision/"
+     }
+    }
+   ],
+   "short": "ICE ordinance changed",
+   "instrument": "Ordinance",
+   "number": "2026-0335",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2026-05-13-loans",
+   "city": "Houston",
+   "date": "2026-05-13",
+   "title": "Send a campaign loan rule to committee",
+   "description": "Houston limits how much candidates can repay themselves, from donations, for money they lent their own campaigns. A plan would drop that limit. This vote sent it to the Ethics Committee.",
+   "outcome": "Sent it to committee.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "before",
+    "Evans-Shabazz": "no",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "no",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, May 13, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260512.pdf"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Campaign loan rule",
+   "instrument": "Motion to refer",
+   "number": "2026-0267",
+   "didNot": "It did not change the limit.",
+   "next": "In July 2026, council dropped the limit with no one against.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Abbie Kamin",
+     "seat": "District C",
+     "holds": "Panzarella",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "hou-2026-06-10-budget",
+   "city": "Houston",
+   "date": "2026-06-10",
+   "title": "Adopt the 2027 budget and a trash fee",
+   "description": "The city’s $7.5 billion budget for the year starting July 1, 2026. It adds a $5 monthly trash fee, which could go up later.",
+   "outcome": "Adopted the budget, with some changes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "yes",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "no",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "yes",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, June 10, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260609.pdf"
+    },
+    {
+     "label": "KPRC, June 10, 2026",
+     "url": "https://www.click2houston.com/news/local/2026/06/10/houston-city-council-passes-dollar75-billion-budget-amid-debate-over-fees-and-financial-stability/"
+    },
+    {
+     "label": "Community Impact, June 2026",
+     "url": "https://communityimpact.com/heights-river-oaks-montrose/government/houstons-75b-budget-highlights-new-controversial-trash-fee/"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Pollard",
+     "text": "Said the city has a spending problem and had not explained what the trash fee would pay for.",
+     "source": {
+      "label": "KPRC, June 10, 2026",
+      "url": "https://www.click2houston.com/news/local/2026/06/10/houston-city-council-passes-dollar75-billion-budget-amid-debate-over-fees-and-financial-stability/"
+     }
+    }
+   ],
+   "short": "2027 budget and trash fee",
+   "instrument": "Ordinance",
+   "number": "2026-0516",
+   "didNot": "It planned spending. It does not show what was spent.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "hou-2026-07-29-catalytic",
+   "city": "Houston",
+   "date": "2026-07-29",
+   "title": "Accept a grant to fight car part theft",
+   "description": "Accepts state grant money to go after catalytic converter thefts. The city adds some of its own money.",
+   "outcome": "Approved the grant.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "no",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "no",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, July 29, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260728.pdf"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Car part theft grant",
+   "instrument": "Ordinance",
+   "number": "2026-0671",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "hou-2026-08-19-aircon",
+   "city": "Houston",
+   "date": "2026-08-19",
+   "title": "Require air conditioning in rentals",
+   "description": "Makes landlords provide air conditioning in rooms where people live. They get 120 days to comply.",
+   "outcome": "Passed the rule.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "yes",
+    "Evans-Shabazz": "absent",
+    "Flickinger": "no",
+    "Thomas": "absent",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "no",
+    "Salinas": "yes",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Aug. 19, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260818.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Air conditioning in rentals",
+   "instrument": "Ordinance",
+   "number": "2026-0732",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "hou-2026-09-02-woodlands",
+   "city": "Houston",
+   "date": "2026-09-02",
+   "title": "Change the deal with The Woodlands",
+   "description": "A third change to Houston’s regional agreement with The Woodlands Township.",
+   "outcome": "Approved the change.",
+   "note": "The minutes do not say what changed.",
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "absent",
+    "Panzarella": "no",
+    "Evans-Shabazz": "absent",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "absent",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "yes",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Sept. 2, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260901.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "The Woodlands agreement",
+   "instrument": "Ordinance",
+   "number": "2026-0774",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "hou-2026-10-28-wagetheft",
+   "city": "Houston",
+   "date": "2026-10-28",
+   "title": "Loosen a wage theft rule for tax breaks",
+   "description": "Companies that want a tax break must swear not to use contractors caught cheating workers or breaking safety rules. Flickinger’s change would have looked back two years, not three.",
+   "outcome": "Failed on a tie, so it stayed at three years.",
+   "note": "It passed the first time, with Panzarella, Mario Castillo and Salinas voting no. Mayor Whitmire then called for a second vote by name, and that one counted.",
+   "passed": false,
+   "tally": {
+    "yes": 8,
+    "no": 8,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "no",
+    "Panzarella": "no",
+    "Evans-Shabazz": "no",
+    "Flickinger": "yes",
+    "Thomas": "no",
+    "Huffman": "yes",
+    "Mario Castillo": "no",
+    "Martinez": "no",
+    "Pollard": "absent",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "no",
+    "Alcorn": "no"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 28, 2026",
+     "url": "https://www.houstontx.gov/citysec/2026/20261027.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Wage theft rule",
+   "instrument": "Motion to amend",
+   "number": "2026-0585",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "hou-2026-10-28-taxbreaks",
+   "city": "Houston",
+   "date": "2026-10-28",
+   "title": "New rules for business tax breaks",
+   "description": "Renews and rewrites the rules for giving companies a break on property taxes. It adds a new kind for building on empty lots inside the city.",
+   "outcome": "Passed the rules.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 15,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "yes",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "absent",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "yes",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Oct. 28, 2026",
+     "url": "https://www.houstontx.gov/citysec/2026/20261027.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Business tax break rules",
+   "instrument": "Ordinance",
+   "number": "2026-0954",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "hou-2026-11-18-keeper",
+   "city": "Houston",
+   "date": "2026-11-18",
+   "title": "Settle a bill for My Brother’s Keeper",
+   "description": "Pays the Social Justice Learning Institute $249,981.61 to settle a bill for work on My Brother’s Keeper, a health department program.",
+   "outcome": "Approved the settlement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "yes",
+    "Jackson": "yes",
+    "Panzarella": "yes",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "yes",
+    "Thomas": "yes",
+    "Huffman": "no",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "yes",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "no",
+    "Carter": "no",
+    "Salinas": "yes",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Nov. 18, 2026",
+     "url": "https://www.houstontx.gov/citysec/2026/20261117.pdf"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "My Brother’s Keeper bill",
+   "instrument": "Motion",
+   "number": "2026-0636",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "hou-2026-12-09-homerepair",
+   "city": "Houston",
+   "date": "2026-12-09",
+   "title": "Change the home repair program",
+   "description": "Changes the rules of a program that fixes unsafe homes for owners with low or moderate incomes.",
+   "outcome": "Approved the changes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Whitmire": "yes",
+    "Peck": "absent",
+    "Jackson": "yes",
+    "Panzarella": "yes",
+    "Evans-Shabazz": "yes",
+    "Flickinger": "no",
+    "Thomas": "yes",
+    "Huffman": "yes",
+    "Mario Castillo": "yes",
+    "Martinez": "yes",
+    "Pollard": "absent",
+    "Castex-Tatum": "yes",
+    "Ramirez": "yes",
+    "Davis": "yes",
+    "Carter": "yes",
+    "Salinas": "absent",
+    "Alcorn": "yes"
+   },
+   "sources": [
+    {
+     "label": "Houston council minutes, Dec. 9, 2026",
+     "url": "https://www.houstontx.gov/citysec/2026/20261209.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Home repair rules",
+   "instrument": "Ordinance",
+   "number": "2026-1087",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
   }
  ]
 }

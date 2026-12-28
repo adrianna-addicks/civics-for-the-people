@@ -868,6 +868,7 @@ main > .band:first-child h1 .slab { line-height: 1; }
 .city-atx { --city: var(--pink); }
 .city-mid { --city: #6cb8ff; }
 .city-ode { --city: #8fdc4a; }
+.city-hou { --city: #b9a2ff; }
 .city-name { display: inline-block; width: fit-content; padding: 4px 12px 5px; font: italic 900 18px/1.1 var(--display); text-transform: uppercase; letter-spacing: 0; color: var(--ink); background: var(--city); border: 3px solid var(--ink); }
 .panel h3 .city-name { display: block; margin-bottom: 12px; }
 .pattern h3 .city-name, .agenda h3 .city-name { margin-bottom: 0; font-size: 28px; padding: 6px 16px 7px; }
@@ -1013,7 +1014,7 @@ details.about-record { margin-top: 64px; }
 .stats.terms { grid-template-columns: repeat(4, 1fr); margin-top: 16px; }
 .stats.terms div { background: var(--yellow); }
 .stats.terms dd { font-size: 25px; }
-.city-atx .stats.terms div, .city-mid .stats.terms div, .city-ode .stats.terms div { background: var(--city); }
+.city-atx .stats.terms div, .city-mid .stats.terms div, .city-ode .stats.terms div, .city-hou .stats.terms div { background: var(--city); }
 .term-note { margin-top: 14px; max-width: 72ch; font-weight: 600; }
 .limits { max-width: 72ch; padding: 4px 0 6px 24px; }
 .limits p + * { margin-top: 8px; }
@@ -1066,6 +1067,7 @@ details.about-record { margin-top: 64px; }
   .differ td[data-city='Austin']::before { background: var(--pink); }
   .differ td[data-city='Midland']::before { background: #6cb8ff; }
   .differ td[data-city='Odessa']::before { background: #8fdc4a; }
+  .differ td[data-city='Houston']::before { background: #b9a2ff; }
   .years li { grid-template-columns: 1fr; gap: 10px; }
   .years b { font-size: 28px; width: fit-content; }
 }

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { called, describe, formatDate, fullName, kindOf, result, seatVote, standIn, heldBy, isAtLarge, type Official, type Vote } from '../lib/council'
+import { called, describe, formatDate, fullName, kindOf, result, seatVote, standIn, heldBy, isAtLarge, districtName, districtNumber, type Official, type Vote } from '../lib/council'
 import { MAPS } from '../lib/districts'
 import { LOOKUP } from '../lib/links'
 import { useShorter } from './Shorter'
@@ -17,7 +17,7 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
   const vote = votes.find((v) => v.id === id) ?? votes[0]
   const mayor = members.find((m) => m.seat === 'Mayor')!
   const citywide = members.filter((m) => m === mayor || isAtLarge(m))
-  const districts = shapes.map((d, i) => ({ ...d, number: i + 1, member: members.find((m) => m.seat.split(',')[0] === `District ${i + 1}`)! }))
+  const districts = shapes.map((d, i) => ({ ...d, number: i + 1, member: members.find((m) => districtNumber(m) === i + 1)!, name: districtName(votes[0].city, i + 1) }))
 
   return (
     <section aria-labelledby="where">
@@ -38,8 +38,8 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
               const kind = kindOf(seatVote(vote, d.member.id))
               const temp = standIn(vote, d.member.id)
               const label = temp
-                ? `District ${d.number}, held that day by ${temp.name}: ${describe(temp.vote).toLowerCase()}. Now ${d.member.name}`
-                : `District ${d.number}, ${d.member.name}: ${describe(vote.votes[d.member.id]).toLowerCase()}`
+                ? `District ${d.name}, held that day by ${temp.name}: ${describe(temp.vote).toLowerCase()}. Now ${d.member.name}`
+                : `District ${d.name}, ${d.member.name}: ${describe(vote.votes[d.member.id]).toLowerCase()}`
               return (
                 <g key={d.number} className={`${kind}${selected === d.member.id ? ' on' : ''}`} role="button" tabIndex={0} aria-label={label} aria-pressed={selected === d.member.id}
                   onClick={() => onSelect(d.member.id)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(d.member.id) } }}>
@@ -48,7 +48,7 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
                 </g>
               )
             })}
-            {districts.map((d) => <text key={d.number} className={kindOf(seatVote(vote, d.member.id))} x={d.x} y={d.y + 4} aria-hidden="true">{d.number}</text>)}
+            {districts.map((d) => <text key={d.number} className={kindOf(seatVote(vote, d.member.id))} x={d.x} y={d.y + 4} aria-hidden="true">{d.name}</text>)}
           </svg>
           <p className="mayor">
             {citywide.length > 1 ? `The mayor and ${citywide.length - 1 === 1 ? 'one member are' : `${citywide.length - 1} members are`} elected by the whole city, so there is no one district to color.` : 'The mayor is the only member elected by the whole city, so there is no one district to color.'} On this vote, {citywide.map((m, i) => <span key={m.id}>{i > 0 && (i === citywide.length - 1 ? ' and ' : ', ')}{fullName(m)} <strong>{describe(vote.votes[m.id]).toLowerCase()}</strong></span>)}.{' '}

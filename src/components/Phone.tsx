@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'
-import { cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtNumber, formatDate, fullName, headline, membersOf, result, seatLabel, seatVote, slug, type City, type Vote } from '../lib/council'
+import { cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtName, districtNumber, formatDate, fullName, headline, membersOf, result, seatLabel, seatVote, slug, type City, type Vote } from '../lib/council'
 import { LOOKUP } from '../lib/links'
 import { COMING } from '../lib/texas'
 import { usePlace } from '../lib/place'
@@ -61,7 +61,7 @@ export function PhoneHome({ surprise }: { surprise: (city: City | null) => void 
         <ul className="doors">
           <li className="own"><Link href={me ? `/members/${slug(me.id)}` : '/districts'}><span>{me ? fullName(me) : 'Who is my council member?'}<small>{me ? `Your council member, ${me.seat}` : 'Pick your district'}</small></span></Link></li>
           <li className="sky"><Link href="/decisions"><span>What did they vote on?<small>One vote at a time</small></span></Link></li>
-          <li><Link href="/power"><span>Who runs the city?<small>Hint: not the mayor alone</small></span></Link></li>
+          <li><Link href={city === 'Houston' ? '/power#houston' : '/power'}><span>Who runs the city?<small>{city === 'Houston' ? 'Hint: here, it’s the mayor' : 'Hint: not the mayor alone'}</small></span></Link></li>
         </ul>
         <button className="surprise" onClick={() => surprise(city)}>Surprise me</button>
       </div>
@@ -80,7 +80,7 @@ export function PhoneDistricts() {
     <div className={cityClass(city)}>
       <h1>{me ? 'Council members' : 'Tap your district'}</h1>
       <p className="tell">{me ? 'Tap anyone to see how they vote.' : 'This phone will remember it. You can look at everyone else after.'}</p>
-      <div className="numbers">{members.filter((m) => districtNumber(m)).map((m) => <button key={m.id} aria-pressed={m.id === member} onClick={() => go(m.id)}><span className="sr">District </span><b>{districtNumber(m)}</b> <span>{called(m.id)}{m.id === member && <small>Yours</small>}</span></button>)}</div>
+      <div className="numbers">{members.filter((m) => districtNumber(m)).map((m) => <button key={m.id} aria-pressed={m.id === member} onClick={() => go(m.id)}><span className="sr">District </span><b>{districtName(m.city, districtNumber(m))}</b> <span>{called(m.id)}{m.id === member && <small>Yours</small>}</span></button>)}</div>
       <ul className="doors">
         <li><Link href={`/members/${slug(mayor.id)}`}><span>{fullName(mayor)}<small>Elected by the whole city</small></span></Link></li>
         {members.filter(isAtLarge).map((m) => <li key={m.id}><Link href={`/members/${slug(m.id)}`}><span>{fullName(m)}<small>At-large, elected by the whole city</small></span></Link></li>)}

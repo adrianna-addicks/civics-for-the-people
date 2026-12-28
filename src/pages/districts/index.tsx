@@ -3,7 +3,7 @@ import { useRouter } from 'next/router'
 import { useEffect, useState } from 'react'
 import { PhoneDistricts } from '../../components/Phone'
 import { Layout } from '../../components/Layout'
-import { CITIES, cityClass, councilPath, isAtLarge, districtNumber, districtPath, fullName, membersOf, slug, type City } from '../../lib/council'
+import { CITIES, cityClass, councilPath, isAtLarge, districtName, districtNumber, districtPath, fullName, membersOf, slug, type City } from '../../lib/council'
 import { CitySwitch } from '../../components/PickCity'
 import { MAPS } from '../../lib/districts'
 import { usePlace } from '../../lib/place'
@@ -25,19 +25,19 @@ export default function Districts() {
   const choose = (c: City) => { setCity(c); remember(c); window.history.replaceState(window.history.state, '', councilPath(c)) }
   const members = membersOf(city), { box, districts } = MAPS[city]
   return (
-    <Layout title="Find your district" path="/districts" description="Council districts in San Antonio, Austin, Midland and Odessa: who holds each seat and how it voted." phone={<PhoneDistricts />}>
+    <Layout title="Find your district" path="/districts" description="Council districts in San Antonio, Austin, Houston, Midland and Odessa: who holds each seat and how it voted." phone={<PhoneDistricts />}>
       <h1>Find your district</h1>
       <p className="intro">Tap the map or pick a number. Not sure? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">Look up your address on the city’s site</a>, then come back.</p>
       <CitySwitch city={city} onPick={choose} />
       <div className={`pick ${cityClass(city)}`}>
         <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="img" aria-label={`Map of ${city}’s council districts. The list beside it has the same links.`}>
-          {districts.map((d, i) => <path key={i} d={d.shape} onClick={() => router.push(districtPath(city, i + 1))}><title>{`District ${i + 1}`}</title></path>)}
+          {districts.map((d, i) => <path key={i} d={d.shape} onClick={() => router.push(districtPath(city, i + 1))}><title>{`District ${districtName(city, i + 1)}`}</title></path>)}
           {districts.map((d, i) => <text key={i} x={d.x} y={d.y + 4}>{i + 1}</text>)}
         </svg>
         <ul className="seats">
           {members.map((m) => {
             const n = districtNumber(m)
-            return <li key={m.id}><Link href={n ? districtPath(city, n) : `/members/${slug(m.id)}`}><span className="n">{n || (isAtLarge(m) ? 'All' : 'Mayor')}</span><span>{m.seat === 'Mayor' ? m.name : fullName(m)}{isAtLarge(m) && <small> At-large</small>}</span></Link></li>
+            return <li key={m.id}><Link href={n ? districtPath(city, n) : `/members/${slug(m.id)}`}><span className="n">{n ? districtName(city, n) : (isAtLarge(m) ? 'All' : 'Mayor')}</span><span>{m.seat === 'Mayor' ? m.name : fullName(m)}{isAtLarge(m) && <small> At-large</small>}</span></Link></li>
           })}
         </ul>
       </div>

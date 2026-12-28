@@ -57,7 +57,7 @@ export default function Together() {
   const about = topic ? `votes on ${topic === '911 dispatch' ? topic : topic.toLowerCase()}` : 'votes'
 
   return (
-    <Layout title="Who votes together?" path="/together" className={`together ${cityClass(city)}`} description="Pick a council member in San Antonio, Austin, Midland or Odessa and see who usually votes the same way, who doesn’t, and which votes they split on.">
+    <Layout title="Who votes together?" path="/together" className={`together ${cityClass(city)}`} description="Pick a council member and see who usually votes the same way, who doesn’t, and which votes they split on.">
       <h1>Who votes together?</h1>
       <CitySwitch city={city} onPick={(c) => { start(c); remember(c); window.history.replaceState(window.history.state, '', window.location.pathname) }} />
 
