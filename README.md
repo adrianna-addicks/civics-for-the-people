@@ -17,6 +17,7 @@ Live site: https://www.civicsforthepeople.org
 | `/quiz` | Five real votes from either city, with both sides |
 | `/method` | How votes are chosen and checked, what words mean |
 | `/power` | Who holds power under each charter, and the history of each council (`src/lib/power.ts`) |
+| `/together` | Compare any two members: bars, a grid of every pair, and the web. `#castillo` opens a member, `#castillo+galvan` a pair |
 | `/more` | The phone menu. Phones (760px and under) get their own view: `src/components/Phone.tsx`, `src/styles/phone.css`, `src/lib/place.tsx` |
 | `/report` | How to report an error, by email |
 

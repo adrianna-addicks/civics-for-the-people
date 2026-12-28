@@ -21,17 +21,17 @@ const DOORS = [
 
 export default function Patterns() {
   return (
-    <Layout title="Voting patterns" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions back each other up, clash, or were chosen over something else, and what each city did after the vote." doors={DOORS} lead="Which council members usually vote the same way, and how one decision affects the next.">
+    <Layout title="How one vote leads to another" path="/patterns" image="/share-patterns.png" description="Which San Antonio and Austin council decisions back each other up, clash, or were chosen over something else, and what each city did after the vote." doors={DOORS} lead="Some decisions back each other up. Some clash. See how they connect and what the city did next.">
       <div className="band">
-        <h1><span className="slab">Who votes together?</span></h1>
-        <p className="intro">See which council members usually vote the same way, which ones rarely do, and how one decision affects the next.</p>
+        <h1><span className="slab">How one vote leads to another</span></h1>
+        <p className="intro">Some decisions back each other up. Some clash. See how they connect, what the city did next, and how the two cities compare.</p>
       </div>
 
       <section aria-labelledby="pattern">
         <h2 id="pattern">Who agrees, who doesn’t</h2>
         <p className="lede">Most council votes are unanimous, so those are left out. These counts come only from votes where at least one member disagreed.</p>
         <div className="two">{CITIES.map((c) => <Pattern key={c} city={c} />)}</div>
-        <p><Link href="/votes">See it on the maps</Link></p>
+        <p><Link href="/together">Compare any two members</Link></p>
       </section>
 
       <section aria-labelledby="pairs">

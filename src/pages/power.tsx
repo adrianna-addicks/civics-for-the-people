@@ -30,7 +30,7 @@ export default function Power() {
       ;(el ?? document.getElementById('history'))?.scrollIntoView()
     })
   }, [])
-  const { city: home } = usePlace()
+  const { city: home, setCity: remember } = usePlace()
   useEffect(() => { if (home && !/^#(history-|austin|san-antonio)/.test(window.location.hash)) setCity(home) }, [home])
   const openAll = () => document.querySelectorAll<HTMLDetailsElement>('details.era').forEach((d) => { d.open = true })
   useEffect(() => { window.addEventListener('beforeprint', openAll); return () => window.removeEventListener('beforeprint', openAll) }, [])
@@ -88,7 +88,7 @@ export default function Power() {
 
       <section aria-labelledby="history" className={cityClass(city)}>
         <h2 id="history">How each council changed over time</h2>
-        <div className="parts two" role="group" aria-label="City">{CITIES.map((c) => <button key={c} aria-pressed={city === c} onClick={() => { setCity(c); window.history.replaceState(null, '', `#history-${slug(c)}`) }}>{c}</button>)}</div>
+        <div className="parts two" role="group" aria-label="City">{CITIES.map((c) => <button key={c} aria-pressed={city === c} onClick={() => { setCity(c); remember(c); window.history.replaceState(null, '', `#history-${slug(c)}`) }}>{c}</button>)}</div>
         <p className="lede">Tap a time period to see what changed. <button className="link" onClick={openAll}>Open them all</button></p>
         {erasOf(city).map((e) => (
           <details key={e.id} id={e.id} className="era">

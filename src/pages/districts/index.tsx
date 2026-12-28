@@ -17,9 +17,9 @@ export default function Districts() {
     window.addEventListener('hashchange', read)
     return () => window.removeEventListener('hashchange', read)
   }, [])
-  const { city: home } = usePlace()
+  const { city: home, setCity: remember } = usePlace()
   useEffect(() => { if (home && !window.location.hash.includes('austin')) setCity(home) }, [home])
-  const choose = (c: City) => { setCity(c); window.history.replaceState(window.history.state, '', c === 'Austin' ? '#austin' : window.location.pathname) }
+  const choose = (c: City) => { setCity(c); remember(c); window.history.replaceState(window.history.state, '', c === 'Austin' ? '#austin' : window.location.pathname) }
   const members = membersOf(city), { box, districts } = MAPS[city]
   return (
     <Layout title="Find your district" path="/districts" description="The ten council districts in San Antonio and Austin: who holds each seat and how it voted." phone={<PhoneDistricts />}>

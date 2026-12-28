@@ -26,7 +26,7 @@ export default function Votes() {
   const [view, setView] = useState<View>('map')
   const [part, setPart] = useState<Part>('know')
 
-  const { city: home } = usePlace()
+  const { city: home, setCity: remember } = usePlace()
   useEffect(() => { if (home && !window.location.hash) { setCity(home); setSelected(null); setVote(null) } }, [home])
 
   // Addresses: #austin, #austin-alike, #<vote id>, #member-<name>
@@ -50,7 +50,7 @@ export default function Votes() {
   }, [])
 
   const address = (hash: string) => window.history.replaceState(null, '', `#${hash}`)
-  const choose = (c: City) => { setCity(c); setSelected(null); setVote(null); address(`${slug(c)}-${view}`) }
+  const choose = (c: City) => { setCity(c); remember(c); setSelected(null); setVote(null); address(`${slug(c)}-${view}`) }
   // Changing the view starts it from the top.
   const show = (w: View, hash = `${slug(city)}-${w}`) => {
     setView(w)

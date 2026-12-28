@@ -31,7 +31,7 @@ export default function Decision({ id }: { id: string }) {
     <Layout title={headline(vote) === vote.title ? vote.title : `${headline(vote)}: ${vote.title}`} path={`/decisions/${id}`} description={`${vote.description} ${result(vote)}, ${formatDate(vote.date)}. Who voted for it, why, and what happened next.`} phone={<PhoneVote vote={vote} />}>
       <div className="band story-top">
         <div>
-          <p className="crumb"><Link href="/decisions">Decisions</Link> <CityName city={vote.city} /> <span>{formatDate(vote.date)}</span></p>
+          <p className="crumb"><Link href="/decisions">All votes</Link> <CityName city={vote.city} /> <span>{formatDate(vote.date)}</span></p>
           <h1><span className="slab">{headline(vote)}</span></h1>
           <p className="plainly">{vote.title}</p>
           <p className="intro">{vote.description}</p>

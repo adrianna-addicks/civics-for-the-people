@@ -8,7 +8,19 @@ import { PhoneBar, PhoneTabs } from './Phone'
 export const SITE = 'https://www.civicsforthepeople.org'
 export const EMAIL = 'hello@civicsforthepeople.org'
 
-const NAV = [['/districts', 'Districts'], ['/decisions', 'Decisions'], ['/votes', 'Vote maps'], ['/patterns', 'Patterns'], ['/power', 'Who runs it'], ['/quiz', 'Quiz'], ['/method', 'How we know']]
+/** The same five choices everywhere, in words that say what is inside. `also` lists pages that belong under each one. */
+const NAV: { href: string; label: string; ask: string; says: string; also: string[] }[] = [
+  { href: '/districts', label: 'Your member', ask: 'Who is my council member?', says: 'Find your district and how they vote', also: ['/members'] },
+  { href: '/decisions', label: 'The votes', ask: 'What did they vote on?', says: 'Every decision where members disagreed', also: [] },
+  { href: '/together', label: 'Who votes together', ask: 'Who votes together?', says: 'Compare any two members', also: [] },
+  { href: '/power', label: 'Who runs the city', ask: 'Who runs the city?', says: 'Hint: not the mayor alone', also: [] },
+  { href: '/more', label: 'More', ask: 'More', says: '', also: ['/votes', '/patterns', '/quiz', '/method', '/report'] },
+]
+
+/** Big plain choices for the computer pages. `not` leaves out the page you are on. */
+export function Doors({ not }: { not?: string }) {
+  return <ul className="doors in-row">{NAV.filter((n) => n.href !== '/more' && n.href !== not).map((n) => <li key={n.href}><Link href={n.href}><span>{n.ask}<small>{n.says}</small></span></Link></li>)}</ul>
+}
 
 interface Props { title: string; description: string; path: string; image?: string; children: ReactNode; className?: string
   /** What a phone shows first. The computer page is one tap away at #full. */
@@ -46,6 +58,7 @@ export function Layout({ title, description, path, image = '/share.png', childre
 
   const mode = !short ? undefined : !open ? 'short' : open === 'full' ? 'full' : 'one'
   const next = doors && doors[doors.findIndex((d) => d.id === open) + 1]
+  const here = NAV.find((n) => [n.href, ...n.also].some((h) => at === h || at.startsWith(`${h}/`)))
   const full = path === '/' ? title : `${title} | Civics for the People`
   return (
     <>
@@ -67,7 +80,7 @@ export function Layout({ title, description, path, image = '/share.png', childre
       <div className={path === '/' ? 'masthead cover-top' : 'masthead'}><div className="masthead-in">
         <Link href="/" className="wordmark"><span>Civics</span> <span className="scrawl">for the People</span></Link>
         <nav aria-label="Main">
-          {NAV.map(([href, label]) => <Link key={href} href={href} aria-current={at === href || at.startsWith(`${href}/`) ? 'page' : undefined}>{label}</Link>)}
+          {NAV.map((n) => <Link key={n.href} href={n.href} aria-current={n === here ? 'page' : undefined}>{n.label}</Link>)}
         </nav>
       </div></div>
       {short && mode === 'short' && (
@@ -78,6 +91,7 @@ export function Layout({ title, description, path, image = '/share.png', childre
       {short && mode !== 'short' && <p className="phone-back"><a href="#start">Back</a></p>}
       <main id="main" ref={main} className={className} data-phone={mode}>{children}</main>
       {mode === 'one' && <p className="phone-next">{next && doors!.some((d) => d.id === open) ? <a href={`#${next.id}`}>Next: {next.name}</a> : <a href="#start">{doors ? 'Back to the list' : 'Back to the short version'}</a>}</p>}
+      {path !== '/' && path !== '/more' && <aside className="keep-going" aria-labelledby="keep-going"><h2 id="keep-going">Where to next?</h2><Doors not={here?.href} /></aside>}
       <footer><div className="footer-in">
         <p>Run by Adrianna Addicks, a San Antonio resident. Records updated {formatDate(data.asOf)}.</p>
         <p><Link href="/method">How we know</Link> <Link href="/report">Report an error</Link></p>

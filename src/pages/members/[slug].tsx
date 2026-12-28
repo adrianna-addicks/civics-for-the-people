@@ -55,6 +55,7 @@ export default function Member({ id }: { id: string }) {
 
       <section aria-labelledby="alike">
         <h2 id="alike">Who voted the same way</h2>
+        <p><Link href={`/together#${slug(id)}`} className="primary">See it as a graph</Link></p>
         <p className="lede">A percentage means little without the number behind it. Several of these votes came from the same meeting, so they are not separate proof.</p>
         <table className="alike">
           <thead><tr><th scope="col">Member</th><th scope="col">Same vote</th><th scope="col">Out of</th><th scope="col">Meetings</th><th scope="col">How much to trust it</th></tr></thead>

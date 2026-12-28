@@ -6,7 +6,7 @@ import { Sticker } from '../components/Cover'
 import { Deck } from '../components/Deck'
 import { DecisionRow } from '../components/DecisionRow'
 import { PhoneHome } from '../components/Phone'
-import { Layout } from '../components/Layout'
+import { Doors, Layout } from '../components/Layout'
 import { Maps } from '../components/Maps'
 import { PairCard } from '../components/PairCard'
 import { byCity, called, CITIES, cityClass, data, outvoted, slug, type Vote } from '../lib/council'
@@ -46,7 +46,8 @@ export default function Home() {
           <h1><span>Oh, you just stumbled in?</span> <span>You’re here now.</span> <span>Might as well learn something.</span></h1>
           <figure><Link href="/votes#austin" aria-label="See Austin’s vote maps"><Sticker city="Austin" /><span className="map-name">Austin</span></Link></figure>
         </div>
-        <h2><Link href="/patterns"><span className="say yes">Yes.</span> <span className="say no">No.</span> <span className="say what">Wait,&nbsp;What?</span></Link></h2>
+        <h2><Link href="/together"><span className="say yes">Yes.</span> <span className="say no">No.</span> <span className="say what">Wait,&nbsp;What?</span></Link></h2>
+        <div className="cover-doors"><p>What do you want to know?</p><Doors /></div>
         <div className="cover-foot">
           <ul className="two-cities">
             {CITIES.map((c) => (
@@ -54,7 +55,7 @@ export default function Home() {
             ))}
           </ul>
           <p>You live here. Know your local politics. {data.votes.length} council votes from two cities, right at your fingertips: who said yes, who said no, and how one decision affects the next.</p>
-          <p className="go"><Link href="/decisions" className="primary" onClick={surprise}>Surprise me</Link><Link href="/patterns">See the patterns</Link><Link href="/districts">Find your district</Link></p>
+          <p className="go"><Link href="/decisions" className="primary" onClick={surprise}>Surprise me</Link><Link href="/quiz">Take the quiz</Link></p>
         </div>
       </div>
 

@@ -1,8 +1,9 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { byCity, called, CITIES, cityClass, districtNumber, districtPath, fullName, membersOf, slug, type City } from '../lib/council'
 import { MAPS } from '../lib/districts'
+import { usePlace } from '../lib/place'
 import { CityName } from './CityName'
 import { links, Ring } from './Threads'
 
@@ -12,6 +13,8 @@ const AT_LEAST = 80
 export function Maps() {
   const router = useRouter()
   const [city, setCity] = useState<City>('San Antonio')
+  const { city: home, setCity: remember } = usePlace()
+  useEffect(() => { if (home) setCity(home) }, [home])
   const members = membersOf(city), votes = byCity(city), { box, districts } = MAPS[city]
   const [near, setNear] = useState<number | null>(null)
   const [who, setWho] = useState<string | null>(null)
@@ -20,7 +23,7 @@ export function Maps() {
   return (
     <>
     <div className="switch" role="group" aria-label="City">
-      {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => { setCity(c); setWho(null); setNear(null) }}>{c}</button>)}
+      {CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === city} onClick={() => { setCity(c); remember(c); setWho(null); setNear(null) }}>{c}</button>)}
     </div>
     <div className={`maps ${cityClass(city)}`}>
       <div className="panel">
@@ -50,7 +53,7 @@ export function Maps() {
         </p>
         <Ring members={members} votes={votes} threshold={AT_LEAST} selected={who} onSelect={setWho} />
         <p className="note">From {votes.length} votes where members disagreed. Names sit in district order. Voting alike does not show that members worked together.</p>
-        <p><Link href={`/votes#${slug(city)}-alike`}>Change the issue or the percentage</Link></p>
+        <p><Link href={who ? `/together#${slug(who)}` : '/together'}>Compare any two members</Link></p>
       </div>
     </div>
     </>

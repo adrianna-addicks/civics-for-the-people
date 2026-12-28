@@ -165,7 +165,7 @@ export function PhoneMember({ id }: { id: string }) {
       <h2>Every vote on file</h2>
       {subjects.map((s) => { const of = votes.filter((v) => (v.topic ?? 'Other') === s); return <details key={s}><summary>{s} ({of.length})</summary><ul className="entries">{of.map((v) => <MemberVote key={v.id} vote={v} id={id} />)}</ul></details> })}
       <ul className="doors">
-        <li><a href="#alike"><span>Who votes the same way?<small>Compared with every other member</small></span></a></li>
+        <li><Link href={`/together#${slug(id)}`}><span>Who votes the same way?<small>Compared with every other member</small></span></Link></li>
         <li><Link href="/districts"><span>{id === member ? 'Change my district' : 'Find my own member'}</span></Link></li>
       </ul>
       <p className="whole"><a href="#full">See everything on one page</a></p>
