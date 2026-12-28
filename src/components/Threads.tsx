@@ -44,10 +44,12 @@ export function Ring({ members, votes, threshold, selected, onSelect }: Props & 
       })}
       {members.map((m) => {
         const p = at[m.id]
-        const words = m.id.includes('-') ? m.id.split(/(?<=-)/) : called(m.id).split(' ')
+        // On a big council the names by the bottom sit on one line, a little lower, to stay clear of the next dot.
+        const low = Math.abs(p.cos) > 0.15 && Math.abs(p.cos) < 0.2 && p.sin > 0
+        const words = low ? [called(m.id)] : m.id.includes('-') ? m.id.split(/(?<=-)/) : called(m.id).split(' ')
         const anchor = p.cos > 0.15 ? 'start' : p.cos < -0.15 ? 'end' : 'middle'
         const x = anchor === 'middle' ? 0 : Math.sign(p.cos) * 23
-        const top = anchor === 'middle' ? (p.sin < 0 ? -30 - (words.length - 1) * 20 : 42) : 6 - (words.length - 1) * 10
+        const top = anchor === 'middle' ? (p.sin < 0 ? -30 - (words.length - 1) * 20 : 42) : low ? 20 : 6 - (words.length - 1) * 10
         const toggle = () => onSelect(selected === m.id ? null : m.id)
         return (
           <g key={m.id} transform={`translate(${p.x} ${p.y})`} role="button" tabIndex={0} aria-label={`${fullName(m)}, ${seatLabel(m)}`}
