@@ -18,6 +18,9 @@ const KIND: Record<string, string> = {
   Amendment: 'An amendment changes a proposal before the final vote. It is not the final vote.',
   Resolution: 'A resolution states a position or directs staff. It does not write a law.',
   Ordinance: 'An ordinance is a local law or a formal approval, such as a budget or a purchase.',
+  Variance: 'A variance is permission to skip a city rule in one case.',
+  'Conditional use permit': 'This kind of permit allows something the zoning does not, with conditions.',
+  Rezoning: 'Zoning decides what can be built or opened on a piece of land.',
   Censure: 'A censure is a formal reprimand. It does not remove anyone from office.',
 }
 
@@ -25,7 +28,8 @@ export default function Decision({ id }: { id: string }) {
   const vote = data.votes.find((v) => v.id === id) as Vote
   const members = membersOf(vote.city)
   const same = data.votes.filter((v) => v.city === vote.city && v.date === vote.date && v.topic === vote.topic && v.id !== id)
-  const away = members.filter((m) => !['yes', 'no', 'abstain'].includes(vote.votes[m.id]) && !standIn(vote, m.id) && vote.votes[m.id] !== 'before')
+  const away = members.filter((m) => !['yes', 'no', 'abstain'].includes(vote.votes[m.id]) && !standIn(vote, m.id) && vote.votes[m.id] !== 'before' && vote.votes[m.id] !== 'unrecorded')
+  const blank = members.filter((m) => vote.votes[m.id] === 'unrecorded')
   const e = evidenceOf(vote)
   return (
     <Layout title={headline(vote) === vote.title ? vote.title : `${headline(vote)}: ${vote.title}`} path={`/decisions/${id}`} description={`${vote.description} ${result(vote)}, ${formatDate(vote.date)}. Who voted for it, why, and what happened next.`} phone={<PhoneVote vote={vote} />}>
@@ -45,6 +49,7 @@ export default function Decision({ id }: { id: string }) {
         <div className="stage"><Paddles vote={vote} members={members} /></div>
         {heldBy(vote).map((s) => <p key={s}>{s}</p>)}
         {away.length > 0 && <p>Did not vote: {away.map((m) => `${called(m.id)} (${vote.votes[m.id]})`).join(', ')}. That is not a no vote.{away.some((m) => vote.votes[m.id] === 'recused') && ' Recused means a member stepped aside from the vote, usually because of a conflict of interest.'}</p>}
+        {blank.length > 0 && <p>Not recorded: {blank.map((m) => called(m.id)).join(', ')}. The minutes do not say whether or how {blank.length === 1 ? 'this person' : 'these people'} voted.</p>}
         {vote.note && <p>{vote.note}</p>}
         <Reasons vote={vote} members={members} />
       </section>

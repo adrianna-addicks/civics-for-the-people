@@ -94,7 +94,7 @@ export const EVERYONE: Record<Timed, Source[]> = {
 const CANVASS = s('Austin council transcript, official 2026 vote count', 'https://services.austintexas.gov/edims/document.cfm?id=485664')
 export const DIFFER_SOURCES = [CODE, STAFF, ATX2, ATX5, ATX, AUG26, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
 export const SHELVED = s('Community Impact, Oct. 2026', 'https://communityimpact.com/east-austin/election/what-austin-voters-need-to-know-about-10-ballot-propositions-from-bonds-to-charter-changes/')
-export const CHARTERS: Record<City, string> = { Houston: 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH', Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
+export const CHARTERS: Record<City, string> = { Houston: 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH', McAllen: 'https://ecode360.com/43386347', Brownsville: 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH', Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
 
 /** Timelines are grouped so nobody faces one long scroll. Each era starts at the year given. */
 export const ERAS: Record<Timed, { from: string; start?: string; to: string; name: string }[]> = {
@@ -151,6 +151,29 @@ export const HOUSTON: { group: string; rows: [question: string, answer: string][
     ['How long can someone serve?', 'Two four-year terms in the same office. Part of someone else’s term counts only if it is at least half.'],
     ['Can voters remove a member early?', 'Yes, with enough signatures. The number is 25% of the votes cast in the last mayor’s race, counted in that member’s district or citywide.'],
     ['Who watches the money?', 'A city controller, elected separately by the whole city.'],
+  ] },
+]
+
+export const VALLEY_SOURCES = [s('McAllen city charter, Article 3', 'https://ecode360.com/43386347'), s('City of McAllen, City Commission', 'https://mcallen.net/departments/commission'), s('Brownsville charter, Article V', 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH_ARTVADPR_S19INCO'), s('Brownsville draft minutes, Nov. 17, 2026, official vote count', 'https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6471,plainText=false)')]
+/** McAllen and Brownsville, side by side. Both call council members commissioners. */
+export const VALLEY: { group: string; rows: [question: string, mcallen: string, brownsville: string][] }[] = [
+  { group: 'Your district and your vote', rows: [
+    ['Who sits on the commission?', 'A mayor and six district commissioners.', 'A mayor, four district commissioners, and two elected by the whole city.'],
+    ['How does someone win?', 'It takes more than half the votes. If no one gets that, there is a runoff.', 'It takes more than half the votes. If no one gets that, there is a runoff.'],
+    ['How long can someone serve?', 'Three four-year terms as a commissioner and three as mayor. Finishing someone else’s term does not count.', 'Two four-year terms as a commissioner and two as mayor, over a lifetime.'],
+    ['Can voters remove a member early?', 'Yes, since November 2024. It takes signatures from 10% of the voters in that commissioner’s district.', 'Yes, with signatures from 10% of the city’s voters.'],
+    ['Can voters pass their own city law?', 'Yes, since November 2024. They can collect signatures to put one on the ballot.', 'Yes, since November 2026. It takes signatures from 10% of voters.'],
+  ] },
+  { group: 'The mayor', rows: [
+    ['Does the mayor vote?', 'The mayor can vote on everything, but often does not appear in the vote count.', 'Yes, once, like everyone else.'],
+    ['Can the mayor veto?', 'Yes. Three-fourths of the commissioners can override it. McAllen is the only city here where the mayor has this power.', 'The charter does not give the mayor a veto.'],
+    ['What does the job pay?', '$600 a year. Commissioners get $5 a meeting, for up to two meetings a month.', '$40,000 a year, and $25,000 for commissioners. In November 2026, voters raised it to $62,500 and $50,000, but only for people elected later.'],
+  ] },
+  { group: 'Running the city', rows: [
+    ['Who hires the city manager?', 'The commission. It can fire the officials it appoints at any time, without giving a reason.', 'The commission. It takes a majority vote and 30 days’ notice to remove one.'],
+    ['Who picks the city attorney?', 'The commission. It also picks the police and fire chiefs.', 'The commission. The city manager picks the rest of the staff.'],
+    ['How many votes does it take to pass something?', 'More than half of the members there and voting. Going against the planning board on zoning usually takes six of seven.', 'A new law or resolution takes four of seven, no matter how many show up. Other items take more than half of those there.'],
+    ['Who can call a special meeting?', 'The charter leaves this to the commission.', 'The mayor, the city manager or any two commissioners.'],
   ] },
 ]
 

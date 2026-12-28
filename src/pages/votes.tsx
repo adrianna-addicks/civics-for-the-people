@@ -13,6 +13,8 @@ const PICKED: Record<City, string> = {
   'San Antonio': 'Every vote with at least one no since Mayor Jones took office in June 2025 is here, whatever the subject, as far as the city has posted its records. That is about 80 of roughly 1,450 recorded votes.',
   Austin: 'Every vote with at least one no in council’s posted minutes from January 2025 to November 19, 2026 is here, whatever the subject. That is about 180 of roughly 3,300 recorded votes.',
   Houston: 'Every vote with at least one no in council’s posted minutes from January 2, 2024, when Mayor Whitmire’s council took office, to December 9, 2026 is here, whatever the subject. That is about 100 of roughly 5,700 recorded votes. Votes on changes to the yearly budget and building plan are missing, because the minutes do not say who voted which way.',
+  McAllen: 'Every vote with at least one no in the commission’s posted minutes from January 8, 2024 to November 9, 2026 is here, whatever the subject. That is about 35 of roughly 900 recorded votes. The minutes often do not say how the mayor voted, so some votes are marked “not recorded.”',
+  Brownsville: 'Every vote with at least one no in the commission’s posted minutes from January 2, 2024 to November 17, 2026 is here, whatever the subject. That is about 35 of roughly 1,000 recorded votes.',
   Midland: 'Every vote with at least one no in council’s posted minutes from January 14, 2025 to October 27, 2026 is here, whatever the subject. That is about 36 of roughly 700 recorded votes.',
   Odessa: 'Every vote with at least one no in council’s posted minutes from November 26, 2024, when Mayor Hendrick’s council began meeting, to November 24, 2026 is here, whatever the subject. That is 19 of roughly 770 recorded votes.',
 }

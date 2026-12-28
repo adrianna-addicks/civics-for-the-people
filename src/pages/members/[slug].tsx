@@ -20,14 +20,14 @@ export default function Member({ id }: { id: string }) {
   const topics = [...topicsOf(votes), ...(votes.some((v) => !v.topic) ? ['Other'] : [])]
   const pairs = membersOf(m.city).filter((o) => o.id !== id).map((o) => ({ o, ...sharedVotes(id, o.id, votes) })).filter((p) => p.shared > 0).sort((a, b) => b.same / b.shared - a.same / a.shared || b.shared - a.shared)
   const d = districtNumber(m)
-  const counts: [string, number][] = [['Voted yes', n('yes')], ['Voted no', n('no')], ['Abstained', n('abstain')], ['Recused', n('recused')], ['On leave', n('on leave')], ['Absent', n('absent')], ['Seat held by someone else', notSeated], ['Seat empty, not on council yet', n('before')]]
+  const counts: [string, number][] = [['Voted yes', n('yes')], ['Voted no', n('no')], ['Abstained', n('abstain')], ['Recused', n('recused')], ['On leave', n('on leave')], ['Absent', n('absent')], ['Vote not recorded', n('unrecorded')], ['Seat held by someone else', notSeated], ['Seat empty, not on council yet', n('before')]]
   return (
     <Layout title={fullName(m)} path={`/members/${slug(id)}`} description={`How ${fullName(m)} voted when ${m.city} council members disagreed, what they said, and where to check it.`} phone={<PhoneMember id={id} />}>
       <div className="band plate">
         <div>
           <p className="crumb"><Link className="all-members" href={councilPath(m.city)}>All council members</Link> <CityName city={m.city} /> <span>{seatLabel(m)}</span></p>
           <h1>{fullName(m)}</h1>
-          <p className="intro">Took part in {took} of {votes.length} {m.city} votes where members disagreed, from {meetings(votes)} meetings.{d > 0 && <> <Link href={districtPath(m.city, d)}>See District {districtName(m.city, d)}</Link></>}</p>
+          <p className="intro">Took part in {took} of {votes.length} {m.city} votes where members disagreed, from {meetings(votes)} meetings.{n('unrecorded') > 0 && ` The minutes do not say how this seat voted on ${n('unrecorded')} more.`}{d > 0 && <> <Link href={districtPath(m.city, d)}>See District {districtName(m.city, d)}</Link></>}</p>
         </div>
         <Card member={m} link={false} />
       </div>

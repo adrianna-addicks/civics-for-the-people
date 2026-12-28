@@ -25,7 +25,7 @@ export default function Districts() {
   const choose = (c: City) => { setCity(c); remember(c); window.history.replaceState(window.history.state, '', councilPath(c)) }
   const members = membersOf(city), { box, districts } = MAPS[city]
   return (
-    <Layout title="Find your district" path="/districts" description="Council districts in San Antonio, Austin, Houston, Midland and Odessa: who holds each seat and how it voted." phone={<PhoneDistricts />}>
+    <Layout title="Find your district" path="/districts" description="Council districts in San Antonio, Austin, Houston, McAllen, Brownsville, Midland and Odessa: who holds each seat and how it voted." phone={<PhoneDistricts />}>
       <h1>Find your district</h1>
       <p className="intro">Tap the map or pick a number. Not sure? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">Look up your address on the city’s site</a>, then come back.</p>
       <CitySwitch city={city} onPick={choose} />

@@ -12,8 +12,14 @@ for (const vote of data.votes) {
 
   // Tallies include anyone who held a seat that day but is not on the roster now.
   const cast = [...Object.values(vote.votes), vote.temporary?.vote, ...(vote.former ?? []).map((f) => f.vote)]
-  for (const key of ['yes', 'no', 'abstain'])
-    if (vote.tally[key] !== cast.filter((v) => v === key).length) errors.push(`${vote.id}: roll call does not match the tally for ${key}`)
+  // Some minutes give a count without naming everyone. Those blanks can make up the difference, never the other way round.
+  const blank = cast.filter((v) => v === 'unrecorded').length
+  let short = 0
+  for (const key of ['yes', 'no', 'abstain']) {
+    const gap = vote.tally[key] - cast.filter((v) => v === key).length
+    short += Math.max(gap, 0)
+    if (gap < 0 || short > blank) errors.push(`${vote.id}: roll call does not match the tally for ${key}`)
+  }
   if (!vote.short) errors.push(`${vote.id}: no short title`)
   for (const s of vote.said) if (!roster.includes(s.who) || !s.source?.url) errors.push(`${vote.id}: statement from ${s.who} is not attributable`)
   if (!vote.sources.length) errors.push(`${vote.id}: no source`)
@@ -21,7 +27,7 @@ for (const vote of data.votes) {
 
 // Every decision named on the Patterns page has to exist, in the right city.
 const links = readFileSync(new URL('../src/lib/links-between.ts', import.meta.url), 'utf8')
-for (const [id] of links.matchAll(/\b(sa|au|hou|mi|od)-\d{4}-\d\d-\d\d-[a-z0-9-]+/g)) if (!data.votes.some((v) => v.id === id)) errors.push(`links-between.ts: no vote ${id}`)
+for (const [id] of links.matchAll(/\b(sa|au|hou|mc|bv|mi|od)-\d{4}-\d\d-\d\d-[a-z0-9-]+/g)) if (!data.votes.some((v) => v.id === id)) errors.push(`links-between.ts: no vote ${id}`)
 
 if (errors.length) {
   console.error(errors.join('\n'))

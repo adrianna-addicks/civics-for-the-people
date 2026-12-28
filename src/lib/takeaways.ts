@@ -16,6 +16,20 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
     ['hou-2026-04-08-ice', 'Limits on police and ICE', 'limiting how long police hold people for ICE'],
     ['hou-2026-06-10-budget', '2027 budget and trash fee', 'the 2027 budget and trash fee'],
   ],
+  McAllen: [
+    ['mc-2024-09-09-buddyowens', 'Business zoning on Buddy Owens', 'allowing business and homes on Buddy Owens Boulevard'],
+    ['mc-2024-09-23-shelter', 'Animal shelter architects', 'hiring architects for a new animal shelter'],
+    ['mc-2025-02-10-taxcredits', 'Affordable housing support', 'backing three affordable housing projects'],
+    ['mc-2026-02-23-downtown', 'Downtown rezoning', 'rezoning downtown under the new city code'],
+    ['mc-2026-07-13-savannah', 'Bar near a school', 'allowing a bar near a school on Savannah Avenue'],
+  ],
+  Brownsville: [
+    ['bv-2024-08-20-busfare', 'Higher bus fares', 'raising city bus fares'],
+    ['bv-2024-08-20-campaign', 'Campaign money limits', 'limiting campaign money in city races'],
+    ['bv-2026-01-20-speech2', 'Public comment rules', 'the new rules for speaking at city meetings'],
+    ['bv-2026-04-07-neale3', 'Neale House agreement', 'the deal to restore and run the Neale House'],
+    ['bv-2026-11-17-carlton', 'Duplexes on Carlton Drive', 'allowing duplexes on Carlton Drive'],
+  ],
   Midland: [
     ['mi-2025-08-26-misd', 'Roads and drainage at new high schools', 'helping pay for roads and drainage at two new high schools'],
     ['mi-2026-01-27-drainage', 'Higher drainage fees', 'raising drainage fees'],
@@ -39,7 +53,7 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
   ],
 }
 
-const ABOUT: Record<string, string> = { Arena: 'the arena', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats' }
+const ABOUT: Record<string, string> = { Arena: 'the arena', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats', 'Business rules': 'business rules' }
 const list = (n: string[]) => (n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} and ${n[n.length - 1]}`)
 const times = (n: number) => (n === 1 ? 'once' : n === 2 ? 'twice' : `${n} times`)
 
@@ -81,7 +95,7 @@ export function takeaways(id: string): { points: Point[]; stands: Stand[]; facts
     ? { lead: `Stood alone ${times(alone.length)}.`, rest: 'No one else voted the same way on:', votes: alone }
     : { lead: 'Never stood alone.', rest: `Someone else always voted the same way as ${name}.` })
 
-  const stands = BIG[me.city].map(([v, title, about]) => { const vote = votes.find((x) => x.id === v)!; const p = vote.votes[id]; return { word: p === 'yes' ? 'Yes' : p === 'no' ? 'No' : describe(p), link: p === 'recused' ? 'from' : p === 'on leave' || p === 'absent' || p === 'before' ? 'for' : 'on', title, about, why: vote.said.find((s) => s.who === id)?.text ?? null, vote } })
+  const stands = BIG[me.city].map(([v, title, about]) => { const vote = votes.find((x) => x.id === v)!; const p = vote.votes[id]; return { word: p === 'yes' ? 'Yes' : p === 'no' ? 'No' : describe(p), link: p === 'recused' ? 'from' : p === 'on leave' || p === 'absent' || p === 'before' || p === 'unrecorded' ? 'for' : 'on', title, about, why: vote.said.find((s) => s.who === id)?.text ?? null, vote } })
   const few = 'Too few votes so far to compare'
   const most = pairs.length ? say(at(Math.max(...pairs.map(rate)))) : few, least = pairs.length ? say(at(Math.min(...pairs.map(rate)))) : few
   const first = (s: string) => s[0].toUpperCase() + s.slice(1)

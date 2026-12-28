@@ -4,6 +4,11 @@ import type { City, Source } from './council'
 export interface Term { before: string; since: string; term: string; ends: string; left: string; note: string; unsure?: boolean; sources: Source[] }
 const s = (label: string, url: string): Source => ({ label, url })
 
+const MCAL = s('City of McAllen, list of elected officials', "https://mcallen.net/docs/default-source/city-secretary/reports/current-elected-official's-list--on-web.pdf?sfvrsn=8")
+const MCAC = s('McAllen charter, Article 3, Section 9', 'https://ecode360.com/43386347')
+const MC25 = s('The Monitor, Feb. 2025', 'https://myrgv.com/featured/2025/02/20/candidates-set-for-mcallen-municipal-election/')
+const BROC = s('Brownsville charter, Article V', 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH_ARTVADPR_S19INCO')
+const bro = (page: string) => s('City of Brownsville biography', `https://www.brownsvilletx.gov/${page}`)
 const TPR25 = s('Texas Public Radio, April 2025', 'https://www.tpr.org/government-politics/2025-04-01/may-2025-election-san-antonio-city-council')
 const SAR = s('San Antonio Report, 2026', 'https://sanantonioreport.org/san-antonio-city-council-fundraising-stalls-donor-limits-reconsidered/')
 const KUT24 = s('KUT, Oct. 2024', 'https://www.kut.org/austin/2024-10-10/austin-tx-city-council-candidates-2024-election')
@@ -74,6 +79,22 @@ export const TERMS: Record<string, Term> = {
   Salinas: { before: 'Trial attorney.', since: 'Jan. 2026', term: 'Finishing another member’s', ends: 'Jan. 2028', left: 'Unclear', unsure: true, note: 'It’s unclear if one more term is allowed or two. The charter counts a term if someone serves at least half of it. Salinas took office January 6, 2026, days after the halfway point.', sources: [houb('4'), s('Ballotpedia', 'https://ballotpedia.org/Alejandra_Salinas'), HOUC] },
   Alcorn: { ...hou2, before: 'Longtime City Hall staff member who worked on budgets and flood recovery.', sources: [houb('5'), HOU20, HOUC] },
 
+  Villalobos: { before: 'Attorney. City commissioner for three years before becoming mayor.', since: 'June 2021', term: 'Second', ends: 'May 2029', left: '1', note: 'Can run for one more four-year term. Time as a commissioner does not count toward the limit for mayor.', sources: [s('McAllen Chamber of Commerce, 2021', 'https://mcallenchamber.com/news/people-you-should-know-mayor-javier-villalobos-city-commissioner-district-1-tony-aguirre-city-commissioner-district-6-pepe-cabeza-de-vaca/'), MCAL, MCAC] },
+  Aguirre: { before: 'Business owner. Served about 27 years on the city’s public utility board.', since: '2021', term: 'Second', ends: 'May 2029', left: '1', note: 'Can run for one more four-year term.', sources: [s('McAllen Chamber of Commerce, 2021', 'https://mcallenchamber.com/news/people-you-should-know-mayor-javier-villalobos-city-commissioner-district-1-tony-aguirre-city-commissioner-district-6-pepe-cabeza-de-vaca/'), MC25, MCAL, MCAC] },
+  Zamora: { before: 'Prosecutor for the Hidalgo County District Attorney for 23 years. Part owner of Zamora’s Restaurant.', since: '2017', term: 'Third', ends: 'May 2029', left: '0', note: 'In the third term, which is the limit for commissioners.', sources: [s('The Monitor, Jan. 2021', 'https://myrgv.com/local-news/2021/01/25/mcallen-district-2-commissioner-to-seek-reelection/'), MCAL, MCAC] },
+  Rios: { before: 'Educator for 33 years, most of them as a La Joya ISD administrator, then a real estate agent.', since: 'May 2025', term: 'First', ends: 'May 2029', left: '2', note: 'Can run for two more four-year terms.', sources: [MC25, MCAL, MCAC] },
+  'Rudy Castillo': { before: 'Business owner. His companies include a used clothing store and a western boot shop.', since: 'March 2022', term: 'First full', ends: 'May 2027', left: '2', note: 'Can run for two more four-year terms. First won a special election to finish another member’s term, which does not count toward the limit.', sources: [s('McAllen Chamber of Commerce, 2023', 'https://mcallenchamber.com/news/mcallen-chamber-medc-to-host-city-commissioner-panel/'), s('The Monitor, March 2022', 'https://myrgv.com/local-news/2022/03/15/new-district-4-mcallen-commissioner-takes-office/'), MCAL, MCAC] },
+  Fallek: { before: 'Attorney and real estate developer. Former chair of the city’s planning board.', since: 'May 2026', term: 'Finishing another member’s', ends: 'May 2027', left: '3', note: 'Won a special election for the seat Seby Haddad left. Finishing someone else’s term does not count toward the limit, so three full terms are still allowed.', sources: [s('The Monitor, May 2026', 'https://myrgv.com/local-news/2026/05/09/fallek-set-to-inherit-mcallens-most-watched-district/'), s('The Monitor, Jan. 2021', 'https://myrgv.com/local-news/2021/01/16/mcallen-mayoral-race-begins-to-crowd/'), MCAL, MCAC] },
+  'Cabeza de Vaca': { before: 'Assistant chief of staff for a Hidalgo County commissioner.', since: '2021', term: 'First full', ends: 'May 2027', left: '2', note: 'Can run for two more four-year terms. First finished another member’s term, which does not count toward the limit.', sources: [s('The Monitor, Jan. 2023', 'https://myrgv.com/local-news/2023/01/20/mcallen-commissioners-announce-reelection-bids/'), MCAL, MCAC] },
+
+  Cowen: { before: 'Customs broker and president of Cowen Group. City commissioner for four years before becoming mayor.', since: 'May 2023', term: 'First', ends: 'May 2027', left: '1', note: 'Can run for one more four-year term. Time as mayor is counted separately from time as a commissioner.', sources: [bro('2566/Mayor'), BROC] },
+  'Bryan Martinez': { before: 'Owner of Influex, a marketing company.', since: '2023', term: 'First', ends: 'May 2027', left: '1', note: 'Can run for one more four-year term.', sources: [bro('2563/District-1'), BROC] },
+  Macias: { before: 'Licensed professional counselor.', since: '2023', term: 'First', ends: 'May 2027', left: '1', note: 'Can run for one more four-year term.', sources: [bro('2559/District-2'), BROC] },
+  'De León': { before: 'Supervisor with U.S. Customs and Border Protection.', since: 'May 2025', term: 'First', ends: 'May 2029', left: '1', note: 'Can run for one more four-year term.', sources: [bro('2564/District-3'), BROC] },
+  Cardenas: { before: 'Worked in business administration and account management.', since: 'June 2021', term: 'Second', ends: 'May 2029', left: '0', note: 'In the second term, which is the lifetime limit for commissioners.', sources: [bro('2565/District-4'), BROC] },
+  Villarreal: { before: 'School athletic director and head football coach. Restaurant owner.', since: 'July 2023', term: 'First', ends: 'May 2027', left: '1', note: 'Can run for one more four-year term.', sources: [bro('2561/At-Large-A'), BROC] },
+  Galonsky: { before: 'Attorney. Held the District 1 seat from 2019 to 2023.', since: 'June 2025', term: 'Second', ends: '2029', left: '0', note: 'In the second term as a commissioner, which is the lifetime limit. The first was for District 1.', sources: [bro('2562/At-Large-B'), s('BTX Today, the city’s news site', 'https://btxtoday.com/brownsville-city-commission/commissioner-nurith-galonsky/'), BROC] },
+
   Blong: { before: 'Co-owner of an oil and gas services company. Council member for three years before becoming mayor.', since: 'Jan. 2023', term: 'Second', ends: 'Jan. 2029', left: 'Unclear', unsure: true, note: 'It’s unclear if another term is allowed. The limit is three terms in a row. This is the second as mayor, but the third in a row counting the one on council, and the charter does not say whether those are counted together.', sources: [MID26, s('NewsWest 9, Jan. 2020', 'https://www.newswest9.com/article/news/local/as-seen-on-tv/midland-city-council-members/513-d1025e76-b8d5-4512-ba95-ca8864e0e3dc')] },
   Stubbs: { before: 'Mechanical engineer. President of Air Compressor Solutions in Odessa.', since: 'Jan. 2025', term: 'First', ends: 'Jan. 2028', left: '2', note: 'Can run for two more three-year terms in a row.', sources: [mid(203), MID25] },
   Norman: { before: 'Football coach. Co-founded an athletic training company for kids.', since: 'Jan. 2020', term: 'Second full', ends: 'Jan. 2028', left: 'Unclear', unsure: true, note: 'It’s unclear if another term is allowed. The limit is three three-year terms in a row. First won a special election in 2019 for a shorter term, then full terms in 2021 and 2024. By this site’s reading, the short one does not count, so one more would be allowed.', sources: [mid(11), MID25] },
@@ -99,6 +120,14 @@ export const LIMITS: Record<City, { text: string; sources: Source[] }> = {
   'San Antonio': {
     text: 'Members can serve eight years. Terms used to be two years long. Voters made them four years in 2024, and terms already served still count. Time as mayor is counted separately. Council later moved the next election to November 2029, with the new term starting that December.',
     sources: [s('City charter, Section 20', 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH_ARTIIIMUEL'), s('Resolution 2025-12-18-0048R', 'https://webapp9.sanantonio.gov/FileNetArchive/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D.pdf')],
+  },
+  McAllen: {
+    text: 'Members can win three four-year terms. Time as a commissioner and time as mayor are counted separately. Finishing someone else’s term does not count.',
+    sources: [MCAC],
+  },
+  Brownsville: {
+    text: 'Members can win two four-year terms as a commissioner and two as mayor, in a lifetime. All commissioner seats count together, so moving to a different one does not restart the clock.',
+    sources: [BROC],
   },
   Midland: {
     text: 'Members can win three three-year terms in a row. The charter does not say whether time on council counts toward time as mayor.',

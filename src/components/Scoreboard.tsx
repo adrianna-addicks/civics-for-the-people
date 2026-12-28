@@ -1,14 +1,15 @@
 import { Badge } from './Badge'
-import { formatDate, kindOf, membersOf, seatVote, type Vote } from '../lib/council'
+import { bodyOf, formatDate, kindOf, membersOf, seatVote, type Vote } from '../lib/council'
 
 /** Every decision gets a scoreboard: the count, the result, what it did, what it didn't, and what came next. */
 export function Scoreboard({ vote }: { vote: Vote }) {
-  const didNotVote = membersOf(vote.city).filter((m) => { const p = seatVote(vote, m.id); return kindOf(p) === 'absent' && p !== 'before' }).length
-  const others: [string, number][] = [['Abstained', vote.tally.abstain], ['Did not vote', didNotVote]]
+  const didNotVote = membersOf(vote.city).filter((m) => { const p = seatVote(vote, m.id); return kindOf(p) === 'absent' && p !== 'before' && p !== 'unrecorded' }).length
+  const blank = membersOf(vote.city).filter((m) => seatVote(vote, m.id) === 'unrecorded').length
+  const others: [string, number][] = [['Abstained', vote.tally.abstain], ['Did not vote', didNotVote], ['Not recorded', blank]]
   return (
     <div className="board">
       <div className="board-lights">
-        <p className="board-head">{vote.city} City Council <span>{formatDate(vote.date)}</span></p>
+        <p className="board-head">{vote.city} {bodyOf(vote.city)} <span>{formatDate(vote.date)}</span></p>
         <dl>
           <div><dt>Yes</dt><dd>{vote.tally.yes}</dd></div>
           <div><dt>No</dt><dd>{vote.tally.no}</dd></div>

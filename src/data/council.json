@@ -442,6 +442,118 @@
    "seat": "At-Large Position 5",
    "status": null,
    "statusSource": null
+  },
+  {
+   "id": "Villalobos",
+   "name": "Javier Villalobos",
+   "city": "McAllen",
+   "seat": "Mayor",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Aguirre",
+   "name": "Antonio “Tony” Aguirre Jr.",
+   "city": "McAllen",
+   "seat": "District 1",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Zamora",
+   "name": "Joaquin “J.J.” Zamora",
+   "city": "McAllen",
+   "seat": "District 2",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Rios",
+   "name": "Rolando “Rolly” Rios",
+   "city": "McAllen",
+   "seat": "District 3",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Rudy Castillo",
+   "name": "Rodolfo “Rudy” Castillo",
+   "city": "McAllen",
+   "seat": "District 4",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Fallek",
+   "name": "Michael Fallek",
+   "city": "McAllen",
+   "seat": "District 5",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Cabeza de Vaca",
+   "name": "Jose “Pepe” Cabeza de Vaca",
+   "city": "McAllen",
+   "seat": "District 6",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Cowen",
+   "name": "John Cowen Jr.",
+   "city": "Brownsville",
+   "seat": "Mayor",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Bryan Martinez",
+   "name": "Bryan L. Martinez",
+   "city": "Brownsville",
+   "seat": "District 1",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Macias",
+   "name": "Linda C. Macias",
+   "city": "Brownsville",
+   "seat": "District 2",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "De León",
+   "name": "Gustavo De León",
+   "city": "Brownsville",
+   "seat": "District 3",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Cardenas",
+   "name": "Pedro E. Cardenas",
+   "city": "Brownsville",
+   "seat": "District 4",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Villarreal",
+   "name": "Tino Villarreal Jr.",
+   "city": "Brownsville",
+   "seat": "At-Large A",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Galonsky",
+   "name": "Nurith Galonsky Pizaña",
+   "city": "Brownsville",
+   "seat": "At-Large B",
+   "status": null,
+   "statusSource": null
   }
  ],
  "votes": [
@@ -18432,6 +18544,3406 @@
    "next": null,
    "conflict": null,
    "checked": "2026-12-28"
+  },
+  {
+   "id": "mc-2024-01-08-liquor",
+   "city": "McAllen",
+   "date": "2024-01-08",
+   "title": "Allow a liquor store near a day care on McColl Road",
+   "description": "City rules keep alcohol sellers at least 300 feet from a day care. This made an exception for a store at 624 North McColl Road. Drinking on site is not allowed.",
+   "outcome": "Allowed the exception. City staff had recommended it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "absent",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Jan. 8, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14539,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Liquor store near a day care",
+   "instrument": "Variance",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "yes"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-02-26-north23rd",
+   "city": "McAllen",
+   "date": "2024-02-26",
+   "title": "Allow townhomes on North 23rd Street",
+   "description": "Changes about 3.6 acres at 7709 North 23rd Street from business to townhome zoning.",
+   "outcome": "Approved the rezoning. City staff had recommended it.",
+   "note": "A motion to turn it down failed first, because no one seconded it.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "yes",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Feb. 26, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14673,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Townhomes on North 23rd",
+   "instrument": "Rezoning",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "yes"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-04-08-warec1",
+   "city": "McAllen",
+   "date": "2024-04-08",
+   "title": "Turn down office zoning on North Ware Road",
+   "description": "The owner of 612 North Ware Road asked to switch a lot zoned for duplexes and fourplexes to offices. This vote was on saying no.",
+   "outcome": "Turned the request down. City staff had recommended approving it.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Omar Quintanilla, the mayor pro tem, ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 3,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "absent",
+    "Aguirre": "yes",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "absent",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, April 8, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14782,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Office zoning on Ware Road",
+   "instrument": "Rezoning",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "unrecorded"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-04-08-cityhall",
+   "city": "McAllen",
+   "date": "2024-04-08",
+   "title": "Pick an architect to expand City Hall",
+   "description": "Commissioners had ranked five firms by ballot. This vote accepted the ballots and let staff start talks with Milnet Architectural Services, the top firm.",
+   "outcome": "Accepted the ballots.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Omar Quintanilla, the mayor pro tem, ran the meeting, so that vote is marked as not recorded. Zamora first moved to throw the ballots out and start over. That failed 1–3, with the same people on each side.",
+   "passed": true,
+   "tally": {
+    "yes": 3,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "absent",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "before",
+    "Rudy Castillo": "absent",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, April 8, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14782,plainText=false)"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "City Hall architect",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not set the cost. The city had budgeted $2.05 million.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "unrecorded"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-05-28-pecan",
+   "city": "McAllen",
+   "date": "2024-05-28",
+   "title": "Allow heavier business zoning on Pecan Boulevard",
+   "description": "Would have changed three lots at 113, 119 and 125 East Pecan Boulevard from light to general business zoning.",
+   "outcome": "Failed on a tie. City staff had recommended approving it.",
+   "note": "The minutes say members asked about parking, traffic in and out, and what kinds of businesses could open.",
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "absent",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "no"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, May 28, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14951,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Business zoning on Pecan",
+   "instrument": "Rezoning",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "no"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-05-28-lalomita",
+   "city": "McAllen",
+   "date": "2024-05-28",
+   "title": "Let a La Lomita Road lot skip the subdivision process",
+   "description": "Lets a 0.64-acre lot at 11505 North La Lomita Road skip the usual steps for dividing land. The owner has to give up some land for the road and meet other city rules.",
+   "outcome": "Allowed it, with conditions. City staff had recommended saying no.",
+   "note": "Zamora said he had a conflict of interest and did not vote.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "absent",
+    "Aguirre": "yes",
+    "Zamora": "abstain",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, May 28, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14951,plainText=false)"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "La Lomita Road lot",
+   "instrument": "Variance",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "yes"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-06-10-bicentennial",
+   "city": "McAllen",
+   "date": "2024-06-10",
+   "title": "Require 60 feet for Bicentennial Boulevard",
+   "description": "A developer asked to set aside less land for Bicentennial Boulevard next to three new home lots at 8501 North Main Street. This vote required 60 feet from the center of the road.",
+   "outcome": "Kept the 60-foot rule for this project.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "no"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, June 10, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15010,plainText=false)"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Bicentennial road width, June",
+   "instrument": "Variance",
+   "number": null,
+   "didNot": null,
+   "next": "The developer came back and asked for 50 feet. The commission said no in August.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "yes"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-06-18-closedbudget",
+   "city": "McAllen",
+   "date": "2024-06-18",
+   "title": "Raise a budget discussed in private",
+   "description": "After a private meeting on economic development, the commission voted to raise a budget “as described in executive session.”",
+   "outcome": "Approved the increase. The minutes do not say what it was for or how much.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, June 18, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15105,plainText=false)"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Budget raised after a closed session",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "The minutes do not say which project this was.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "no"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-06-24-taylor",
+   "city": "McAllen",
+   "date": "2024-06-24",
+   "title": "Allow a housing development on South Taylor Road",
+   "description": "A permit for a planned housing development on 12.5 empty acres at 2021 South Taylor Road.",
+   "outcome": "Approved the permit. City staff had recommended it.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "no"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, June 24, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15107,plainText=false)"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "South Taylor Road housing",
+   "instrument": "Conditional use permit",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "no"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-08-12-bicentennial2",
+   "city": "McAllen",
+   "date": "2024-08-12",
+   "title": "Hold the line on Bicentennial Boulevard",
+   "description": "The same developer asked to set aside 50 feet instead of the 60 required in June. This vote kept it at 60.",
+   "outcome": "Said no to the smaller width.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "yes",
+    "Aguirre": "yes",
+    "Zamora": "absent",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Aug. 12, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15244,plainText=false)"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Bicentennial road width, August",
+   "instrument": "Variance",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "no"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-08-26-boeye",
+   "city": "McAllen",
+   "date": "2024-08-26",
+   "title": "Get ready to borrow for the Boeye Reservoir project",
+   "description": "Lets the city spend on early design work for redeveloping the Boeye Reservoir and pay itself back later if it sells bonds. A bond is borrowed money, paid back with interest.",
+   "outcome": "Passed the resolution.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Aug. 26, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15286,plainText=false)"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Boeye Reservoir money",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": "It did not approve any borrowing.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "no"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-08-26-jackson",
+   "city": "McAllen",
+   "date": "2024-08-26",
+   "title": "Let a law office lot skip the subdivision process",
+   "description": "The owner of 3920 South Jackson Road runs a law office from a home there and wanted a business sign. This let the 1.2-acre lot skip the usual steps for dividing land, with conditions.",
+   "outcome": "Allowed it, with conditions. City staff had recommended saying no.",
+   "note": "The minutes count only five votes with seven members there. Besides the member who voted no, they name only the two who made the motion. The rest are marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "unrecorded",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "unrecorded",
+    "Fallek": "before",
+    "Cabeza de Vaca": "unrecorded"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Aug. 26, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15286,plainText=false)"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "South Jackson Road law office",
+   "instrument": "Variance",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "yes"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-09-09-buddyowens",
+   "city": "McAllen",
+   "date": "2024-09-09",
+   "title": "Allow light business and homes on Buddy Owens Boulevard",
+   "description": "A compromise for land at 4800 Buddy Owens Boulevard: light business at the front and houses at the back. The owner had asked for heavier business zoning.",
+   "outcome": "Failed, so the request was turned down.",
+   "note": "The minutes say it took a supermajority, because the city’s planning board had recommended something else. State law sets that at three-fourths, which is six of seven here. A motion to turn down the original request also failed, with the same people on each side.",
+   "passed": false,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "yes",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Sept. 9, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15358,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Business zoning on Buddy Owens",
+   "instrument": "Rezoning",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "no"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ],
+   "needed": 6
+  },
+  {
+   "id": "mc-2024-09-23-shelter",
+   "city": "McAllen",
+   "date": "2024-09-23",
+   "title": "Hire architects for a new animal shelter",
+   "description": "Lets staff start talks with Shelter Planners of America, an Ohio firm, to design a new Palm Valley Animal Society shelter. It scored highest of the firms that applied. Two McAllen and Austin firms were a few points behind.",
+   "outcome": "Let staff start talks.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "yes",
+    "Aguirre": "yes",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "no",
+    "Fallek": "before",
+    "Cabeza de Vaca": "no"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Sept. 23, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15411,plainText=false)"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Animal shelter architects",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not set the cost or approve building it.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "yes"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-10-14-elrancho",
+   "city": "McAllen",
+   "date": "2024-10-14",
+   "title": "Turn down apartments on El Rancho Road",
+   "description": "A builder wanted a three-story, 24-unit apartment building on one acre at 1021 East El Rancho Road, where there is now a house. This vote was on saying no.",
+   "outcome": "Turned the request down. City staff and the planning board had recommended approving it.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 3,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "no",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "absent",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Oct. 14, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15535,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "El Rancho Road apartments",
+   "instrument": "Rezoning",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "yes"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-11-25-smokeshop",
+   "city": "McAllen",
+   "date": "2024-11-25",
+   "title": "Allow a smoke shop on South 23rd Street",
+   "description": "A one-year permit for a smoke shop at 630 South 23rd Street.",
+   "outcome": "Approved the permit. City staff had recommended it.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Nov. 25, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15675,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "South 23rd smoke shop",
+   "instrument": "Conditional use permit",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "yes"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2025-02-10-taxcredits",
+   "city": "McAllen",
+   "date": "2025-02-10",
+   "title": "Back three affordable housing projects",
+   "description": "Supports three developments seeking state tax credits that help pay for affordable housing. They are on Buddy Owens Boulevard, on North Ware Road, and at Nolana and 29th Street.",
+   "outcome": "Passed the resolution.",
+   "note": "Quintanilla said he had a conflict of interest and did not vote.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "absent",
+    "Aguirre": "no",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Feb. 10, 2025",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15877,plainText=false)"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Affordable housing support",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": "It did not give the projects city money.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "abstain"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2025-04-28-vape",
+   "city": "McAllen",
+   "date": "2025-04-28",
+   "title": "Allow a vape and liquor shop near McAllen High",
+   "description": "A one-year permit for a vape and liquor store at 2301 North 23rd Street. McAllen High School is nearby.",
+   "outcome": "Failed, so there was no permit.",
+   "note": "It got more yes than no votes and still failed. The city’s planning board had said no, and going against the board takes a supermajority. The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, April 28, 2025",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16179,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Vape shop near McAllen High",
+   "instrument": "Conditional use permit",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "no"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ],
+   "needed": 6
+  },
+  {
+   "id": "mc-2025-06-09-ware2604",
+   "city": "McAllen",
+   "date": "2025-06-09",
+   "title": "Allow more homes at 2604 North Ware Road",
+   "description": "The owner wanted zoning for condos on 2.7 acres. This vote was on a smaller step, medium-density homes.",
+   "outcome": "Failed.",
+   "note": "The planning board had said no, so it needed a supermajority. The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "no",
+    "Zamora": "no",
+    "Rios": "no",
+    "Rudy Castillo": "absent",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, June 9, 2025",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16257,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "More homes on Ware Road",
+   "instrument": "Rezoning",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ],
+   "needed": 6
+  },
+  {
+   "id": "mc-2025-06-23-south8th",
+   "city": "McAllen",
+   "date": "2025-06-23",
+   "title": "Allow more homes at 221 South 8th Street",
+   "description": "Changes a lot from single-family to medium-density homes, such as duplexes.",
+   "outcome": "Approved the rezoning. City staff had recommended it.",
+   "note": "Haddad said he had a conflict of interest and did not vote. The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded. Zamora first moved to say no, and no one seconded it.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "yes",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, June 23, 2025",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16354,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Zoning on South 8th",
+   "instrument": "Rezoning",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "mc-2025-08-11-ware8000",
+   "city": "McAllen",
+   "date": "2025-08-11",
+   "title": "Allow townhomes at 8000 North Ware Road",
+   "description": "Changes 11 empty acres from business and apartment zoning to medium-density homes. The owner planned townhomes.",
+   "outcome": "Approved the rezoning. City staff had recommended it.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded. Two people spoke against it and one spoke for it.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "yes",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Aug. 11, 2025",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16558,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Townhomes on North Ware",
+   "instrument": "Rezoning",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2026-02-09-alcohol29",
+   "city": "McAllen",
+   "date": "2026-02-09",
+   "title": "Allow alcohol sales at 316 North 29th Street",
+   "description": "City rules limit how close alcohol sellers can be to places such as schools and day cares. This made an exception for one suite at 316 North 29th Street.",
+   "outcome": "Allowed the exception. City staff had recommended it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "absent",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "yes",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Feb. 9, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17228,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Alcohol on North 29th",
+   "instrument": "Variance",
+   "number": "ABC2025-00002",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2026-04-13-substation",
+   "city": "McAllen",
+   "date": "2026-04-13",
+   "title": "Allow an electric substation on Buddy Owens",
+   "description": "A two-year permit for AEP Texas to put an electric substation on 5.5 acres at 4551 Buddy Owens Boulevard.",
+   "outcome": "Approved the permit. City staff had recommended it.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "yes",
+    "Rios": "yes",
+    "Rudy Castillo": "no",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, April 13, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17399,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Buddy Owens substation",
+   "instrument": "Conditional use permit",
+   "number": "CUP2025-0129",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2026-06-22-pepsi",
+   "city": "McAllen",
+   "date": "2026-06-22",
+   "title": "Make Pepsi the city’s drink supplier",
+   "description": "A “pouring rights” deal, which gives one company the right to sell its drinks at city places.",
+   "outcome": "Awarded the contract to Pepsi. The minutes do not give the amount.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "yes",
+    "Rudy Castillo": "yes",
+    "Fallek": "yes",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, June 22, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17581,plainText=false)"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Pepsi contract",
+   "instrument": "Motion",
+   "number": "04-26-S72-125",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mc-2026-07-13-savannah",
+   "city": "McAllen",
+   "date": "2026-07-13",
+   "title": "Allow a bar near a school on Savannah Avenue",
+   "description": "City rules keep alcohol sellers at least 300 feet from schools and day cares. This made an exception at 1400 Savannah Avenue, for a business that wanted a mixed drinks and late hours license.",
+   "outcome": "Allowed the exception. City staff had recommended it.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "yes",
+    "Rudy Castillo": "yes",
+    "Fallek": "yes",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, July 13, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17629,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Bar near a school",
+   "instrument": "Variance",
+   "number": "ABC2026-00004",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mc-2026-09-14-sidewalk",
+   "city": "McAllen",
+   "date": "2026-09-14",
+   "title": "Skip a sidewalk on East Nassau Avenue",
+   "description": "Lets the builder of Pecina Estates leave out a sidewalk along East Nassau Avenue.",
+   "outcome": "Dropped the sidewalk rule for this street.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "yes",
+    "Rios": "yes",
+    "Rudy Castillo": "yes",
+    "Fallek": "no",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Sept. 14, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17823,plainText=false)"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "No sidewalk on Nassau",
+   "instrument": "Variance",
+   "number": "VAR2026-0029",
+   "didNot": null,
+   "next": "The same night, everyone voted to skip the sidewalk on East Pineridge Avenue and to require one on South “H” Street.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mc-2026-10-26-south18th",
+   "city": "McAllen",
+   "date": "2026-10-26",
+   "title": "Allow duplexes on South 18th Street",
+   "description": "Moves five empty lots at South 18th Street and Newport Avenue to the city’s new medium-density zoning. The owner planned duplexes.",
+   "outcome": "Approved the rezoning. City staff had recommended it.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "yes",
+    "Rudy Castillo": "yes",
+    "Fallek": "yes",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Oct. 26, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=18032,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Duplexes on South 18th",
+   "instrument": "Rezoning",
+   "number": "REZ2026-0148",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2024-04-16-billboard",
+   "city": "Brownsville",
+   "date": "2024-04-16",
+   "title": "Allow a billboard on North Expressway 77",
+   "description": "Lets a two-sided billboard that does not light up or change go up at 6565 North Expressway 77.",
+   "outcome": "Approved the billboard.",
+   "note": "The minutes list Cardenas as at the meeting but do not say how that seat voted.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "before",
+    "Cardenas": "unrecorded",
+    "Villarreal": "no",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, April 16, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1478,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Expressway 77 billboard",
+   "instrument": "Motion",
+   "number": "2024-01746",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "yes"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "bv-2024-05-07-roadfee",
+   "city": "Brownsville",
+   "date": "2024-05-07",
+   "title": "Charge builders a fee for roads",
+   "description": "Creates a fee on new construction. The money pays for new and wider roads.",
+   "outcome": "Approved the fee.",
+   "note": "The minutes list Villarreal as at the meeting but do not say how that seat voted.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "before",
+    "Cardenas": "no",
+    "Villarreal": "unrecorded",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, May 7, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1493,plainText=false)"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [
+    {
+     "who": "Cardenas",
+     "text": "Said the city needs to take better care of the roads it already has.",
+     "source": {
+      "label": "Brownsville commission minutes, May 7, 2024",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1493,plainText=false)"
+     }
+    }
+   ],
+   "short": "Road fee on new building",
+   "instrument": "Ordinance",
+   "number": "2024-1739",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "yes"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "bv-2024-06-18-pomelos",
+   "city": "Brownsville",
+   "date": "2024-06-18",
+   "title": "Allow a restaurant on Pomelos Lane",
+   "description": "Changes one lot at 3 Pomelos Lane from single-family homes to business zoning so a restaurant can open.",
+   "outcome": "Approved the first of two votes.",
+   "note": "A relative of nearby owners raised concerns about traffic, noise and smell. The minutes list Rose Gowen, attending by video, as at the meeting but do not say how that seat voted.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "no",
+    "Macias": "yes",
+    "De León": "before",
+    "Cardenas": "yes",
+    "Villarreal": "absent",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, June 18, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1535,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Restaurant on Pomelos Lane",
+   "instrument": "Rezoning",
+   "number": "235-2024-902",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "yes"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "unrecorded"
+    }
+   ]
+  },
+  {
+   "id": "bv-2024-07-02-valet",
+   "city": "Brownsville",
+   "date": "2024-07-02",
+   "title": "Try valet parking downtown",
+   "description": "Starts a test of valet parking downtown. Businesses had said it was hard for customers to park.",
+   "outcome": "Approved the test.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "no",
+    "Macias": "yes",
+    "De León": "before",
+    "Cardenas": "yes",
+    "Villarreal": "yes",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, July 2, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1543,plainText=false)"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Downtown valet parking",
+   "instrument": "Resolution",
+   "number": "2024-037",
+   "didNot": "It did not make valet parking permanent.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "yes"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "bv-2024-07-16-disannex",
+   "city": "Brownsville",
+   "date": "2024-07-16",
+   "title": "Let 10 acres leave the city",
+   "description": "The owner of 10 empty acres near Cavazos Road asked for the land to be taken out of the city, saying the city did not provide services there. She planned to build one home.",
+   "outcome": "Turned the request down.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "no",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "before",
+    "Cardenas": "no",
+    "Villarreal": "no",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, July 16, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1571,plainText=false)"
+    }
+   ],
+   "topic": "Development",
+   "said": [
+    {
+     "who": "Cowen",
+     "text": "Asked how often these requests come up, and worried about keeping city maps up to date.",
+     "source": {
+      "label": "Brownsville commission minutes, July 16, 2024",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1571,plainText=false)"
+     }
+    }
+   ],
+   "short": "10 acres leaving the city",
+   "instrument": "Ordinance",
+   "number": "2024-1745",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "yes"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "bv-2024-08-06-carlot77",
+   "city": "Brownsville",
+   "date": "2024-08-06",
+   "title": "Allow a used car lot on Expressway 77",
+   "description": "A special permit for a used car lot at 1320 Expressway 77.",
+   "outcome": "Approved the first of two votes. City staff had said it was a poor fit for the area.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "no",
+    "Macias": "yes",
+    "De León": "before",
+    "Cardenas": "yes",
+    "Villarreal": "no",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Aug. 6, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1582,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Bryan Martinez",
+     "text": "Worried about cars being parked under the expressway, and wanted other kinds of businesses there.",
+     "source": {
+      "label": "Brownsville commission minutes, Aug. 6, 2024",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1582,plainText=false)"
+     }
+    }
+   ],
+   "short": "Used car lot on Expressway 77",
+   "instrument": "Ordinance",
+   "number": "235-2024-021-S",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "yes"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "bv-2024-08-20-busfare",
+   "city": "Brownsville",
+   "date": "2024-08-20",
+   "title": "Raise city bus fares",
+   "description": "New, higher fares for Brownsville Metro buses, starting October 1, 2024. Fares had not gone up in more than 20 years.",
+   "outcome": "Approved the new fares.",
+   "note": "A motion to wait until September 3 failed 2–5, with the same people on each side.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "no",
+    "Macias": "yes",
+    "De León": "before",
+    "Cardenas": "yes",
+    "Villarreal": "yes",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Aug. 20, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1591,plainText=false)"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [
+    {
+     "who": "Macias",
+     "text": "Called it a hard decision, with riders’ concerns on one side and rising costs on the other.",
+     "source": {
+      "label": "Brownsville commission minutes, Aug. 20, 2024",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1591,plainText=false)"
+     }
+    }
+   ],
+   "short": "Higher bus fares",
+   "instrument": "Resolution",
+   "number": "2024-078",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "no"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "bv-2024-08-20-signs",
+   "city": "Brownsville",
+   "date": "2024-08-20",
+   "title": "Set rules for campaigning at polling places",
+   "description": "Sets when, where and how people can campaign outside city buildings used for voting. That includes signs.",
+   "outcome": "Approved the rules, without a requirement to take signs down every day.",
+   "note": "Two weeks earlier, a slightly different version passed with the same member voting no.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "before",
+    "Cardenas": "yes",
+    "Villarreal": "yes",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Aug. 20, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1591,plainText=false)"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Rules for campaign signs",
+   "instrument": "Ordinance",
+   "number": "2024-1751",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "no"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "bv-2024-08-20-campaign",
+   "city": "Brownsville",
+   "date": "2024-08-20",
+   "title": "Limit campaign money in city races",
+   "description": "Creates city rules for campaign money, including limits on donations to people running for the city commission.",
+   "outcome": "Approved the rules.",
+   "note": "The first vote, on August 6, passed 4–2 with the same members against. Motions to turn it down and to put it off had failed that day.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "no",
+    "Macias": "yes",
+    "De León": "before",
+    "Cardenas": "yes",
+    "Villarreal": "yes",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Aug. 20, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1591,plainText=false)"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [
+    {
+     "who": "Bryan Martinez",
+     "text": "Said on August 6 that limits could make it harder for new people to run.",
+     "source": {
+      "label": "Brownsville commission minutes, Aug. 20, 2024",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1591,plainText=false)"
+     }
+    }
+   ],
+   "short": "Campaign money limits",
+   "instrument": "Ordinance",
+   "number": "2024-1750",
+   "didNot": null,
+   "next": "In November 2026, voters added a campaign finance requirement to the city charter.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "no"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "bv-2024-10-01-billboards",
+   "city": "Brownsville",
+   "date": "2024-10-01",
+   "title": "Consider billboard requests that came in late",
+   "description": "The city was testing a new process for digital billboards. This moved the deadline to May 31, 2024, so four late requests could be considered.",
+   "outcome": "Extended the deadline.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "no",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "before",
+    "Cardenas": "yes",
+    "Villarreal": "no",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Oct. 1, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1636,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Cowen",
+     "text": "Said electronic billboards near homes hurt residents’ quality of life.",
+     "source": {
+      "label": "Brownsville commission minutes, Oct. 1, 2024",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1636,plainText=false)"
+     }
+    }
+   ],
+   "short": "Late billboard requests",
+   "instrument": "Resolution",
+   "number": "2023-120-A",
+   "didNot": "It did not approve any billboard.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "yes"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "bv-2024-10-15-carlotparedes",
+   "city": "Brownsville",
+   "date": "2024-10-15",
+   "title": "Allow a used car lot on Paredes Line Road",
+   "description": "A special permit for a used car lot at 7201 Paredes Line Road.",
+   "outcome": "Approved the first of two votes. City staff had said it was a poor fit for the area.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "no",
+    "Macias": "no",
+    "De León": "before",
+    "Cardenas": "yes",
+    "Villarreal": "yes",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Oct. 15, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1657,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Villarreal",
+     "text": "Voted yes, and asked for a plan for how these permits affect the area over time.",
+     "source": {
+      "label": "Brownsville commission minutes, Oct. 15, 2024",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1657,plainText=false)"
+     }
+    }
+   ],
+   "short": "Used car lot on Paredes Line",
+   "instrument": "Ordinance",
+   "number": "235-2024-030-S",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "yes"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "bv-2025-03-04-digital",
+   "city": "Brownsville",
+   "date": "2025-03-04",
+   "title": "Allow two digital billboards",
+   "description": "Lets two-sided digital billboards go up at 6458 East Padre Island Highway and 3810 Expressway 77.",
+   "outcome": "Approved both.",
+   "note": "The city attorney said these were the last two under the test program.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "before",
+    "Cardenas": "no",
+    "Villarreal": "yes",
+    "Galonsky": "before"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, March 4, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1823,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Two digital billboards",
+   "instrument": "Motion",
+   "number": "2024-06593 and 2024-07263",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Roy De los Santos",
+     "seat": "District 3",
+     "holds": "De León",
+     "vote": "yes"
+    },
+    {
+     "name": "Rose Gowen",
+     "seat": "At-Large B",
+     "holds": "Galonsky",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "bv-2025-08-05-dennett",
+   "city": "Brownsville",
+   "date": "2025-08-05",
+   "title": "Allow duplexes on Dennett Road",
+   "description": "Changes one lot on Dennett Road from single-family homes to duplexes.",
+   "outcome": "Approved the second of three votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "absent",
+    "Cardenas": "abstain",
+    "Villarreal": "yes",
+    "Galonsky": "no"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Aug. 5, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2157,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Duplexes on Dennett Road",
+   "instrument": "Rezoning",
+   "number": "235-2025-008",
+   "didNot": null,
+   "next": "Two weeks later, the commission put off the last vote.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2025-08-19-dennettwait",
+   "city": "Brownsville",
+   "date": "2025-08-19",
+   "title": "Put off the last vote on Dennett Road duplexes",
+   "description": "Galonsky asked for the Dennett Road rezoning to be taken up on its own, then moved to put it off.",
+   "outcome": "Put off the vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "no",
+    "Villarreal": "yes",
+    "Galonsky": "yes"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Aug. 19, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2158,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Dennett Road duplexes, on hold",
+   "instrument": "Motion to postpone",
+   "number": "235-2025-008",
+   "didNot": "It did not turn the duplexes down.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2025-11-18-appraisal",
+   "city": "Brownsville",
+   "date": "2025-11-18",
+   "title": "Vote for De León for the county appraisal board",
+   "description": "Casts the city’s votes to put Commissioner Gustavo De León on the Cameron County appraisal board. The board oversees the office that sets property values for taxes.",
+   "outcome": "Approved the choice.",
+   "note": "The minutes do not say whether De León stepped aside. The count means he voted yes.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "no",
+    "Villarreal": "yes",
+    "Galonsky": "yes"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Nov. 18, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2243,plainText=false)"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Appraisal board seat",
+   "instrument": "Resolution",
+   "number": "2025-126-A",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-01-06-speech1",
+   "city": "Brownsville",
+   "date": "2026-01-06",
+   "title": "Set new rules for speaking at city meetings",
+   "description": "New rules for people who speak at commission meetings. After debate, members changed it so people can talk about anything on the agenda or any city business.",
+   "outcome": "Approved the first of two votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "yes",
+    "Villarreal": "yes",
+    "Galonsky": "no"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Jan. 6, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2304,plainText=false)"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [
+    {
+     "who": "Galonsky",
+     "text": "Said people have a right to express themselves, even when it is hard to hear.",
+     "source": {
+      "label": "Brownsville commission minutes, Jan. 6, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2304,plainText=false)"
+     }
+    },
+    {
+     "who": "Cowen",
+     "text": "Did not want people limited to agenda items only.",
+     "source": {
+      "label": "Brownsville commission minutes, Jan. 6, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2304,plainText=false)"
+     }
+    },
+    {
+     "who": "Macias",
+     "text": "Said the rules would keep meetings in order.",
+     "source": {
+      "label": "Brownsville commission minutes, Jan. 6, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2304,plainText=false)"
+     }
+    },
+    {
+     "who": "De León",
+     "text": "Said people should be able to speak, and should do it with respect.",
+     "source": {
+      "label": "Brownsville commission minutes, Jan. 6, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2304,plainText=false)"
+     }
+    }
+   ],
+   "short": "Public comment rules, first vote",
+   "instrument": "Ordinance",
+   "number": "2026-1797",
+   "didNot": null,
+   "next": "The final vote two weeks later was much closer.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-01-20-speech2",
+   "city": "Brownsville",
+   "date": "2026-01-20",
+   "title": "Pass the new rules for speaking at city meetings",
+   "description": "The final vote on rules for people who speak at commission meetings. They cover what people can talk about and how long, and they ban moments of silence during comment time.",
+   "outcome": "Passed the rules.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "no",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "no",
+    "Villarreal": "yes",
+    "Galonsky": "no"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Jan. 20, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2302,plainText=false)"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [
+    {
+     "who": "Bryan Martinez",
+     "text": "Worried about limiting people’s ability to speak freely.",
+     "source": {
+      "label": "Brownsville commission minutes, Jan. 20, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2302,plainText=false)"
+     }
+    },
+    {
+     "who": "Cardenas",
+     "text": "Said people should be able to talk about any topic, though some limits are needed.",
+     "source": {
+      "label": "Brownsville commission minutes, Jan. 20, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2302,plainText=false)"
+     }
+    },
+    {
+     "who": "Macias",
+     "text": "Said residents have other ways to reach commissioners.",
+     "source": {
+      "label": "Brownsville commission minutes, Jan. 20, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2302,plainText=false)"
+     }
+    }
+   ],
+   "short": "Public comment rules, final vote",
+   "instrument": "Ordinance",
+   "number": "2026-1797",
+   "didNot": null,
+   "next": null,
+   "conflict": "The minutes count the vote as 4 to 4, but the commission has seven members. They name four who voted yes and three who voted no, and say it passed. This page follows the names.",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-02-17-neale1",
+   "city": "Brownsville",
+   "date": "2026-02-17",
+   "title": "Pay to move the Neale House",
+   "description": "A $404,256.59 contract with Dodson House Moving to move the Neale House, which may be older than the city itself.",
+   "outcome": "Failed on a tie.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "no",
+    "Macias": "yes",
+    "De León": "no",
+    "Cardenas": "no",
+    "Villarreal": "absent",
+    "Galonsky": "yes"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Feb. 17, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3356,plainText=false)"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [
+    {
+     "who": "Bryan Martinez",
+     "text": "Did not want to spend the money without a signed agreement on who would restore and run the house.",
+     "source": {
+      "label": "Brownsville commission minutes, Feb. 17, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3356,plainText=false)"
+     }
+    },
+    {
+     "who": "Galonsky",
+     "text": "Said waiting would cost more.",
+     "source": {
+      "label": "Brownsville commission minutes, Feb. 17, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3356,plainText=false)"
+     }
+    }
+   ],
+   "short": "Neale House move, first try",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": "It came back a month later and passed.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-03-03-nightlife",
+   "city": "Brownsville",
+   "date": "2026-03-03",
+   "title": "Create a downtown nightlife advocate",
+   "description": "A six-month test of a volunteer who speaks for bars and clubs at City Hall. Nightlife business owners pick the person.",
+   "outcome": "Approved the test.",
+   "note": "Bryan Martinez attended by video, and the minutes do not count a vote for him.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "unrecorded",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "yes",
+    "Villarreal": "yes",
+    "Galonsky": "no"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, March 3, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3357,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [
+    {
+     "who": "Galonsky",
+     "text": "Wanted to hear from more bar owners first.",
+     "source": {
+      "label": "Brownsville commission minutes, March 3, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3357,plainText=false)"
+     }
+    },
+    {
+     "who": "Cardenas",
+     "text": "Did not want another city board, and suggested a trial.",
+     "source": {
+      "label": "Brownsville commission minutes, March 3, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3357,plainText=false)"
+     }
+    },
+    {
+     "who": "Villarreal",
+     "text": "Wanted bar owners to choose the person.",
+     "source": {
+      "label": "Brownsville commission minutes, March 3, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3357,plainText=false)"
+     }
+    }
+   ],
+   "short": "Nightlife advocate",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-03-03-barrules",
+   "city": "Brownsville",
+   "date": "2026-03-03",
+   "title": "Set rules for bars downtown and on Central",
+   "description": "Creates two more entertainment districts, Downtown and Central, with the same rules as Midtown. Bars there need cameras and lighting, have to check IDs, and must have security guards after two violations.",
+   "outcome": "Passed the rules.",
+   "note": "Bryan Martinez attended by video, and the minutes do not count a vote for him.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "unrecorded",
+    "Macias": "absent",
+    "De León": "yes",
+    "Cardenas": "yes",
+    "Villarreal": "yes",
+    "Galonsky": "no"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, March 3, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3357,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [
+    {
+     "who": "Villarreal",
+     "text": "Thanked city staff for the work that went into the rules.",
+     "source": {
+      "label": "Brownsville commission minutes, March 3, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3357,plainText=false)"
+     }
+    }
+   ],
+   "short": "Downtown and Central bar rules",
+   "instrument": "Ordinance",
+   "number": "2026-1795-A and 2026-1795-B",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-03-17-neale2",
+   "city": "Brownsville",
+   "date": "2026-03-17",
+   "title": "Pay to move the Neale House, second try",
+   "description": "The same $404,256.59 contract to move the Neale House. It had failed on a tie in February.",
+   "outcome": "Approved the contract.",
+   "note": "The minutes count five yes votes but name only four. Villarreal was at the meeting and is the only member they leave out, so he is counted as the fifth. They also say Cardenas seconded the motion and then voted no.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "no",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "no",
+    "Villarreal": "yes",
+    "Galonsky": "yes"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, March 17, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3388,plainText=false)"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [
+    {
+     "who": "Bryan Martinez",
+     "text": "Would not support it without the full cost and a final agreement.",
+     "source": {
+      "label": "Brownsville commission minutes, March 17, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3388,plainText=false)"
+     }
+    },
+    {
+     "who": "Galonsky",
+     "text": "Supported it because of long delays and rising costs.",
+     "source": {
+      "label": "Brownsville commission minutes, March 17, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3388,plainText=false)"
+     }
+    }
+   ],
+   "short": "Neale House move approved",
+   "instrument": "Motion",
+   "number": "064-26-EPMO-CP",
+   "didNot": "It did not pay to restore the house.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-04-07-neale3",
+   "city": "Brownsville",
+   "date": "2026-04-07",
+   "title": "Sign a deal to restore and run the Neale House",
+   "description": "An agreement with the Brownsville Historical Association to restore, run and take care of the house. The city can use it six times a year for free and pay half price after that.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "no",
+    "Macias": "yes",
+    "De León": "no",
+    "Cardenas": "no",
+    "Villarreal": "yes",
+    "Galonsky": "yes"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, April 7, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3469,plainText=false)"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [
+    {
+     "who": "Bryan Martinez",
+     "text": "Asked for the full cost and whether any donations were lined up.",
+     "source": {
+      "label": "Brownsville commission minutes, April 7, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3469,plainText=false)"
+     }
+    },
+    {
+     "who": "Cardenas",
+     "text": "Called the free use a good step, but wanted a confirmed cost.",
+     "source": {
+      "label": "Brownsville commission minutes, April 7, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3469,plainText=false)"
+     }
+    }
+   ],
+   "short": "Neale House agreement",
+   "instrument": "Agreement",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-04-07-taxi",
+   "city": "Brownsville",
+   "date": "2026-04-07",
+   "title": "Change the rules for taxis, Uber and Lyft",
+   "description": "Adds companies like Uber and Lyft to the city’s rules for hired rides and raises what taxis can charge.",
+   "outcome": "Approved the first of two votes.",
+   "note": "The minutes count one no but do not name the member. They do say Galonsky told the meeting she would vote no, so this page counts it as hers.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "yes",
+    "Villarreal": "yes",
+    "Galonsky": "no"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, April 7, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3469,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [
+    {
+     "who": "Galonsky",
+     "text": "Said the higher fares were not enough to help taxi drivers.",
+     "source": {
+      "label": "Brownsville commission minutes, April 7, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3469,plainText=false)"
+     }
+    },
+    {
+     "who": "Bryan Martinez",
+     "text": "Said the rules are more than ten years old and suggested a workshop.",
+     "source": {
+      "label": "Brownsville commission minutes, April 7, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3469,plainText=false)"
+     }
+    },
+    {
+     "who": "Cowen",
+     "text": "Said new rules do little without people to enforce them.",
+     "source": {
+      "label": "Brownsville commission minutes, April 7, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3469,plainText=false)"
+     }
+    }
+   ],
+   "short": "Taxi and Uber rules",
+   "instrument": "Ordinance",
+   "number": "2026-1788",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-04-21-robindale",
+   "city": "Brownsville",
+   "date": "2026-04-21",
+   "title": "Put off townhomes on Robindale Road",
+   "description": "The owner of 1005 Robindale Road wanted to build five townhomes. This vote put off the decision until May 5.",
+   "outcome": "Put off the vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "no",
+    "Villarreal": "yes",
+    "Galonsky": "absent"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, April 21, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3470,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Macias",
+     "text": "Pointed out that the plan would add only about 33 car trips.",
+     "source": {
+      "label": "Brownsville commission minutes, April 21, 2026",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3470,plainText=false)"
+     }
+    }
+   ],
+   "short": "Robindale Road townhomes",
+   "instrument": "Motion to postpone",
+   "number": "235-2026-004",
+   "didNot": "It did not decide whether the homes can be built.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-05-05-trees",
+   "city": "Brownsville",
+   "date": "2026-05-05",
+   "title": "Cut down two old trees for a Stripes",
+   "description": "A permit to remove two trees, about 50 to 75 years old, at 4635 Boca Chica Boulevard. A Stripes store and gas station is planned there. The builder will plant new trees.",
+   "outcome": "Approved the permit. City staff had recommended it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "no",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "yes",
+    "Villarreal": "yes",
+    "Galonsky": "no"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, May 5, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3525,plainText=false)"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Two old trees on Boca Chica",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-07-07-pay",
+   "city": "Brownsville",
+   "date": "2026-07-07",
+   "title": "Ask voters to raise commissioners’ pay",
+   "description": "Whether to ask voters to raise pay to $62,500 a year for the mayor and $50,000 for commissioners. A citizen committee had recommended it. The pay had been $40,000 and $25,000.",
+   "outcome": "Moved the idea forward. This was an early vote on what to put on the November 2026 ballot.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "no",
+    "Cardenas": "yes",
+    "Villarreal": "absent",
+    "Galonsky": "absent"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, July 7, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6214,plainText=false)"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Pay for the mayor and commission",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not raise anyone’s pay. That took a vote of the people.",
+   "next": "Two weeks later all seven members agreed to put it on the ballot, as long as no one on the commission now gets the raise. Voters approved it in November 2026, along with 14 other charter changes.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-11-03-poker",
+   "city": "Brownsville",
+   "date": "2026-11-03",
+   "title": "Limit where poker lounges can open",
+   "description": "Poker lounges would need a special permit, could open only in busy business zones, and would have to stay away from homes and from each other.",
+   "outcome": "Approved the first of two votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "absent",
+    "Villarreal": "no",
+    "Galonsky": "yes"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Nov. 3, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6514,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Poker lounge rules",
+   "instrument": "Ordinance",
+   "number": "2026-235.131",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-11-03-quicklube",
+   "city": "Brownsville",
+   "date": "2026-11-03",
+   "title": "Limit where quick lube shops can open",
+   "description": "New zoning rules for shops that do fast oil changes.",
+   "outcome": "Approved the first of two votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "absent",
+    "Villarreal": "no",
+    "Galonsky": "yes"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Nov. 3, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6514,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Quick lube shop rules",
+   "instrument": "Ordinance",
+   "number": "2026-235.132",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-11-03-eventcenters",
+   "city": "Brownsville",
+   "date": "2026-11-03",
+   "title": "Limit where event centers can open",
+   "description": "New zoning rules for event centers, partly because of how they affect the homes around them.",
+   "outcome": "Approved the first of two votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "yes",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "absent",
+    "Villarreal": "no",
+    "Galonsky": "abstain"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Nov. 3, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6514,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Event center rules",
+   "instrument": "Ordinance",
+   "number": "2026-235.133",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-11-03-storage",
+   "city": "Brownsville",
+   "date": "2026-11-03",
+   "title": "Limit where self-storage can open",
+   "description": "New zoning rules for self-storage. The city was worried about having too many in one area.",
+   "outcome": "Approved the first of two votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 3,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "yes",
+    "Bryan Martinez": "absent",
+    "Macias": "yes",
+    "De León": "yes",
+    "Cardenas": "absent",
+    "Villarreal": "no",
+    "Galonsky": "abstain"
+   },
+   "sources": [
+    {
+     "label": "Brownsville commission minutes, Nov. 3, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6514,plainText=false)"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Self-storage rules",
+   "instrument": "Ordinance",
+   "number": "2026-235.134",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bv-2026-11-17-carlton",
+   "city": "Brownsville",
+   "date": "2026-11-17",
+   "title": "Allow duplexes on Carlton Drive",
+   "description": "Changes two lots at 1 and 20 Carlton Drive so two duplexes can go on each. Neighbors raised concerns about flooding.",
+   "outcome": "Approved the first of two votes.",
+   "note": "A motion to turn it down failed first, 3–4, with the same people on each side. The city had not posted final minutes, so this comes from the draft.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Cowen": "no",
+    "Bryan Martinez": "yes",
+    "Macias": "no",
+    "De León": "yes",
+    "Cardenas": "yes",
+    "Villarreal": "yes",
+    "Galonsky": "no"
+   },
+   "sources": [
+    {
+     "label": "Brownsville draft minutes, Nov. 17, 2026, in the Dec. 8 agenda packet",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6471,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Galonsky",
+     "text": "Liked the project but said the roads and drainage were not ready.",
+     "source": {
+      "label": "Brownsville draft minutes, Nov. 17, 2026, in the Dec. 8 agenda packet",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6471,plainText=false)"
+     }
+    },
+    {
+     "who": "Macias",
+     "text": "Asked what the city was doing about the drainage complaints.",
+     "source": {
+      "label": "Brownsville draft minutes, Nov. 17, 2026, in the Dec. 8 agenda packet",
+      "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6471,plainText=false)"
+     }
+    }
+   ],
+   "short": "Duplexes on Carlton Drive",
+   "instrument": "Rezoning",
+   "number": "235-2026-025",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mc-2024-02-12-lark",
+   "city": "McAllen",
+   "date": "2024-02-12",
+   "title": "Turn down support for The Lark apartments",
+   "description": "The Lark, a planned affordable housing project, asked for the city’s support in applying for state tax credits. The support came with an in-kind contribution, meaning help other than cash. This vote was on saying no.",
+   "outcome": "Turned the request down. City staff had recommended approving it.",
+   "note": "The minutes count only three yes votes and two no votes, with seven members there. They name Haddad and Zamora, who made the motion, but not the third yes. The rest are marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 3,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "unrecorded",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "no",
+    "Fallek": "before",
+    "Cabeza de Vaca": "no"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Feb. 12, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14671,plainText=false)"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "The Lark apartments",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "unrecorded"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-12-09-contract",
+   "city": "McAllen",
+   "date": "2024-12-09",
+   "title": "Act on a contract discussed in private",
+   "description": "After a private talk with the city attorney about a contract, the commission told the city manager to go ahead “as described in executive session.”",
+   "outcome": "Approved. The minutes do not say which contract or what the city manager was told to do.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "yes",
+    "Aguirre": "yes",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Dec. 9, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15689,plainText=false)"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Contract talked over in private",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": "The minutes name Omar Quintanilla as voting no, then say everyone voted yes. This page follows the name and counts one no.",
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "no"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-11-11-ware5721",
+   "city": "McAllen",
+   "date": "2024-11-11",
+   "title": "Allow business zoning at 5721 North Ware Road",
+   "description": "The owner asked for zoning that allows heavy commercial and industrial uses on one acre. This vote gave general business zoning instead, one step down.",
+   "outcome": "Approved general business zoning. City staff had recommended turning down the heavier request.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Nov. 11, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15609,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Business zoning on North Ware",
+   "instrument": "Rezoning",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "yes"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2024-11-11-lawsuit24",
+   "city": "McAllen",
+   "date": "2024-11-11",
+   "title": "Act on a possible lawsuit discussed in private",
+   "description": "After a private talk about a possible lawsuit, the commission told the city attorney to go ahead “as described in executive session.”",
+   "outcome": "Approved. The minutes do not say what the legal issue was or what the attorney was told to do.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "yes",
+    "Rios": "before",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Nov. 11, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15609,plainText=false)"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "Possible lawsuit, 2024",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Omar Quintanilla",
+     "seat": "District 3",
+     "holds": "Rios",
+     "vote": "yes"
+    },
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "mc-2026-02-23-downtown",
+   "city": "McAllen",
+   "date": "2026-02-23",
+   "title": "Rezone downtown under the new city code",
+   "description": "Moves dozens of blocks of downtown from older kinds of zoning into one new “city core” district. It carries out McAllen’s new development code, which sets what can be built where.",
+   "outcome": "Approved the rezoning, as the planning board had recommended.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded. Zamora first moved to put it off for a workshop, and no one seconded it.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "yes",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Feb. 23, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17309,plainText=false)"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Downtown rezoning",
+   "instrument": "Rezoning",
+   "number": "REZ2026-0010",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "mc-2026-02-23-rideshare",
+   "city": "McAllen",
+   "date": "2026-02-23",
+   "title": "Let Uber and Lyft work at the airport",
+   "description": "Permits for Uber’s company, Raiser, and for Lyft to pick up and drop off at McAllen International Airport.",
+   "outcome": "Awarded the permits. City staff had recommended it.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "no",
+    "Rios": "yes",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Feb. 23, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17309,plainText=false)"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Uber and Lyft at the airport",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "mc-2026-02-23-lawsuit26",
+   "city": "McAllen",
+   "date": "2026-02-23",
+   "title": "Act on lawsuits discussed in private",
+   "description": "After a private talk about current and possible lawsuits, the commission told the city manager and city attorney to go ahead “as described in executive session.”",
+   "outcome": "Approved. The minutes do not say which lawsuits or what staff were told to do.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Villalobos": "unrecorded",
+    "Aguirre": "yes",
+    "Zamora": "yes",
+    "Rios": "yes",
+    "Rudy Castillo": "yes",
+    "Fallek": "before",
+    "Cabeza de Vaca": "yes"
+   },
+   "sources": [
+    {
+     "label": "McAllen commission minutes, Feb. 23, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17309,plainText=false)"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "Lawsuits, 2026",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Victor “Seby” Haddad",
+     "seat": "District 5",
+     "holds": "Fallek",
+     "vote": "no"
+    }
+   ]
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Civics for the People
 
-How city councils in San Antonio, Austin, Houston, Midland and Odessa vote, who votes together, and whether one decision backs up, clashes with or was chosen instead of another.
+How city councils in San Antonio, Austin, Houston, McAllen, Brownsville, Midland and Odessa vote, who votes together, and whether one decision backs up, clashes with or was chosen instead of another.
 
 Live site: https://www.civicsforthepeople.org
 
@@ -37,6 +37,7 @@ Each vote has the full roll call, its sources, and these fields:
 - `conflict`: what two records disagree about, or null. Never pick a side silently.
 - `instrument`: motion, amendment, resolution or ordinance.
 - `didNot`, `next`: what the vote did not do, and what followed. Leave null if unknown.
+- A member's vote can be `unrecorded`: the minutes do not say how, or whether, that person voted. McAllen's often do this for whoever ran the meeting.
 - `temporary`: a vote cast by someone who held a seat that day but is not on today's council.
 
 Run `npm run check` after any change. The build stops if a roll call does not match its tally or has no source.

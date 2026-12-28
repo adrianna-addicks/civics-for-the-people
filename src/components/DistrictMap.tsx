@@ -7,7 +7,7 @@ import { useShorter } from './Shorter'
 interface Props { members: Official[]; votes: Vote[]; selected: string | null; onSelect: (id: string) => void }
 
 
-const KEY = [['yes', 'Member voted yes'], ['no', 'Member voted no'], ['abstain', 'Member abstained'], ['absent', 'Member did not vote']] as const
+const KEY = [['yes', 'Member voted yes'], ['no', 'Member voted no'], ['abstain', 'Member abstained'], ['absent', 'Member did not vote, or it was not recorded']] as const
 
 export function DistrictMap({ members, votes, selected, onSelect }: Props) {
   const [id, setId] = useState(votes[0].id)
