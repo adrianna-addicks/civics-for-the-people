@@ -351,7 +351,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-01-30-appeal",
@@ -395,14 +395,14 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-02-27-strdate",
    "city": "Austin",
    "date": "2025-02-27",
    "title": "Set a start date for short-term rental tax rules",
-   "description": "A change to rules that make platforms such as rental sites collect hotel taxes and send them to the city. It moved the start to April 1, 2025.",
+   "description": "A change to rules that make rental platforms collect hotel taxes and send them to the city. It moved the start from March 10 to April 1, 2025.",
    "outcome": "The change passed.",
    "note": null,
    "passed": true,
@@ -439,7 +439,7 @@
    "didNot": null,
    "next": "The rules themselves passed 11–0 the same day.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-02-27-spence",
@@ -487,7 +487,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "needed": 9
   },
   {
@@ -532,7 +532,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-03-06-knox",
@@ -576,7 +576,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-03-27-ccdesign",
@@ -620,7 +620,7 @@
    "didNot": "It set a limit. It does not show how much has been spent.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-03-27-plates",
@@ -664,7 +664,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-04-10-codes",
@@ -708,7 +708,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-04-10-hartwait",
@@ -752,7 +752,7 @@
    "didNot": null,
    "next": "On May 22, council put it off again.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-04-24-tech",
@@ -796,7 +796,7 @@
    "didNot": "These are limits. They do not show how much has been spent.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-05-22-schedule",
@@ -840,7 +840,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-05-22-capssmall",
@@ -884,7 +884,7 @@
    "didNot": null,
    "next": "Council passed a $104 million version the same day.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-05-22-capsbig",
@@ -928,7 +928,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-05-22-caps",
@@ -972,7 +972,7 @@
    "didNot": "It did not pay for parks or buildings on top of the decks.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-05-22-capsbudget",
@@ -1016,7 +1016,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-05-22-plancap",
@@ -1060,7 +1060,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-05-22-planbond",
@@ -1104,7 +1104,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-05-22-plan",
@@ -1148,7 +1148,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-05-22-hartwait",
@@ -1192,7 +1192,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-06-05-fm620",
@@ -1236,7 +1236,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-06-05-cczoning",
@@ -1280,7 +1280,7 @@
    "didNot": "It started the process. It did not rezone the land.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-06-05-capsborrow",
@@ -1324,7 +1324,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-06-05-eastave",
@@ -1368,7 +1368,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-07-24-robot",
@@ -1412,7 +1412,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-07-24-cyber",
@@ -1456,7 +1456,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-07-24-nelray",
@@ -1500,7 +1500,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-07-24-lakeshore",
@@ -1544,7 +1544,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-moves",
@@ -1588,14 +1588,14 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-additions",
    "city": "Austin",
    "date": "2025-08-13",
    "title": "Rework the list of 2025-26 budget additions",
-   "description": "Reworks the list of extra spending. It adds money for shelter beds, moving people into housing and a city conservation corps, and drops $500,000 for a climate fund.",
+   "description": "Vela’s change. It adds more than a dozen items, including a sobering center, a trauma recovery center and help for families to stay housed. It puts more into shelter beds and moving people into housing, and drops $500,000 for a climate fund.",
    "outcome": "Passed by one vote.",
    "note": null,
    "passed": true,
@@ -1632,7 +1632,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-services",
@@ -1676,7 +1676,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-advocacy",
@@ -1720,7 +1720,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-prek",
@@ -1764,7 +1764,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-lights",
@@ -1808,7 +1808,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-energy",
@@ -1852,7 +1852,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-budget",
@@ -1896,7 +1896,7 @@
    "didNot": "It does not show what was actually spent.",
    "next": "Part of this budget depended on a property tax election in November 2025.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-fees",
@@ -1940,7 +1940,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-parkfee",
@@ -1984,7 +1984,7 @@
    "didNot": "It did not create a fee.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-spay",
@@ -2028,7 +2028,7 @@
    "didNot": null,
    "next": "The rule change came to council on September 25, 2025.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-13-backup",
@@ -2072,7 +2072,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-28-logix",
@@ -2116,7 +2116,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-28-guidance",
@@ -2160,7 +2160,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-08-28-lamar",
@@ -2204,7 +2204,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-09-11-strduchen",
@@ -2248,7 +2248,7 @@
    "didNot": null,
    "next": "The rules passed 10–0 the same day, with Duchen abstaining.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-09-11-strdistance",
@@ -2292,7 +2292,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-09-11-strapts",
@@ -2336,7 +2336,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-09-25-apa",
@@ -2380,7 +2380,7 @@
    "didNot": null,
    "next": "The full rules passed 11–0 the same day.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-10-09-building",
@@ -2472,7 +2472,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-10-23-rosewood",
@@ -2516,7 +2516,7 @@
    "didNot": "It was the first of the votes the city takes on a rezoning.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-11-06-concessions",
@@ -2560,14 +2560,14 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-11-20-westcampus",
    "city": "Austin",
    "date": "2025-11-20",
    "title": "Create a homestead preservation district in West Campus",
-   "description": "Creates Homestead Preservation District D, between Lamar and Guadalupe north of Martin Luther King Jr. Boulevard. The state lets cities use these districts for affordable housing.",
+   "description": "Creates Homestead Preservation District D in West Campus, from Martin Luther King Jr. Boulevard north to West 29th Street. The state lets cities use these districts for affordable housing.",
    "outcome": "Passed.",
    "note": null,
    "passed": true,
@@ -2604,7 +2604,7 @@
    "didNot": null,
    "next": "On December 11, 2025, council corrected the description of its borders. That vote also had one no, from Duchen.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2025-12-11-doj",
@@ -2648,7 +2648,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-01-22-transfers",
@@ -2873,14 +2873,14 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-02-26-shield",
    "city": "Austin",
    "date": "2026-02-26",
    "title": "Lawyers for the city and officers in the Shield lawsuit",
-   "description": "More money for the firm Richards Rodriguez & Skeith, which represents the city and several officers in a federal lawsuit, Glen and Mindy Shield v. City of Austin.",
+   "description": "Adds $455,500 for the firm Richards Rodriguez & Skeith, for a total of up to $609,500. It represents the city and several officers in a federal lawsuit, Glen and Mindy Shield v. City of Austin.",
    "outcome": "Passed.",
    "note": null,
    "passed": true,
@@ -2917,7 +2917,7 @@
    "didNot": null,
    "next": null,
    "conflict": "The minutes give the count as 9 to 2 but name only eight yes votes. Velásquez is not named on either side. This site counts him as a yes because the totals call for it.",
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-02-26-noise",
@@ -2961,7 +2961,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-02-26-montopolis",
@@ -3005,7 +3005,7 @@
    "didNot": "It was the first of the votes the city takes on a rezoning.",
    "next": "On March 12, 2026, council turned the plan change down.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-03-12-lobby",
@@ -3093,7 +3093,7 @@
    "didNot": null,
    "next": "Council had approved it on a first vote two weeks earlier, 7 to 3.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-03-12-e22nd",
@@ -3137,7 +3137,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-03-26-middle",
@@ -3269,7 +3269,7 @@
    "didNot": "They did not change any rules yet.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-03-26-signsnotice",
@@ -3313,7 +3313,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-03-26-downtown",
@@ -3357,7 +3357,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-03-26-mlkwait",
@@ -3401,7 +3401,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-03-26-mlk",
@@ -3445,7 +3445,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-03-26-signslimit",
@@ -3489,7 +3489,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-03-26-signs",
@@ -3533,7 +3533,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-05-07-homes",
@@ -4067,7 +4067,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-07-23-guadalupe",
@@ -4111,7 +4111,7 @@
    "didNot": "It was the first of the votes the city takes on a rezoning.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-07-30-weekly",
@@ -5279,7 +5279,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-08-12-storage",
@@ -5323,7 +5323,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-08-27-mural",
@@ -5367,7 +5367,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-08-27-visit",
@@ -5411,7 +5411,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-08-27-software",
@@ -5455,7 +5455,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-08-27-airport",
@@ -5499,7 +5499,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-08-27-liquor",
@@ -5543,7 +5543,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-08-27-transit",
@@ -5587,7 +5587,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-09-24-health",
@@ -5631,7 +5631,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-09-24-sickle",
@@ -5675,7 +5675,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-09-24-condemn",
@@ -5719,7 +5719,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-09-24-rosedale",
@@ -5763,7 +5763,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-10-08-rally",
@@ -5807,7 +5807,7 @@
    "didNot": null,
    "next": null,
    "conflict": "The minutes list Duchen as making the motion to approve and also as the one no vote.",
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-10-08-loop360",
@@ -5851,7 +5851,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-10-08-rosewood",
@@ -5895,7 +5895,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-11-05-dogsmoney",
@@ -6027,7 +6027,7 @@
    "didNot": null,
    "next": null,
    "conflict": "The minutes give the count as 9 to 0 but also say Duchen voted no. This site counts his no.",
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-11-19-boardwalk",
@@ -6071,7 +6071,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-11-19-power",
@@ -6115,7 +6115,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-11-19-hearing",
@@ -6159,7 +6159,7 @@
    "didNot": "It did not adopt the rules.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-11-19-condemn",
@@ -6203,7 +6203,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "au-2026-11-19-davis",
@@ -6247,7 +6247,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-02-11-bakery",
@@ -6320,7 +6320,7 @@
    "didNot": null,
    "next": "In May 2025, council approved a revised agreement.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-03-18-parking",
@@ -6360,7 +6360,7 @@
    "didNot": null,
    "next": "In January 2026, council passed the rules for metered and timed parking.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-04-22-cinergy",
@@ -6400,7 +6400,7 @@
    "didNot": "It did not pay anything up front. Staff said the company has to meet its goals first.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-04-22-ports",
@@ -6440,7 +6440,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-04-22-holdridge",
@@ -6480,7 +6480,7 @@
    "didNot": "It was the first of two votes the city takes on most ordinances.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-05-27-bigspring",
@@ -6520,7 +6520,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-05-27-bakery",
@@ -6560,7 +6560,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-07-22-mdcwait",
@@ -6609,7 +6609,7 @@
    "didNot": null,
    "next": "Council approved the budget on August 12, 2025.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-08-12-mdc",
@@ -6666,7 +6666,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-08-12-drilling",
@@ -6706,7 +6706,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-08-26-fairgrounds",
@@ -6771,7 +6771,7 @@
    "didNot": "It was the first of two votes the city takes on most ordinances.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-08-26-misd",
@@ -6836,7 +6836,7 @@
    "didNot": "It approved a limit. It does not show how much has been spent.",
    "next": "In January 2026, council raised drainage fees. City staff said $13.5 million of this project would be paid from fees over three years.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-09-23-drilling",
@@ -6893,7 +6893,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-09-23-crestgate",
@@ -6942,7 +6942,7 @@
    "didNot": "It was the first of two votes the city takes on most ordinances.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2025-10-28-gladiola",
@@ -6999,7 +6999,7 @@
    "didNot": "It did not change the zoning. It was the first of two votes the city takes on most ordinances.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-01-13-meters",
@@ -7039,7 +7039,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-01-13-offenders",
@@ -7104,7 +7104,7 @@
    "didNot": "It did not reject the rules. It delayed the final vote.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-01-13-drilling",
@@ -7144,7 +7144,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-01-27-drilling",
@@ -7184,7 +7184,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-01-27-drainage",
@@ -7241,7 +7241,7 @@
    "didNot": null,
    "next": "Council said the fee would come back for review in 12 to 18 months.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-03-24-atlanta",
@@ -7298,7 +7298,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-05-12-marienfeld",
@@ -7338,7 +7338,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-05-12-solomon",
@@ -7377,8 +7377,8 @@
    "number": "10764",
    "didNot": "It was the first of two votes the city takes on most ordinances.",
    "next": null,
-   "conflict": null,
-   "checked": null
+   "conflict": "The minutes record one vote, on a motion to add the conditions. They do not list a separate vote on the rezoning itself. This site counts that one vote.",
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-07-21-restroom",
@@ -7414,11 +7414,11 @@
    "said": [],
    "short": "Sports complex restroom",
    "instrument": "Resolution",
-   "number": null,
+   "number": "2026-089",
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-08-11-drilling",
@@ -7467,7 +7467,7 @@
    "didNot": null,
    "next": "In October 2026, council approved nine more wells for the same company nearby.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-10-13-drilling",
@@ -7507,7 +7507,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "mi-2026-10-13-occidental",
@@ -7547,7 +7547,7 @@
    "didNot": "It was the first of two votes the city takes on most ordinances.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "od-2024-11-26-severance",
@@ -7587,7 +7587,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -7641,7 +7641,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -7712,7 +7712,7 @@
    "didNot": "It did not approve a lease or a well.",
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -7783,7 +7783,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -7803,9 +7803,9 @@
    "id": "od-2025-05-27-speed",
    "city": "Odessa",
    "date": "2025-05-27",
-   "title": "Raise the speed limit on Highway 385 to 65",
-   "description": "Sets the speed limit on Highway 385 at 65 miles an hour.",
-   "outcome": "Approved the change.",
+   "title": "Set the speed limit on Highway 385 at 65",
+   "description": "Sets Highway 385 at 65 miles an hour. City staff said the state’s highway department had asked for 60.",
+   "outcome": "Approved 65.",
    "note": null,
    "passed": true,
    "tally": {
@@ -7830,14 +7830,31 @@
     }
    ],
    "topic": "Streets",
-   "said": [],
+   "said": [
+    {
+     "who": "Hanie",
+     "text": "Disagreed with lowering the limit to 60. Made the motion for 65.",
+     "source": {
+      "label": "Odessa council minutes, May 27, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_05272025-844"
+     }
+    },
+    {
+     "who": "Thompson",
+     "text": "Said it is the area with the most accidents.",
+     "source": {
+      "label": "Odessa council minutes, May 27, 2025",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_05272025-844"
+     }
+    }
+   ],
    "short": "Highway 385 speed limit",
    "instrument": "Motion",
    "number": null,
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -7924,7 +7941,7 @@
    "didNot": "It still needed a second vote.",
    "next": "Two weeks later it failed.",
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -7995,7 +8012,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8091,7 +8108,7 @@
    "didNot": null,
    "next": "In September 2026, council set the 2026-27 rate at 47.16 cents. Everyone present voted yes.",
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8145,7 +8162,7 @@
    "didNot": "It still needed a second vote.",
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8199,7 +8216,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8251,8 +8268,8 @@
      "who": "Stoker",
      "text": "At the first vote, asked for a separate discussion of zoning and short-term rentals.",
      "source": {
-      "label": "Odessa council minutes, Feb. 24, 2026",
-      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_02242026-944"
+      "label": "Odessa council minutes, Feb. 10, 2026",
+      "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_02102026-939"
      }
     }
    ],
@@ -8262,7 +8279,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8316,7 +8333,7 @@
    "didNot": "It approved the funding. It does not show how much has been spent.",
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8368,7 +8385,7 @@
      "who": "Stoker",
      "text": "Said people who use more water should pay more, and industrial rates should be higher than home rates.",
      "source": {
-      "label": "Odessa council minutes, Oct. 13, 2026 (find the date in the list)",
+      "label": "Odessa council minutes, Sept. 22, 2026 (find the date in the list)",
       "url": "https://docspublished.io/cityofodessa"
      }
     }
@@ -8379,7 +8396,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "former": [
     {
      "name": "Greg Connell",
@@ -8427,7 +8444,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2025-08-07-tezel",
@@ -8496,7 +8513,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "temporary": {
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
@@ -8769,7 +8786,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null,
+   "checked": "2026-12-28",
    "temporary": {
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
@@ -8995,7 +9012,7 @@
     },
     {
      "who": "McKee-Rodriguez",
-     "text": "Raised concerns about crime, the environment and what it would add to the area.",
+     "text": "Raised concerns about crime, the environment, affordability and gentrification.",
      "source": {
       "label": "October 2, 2025 minutes",
       "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={D47ACC95-FB3D-4755-8A04-991C7A4D5FB3}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
@@ -9016,7 +9033,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2025-10-02-bcadwait",
@@ -9060,7 +9077,7 @@
    "didNot": null,
    "next": "Council picked a nominee the same day.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2025-10-02-bcad",
@@ -9104,7 +9121,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2025-11-06-taxcredits",
@@ -9218,7 +9235,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2025-11-06-sunshine",
@@ -9262,7 +9279,7 @@
    "didNot": null,
    "next": "On December 4, 2025, council put it off again, to January 15, 2026.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2025-12-18-elections",
@@ -9724,7 +9741,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2026-04-16-detention",
@@ -10181,7 +10198,7 @@
    "didNot": null,
    "next": "Council approved higher rates on October 8, 2026.",
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2026-08-06-wait",
@@ -10391,7 +10408,7 @@
    "didNot": "It does not promise work to any firm or set money aside.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2026-08-13-taxrate",
@@ -10541,7 +10558,7 @@
    "didNot": "It did not adopt the budget or the tax rate.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2026-08-17-ballot",
@@ -10995,7 +11012,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2026-09-17-delay",
@@ -11519,7 +11536,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2026-10-08-water",
@@ -11604,7 +11621,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2026-10-15-brooks",
@@ -11795,7 +11812,7 @@
    "didNot": "Later years depend on each year’s budget.",
    "next": null,
    "conflict": null,
-   "checked": null
+   "checked": "2026-12-28"
   },
   {
    "id": "sa-2026-10-21-tri",
