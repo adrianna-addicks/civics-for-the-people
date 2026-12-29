@@ -54,11 +54,13 @@ export default function Home() {
         </div>
       </div>
 
-      <section aria-labelledby="mayors" className="pull">
+      <section aria-labelledby="mayors" className="went">
         <h2 id="mayors">When it didn’t go the mayor’s way</h2>
-        <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
-        <p className="note">This is a count of who said yes, who said no and who sat it out. If nobody said no, it’s not here. It counts only the times the mayor said yes or no, so votes they missed or sat out aren’t in it. The lists cover different months and subjects, so this is not a ranking. El Paso’s mayor votes only to break a tie, and McAllen’s record rarely says how the mayor voted, so neither is listed. <Link href="/patterns">See which members vote alike</Link></p>
+        <p className="lede">How many times the mayor voted one way and it came out the other. For example, {called(MAYORS[0].id)} said yes or no on {MAYORS[0].of} votes here, and {MAYORS[0].lost} came out the other way.</p>
+        <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}<small> votes</small></dd></div>)}</dl>
+        <p className="note">Votes a mayor missed or sat out aren’t counted. The cities cover different months and subjects, so this is not a ranking. El Paso’s mayor votes only to break a tie, and McAllen’s record rarely says how the mayor voted, so neither is listed.</p>
         <p><Link href="/power">What each mayor can and can’t do</Link></p>
+        <p><Link href="/patterns">See which members vote alike</Link></p>
       </section>
 
       <section aria-labelledby="pairs">
