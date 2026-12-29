@@ -9384,7 +9384,7 @@
    "instrument": "Motion to postpone",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "It is not in the zoning minutes for August 21, 2025, and no later vote has been found. In March 2026, plans for 78 apartments and a pre-K at 5590 Tezel Road were registered with the state.",
    "conflict": null,
    "checked": "2026-12-28",
    "temporary": {
@@ -9392,7 +9392,18 @@
     "seat": "District 2",
     "holds": "McKee-Rodriguez",
     "vote": "yes"
-   }
+   },
+   "nextStatus": "Plans filed",
+   "nextSources": [
+    {
+     "label": "August 21, 2025 zoning minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={3D9F82D4-9B7E-4C75-8816-57E766525E02}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    },
+    {
+     "label": "Texas building registration, March 18, 2026",
+     "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026015360"
+    }
+   ]
   },
   {
    "id": "sa-2025-08-21-pause",
@@ -9657,7 +9668,7 @@
    "instrument": "Ordinance",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Two days later, the city said these fines only cover animals that were trapped first. Dumping a pet falls under state law.",
    "conflict": null,
    "checked": "2026-12-28",
    "temporary": {
@@ -9665,7 +9676,14 @@
     "seat": "District 2",
     "holds": "McKee-Rodriguez",
     "vote": "yes"
-   }
+   },
+   "nextStatus": "Narrower than it sounded",
+   "nextSources": [
+    {
+     "label": "KSAT, Sept. 13, 2025",
+     "url": "https://www.ksat.com/news/local/2025/09/13/trapped-animals-only-acs-clarifies-scope-of-new-animal-abandonment-fines"
+    }
+   ]
   },
   {
    "id": "sa-2025-09-18-requests",
@@ -9992,9 +10010,15 @@
    "instrument": "Resolution",
    "number": "2025-10-02-0044R",
    "didNot": null,
-   "next": null,
+   "next": "She was sworn in on January 13, 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "City of San Antonio, Jan. 13, 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/District-8-Member-Sworn-In-to-Bexar-Appraisal-District-Board"
+    }
+   ]
   },
   {
    "id": "sa-2025-11-06-taxcredits",
@@ -10150,10 +10174,16 @@
    "instrument": "Motion to postpone",
    "number": null,
    "didNot": null,
-   "next": "On December 4, 2025, council put it off again, to January 15, 2026.",
+   "next": "Council put it off again in December, then turned the rezoning down on January 15, 2026, 10–0.",
    "conflict": null,
    "checked": "2026-12-28",
-   "needed": 5
+   "needed": 5,
+   "nextSources": [
+    {
+     "label": "January 15, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={2F2B1A8E-1201-47D2-B071-D03EDDF282EF}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ]
   },
   {
    "id": "sa-2025-12-18-elections",
@@ -10338,9 +10368,20 @@
    "instrument": "Resolution",
    "number": "2026-02-19-0020R",
    "didNot": "It did not award the tax credits. The state decides that.",
-   "next": null,
+   "next": "The neighborhood association said the project won the state tax credits in July 2026. The plan was to start building in April 2027 and finish in October 2028.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextStatus": "Won the credits",
+   "nextSources": [
+    {
+     "label": "Braun Station West, July 24, 2026",
+     "url": "https://www.braunstationwest.com/new-nuestra-tierra-housing-development-information"
+    },
+    {
+     "label": "Braun Station West, project schedule",
+     "url": "https://www.braunstationwest.com/proposed-nuestra-tierra-housing-development-information"
+    }
+   ]
   },
   {
    "id": "sa-2026-02-27-censure",
@@ -10439,9 +10480,15 @@
    "instrument": "Censure",
    "number": "2026-02-27-0021R",
    "didNot": null,
-   "next": null,
+   "next": "In May 2026, the state attorney general said the city could keep the investigation’s records private.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextSources": [
+    {
+     "label": "San Antonio Report, May 2026",
+     "url": "https://sanantonioreport.org/ag-says-san-antonio-withhold-records-from-investigation-into-mayor-jones/"
+    }
+   ]
   },
   {
    "id": "sa-2026-03-05-detention",
@@ -10536,9 +10583,20 @@
    "instrument": "Motion to postpone",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Mayor Jones set up the group on her own authority in May 2026, so it did not need a council vote. It released its report on July 8, and council was briefed on it on September 1.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextStatus": "Set up another way",
+   "nextSources": [
+    {
+     "label": "KSAT, July 9, 2026",
+     "url": "https://www.ksat.com/news/local/2026/07/09/mayors-commission-on-voting-wants-feedback-on-its-recommendation/"
+    },
+    {
+     "label": "September 1, 2026 minutes",
+     "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={4B9E934E-110A-4B4B-A46A-9ACB75E31343}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    }
+   ]
   },
   {
    "id": "sa-2026-04-09-fiesta",
@@ -10613,9 +10671,20 @@
    "instrument": "Ordinance",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "The fee started on April 19, 2026. The first two days stayed free because the new rule took 10 days to kick in.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Started",
+   "nextSources": [
+    {
+     "label": "KSAT, April 18, 2026",
+     "url": "https://www.ksat.com/news/local/2026/04/18/fiesta-de-los-reyes-5-admission-fee-begins-sunday-heres-what-you-need-to-know/"
+    },
+    {
+     "label": "Texas Public Radio, April 13, 2026",
+     "url": "https://www.tpr.org/arts-culture/2026-04-13/the-first-two-days-of-fiesta-de-los-reyes-will-be-free-before-5-entry-fee-takes-effect"
+    }
+   ]
   },
   {
    "id": "sa-2026-04-16-detention",
@@ -10666,9 +10735,16 @@
    "instrument": "Ordinance",
    "number": "2026-04-16-0257",
    "didNot": null,
-   "next": null,
+   "next": "The rules cover privately run centers. They don’t stop the center planned for the East Side, because the federal government doesn’t have to follow city zoning.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextStatus": "Private centers only",
+   "nextSources": [
+    {
+     "label": "KSAT, April 17, 2026",
+     "url": "https://www.ksat.com/news/local/2026/04/17/san-antonio-restricts-new-detention-facilities-how-might-it-impact-the-planned-ice-warehouse/"
+    }
+   ]
   },
   {
    "id": "sa-2026-05-07-arenamanager",
@@ -11455,9 +11531,10 @@
    "instrument": "Ordinance",
    "number": null,
    "didNot": "It did not adopt the budget or the tax rate.",
-   "next": null,
+   "next": "Council adopted the budget on September 17, 2026, 7 to 4.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "sa-2026-09-17-budget"
   },
   {
    "id": "sa-2026-08-17-ballot",
@@ -11686,9 +11763,15 @@
    "instrument": "Ordinance",
    "number": "2026-09-03-0525",
    "didNot": "It did not give the group new money.",
-   "next": null,
+   "next": "As of September 2026, the trust had not asked for the 50% city property tax break it can apply for.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextSources": [
+    {
+     "label": "Texas Public Radio, Sept. 8, 2026",
+     "url": "https://www.tpr.org/news/2026-09-08/council-approves-esperanza-community-land-trust-to-support-affordable-housing-on-west-side"
+    }
+   ]
   },
   {
    "id": "sa-2026-09-10-land",
@@ -11917,9 +12000,15 @@
    "instrument": "Ordinance",
    "number": "2026-09-10-0544",
    "didNot": null,
-   "next": null,
+   "next": "It was set to start on October 1, 2026. Officers had approved it on August 31, with 61% voting yes.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "Texas Public Radio, Sept. 10, 2026",
+     "url": "https://www.tpr.org/2026-09-10/san-antonio-city-council-approves-102m-police-union-contract"
+    }
+   ]
   },
   {
    "id": "sa-2026-09-17-delay",
@@ -12452,9 +12541,10 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Council passed the new rates with this change the same day.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "sa-2026-10-08-water"
   },
   {
    "id": "sa-2026-10-08-water",
@@ -12598,9 +12688,16 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "In November 2026, the authority that runs Brooks told the developer it had broken its agreement and gave it 60 days to respond. That notice did not stop the leases.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextStatus": "In dispute",
+   "nextSources": [
+    {
+     "label": "Texas Public Radio, Nov. 10, 2026",
+     "url": "https://www.tpr.org/government-politics/2026-11-10/brooks-challenges-ice-office-leases-gives-developer-60-days-to-respond"
+    }
+   ]
   },
   {
    "id": "sa-2026-10-15-oppose",
@@ -13156,9 +13253,16 @@
    "instrument": "Ordinance",
    "number": "2026-11-05-0657",
    "didNot": "It did not approve the bond or choose any projects.",
-   "next": null,
+   "next": "The bond committees were scheduled to meet from November 16 to December 17, 2026. Council is set to vote in February 2027 on putting the bond on the May 1 ballot.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextStatus": "Vote ahead",
+   "nextSources": [
+    {
+     "label": "City of San Antonio, Nov. 13, 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/Join-The-2027-Bond-Conversation"
+    }
+   ]
   },
   {
    "id": "sa-2026-12-17-fourth",
