@@ -26,7 +26,7 @@ export default function Districts() {
   const choose = (c: City) => { setCity(c); remember(c); window.history.replaceState(window.history.state, '', councilPath(c)) }
   const members = membersOf(city), { box, districts } = MAPS[city]
   return (
-    <Layout title="Find your district" path="/districts" description="Council districts in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo, McAllen, Brownsville, Midland and Odessa: who holds each seat and how it voted." phone={<PhoneDistricts />}>
+    <Layout title="Find your district" path="/districts" description="Council districts in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Corpus Christi, Laredo, McAllen, Brownsville, Midland and Odessa: who holds each seat and how it voted." phone={<PhoneDistricts />}>
       <h1>Find your district</h1>
       <p className="intro">Tap the map or pick a number. Not sure? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">{LOOKUP_SAYS(city)}</a>, then come back.</p>
       <CitySwitch city={city} onPick={choose} />
@@ -42,6 +42,7 @@ export default function Districts() {
           })}
         </ul>
       </div>
+      {city === 'Corpus Christi' && <p>District 4 looks big because it covers much of Corpus Christi Bay and part of the Gulf.</p>}
       <p>{city === 'El Paso' ? 'The mayor is elected by the whole city and votes only to break a tie.' : members.some(isAtLarge) ? 'The mayor and at-large members are elected by the whole city. Each has one vote, the same as each district.' : 'The mayor is elected by the whole city and has one vote, the same as each district.'}{city === 'Fort Worth' && ' There is no District 1. The charter gives that number to the mayor’s seat.'}</p>
     </Layout>
   )

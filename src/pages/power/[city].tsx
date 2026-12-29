@@ -17,6 +17,7 @@ const SHOWN: Partial<Record<City, ReactNode>> = {
   Dallas: <>The 12-vote rule has decided votes. <Link href="/decisions/dal-2026-09-16-8">A new Office of Real Estate</Link> got ten votes out of 15 and still failed.</>,
   'Fort Worth': <>The mayor can lose. Council voted 6–4 to <Link href="/decisions/fw-2025-05-20-redistricting">oppose new county commissioner maps</Link> with Mayor Parker voting no.</>,
   'El Paso': <>Ties come up often. Mayor Johnson has broken {ties} of them on this site, such as <Link href="/decisions/ep-2025-12-01-gas">turning down a gas rate settlement</Link>.</>,
+  'Corpus Christi': <>The veto matters. Council voted 5–4 in December 2026 to <Link href="/decisions/cc-2026-12-15-evangelinepay">pay $113 million for groundwater</Link>, and Mayor Guajardo vetoed it six days later.</>,
   Laredo: <>Four yes votes are not enough, even when they win. A <Link href="/decisions/lar-2026-06-26-electionrules">vote on election rules</Link> went 4–2 in June 2026 and failed.</>,
   McAllen: <>The planning board rule has decided votes. <Link href="/decisions/mc-2024-09-09-buddyowens">Business zoning on Buddy Owens Boulevard</Link> got five of seven votes and still failed.</>,
 }
@@ -108,7 +109,7 @@ export default function CityPower({ city }: { city: City }) {
 
       <section aria-labelledby="charter">
         <h2 id="charter">Read the charter</h2>
-        <p><a href={CHARTERS[city]}>{city}’s charter</a>, {city === 'Midland' || city === 'Laredo' ? 'on the city’s website' : 'in the city’s online code'}.{['Austin', 'Brownsville', 'Odessa'].includes(city) && ' It doesn’t show the November 2026 changes yet.'}</p>
+        <p><a href={CHARTERS[city]}>{city}’s charter</a>, {city === 'Midland' || city === 'Laredo' ? 'on the city’s website' : 'in the city’s online code'}.{['Austin', 'Brownsville', 'Odessa', 'Corpus Christi'].includes(city) && ' It doesn’t show the November 2026 changes yet.'}</p>
         <h3 className="path-title">How this page was checked</h3>
         <p>This is a summary of the charter, not the whole thing, and it is not legal advice.</p>
         {r.checked.map((x) => <p key={x}>{x}</p>)}

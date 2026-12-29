@@ -37,7 +37,7 @@ export default function Home() {
   }
 
   return (
-    <Layout title="Civics for the People" path="/" description="How city councils in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo, McAllen, Brownsville, Midland and Odessa vote, who votes together, and how their decisions relate to each other." className="home" phone={<PhoneHome surprise={(c) => draw(c ? byCity(c) : data.votes)} />}>
+    <Layout title="Civics for the People" path="/" description="How city councils in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Corpus Christi, Laredo, McAllen, Brownsville, Midland and Odessa vote, who votes together, and how their decisions relate to each other." className="home" phone={<PhoneHome surprise={(c) => draw(c ? byCity(c) : data.votes)} />}>
       <div className="band cover front">
         <p className="hey">Oh, you just stumbled in?</p>
         <h1>Your city council voted. <span>You should be informed.</span></h1>

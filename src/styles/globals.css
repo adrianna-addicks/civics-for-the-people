@@ -601,7 +601,9 @@ section > .lede + .deck { margin-top: 34px; }
 .board-notes h2 { margin-top: 12px; font: 800 17px/1.35 Barlow, sans-serif; letter-spacing: 0; }
 .board-notes h2 + p { font-size: 17px; line-height: 1.4; }
 .board-foot { margin-top: 14px; }
-.story-top h1 { font-size: clamp(50px, 8.6vw, 104px); line-height: 0.9; transform: rotate(-2deg); transform-origin: left; }
+/* --longest is the letter count of the headline's longest word, so no word is cut in two. */
+.story-top > div:first-child { container-type: inline-size; }
+.story-top h1 { font-size: min(clamp(50px, 8.6vw, 104px), calc(100cqw / (var(--longest, 6) * 0.76))); line-height: 0.9; transform: rotate(-2deg); transform-origin: left; }
 .story-top .plainly { margin-top: 34px; font-size: 25px; }
 .story-top .intro { font-weight: 600; }
 
@@ -865,6 +867,7 @@ main > .band:first-child h1 .slab { line-height: 1; }
 .city-ftw { --city: #c9f0ff; }
 .city-elp { --city: #bd8449; }
 .city-lar { --city: #b3b552; }
+.city-cc { --city: #a9f0b4; }
 .city-mca { --city: #e2b877; }
 .city-bro { --city: #ff9b8e; }
 .city-name { display: inline-block; width: fit-content; padding: 4px 12px 5px; font: italic 900 18px/1.1 var(--display); text-transform: uppercase; letter-spacing: 0; color: var(--ink); background: var(--city); border: 3px solid var(--ink); }
@@ -1011,7 +1014,7 @@ details.about-record { margin-top: 64px; }
 .stats.terms { grid-template-columns: repeat(4, 1fr); margin-top: 16px; }
 .stats.terms div { background: var(--yellow); }
 .stats.terms dd { font-size: 25px; }
-.city-atx .stats.terms div, .city-mid .stats.terms div, .city-ode .stats.terms div, .city-hou .stats.terms div, .city-ftw .stats.terms div, .city-elp .stats.terms div, .city-lar .stats.terms div, .city-dal .stats.terms div, .city-mca .stats.terms div, .city-bro .stats.terms div { background: var(--city); }
+.city-atx .stats.terms div, .city-mid .stats.terms div, .city-ode .stats.terms div, .city-hou .stats.terms div, .city-ftw .stats.terms div, .city-elp .stats.terms div, .city-lar .stats.terms div, .city-cc .stats.terms div, .city-dal .stats.terms div, .city-mca .stats.terms div, .city-bro .stats.terms div { background: var(--city); }
 .term-note { margin-top: 14px; max-width: 72ch; font-weight: 600; }
 .limits { max-width: 72ch; padding: 4px 0 6px 24px; }
 .limits p + * { margin-top: 8px; }
@@ -1066,6 +1069,7 @@ details.about-record { margin-top: 64px; }
   .differ td[data-city='Odessa']::before { background: #8fdc4a; }
   .differ td[data-city='Houston']::before { background: #b9a2ff; }
   .differ td[data-city='Dallas']::before { background: #9ea3ad; }
+  .differ td[data-city='Corpus Christi']::before { background: #a9f0b4; }
   .differ td[data-city='Laredo']::before { background: #b3b552; }
   .differ td[data-city='El Paso']::before { background: #bd8449; }
   .differ td[data-city='Fort Worth']::before { background: #c9f0ff; }

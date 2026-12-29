@@ -909,6 +909,99 @@
     "label": "El Mañana, Dec. 2026 (Spanish)",
     "url": "https://elmanana.com.mx/laredo-texas/2026/12/27/irma-morales-lopez-tomara-juramento-oficial-el-5-de-enero-186813.html"
    }
+  },
+  {
+   "id": "Guajardo",
+   "name": "Paulette Guajardo",
+   "city": "Corpus Christi",
+   "seat": "Mayor",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Barrera",
+   "name": "Roland Barrera",
+   "city": "Corpus Christi",
+   "seat": "At-Large",
+   "status": "Merida “May” Nardone Mendoza and Michael Miller won the two open at-large seats in December 2026. The new council takes the oath on January 11, 2027. The votes here are Barrera’s.",
+   "statusSource": {
+    "label": "KIII, Dec. 2026",
+    "url": "https://www.kiiitv.com/article/news/politics/seven-new-members-set-join-corpus-christi-city-council-after-runoff-elections-southtexas-inner-harbor-desalination/503-93979334-e726-4ac5-aa20-a9d9295e653c"
+   }
+  },
+  {
+   "id": "Scott",
+   "name": "Mark Scott",
+   "city": "Corpus Christi",
+   "seat": "At-Large",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Vaughn",
+   "name": "Carolyn Vaughn",
+   "city": "Corpus Christi",
+   "seat": "At-Large",
+   "status": "Merida “May” Nardone Mendoza and Michael Miller won the two open at-large seats in December 2026. The new council takes the oath on January 11, 2027. The votes here are Vaughn’s.",
+   "statusSource": {
+    "label": "KIII, Dec. 2026",
+    "url": "https://www.kiiitv.com/article/news/politics/seven-new-members-set-join-corpus-christi-city-council-after-runoff-elections-southtexas-inner-harbor-desalination/503-93979334-e726-4ac5-aa20-a9d9295e653c"
+   }
+  },
+  {
+   "id": "Roy",
+   "name": "Everett Roy",
+   "city": "Corpus Christi",
+   "seat": "District 1",
+   "status": "Tracy McCall won this seat in December 2026. The new council takes the oath on January 11, 2027. The votes here are Roy’s.",
+   "statusSource": {
+    "label": "KIII, Dec. 2026",
+    "url": "https://www.kiiitv.com/article/news/politics/seven-new-members-set-join-corpus-christi-city-council-after-runoff-elections-southtexas-inner-harbor-desalination/503-93979334-e726-4ac5-aa20-a9d9295e653c"
+   }
+  },
+  {
+   "id": "Campos",
+   "name": "Sylvia Campos",
+   "city": "Corpus Christi",
+   "seat": "District 2",
+   "status": "Laura Flores Commons won this seat in December 2026. The new council takes the oath on January 11, 2027. The votes here are Campos’s.",
+   "statusSource": {
+    "label": "KIII, Dec. 2026",
+    "url": "https://www.kiiitv.com/article/news/politics/seven-new-members-set-join-corpus-christi-city-council-after-runoff-elections-southtexas-inner-harbor-desalination/503-93979334-e726-4ac5-aa20-a9d9295e653c"
+   }
+  },
+  {
+   "id": "Cantu",
+   "name": "Eric Cantu",
+   "city": "Corpus Christi",
+   "seat": "District 3",
+   "status": "Robert Rocha won this seat in December 2026. The new council takes the oath on January 11, 2027. The votes here are Cantu’s.",
+   "statusSource": {
+    "label": "KIII, Dec. 2026",
+    "url": "https://www.kiiitv.com/article/news/politics/seven-new-members-set-join-corpus-christi-city-council-after-runoff-elections-southtexas-inner-harbor-desalination/503-93979334-e726-4ac5-aa20-a9d9295e653c"
+   }
+  },
+  {
+   "id": "Paxson",
+   "name": "Kaylynn Paxson",
+   "city": "Corpus Christi",
+   "seat": "District 4",
+   "status": "Dan Herrington won this seat in December 2026. The new council takes the oath on January 11, 2027. The votes here are Paxson’s.",
+   "statusSource": {
+    "label": "KIII, Dec. 2026",
+    "url": "https://www.kiiitv.com/article/news/politics/seven-new-members-set-join-corpus-christi-city-council-after-runoff-elections-southtexas-inner-harbor-desalination/503-93979334-e726-4ac5-aa20-a9d9295e653c"
+   }
+  },
+  {
+   "id": "Hernandez",
+   "name": "Gil Hernandez",
+   "city": "Corpus Christi",
+   "seat": "District 5",
+   "status": "David Pena won this seat in December 2026. The new council takes the oath on January 11, 2027. The votes here are Hernandez’s.",
+   "statusSource": {
+    "label": "KIII, Dec. 2026",
+    "url": "https://www.kiiitv.com/article/news/politics/seven-new-members-set-join-corpus-christi-city-council-after-runoff-elections-southtexas-inner-harbor-desalination/503-93979334-e726-4ac5-aa20-a9d9295e653c"
+   }
   }
  ],
  "votes": [
@@ -42033,6 +42126,5788 @@
    "next": null,
    "conflict": null,
    "checked": "2026-12-28"
+  },
+  {
+   "id": "cc-2025-01-14-flinthills",
+   "city": "Corpus Christi",
+   "date": "2025-01-14",
+   "title": "Let a refinery site leave the city for yearly payments",
+   "description": "Takes about 129 acres near Interstate 37 out of the city and into an industrial district. The companies there, including Flint Hills, pay the city an amount equal to 100% of the property tax instead of the tax itself.",
+   "outcome": "Approved the change.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 14, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1241619&GUID=8C430E5F-801B-4696-AA11-009A841E5EF1"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Flint Hills industrial site",
+   "instrument": "Ordinance",
+   "number": "Item 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-01-14-wellmed",
+   "city": "Corpus Christi",
+   "date": "2025-01-14",
+   "title": "Let a WellMed charity run two community centers",
+   "description": "Gives the WellMed Charitable Foundation three years to run the Zavala Senior Center and the Joe Garza Recreation Center with the city, and two chances to extend for a year.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 14, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1241619&GUID=8C430E5F-801B-4696-AA11-009A841E5EF1"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Zavala and Joe Garza centers",
+   "instrument": "Ordinance",
+   "number": "Item 8",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-01-14-kings",
+   "city": "Corpus Christi",
+   "date": "2025-01-14",
+   "title": "Pay part of the cost of a street in King’s Landing",
+   "description": "Pays a developer up to $415,460.61 for the city’s share of building Lady Alexa Drive with a rolled concrete the city is testing.",
+   "outcome": "Approved the payment.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 14, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1241619&GUID=8C430E5F-801B-4696-AA11-009A841E5EF1"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Lady Alexa Drive",
+   "instrument": "Resolution",
+   "number": "Item 15",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-01-14-wellsites",
+   "city": "Corpus Christi",
+   "date": "2025-01-14",
+   "title": "Lease land for water wells near the Nueces River",
+   "description": "Lets the city manager sign leases with landowners for well sites. It allows up to $2,080,500 for the first year of pumping up to 15 million gallons a day.",
+   "outcome": "Approved the leases.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 14, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1241619&GUID=8C430E5F-801B-4696-AA11-009A841E5EF1"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Nueces River well sites",
+   "instrument": "Motion",
+   "number": "Item 26",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-01-28-workshop",
+   "city": "Corpus Christi",
+   "date": "2025-01-28",
+   "title": "Hold a public workshop on other water sources",
+   "description": "Three members asked for a public workshop on February 4. Council changed that to a workshop within 45 days, with staff picking the date and topics.",
+   "outcome": "Approved it with the longer timeline.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 28, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1241621&GUID=F38ED45D-001E-44BC-A79D-5397DC41E73F"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Water workshop",
+   "instrument": "Motion",
+   "number": "Item 30",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-02-11-smallbiz",
+   "city": "Corpus Christi",
+   "date": "2025-02-11",
+   "title": "Give grants to small businesses hurt by water limits",
+   "description": "Sets aside $2 million for grants of up to $50,000 to small businesses that lost money under Stage 3 water restrictions. It also puts $2.38 million of sales tax money toward main streets.",
+   "outcome": "Approved both in one vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "absent",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Feb. 11, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1241627&GUID=3C3B8758-ADF5-4BF3-86D6-EB651CA8C66C"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Drought grants for small business",
+   "instrument": "Ordinance",
+   "number": "Item 27",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-02-11-droughtedit",
+   "city": "Corpus Christi",
+   "date": "2025-02-11",
+   "title": "Change the drought plan before the final vote",
+   "description": "Would have put staff’s latest edits into the drought plan before it came back. The plan sets what happens as the lakes drop, including a fee that lets large water users skip drought charges.",
+   "outcome": "Failed on a tie.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "no",
+    "Paxson": "absent",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Feb. 11, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1241627&GUID=3C3B8758-ADF5-4BF3-86D6-EB651CA8C66C"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Drought plan changes",
+   "instrument": "Ordinance",
+   "number": "Item 29",
+   "didNot": null,
+   "next": "The drought plan passed on March 18, 2025.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-02-18-commentcap",
+   "city": "Corpus Christi",
+   "date": "2025-02-18",
+   "title": "Put a 75-minute cap on public comment",
+   "description": "Would have given each speaker three minutes, or an even share of 75 minutes, whichever is shorter.",
+   "outcome": "Failed.",
+   "note": "Two other versions failed first. One was a one-hour cap. The other gave speakers two minutes once more than 25 people signed up.",
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "no",
+    "Campos": "no",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Feb. 18, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1270887&GUID=AE519DB1-84FA-451D-9A29-FB49A323EA07"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Public comment time limit",
+   "instrument": "Motion",
+   "number": "Item 17",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-02-18-arenaair",
+   "city": "Corpus Christi",
+   "date": "2025-02-18",
+   "title": "Replace the heating and cooling at the arena",
+   "description": "Hires Central Air and Heating Service for up to $4,024,972.80 to replace the system at the American Bank Center arena. Sales tax pays for it.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Feb. 18, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1270887&GUID=AE519DB1-84FA-451D-9A29-FB49A323EA07"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Arena heating and cooling",
+   "instrument": "Motion",
+   "number": "Item 18",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-03-18-drought",
+   "city": "Corpus Christi",
+   "date": "2025-03-18",
+   "title": "Update the city’s drought plan",
+   "description": "Rewrites the rules for each stage of drought, which took effect the next day.",
+   "outcome": "Passed the plan.",
+   "note": "The first vote, on January 28, was 8–1. Hernandez voted no then, and Campos voted no on this one.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, March 18, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1270892&GUID=A3B4EB28-C865-4292-8C57-6F51F3DA63D8"
+    },
+    {
+     "label": "Corpus Christi council minutes, Jan. 28, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1241621&GUID=F38ED45D-001E-44BC-A79D-5397DC41E73F"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Drought plan",
+   "instrument": "Ordinance",
+   "number": "Item 1",
+   "didNot": null,
+   "next": "In November 2026, voters ended the program that let large industrial water users pay to skip drought charges.",
+   "conflict": null,
+   "checked": "2026-12-29",
+   "nextSources": [
+    {
+     "label": "Caller Times, Nov. 2026",
+     "url": "https://www.yahoo.com/news/politics/articles/proposition-end-drought-benefit-industry-051339076.html"
+    }
+   ]
+  },
+  {
+   "id": "cc-2025-03-25-interns",
+   "city": "Corpus Christi",
+   "date": "2025-03-25",
+   "title": "Pay toward summer internships for UT Austin students",
+   "description": "Puts $12,500 of sales tax money toward a nine-week summer job for Corpus Christi students at UT Austin, plus help with a scholarship.",
+   "outcome": "Passed.",
+   "note": "The first vote, on March 18, was 5–4. Cantu voted no then and missed this one.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "absent",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, March 25, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1270893&GUID=5B13FD60-FC66-494C-9C4D-A245D5C76E05"
+    },
+    {
+     "label": "Corpus Christi council minutes, March 18, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1270892&GUID=A3B4EB28-C865-4292-8C57-6F51F3DA63D8"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "UT Austin summer interns",
+   "instrument": "Ordinance",
+   "number": "Item 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-04-08-palms",
+   "city": "Corpus Christi",
+   "date": "2025-04-08",
+   "title": "Help build 72 apartments for low-income seniors",
+   "description": "Puts up to $1,160,100 of sales tax money toward 72 apartments at Morris and 19th streets.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 2
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "abstain",
+    "Scott": "abstain",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, April 8, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1270896&GUID=B91331A3-E026-429E-AC07-FBC7D1DDC171"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Senior apartments on Morris Street",
+   "instrument": "Motion",
+   "number": "Item 12",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-04-15-engineers1",
+   "city": "Corpus Christi",
+   "date": "2025-04-15",
+   "title": "Add 20 jobs to the engineering department",
+   "description": "Would add 20 full-time jobs and equipment for about $1.7 million the first year. The money would come from the building projects budget.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": "On April 1, council put this off for two weeks, 8–1. Scott voted no on waiting.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 3,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "abstain",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, April 15, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1270897&GUID=155AC01F-17FB-4D72-B74E-AAA5EF9E5A36"
+    },
+    {
+     "label": "Corpus Christi council minutes, April 1, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1289571&GUID=A8C38988-00CB-4CB4-9DFA-D5802CFAAAE7"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Engineering jobs, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 25",
+   "didNot": "This was the first of two steps. It did not add the jobs.",
+   "next": "It failed on the second vote, April 29, 2025.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-04-29-engineers2",
+   "city": "Corpus Christi",
+   "date": "2025-04-29",
+   "title": "Add 20 jobs to the engineering department, final vote",
+   "description": "Would have added 20 full-time jobs and equipment for about $1.7 million the first year.",
+   "outcome": "Failed.",
+   "note": "Vaughn voted yes on the first vote and no on this one. Campos sat out the first and voted no on this one.",
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, April 29, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1286050&GUID=8421639E-17B5-49A9-AACF-F7F9FB0D799A"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Engineering jobs",
+   "instrument": "Ordinance",
+   "number": "Item 11",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-04-29-greenwood",
+   "city": "Corpus Christi",
+   "date": "2025-04-29",
+   "title": "Build a new wastewater maintenance building",
+   "description": "Hires Barcom Construction for up to $8,476,293 to build it at the Greenwood treatment plant.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, April 29, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1286050&GUID=8421639E-17B5-49A9-AACF-F7F9FB0D799A"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Wastewater maintenance building",
+   "instrument": "Motion",
+   "number": "Item 19",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-05-06-sewer",
+   "city": "Corpus Christi",
+   "date": "2025-05-06",
+   "title": "Pay for wastewater repairs",
+   "description": "Two contracts. One pays Lone Star Blower up to $930,000 over three years to repair blowers at treatment plants. The other pays Southern Trenchless Solutions up to $11.7 million over three years for manhole work.",
+   "outcome": "Approved both.",
+   "note": "These were two votes with the same names, so they are listed once.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, May 6, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294729&GUID=4C69D9CE-713D-4447-AD42-CD533BACC051"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Blower and manhole repairs",
+   "instrument": "Resolution",
+   "number": "Item 11",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-05-06-trestle",
+   "city": "Corpus Christi",
+   "date": "2025-05-06",
+   "title": "Design the Holly Road train trestle project",
+   "description": "Hires Freese and Nichols for up to $1,263,059 to design it, using federal pandemic money.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, May 6, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294729&GUID=4C69D9CE-713D-4447-AD42-CD533BACC051"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Holly Road train trestle",
+   "instrument": "Motion",
+   "number": "Item 16",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-05-13-debtnotice",
+   "city": "Corpus Christi",
+   "date": "2025-05-13",
+   "title": "Tell the public the city plans to borrow $43.2 million",
+   "description": "Starts the legal notice for borrowing up to $43.2 million for city projects. This kind of debt does not need a public vote.",
+   "outcome": "Approved the notice.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, May 13, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294725&GUID=E2A30C28-FF3A-4813-9F1F-3826C5915504"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Notice of 2025 borrowing",
+   "instrument": "Resolution",
+   "number": "Item 12",
+   "didNot": "It did not borrow the money.",
+   "next": "Council approved the borrowing in two votes on July 22, 2025.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-06-10-animalcare",
+   "city": "Corpus Christi",
+   "date": "2025-06-10",
+   "title": "Add money and staff for Animal Care Services",
+   "description": "Adds $4,077,839 in the middle of the year for three new jobs, building work and equipment.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 10, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294726&GUID=804541B0-85C8-4502-BE83-C2EC208EC4A2"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Animal Care budget, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 16",
+   "didNot": "This was the first of two steps. It did not add the money.",
+   "next": "It passed 9–0 on June 17, 2025.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-06-10-naming",
+   "city": "Corpus Christi",
+   "date": "2025-06-10",
+   "title": "Sell the convention center’s name to the highest bidder",
+   "description": "Says council supports giving the naming rights to the most responsible bidder that pays the most.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 10, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294726&GUID=804541B0-85C8-4502-BE83-C2EC208EC4A2"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Convention center naming rights",
+   "instrument": "Motion",
+   "number": "Item 21",
+   "didNot": "The vote was not binding, and it did not pick a name.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-06-10-commenttime",
+   "city": "Corpus Christi",
+   "date": "2025-06-10",
+   "title": "Move public comment to 5:30 p.m.",
+   "description": "Moves the public comment period from noon to 5:30 p.m., starting July 15, 2025.",
+   "outcome": "Approved the move.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 10, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294726&GUID=804541B0-85C8-4502-BE83-C2EC208EC4A2"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Public comment time",
+   "instrument": "Motion",
+   "number": "Item 22",
+   "didNot": null,
+   "next": "By December 2026, council agendas listed public comment around noon again.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-06-10-schedulewait",
+   "city": "Corpus Christi",
+   "date": "2025-06-10",
+   "title": "Wait a week to talk about how often council meets",
+   "description": "Three members wanted to talk about meeting every 14 days, to give staff more time to get ready.",
+   "outcome": "Put it off to the next meeting.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "absent",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 10, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294726&GUID=804541B0-85C8-4502-BE83-C2EC208EC4A2"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Council meeting schedule",
+   "instrument": "Motion to postpone",
+   "number": "Item 24",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-06-17-utilitybonds",
+   "city": "Corpus Christi",
+   "date": "2025-06-17",
+   "title": "Borrow up to $181 million for water and sewer work",
+   "description": "Lets the city sell up to $181 million in bonds for water, wastewater and stormwater work, and refinance up to $162.4 million in older debt. Utility bills pay it back.",
+   "outcome": "Passed.",
+   "note": "The first vote, on June 10, had the same names.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 17, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294727&GUID=85BBE7FA-A073-4F21-88D5-A87CBC34A00A"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2025 utility bonds",
+   "instrument": "Ordinance",
+   "number": "Item 4",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-06-17-auditrules",
+   "city": "Corpus Christi",
+   "date": "2025-06-17",
+   "title": "Change the rules for the city auditor",
+   "description": "Updates the auditor’s standards and lets the mayor or a majority of council remove a member of the audit committee.",
+   "outcome": "Passed.",
+   "note": "The first vote, on June 10, was also 6–3 with different names. Scott went from no to yes, and Roy went from yes to no.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "no",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 17, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294727&GUID=85BBE7FA-A073-4F21-88D5-A87CBC34A00A"
+    },
+    {
+     "label": "Corpus Christi council minutes, June 10, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294726&GUID=804541B0-85C8-4502-BE83-C2EC208EC4A2"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "City auditor rules",
+   "instrument": "Ordinance",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-06-24-judges",
+   "city": "Corpus Christi",
+   "date": "2025-06-24",
+   "title": "Appoint the city’s municipal judges",
+   "description": "Appoints five judges to the city court and several part-time judges, and sets their pay.",
+   "outcome": "Passed.",
+   "note": "The first vote, on June 17, had the same names. One part-time judge was taken off the list before this vote.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 24, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294728&GUID=3439DC96-8E73-425D-9A79-871639533825"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Municipal judges",
+   "instrument": "Ordinance",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-06-24-desalrules",
+   "city": "Corpus Christi",
+   "date": "2025-06-24",
+   "title": "Use normal bidding rules for the desalination plant",
+   "description": "Tells the city manager to follow normal buying rules for the Inner Harbor plant, which would turn bay water into drinking water, and to report everything spent on it so far.",
+   "outcome": "Approved.",
+   "note": "Vaughn, Cantu and Hernandez first asked council to cancel the manager’s power to sign contracts for the plant. This version replaced that.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "no",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 24, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294728&GUID=3439DC96-8E73-425D-9A79-871639533825"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "Desalination bidding rules",
+   "instrument": "Resolution",
+   "number": "Item 19",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-07-22-trashdebt",
+   "city": "Corpus Christi",
+   "date": "2025-07-22",
+   "title": "Borrow $4.48 million for trash service",
+   "description": "Borrows up to $4,480,000 for solid waste projects already in the budget.",
+   "outcome": "Passed.",
+   "note": "The first vote, on July 15, was 6–2. Campos sat it out and Cantu voted yes.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "absent",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 22, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317605&GUID=70941B35-58AC-4F48-AB51-2EA329C0CDCF"
+    },
+    {
+     "label": "Corpus Christi council minutes, July 15, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294730&GUID=09380A8C-FF52-4ED9-9214-739968273349"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Solid waste borrowing",
+   "instrument": "Ordinance",
+   "number": "Item 5",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-07-22-citydebt",
+   "city": "Corpus Christi",
+   "date": "2025-07-22",
+   "title": "Borrow $38.7 million for streets, parks and buildings",
+   "description": "Borrows up to $38,720,000 for streets, public safety buildings, parks and storm drains already in the budget.",
+   "outcome": "Passed.",
+   "note": "The first vote, on July 15, was 8–1. Cantu voted yes then and missed this one.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "absent",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 22, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317605&GUID=70941B35-58AC-4F48-AB51-2EA329C0CDCF"
+    },
+    {
+     "label": "Corpus Christi council minutes, July 15, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294730&GUID=09380A8C-FF52-4ED9-9214-739968273349"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2025 city borrowing",
+   "instrument": "Ordinance",
+   "number": "Item 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-07-22-bridgestreets",
+   "city": "Corpus Christi",
+   "date": "2025-07-22",
+   "title": "Close old streets around the Harbor Bridge project",
+   "description": "Closes about 2.5 acres of streets, including parts of Washington, Nueces and Coke streets, under the Harbor Bridge agreement. The city charges no fee.",
+   "outcome": "Passed.",
+   "note": "The first vote, on July 15, was 7–2. Mayor Guajardo voted yes then and no this time.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "absent",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 22, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317605&GUID=70941B35-58AC-4F48-AB51-2EA329C0CDCF"
+    },
+    {
+     "label": "Corpus Christi council minutes, July 15, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294730&GUID=09380A8C-FF52-4ED9-9214-739968273349"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Harbor Bridge street closures",
+   "instrument": "Ordinance",
+   "number": "Item 11",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-07-22-lexington",
+   "city": "Corpus Christi",
+   "date": "2025-07-22",
+   "title": "Rezone Port land on Lexington Avenue",
+   "description": "The Port of Corpus Christi asked to change land zoned for houses to light industrial. Council approved general commercial with a special permit instead.",
+   "outcome": "Passed with that change.",
+   "note": "The first vote, on July 15, was 6–3 for light industrial. Mayor Guajardo voted yes then. Hernandez voted no then.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "absent",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 22, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317605&GUID=70941B35-58AC-4F48-AB51-2EA329C0CDCF"
+    },
+    {
+     "label": "Corpus Christi council minutes, July 15, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294730&GUID=09380A8C-FF52-4ED9-9214-739968273349"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Port land on Lexington Avenue",
+   "instrument": "Rezoning",
+   "number": "Item 12",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-07-22-nuecesstreet",
+   "city": "Corpus Christi",
+   "date": "2025-07-22",
+   "title": "Rezone Port land on Nueces Street",
+   "description": "Changes land the Port of Corpus Christi owns near Interstate 37 from apartments and small shops to light industrial.",
+   "outcome": "Passed.",
+   "note": "The first vote, on July 15, was 8–1. Mayor Guajardo voted yes then and no this time. Cantu voted yes then and missed this one.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "absent",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 22, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317605&GUID=70941B35-58AC-4F48-AB51-2EA329C0CDCF"
+    },
+    {
+     "label": "Corpus Christi council minutes, July 15, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1294730&GUID=09380A8C-FF52-4ED9-9214-739968273349"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Port land on Nueces Street",
+   "instrument": "Rezoning",
+   "number": "Item 13",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-07-22-library",
+   "city": "Corpus Christi",
+   "date": "2025-07-22",
+   "title": "Repair the outside of the main library",
+   "description": "Hires Crawford Henrichson and Crawford for up to $2,027,560 to work on the outside of La Retama Central Library.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "absent",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 22, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317605&GUID=70941B35-58AC-4F48-AB51-2EA329C0CDCF"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "La Retama library",
+   "instrument": "Motion",
+   "number": "Item 20",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-07-22-hud",
+   "city": "Corpus Christi",
+   "date": "2025-07-22",
+   "title": "Plan how to spend $4.4 million in federal housing money",
+   "description": "Covers community grants, help for people without housing, and home programs for the 2026 budget year.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "absent",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 22, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317605&GUID=70941B35-58AC-4F48-AB51-2EA329C0CDCF"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Federal housing money, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 27",
+   "didNot": "This was the first of two steps. It did not spend the money.",
+   "next": "It passed 9–0 on July 29, 2025.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-07-29-ammo",
+   "city": "Corpus Christi",
+   "date": "2025-07-29",
+   "title": "Buy ammunition for the police",
+   "description": "Pays GT Distributors $130,277.66. Most of it comes from the crime control sales tax.",
+   "outcome": "Approved the purchase.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 29, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1325306&GUID=A7D25438-337B-44EE-AE59-BAFABBBBBED4"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Police ammunition",
+   "instrument": "Motion",
+   "number": "Item 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-07-29-desalwait1",
+   "city": "Corpus Christi",
+   "date": "2025-07-29",
+   "title": "Wait on a $50 million desalination contract",
+   "description": "The contract would have paid Kiewit up to $50 million more to keep designing the Inner Harbor plant. The motion was to wait until August 26, or until the state’s water board sent a letter.",
+   "outcome": "Put it off.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "no",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 29, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1325306&GUID=A7D25438-337B-44EE-AE59-BAFABBBBBED4"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "Desalination contract, delay",
+   "instrument": "Motion to postpone",
+   "number": "Item 16",
+   "didNot": null,
+   "next": "It came back on September 2, 2025, and failed 3–6.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-08-12-barisi",
+   "city": "Corpus Christi",
+   "date": "2025-08-12",
+   "title": "Approve the plan for the Barisi Village tax zone",
+   "description": "In a tax zone, new property tax money from the area goes back into building it out. This approves the project list and budget for the Barisi Village zone.",
+   "outcome": "Approved the plan.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Aug. 12, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1315022&GUID=0B76982B-81CB-4FB7-AE00-4BC6295EA239"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Barisi Village tax zone",
+   "instrument": "Motion",
+   "number": "Item 12",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-08-19-london",
+   "city": "Corpus Christi",
+   "date": "2025-08-19",
+   "title": "Work out a deal with the county on a London area tax zone",
+   "description": "Lets the city negotiate with Nueces County over a tax zone in the London area. Council added that the county could be paid back up to $50,000 a year for staff time.",
+   "outcome": "Approved the talks.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Aug. 19, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1315023&GUID=97D20E00-A833-4F9C-882C-CD64D0221E06"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "London area tax zone talks",
+   "instrument": "Resolution",
+   "number": "Item 8",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-08-26-moneyrules26",
+   "city": "Corpus Christi",
+   "date": "2025-08-26",
+   "title": "Set money rules for the 2026 budget",
+   "description": "Updates the city’s financial policies, including how much to keep in savings, before staff wrote the 2026 budget.",
+   "outcome": "Approved the rules.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "absent",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Aug. 26, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317855&GUID=AC0AB026-73A9-441C-B422-427FC4AD448F"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Budget rules, 2026",
+   "instrument": "Resolution",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-02-recycledwater",
+   "city": "Corpus Christi",
+   "date": "2025-09-02",
+   "title": "Change the rules and fees for recycled water",
+   "description": "Updates the rules for treated wastewater that gets used again, and waives the service fee for it.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "no",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 2, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317856&GUID=1145569A-53AE-46EB-AD72-95FA0887060B"
+    }
+   ],
+   "topic": "Water rates",
+   "said": [],
+   "short": "Recycled water, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 14",
+   "didNot": "This was the first of two steps. It did not change the rules.",
+   "next": "It passed 9–0 on September 9, 2025.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-02-vacant",
+   "city": "Corpus Christi",
+   "date": "2025-09-02",
+   "title": "Make owners of vacant buildings register them",
+   "description": "Would have owners of empty homes and businesses register them with the city, with fees to register and inspect.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 2, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317856&GUID=1145569A-53AE-46EB-AD72-95FA0887060B"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Vacant buildings, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 16",
+   "didNot": "This was the first of two steps. It did not change the law.",
+   "next": "No one voted no when it came back on September 9, 2025.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-02-stormfee",
+   "city": "Corpus Christi",
+   "date": "2025-09-02",
+   "title": "Raise the monthly stormwater fee",
+   "description": "Would have updated the drainage charge on utility bills starting in January 2026.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "no",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 2, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317856&GUID=1145569A-53AE-46EB-AD72-95FA0887060B"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Stormwater fee",
+   "instrument": "Ordinance",
+   "number": "Item 21",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-02-desal60",
+   "city": "Corpus Christi",
+   "date": "2025-09-02",
+   "title": "Pay $50 million more to design the desalination plant",
+   "description": "Would have paid Kiewit to bring the Inner Harbor plant’s design to 60%. The contract would have grown to $97.6 million.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "no",
+    "Campos": "no",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 2, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317856&GUID=1145569A-53AE-46EB-AD72-95FA0887060B"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "Desalination contract, Kiewit",
+   "instrument": "Motion",
+   "number": "Item 34",
+   "didNot": null,
+   "next": "In November 2025, council let another group, Corpus Christi Desal Partners, put together an offer.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-02-statewait",
+   "city": "Corpus Christi",
+   "date": "2025-09-02",
+   "title": "Ask the state for more time on a $210 million water loan",
+   "description": "The loan was for the Inner Harbor desalination plant. This asks the Texas Water Development Board for more time, with the aim of using the money on other approved water projects.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 2, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317856&GUID=1145569A-53AE-46EB-AD72-95FA0887060B"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "State water loan",
+   "instrument": "Resolution",
+   "number": "Item 35",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-09-taxrate26",
+   "city": "Corpus Christi",
+   "date": "2025-09-09",
+   "title": "Set the 2026 property tax rate",
+   "description": "Sets the rate at $0.599774 per $100 of value, 0.23% above the rate that would bring in the same money as last year.",
+   "outcome": "Passed.",
+   "note": "The tax rate takes a 60% vote, which is six of nine. This covers four votes with the same names: two on the rate and two on taking in $6.1 million more than the year before.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 9, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317857&GUID=81EE129B-BDC4-4D7E-A31C-324B4D9257C8"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Property tax rate, 2026",
+   "instrument": "Ordinance",
+   "number": "Item 4",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29",
+   "needed": 6
+  },
+  {
+   "id": "cc-2025-09-09-petfees",
+   "city": "Corpus Christi",
+   "date": "2025-09-09",
+   "title": "Raise fees at the animal shelter",
+   "description": "Updates what owners pay for boarding, permits, vaccines and picking up a pet, and adds a fee for a third pickup.",
+   "outcome": "Passed.",
+   "note": "The first vote, on September 2, was 5–4. Mayor Guajardo went from no to yes.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 9, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317857&GUID=81EE129B-BDC4-4D7E-A31C-324B4D9257C8"
+    },
+    {
+     "label": "Corpus Christi council minutes, Sept. 2, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317856&GUID=1145569A-53AE-46EB-AD72-95FA0887060B"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Animal shelter fees",
+   "instrument": "Ordinance",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-09-rates26",
+   "city": "Corpus Christi",
+   "date": "2025-09-09",
+   "title": "Raise water and wastewater rates for 2026",
+   "description": "Two votes that set new water and wastewater rates starting January 1, 2026. Council picked the first of the options staff brought back.",
+   "outcome": "Approved both sets of rates.",
+   "note": "The water and wastewater votes had the same names, so they are listed once. A week earlier, a different version of the water rates failed 3–6.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 9, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317857&GUID=81EE129B-BDC4-4D7E-A31C-324B4D9257C8"
+    }
+   ],
+   "topic": "Water rates",
+   "said": [],
+   "short": "2026 water rates",
+   "instrument": "Ordinance",
+   "number": "Item 8",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-02-rates26fail",
+   "city": "Corpus Christi",
+   "date": "2025-09-02",
+   "title": "Raise water rates for 2026, first try",
+   "description": "Would have set new water rates starting January 1, 2026.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "no",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 2, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317856&GUID=1145569A-53AE-46EB-AD72-95FA0887060B"
+    }
+   ],
+   "topic": "Water rates",
+   "said": [],
+   "short": "2026 water rates, first try",
+   "instrument": "Ordinance",
+   "number": "Item 9",
+   "didNot": null,
+   "next": "A different version passed a week later, on September 9, 2025.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-09-streetfee",
+   "city": "Corpus Christi",
+   "date": "2025-09-09",
+   "title": "Bring back a monthly street repair fee",
+   "description": "Would have put a street maintenance fee back on utility bills starting in January 2026.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "no",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 9, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317857&GUID=81EE129B-BDC4-4D7E-A31C-324B4D9257C8"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Street repair fee",
+   "instrument": "Ordinance",
+   "number": "Item 22",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-09-outsidelawyer",
+   "city": "Corpus Christi",
+   "date": "2025-09-09",
+   "title": "Hire an outside lawyer to look at a hotel tax deal",
+   "description": "The city auditor recommended an outside look at a $2 million incentive for a downtown Homewood Suites.",
+   "outcome": "Approved.",
+   "note": "Four members abstained, so four yes votes were enough.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 4
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "abstain",
+    "Scott": "no",
+    "Vaughn": "abstain",
+    "Roy": "abstain",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 9, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317857&GUID=81EE129B-BDC4-4D7E-A31C-324B4D9257C8"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Homewood Suites review",
+   "instrument": "Motion",
+   "number": "Item 40",
+   "didNot": null,
+   "next": "Council settled on a list of lawyers in October 2025.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-23-williams",
+   "city": "Corpus Christi",
+   "date": "2025-09-23",
+   "title": "Design a stretch of Williams Drive",
+   "description": "Hires Freese and Nichols for up to $1,995,282 to design it from Rodd Field Road to Lexington Road.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "absent",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 23, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317858&GUID=3CE53503-998D-4504-BFF5-917DF92039DF"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Williams Drive design",
+   "instrument": "Motion",
+   "number": "Item 22",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-09-23-legalteam",
+   "city": "Corpus Christi",
+   "date": "2025-09-23",
+   "title": "Pay lawyers for the city in a hotel incentive lawsuit",
+   "description": "Pays up to $325,000 for the city’s lawyers and up to $119,000 more for the mayor’s in a lawsuit over the Homewood Suites incentive.",
+   "outcome": "Approved both.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "absent",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 23, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1317858&GUID=3CE53503-998D-4504-BFF5-917DF92039DF"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "Hotel lawsuit lawyers",
+   "instrument": "Motion",
+   "number": "Item 29",
+   "didNot": null,
+   "next": "Council voted to settle the case in August 2026.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-10-07-pickedlawyer",
+   "city": "Corpus Christi",
+   "date": "2025-10-07",
+   "title": "Pick an outside lawyer for the hotel deal review",
+   "description": "Has staff sign a contract with one of five lawyers or firms on a list, to look into the Homewood Suites incentive.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 2
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "abstain",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Oct. 7, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1331818&GUID=1194ED1D-3BCA-4567-A783-CC0D566A5479"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Hotel review lawyer",
+   "instrument": "Motion",
+   "number": "Item 18",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-10-21-evangeline",
+   "city": "Corpus Christi",
+   "date": "2025-10-21",
+   "title": "Buy groundwater rights for $169.5 million",
+   "description": "Approves buying the rights to pump groundwater in San Patricio County from Evangeline/Laguna LP, with side agreements with the City of Sinton and a local water supplier.",
+   "outcome": "Approved the purchase.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "no",
+    "Scott": "absent",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Oct. 21, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1331820&GUID=88309704-DCE9-4D53-925A-8AF001975319"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Evangeline groundwater purchase",
+   "instrument": "Ordinance",
+   "number": "Item 20",
+   "didNot": null,
+   "next": "On December 15, 2026, council voted 5–4 to pay the first $113 million before the drilling permits were done. Mayor Guajardo vetoed that.",
+   "conflict": null,
+   "checked": "2026-12-29",
+   "nextSources": [
+    {
+     "label": "KRIS 6, Dec. 2026",
+     "url": "https://www.kristv.com/running-dry/corpus-christi-mayor-guajardo-vetoes-113-million-evangeline-water-rights-payment"
+    }
+   ]
+  },
+  {
+   "id": "cc-2025-10-21-aquifer",
+   "city": "Corpus Christi",
+   "date": "2025-10-21",
+   "title": "Put city land into an aquifer district",
+   "description": "Asks the Corpus Christi Aquifer Storage and Recovery Conservation District to take in city land where the Nueces River wells are. Council added that two people who aren’t city staff should join its board.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "absent",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Oct. 21, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1331820&GUID=88309704-DCE9-4D53-925A-8AF001975319"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Aquifer district land",
+   "instrument": "Resolution",
+   "number": "Item 22",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-10-21-harborisland",
+   "city": "Corpus Christi",
+   "date": "2025-10-21",
+   "title": "Pay to hold a share of the Harbor Island desalination plant",
+   "description": "Pays the Nueces River Authority $2,737,622.16 to reserve 50 million gallons a day from a plant planned on Harbor Island. The money can’t be refunded.",
+   "outcome": "Approved the option.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "absent",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Oct. 21, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1331820&GUID=88309704-DCE9-4D53-925A-8AF001975319"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "Harbor Island water option",
+   "instrument": "Motion",
+   "number": "Item 23",
+   "didNot": "It did not commit the city to buy the water.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-11-11-pwdesign",
+   "city": "Corpus Christi",
+   "date": "2025-11-11",
+   "title": "Design a new Public Works building",
+   "description": "Hires Richter Architects for up to $1,464,088.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Nov. 11, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1346917&GUID=726DD9FD-4390-44F2-BC8A-7932A99CC180"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Public Works building design",
+   "instrument": "Motion",
+   "number": "Item 19",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-11-11-fredsfolly",
+   "city": "Corpus Christi",
+   "date": "2025-11-11",
+   "title": "Take part of Freds Folly Drive off the road plan",
+   "description": "Would have removed the stretch between Master Channel 31 and Yorktown Boulevard from the city’s map of planned roads. Barrera, Scott and Roy asked for it.",
+   "outcome": "Failed on a tie.",
+   "note": "On October 14, council put this off for 30 days, 8–1. Hernandez voted no on waiting.",
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "no",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "absent",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Nov. 11, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1346917&GUID=726DD9FD-4390-44F2-BC8A-7932A99CC180"
+    },
+    {
+     "label": "Corpus Christi council minutes, Oct. 14, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1331819&GUID=1CC9E325-2443-4F39-8A3D-837312B076C0"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Freds Folly Drive",
+   "instrument": "Ordinance",
+   "number": "Item 21",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-11-18-desalmou",
+   "city": "Corpus Christi",
+   "date": "2025-11-18",
+   "title": "Let a new team work up a desalination plant offer",
+   "description": "Lets Corpus Christi Desal Partners, made up of Acciona and MasTec, put together a proposal with a firm price for the Inner Harbor plant. Council added that a study of the bay should start right away.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Nov. 18, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1347303&GUID=1A4E4F82-37B3-4C0E-94B7-8DD2D7919701"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "Desalination team agreement",
+   "instrument": "Motion",
+   "number": "Item 18",
+   "didNot": null,
+   "next": "In February 2026, council voted to negotiate a contract with them.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2025-11-18-auditorpay",
+   "city": "Corpus Christi",
+   "date": "2025-11-18",
+   "title": "Raise the city auditor’s pay to $168,000",
+   "description": "Sets the pay at $168,000 a year, going back to July 28, 2025.",
+   "outcome": "Approved the raise.",
+   "note": "The date was changed from October 1 to July 28 in a separate 5–4 vote. Mayor Guajardo, Barrera, Scott and Vaughn voted no on the change.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Nov. 18, 2025",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1347303&GUID=1A4E4F82-37B3-4C0E-94B7-8DD2D7919701"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "City auditor’s pay",
+   "instrument": "Motion",
+   "number": "Item 24",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-01-13-aquarium",
+   "city": "Corpus Christi",
+   "date": "2026-01-13",
+   "title": "Pay for the Texas State Aquarium’s parking lot",
+   "description": "Puts up to $2 million of sales tax money toward the visitor parking lot.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 13, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351503&GUID=511A3934-6561-44F8-8A4F-C4EE1DA60FBD"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Aquarium parking lot",
+   "instrument": "Ordinance",
+   "number": "Item 5",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-01-13-zoneseven",
+   "city": "Corpus Christi",
+   "date": "2026-01-13",
+   "title": "Create a new tax zone outside the city limits",
+   "description": "New property tax money from the area goes back into building it out. The zone sits just outside the city limits.",
+   "outcome": "Passed.",
+   "note": "The first vote, on September 9, 2025, had the same names. The zone was described then as inside the city limits.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 13, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351503&GUID=511A3934-6561-44F8-8A4F-C4EE1DA60FBD"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Tax zone number seven",
+   "instrument": "Ordinance",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-01-13-demolish",
+   "city": "Corpus Christi",
+   "date": "2026-01-13",
+   "title": "Help pay to tear down public buildings downtown",
+   "description": "Lets the downtown tax zone pay back up to $2 million to government agencies that tear down a building they own.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 13, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351503&GUID=511A3934-6561-44F8-8A4F-C4EE1DA60FBD"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Downtown demolition money",
+   "instrument": "Ordinance",
+   "number": "Item 11",
+   "didNot": null,
+   "next": "In May 2026, council set aside $2 million for the old Nueces County Courthouse.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-01-13-nokill",
+   "city": "Corpus Christi",
+   "date": "2026-01-13",
+   "title": "Ban putting down healthy animals at the city shelter",
+   "description": "Would have barred the shelter from putting down healthy or treatable animals for lack of space or to keep operations running, with reports to prove it.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 4,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "abstain",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "absent",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 13, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351503&GUID=511A3934-6561-44F8-8A4F-C4EE1DA60FBD"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "No-kill shelter policy",
+   "instrument": "Motion",
+   "number": "Item 24",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-01-13-crash",
+   "city": "Corpus Christi",
+   "date": "2026-01-13",
+   "title": "Settle a claim over a car crash",
+   "description": "Lets the city pay up to $250,000 to settle a claim from a motor vehicle accident.",
+   "outcome": "Approved the settlement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "absent",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 13, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351503&GUID=511A3934-6561-44F8-8A4F-C4EE1DA60FBD"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "Crash settlement",
+   "instrument": "Motion",
+   "number": "Item 33",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-01-27-boaters",
+   "city": "Corpus Christi",
+   "date": "2026-01-27",
+   "title": "Build a new boaters’ building at the marina",
+   "description": "Hires B.E. Beecroft for up to $6,601,560.20 to replace the boaters’ building on the Coopers side and repave the L-Head parking lot.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 27, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351504&GUID=43C70E47-E3AA-42E9-BD25-DBAF78DA276D"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Marina boaters’ building",
+   "instrument": "Resolution",
+   "number": "Item 17",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-01-27-policereport",
+   "city": "Corpus Christi",
+   "date": "2026-01-27",
+   "title": "Wait on a police briefing about the hotel deal",
+   "description": "Police were set to present what they found on the Homewood Suites incentive. The motion was to wait until the outside lawyers finished their report.",
+   "outcome": "Put it off to mid-February.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 3,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "abstain",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Jan. 27, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351504&GUID=43C70E47-E3AA-42E9-BD25-DBAF78DA276D"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Hotel deal police briefing",
+   "instrument": "Motion to postpone",
+   "number": "Item 31",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-02-10-erf",
+   "city": "Corpus Christi",
+   "date": "2026-02-10",
+   "title": "Buy groundwater rights for $28 million",
+   "description": "Buys groundwater rights under about 2,479 acres from ERF Real Estate, with six wells and space for pipelines.",
+   "outcome": "Approved the purchase.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "abstain",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Feb. 10, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1366580&GUID=51612D8F-8451-4608-A9E8-359213EA1066"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "ERF groundwater purchase",
+   "instrument": "Resolution",
+   "number": "Item 25",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-02-17-seagulf",
+   "city": "Corpus Christi",
+   "date": "2026-02-17",
+   "title": "Back tax credits for 101 downtown apartments",
+   "description": "Supports the developer’s request to the state for housing tax credits at 416 North Chaparral Street. Rents would be mixed.",
+   "outcome": "Approved the support.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Feb. 17, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351524&GUID=A1F2A510-F836-415E-BA8C-76F1B0AC02F7"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Sea Gulf Villas",
+   "instrument": "Resolution",
+   "number": "Item 9",
+   "didNot": "It did not promise city money.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-02-17-gollihar",
+   "city": "Corpus Christi",
+   "date": "2026-02-17",
+   "title": "Back tax credits for 64 affordable apartments",
+   "description": "Supports the developer’s request to the state for housing tax credits at Greenwood Drive and Gollihar Road.",
+   "outcome": "Approved the support.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "abstain",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Feb. 17, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351524&GUID=A1F2A510-F836-415E-BA8C-76F1B0AC02F7"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Palms at Gollihar",
+   "instrument": "Resolution",
+   "number": "Item 10",
+   "didNot": "It did not promise city money.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-02-17-reimburse",
+   "city": "Corpus Christi",
+   "date": "2026-02-17",
+   "title": "Plan to borrow up to $410 million for water projects",
+   "description": "Says the city plans to pay itself back from future borrowing for what it spends now on water projects, including the Evangeline groundwater purchase.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Feb. 17, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351524&GUID=A1F2A510-F836-415E-BA8C-76F1B0AC02F7"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Water project borrowing",
+   "instrument": "Resolution",
+   "number": "Item 14",
+   "didNot": "It did not borrow the money.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-02-17-brackish",
+   "city": "Corpus Christi",
+   "date": "2026-02-17",
+   "title": "Build a $43.5 million plant to clean salty groundwater",
+   "description": "Would hire FCC Aqualia to design, build and run a plant made of shipping-container units, plus related building work.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Feb. 17, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351524&GUID=A1F2A510-F836-415E-BA8C-76F1B0AC02F7"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Brackish water plant, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 15",
+   "didNot": "This was the first of two steps. It did not sign the contract.",
+   "next": "It passed 9–0 on February 24, 2026.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-02-17-beachdeal",
+   "city": "Corpus Christi",
+   "date": "2026-02-17",
+   "title": "Agree with Port Aransas and the county to raise beach parking fees",
+   "description": "Changes the shared deal for beach parking permits on Mustang and North Padre islands, starting in 2027.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Feb. 17, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1351524&GUID=A1F2A510-F836-415E-BA8C-76F1B0AC02F7"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Beach parking agreement",
+   "instrument": "Resolution",
+   "number": "Item 20",
+   "didNot": "It did not set the new price.",
+   "next": "Council raised the permit from $12 to $20 in August 2026.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-02-24-desaltalks",
+   "city": "Corpus Christi",
+   "date": "2026-02-24",
+   "title": "Negotiate a contract for the desalination plant",
+   "description": "Lets staff work out a contract with Corpus Christi Desal Partners for the Inner Harbor plant.",
+   "outcome": "Approved the talks.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 3,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "abstain",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Feb. 24, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1352722&GUID=4655080B-5C58-42A1-B131-7BD10E1D3DA8"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "Desalination contract talks",
+   "instrument": "Resolution",
+   "number": "Item 18",
+   "didNot": "It did not sign a contract.",
+   "next": "The contract failed 3–5 on September 1, 2026.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-03-17-calendar",
+   "city": "Corpus Christi",
+   "date": "2026-03-17",
+   "title": "Swap two council meetings for water workshops",
+   "description": "Cancels the regular meetings on March 31 and April 28 and holds water planning workshops instead.",
+   "outcome": "Approved the new schedule.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "absent",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, March 17, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1365160&GUID=46F15D26-1C07-4E30-B4D5-ACC2BB078DD1"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Water planning workshops",
+   "instrument": "Resolution",
+   "number": "Item 20",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-03-24-trustfunds",
+   "city": "Corpus Christi",
+   "date": "2026-03-24",
+   "title": "Change how developers get paid back for water lines",
+   "description": "Rewrites the rules for the funds that pay developers back for water and sewer lines, and the fees that go into them.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, March 24, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1370444&GUID=222E5FAA-EF21-4006-A32B-D171D6B53F8A"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Water line paybacks",
+   "instrument": "Ordinance",
+   "number": "Item 8",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-03-24-aquatech",
+   "city": "Corpus Christi",
+   "date": "2026-03-24",
+   "title": "Work out a deal to buy water from Aquatech",
+   "description": "Lets staff negotiate to buy water treated at the CC Polymers plant.",
+   "outcome": "Approved the talks.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "no",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "abstain",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, March 24, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1370444&GUID=222E5FAA-EF21-4006-A32B-D171D6B53F8A"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Aquatech water talks",
+   "instrument": "Motion",
+   "number": "Item 12",
+   "didNot": "It did not buy the water.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-03-24-petition",
+   "city": "Corpus Christi",
+   "date": "2026-03-24",
+   "title": "Take up a petition to remove Mayor Guajardo",
+   "description": "A resident filed the petition in August 2025. It was about a $2 million incentive for a downtown hotel. This set a date to go over the steps for a hearing.",
+   "outcome": "Set the date for April 14, 2026.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 3,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "no",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, March 24, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1370444&GUID=222E5FAA-EF21-4006-A32B-D171D6B53F8A"
+    },
+    {
+     "label": "Texas Tribune",
+     "url": "https://www.texastribune.org/?p=224806"
+    }
+   ],
+   "topic": "Mayor’s removal hearing",
+   "said": [
+    {
+     "who": "Guajardo",
+     "text": "Said the claims against her had no merit.",
+     "source": {
+      "label": "Texas Tribune",
+      "url": "https://www.texastribune.org/?p=224806"
+     }
+    }
+   ],
+   "short": "Removal petition",
+   "instrument": "Motion",
+   "number": "Item 15",
+   "didNot": null,
+   "next": "The hearing ended on August 7, 2026. Council did not remove the mayor.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-04-14-golf",
+   "city": "Corpus Christi",
+   "date": "2026-04-14",
+   "title": "Extend the lease on the city golf courses to 2041",
+   "description": "Adds 10 years to Foresight’s lease on the Gabe Lozano and Oso Beach courses, with two chances to add five more.",
+   "outcome": "Passed.",
+   "note": "The first vote, on March 17, was 6–1. Hernandez voted no both times. Campos and Cantu missed the first.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, April 14, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1402287&GUID=728F3F96-E97B-4766-A5D3-02D1D094432D"
+    },
+    {
+     "label": "Corpus Christi council minutes, March 17, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1365160&GUID=46F15D26-1C07-4E30-B4D5-ACC2BB078DD1"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "City golf course lease",
+   "instrument": "Ordinance",
+   "number": "Item 4",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-04-14-accept",
+   "city": "Corpus Christi",
+   "date": "2026-04-14",
+   "title": "Accept the petition and schedule the mayor’s hearing",
+   "description": "Council accepted the charges in the petition, set rules for the hearing and scheduled the first session for May 19, 2026. These were two votes with the same names.",
+   "outcome": "Approved both.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 2
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "abstain",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, April 14, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1402287&GUID=728F3F96-E97B-4766-A5D3-02D1D094432D"
+    }
+   ],
+   "topic": "Mayor’s removal hearing",
+   "said": [],
+   "short": "Removal hearing schedule",
+   "instrument": "Resolution",
+   "number": "Item 21",
+   "didNot": null,
+   "next": "The hearing ended on August 7, 2026. Council did not remove the mayor.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-05-05-axe",
+   "city": "Corpus Christi",
+   "date": "2026-05-05",
+   "title": "Look at AXE H2O’s desalination idea",
+   "description": "Has staff study a business offer to supply water from desalination.",
+   "outcome": "Approved the study.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "no",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, May 5, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1404221&GUID=3CB0AB8B-DCC2-4100-A02E-F834E713F32A"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "AXE H2O proposal",
+   "instrument": "Motion",
+   "number": "Item 14",
+   "didNot": "It did not agree to buy water.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-05-05-sevenseas",
+   "city": "Corpus Christi",
+   "date": "2026-05-05",
+   "title": "Work out a deal to buy water from Seven Seas",
+   "description": "Lets staff negotiate to buy cleaned-up salty groundwater from the Chapman Ranch area.",
+   "outcome": "Approved the talks.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, May 5, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1404221&GUID=3CB0AB8B-DCC2-4100-A02E-F834E713F32A"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Seven Seas water talks",
+   "instrument": "Motion",
+   "number": "Item 15",
+   "didNot": "It did not buy the water.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-05-05-courthouse",
+   "city": "Corpus Christi",
+   "date": "2026-05-05",
+   "title": "Give the county $2 million to tear down the 1914 courthouse",
+   "description": "Sets aside up to $2 million from the downtown tax zone for Nueces County to tear down its old courthouse.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "absent",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, May 5, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1404221&GUID=3CB0AB8B-DCC2-4100-A02E-F834E713F32A"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "1914 courthouse",
+   "instrument": "Ordinance",
+   "number": "Item 21",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-05-05-moneyrules27",
+   "city": "Corpus Christi",
+   "date": "2026-05-05",
+   "title": "Set money rules for the 2027 budget",
+   "description": "Updates the city’s financial policies before staff wrote the 2027 budget.",
+   "outcome": "Approved the rules.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, May 5, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1404221&GUID=3CB0AB8B-DCC2-4100-A02E-F834E713F32A"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Budget rules, 2027",
+   "instrument": "Resolution",
+   "number": "Item 23",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-05-05-debtrules",
+   "city": "Corpus Christi",
+   "date": "2026-05-05",
+   "title": "Update the city’s rules on borrowing",
+   "description": "Replaces a debt policy last set in 2011.",
+   "outcome": "Approved the policy.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "absent",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "absent",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, May 5, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1404221&GUID=3CB0AB8B-DCC2-4100-A02E-F834E713F32A"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Debt policy",
+   "instrument": "Resolution",
+   "number": "Item 24",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-05-12-default",
+   "city": "Corpus Christi",
+   "date": "2026-05-12",
+   "title": "Say the hotel developer broke the incentive deal",
+   "description": "Finds that the city’s sales tax board was given misleading information by the developer of the downtown Homewood Suites project, which counts as breaking the deal.",
+   "outcome": "Approved.",
+   "note": "This is council’s finding, not a court’s. A motion to wait a week failed first, 3–4, with two abstaining.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 2
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "abstain",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, May 12, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407314&GUID=1869879C-EE46-49F5-90F7-5DC1ECA942D0"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Homewood Suites default",
+   "instrument": "Motion",
+   "number": "Item 23",
+   "didNot": null,
+   "next": "In August 2026, council blocked payment on the deal.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-05-19-hearn",
+   "city": "Corpus Christi",
+   "date": "2026-05-19",
+   "title": "Allow duplexes on Hearn Road",
+   "description": "Changes the zoning from single-family homes to two-family homes.",
+   "outcome": "Passed.",
+   "note": "The first vote, on May 12, had the same names.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, May 19, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407315&GUID=FB68E1F1-C5BF-4FD1-91AB-68227D71866F"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "12937 Hearn Road",
+   "instrument": "Rezoning",
+   "number": "Item 4",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-05-19-choice",
+   "city": "Corpus Christi",
+   "date": "2026-05-19",
+   "title": "Join a Harris County group for buying health benefits",
+   "description": "Lets the city buy employee health benefits and other services through a group run by the Harris County Department of Education.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, May 19, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407315&GUID=FB68E1F1-C5BF-4FD1-91AB-68227D71866F"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Health benefits purchasing",
+   "instrument": "Resolution",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-02-surcharge",
+   "city": "Corpus Christi",
+   "date": "2026-06-02",
+   "title": "Charge extra for heavy water use in an emergency",
+   "description": "Lets the city manager start extra charges if the city reaches a Level 1 water emergency.",
+   "outcome": "Approved the charges.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 2, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407547&GUID=9D3840DE-37AE-456A-BBAA-BE224B6F7AF5"
+    }
+   ],
+   "topic": "Water rates",
+   "said": [],
+   "short": "Water emergency charges",
+   "instrument": "Resolution",
+   "number": "Item 4",
+   "didNot": "It did not declare an emergency.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-02-emergency",
+   "city": "Corpus Christi",
+   "date": "2026-06-02",
+   "title": "Set the rules for a water emergency",
+   "description": "Says how much businesses, other water systems and large users would have to cut back in a Level 1 water emergency.",
+   "outcome": "Passed the rules.",
+   "note": "The first vote, on May 12, was 7–2. Vaughn went from no to yes, and Cantu voted no both times.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 2, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407547&GUID=9D3840DE-37AE-456A-BBAA-BE224B6F7AF5"
+    },
+    {
+     "label": "Corpus Christi council minutes, May 12, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407314&GUID=1869879C-EE46-49F5-90F7-5DC1ECA942D0"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Water emergency rules",
+   "instrument": "Ordinance",
+   "number": "Item 5",
+   "didNot": "It did not declare an emergency.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-02-desalwait2",
+   "city": "Corpus Christi",
+   "date": "2026-06-02",
+   "title": "Wait until September on the desalination contract",
+   "description": "The contract was for $78.6 million of design and early building at the Inner Harbor plant.",
+   "outcome": "Put it off to September 1, 2026.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 2, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407547&GUID=9D3840DE-37AE-456A-BBAA-BE224B6F7AF5"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "Desalination contract, second delay",
+   "instrument": "Motion to postpone",
+   "number": "Item 11",
+   "didNot": null,
+   "next": "It failed 3–5 on September 1, 2026.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-23-fleet",
+   "city": "Corpus Christi",
+   "date": "2026-06-23",
+   "title": "Buy 67 city vehicles and machines",
+   "description": "Spends $5,237,428.66 to replace 45 and add 22.",
+   "outcome": "Approved the purchase.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 23, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407326&GUID=D205F502-6FFF-4356-9619-B05622D14498"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "2026 city vehicles",
+   "instrument": "Resolution",
+   "number": "Item 13",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-23-foodtrucks",
+   "city": "Corpus Christi",
+   "date": "2026-06-23",
+   "title": "Have the health district inspect food trucks for the state",
+   "description": "Agrees with the state for the local health district to inspect food trucks from July 2026 to August 2027.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 23, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407326&GUID=D205F502-6FFF-4356-9619-B05622D14498"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Food truck inspections",
+   "instrument": "Resolution",
+   "number": "Item 21",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-23-boathaul",
+   "city": "Corpus Christi",
+   "date": "2026-06-23",
+   "title": "Build a new place to haul boats out of the water",
+   "description": "Hires Victory Building Team for up to $10,450,000 to replace the one.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 23, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407326&GUID=D205F502-6FFF-4356-9619-B05622D14498"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Boat haul-out building",
+   "instrument": "Motion",
+   "number": "Item 23",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-23-annex",
+   "city": "Corpus Christi",
+   "date": "2026-06-23",
+   "title": "Add five acres on the south side to the city",
+   "description": "The owner asked for it. The land is at FM 2444 and State Highway 286 and would be zoned commercial.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 23, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407326&GUID=D205F502-6FFF-4356-9619-B05622D14498"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "FM 2444 annexation, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 33",
+   "didNot": "This was the first of two steps. It did not add the land.",
+   "next": "It passed on June 30, 2026.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-23-midyear",
+   "city": "Corpus Christi",
+   "date": "2026-06-23",
+   "title": "Cut jobs and adjust the budget in the middle of the year",
+   "description": "Covers fewer city jobs, less parking meter money and new sales tax figures. Council took out $200,000 for a new parking plan before voting.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "absent",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 23, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407326&GUID=D205F502-6FFF-4356-9619-B05622D14498"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2026 midyear budget, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 34",
+   "didNot": "This was the first of two steps. It did not change the budget.",
+   "next": "It passed 9–0 on June 30, 2026.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-30-david",
+   "city": "Corpus Christi",
+   "date": "2026-06-30",
+   "title": "Allow duplexes on David Street",
+   "description": "Changes the zoning from single-family homes to two-family homes.",
+   "outcome": "Passed.",
+   "note": "The first vote, on June 23, had the same names.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 30, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407328&GUID=A84740BA-ECEE-4D5B-ADB5-F55CF2175DC9"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "2601 David Street",
+   "instrument": "Rezoning",
+   "number": "Item 5",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-30-hrrecords",
+   "city": "Corpus Christi",
+   "date": "2026-06-30",
+   "title": "Order the HR department to give the auditor its records",
+   "description": "Tells the city manager to have Human Resources turn over everything the city auditor asked for in an audit. Questions about privacy go to the city attorney.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 30, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407328&GUID=A84740BA-ECEE-4D5B-ADB5-F55CF2175DC9"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Auditor’s HR records request",
+   "instrument": "Motion",
+   "number": "Item 20",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-30-bor",
+   "city": "Corpus Christi",
+   "date": "2026-06-30",
+   "title": "Apply for a federal desalination grant",
+   "description": "Would have let staff apply for U.S. Bureau of Reclamation money for the Inner Harbor plant. Scott, Roy and Barrera asked for it.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 30, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407328&GUID=A84740BA-ECEE-4D5B-ADB5-F55CF2175DC9"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "Federal desalination grant",
+   "instrument": "Motion",
+   "number": "Item 21",
+   "didNot": null,
+   "next": "A second try, with a donation to pay for the application, failed a month later.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-06-30-managerreview",
+   "city": "Corpus Christi",
+   "date": "2026-06-30",
+   "title": "Wait on the city manager’s yearly review",
+   "description": "Council was set to talk in private about the city manager’s performance.",
+   "outcome": "Put it off.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, June 30, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1407328&GUID=A84740BA-ECEE-4D5B-ADB5-F55CF2175DC9"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "City manager’s review",
+   "instrument": "Motion to postpone",
+   "number": "Item 25",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-07-14-mediation",
+   "city": "Corpus Christi",
+   "date": "2026-07-14",
+   "title": "Try to settle the hotel incentive lawsuit",
+   "description": "Has staff look for a settlement, with help from a mediator, in the lawsuit over the Homewood Suites incentive. In a second vote with the same names, council asked for new lawyers for the city.",
+   "outcome": "Approved both.",
+   "note": "A motion to give up the city’s right to keep a lawyer’s letter private failed first, 3–5. Roy abstained on all three.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 3,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "abstain",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 14, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422447&GUID=8D65F77C-CFF5-4B11-9A5B-AF1F2A75F75C"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "Hotel lawsuit mediation",
+   "instrument": "Motion",
+   "number": "Item 19",
+   "didNot": null,
+   "next": "Council approved a settlement on August 25, 2026.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-07-21-datacenters",
+   "city": "Corpus Christi",
+   "date": "2026-07-21",
+   "title": "Write rules for data centers",
+   "description": "Has staff work on where data centers can go, how far back they must sit and what agreements they would need. Paxson, Hernandez and Vaughn had asked for a ban in every zone and steps toward a pause.",
+   "outcome": "Approved the work on rules.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "no",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "abstain",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 21, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422448&GUID=E90AED19-54D7-43A7-BFC3-C59BC097BF16"
+    }
+   ],
+   "topic": "Data centers",
+   "said": [],
+   "short": "Data center rules",
+   "instrument": "Motion",
+   "number": "Item 18",
+   "didNot": "It did not ban or pause data centers.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-07-21-weekdelay",
+   "city": "Corpus Christi",
+   "date": "2026-07-21",
+   "title": "Wait a week on four items",
+   "description": "The items were changes to the city charter, a donation for a desalination grant, a study of the bay and a water supply update.",
+   "outcome": "Put all four off to July 28, 2026.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "no",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 21, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422448&GUID=E90AED19-54D7-43A7-BFC3-C59BC097BF16"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "July 21 delay",
+   "instrument": "Motion to postpone",
+   "number": "Item 19",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-07-28-crimebudget",
+   "city": "Corpus Christi",
+   "date": "2026-07-28",
+   "title": "Approve the 2027 crime control district budget",
+   "description": "Spends $11,189,046 of sales tax money on 78 police officers and equipment.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 28, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422451&GUID=2E9B05A0-2306-4EBC-B448-A12132E6FB4A"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Crime control budget, 2027",
+   "instrument": "Ordinance",
+   "number": "Item 4",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-07-28-mueller",
+   "city": "Corpus Christi",
+   "date": "2026-07-28",
+   "title": "Give a special permit for 3641 Mueller Street",
+   "description": "Adds a special permit to land zoned for neighborhood businesses. The minutes don’t say what the permit is for.",
+   "outcome": "Passed.",
+   "note": "The first vote, on July 21, had the same names.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 28, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422451&GUID=2E9B05A0-2306-4EBC-B448-A12132E6FB4A"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "3641 Mueller Street",
+   "instrument": "Rezoning",
+   "number": "Item 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-07-28-chapa",
+   "city": "Corpus Christi",
+   "date": "2026-07-28",
+   "title": "Keep the presiding city judge for two more years",
+   "description": "Reappoints Jacqueline Del Llano Chapa through August 1, 2028, and appoints a part-time judge.",
+   "outcome": "Passed.",
+   "note": "The first vote, on July 21, had the same names.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 28, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422451&GUID=2E9B05A0-2306-4EBC-B448-A12132E6FB4A"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Presiding judge",
+   "instrument": "Ordinance",
+   "number": "Item 8",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-07-28-rates27",
+   "city": "Corpus Christi",
+   "date": "2026-07-28",
+   "title": "Raise water and wastewater rates for 2027",
+   "description": "Two votes that set new water and wastewater rates for all customers starting January 1, 2027.",
+   "outcome": "Passed both.",
+   "note": "The two votes had the same names, so they are listed once. The first votes, on July 21, were 8–1. Cantu went from yes to no.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 28, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422451&GUID=2E9B05A0-2306-4EBC-B448-A12132E6FB4A"
+    },
+    {
+     "label": "Corpus Christi council minutes, July 21, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422448&GUID=E90AED19-54D7-43A7-BFC3-C59BC097BF16"
+    }
+   ],
+   "topic": "Water rates",
+   "said": [],
+   "short": "2027 water rates",
+   "instrument": "Ordinance",
+   "number": "Item 9",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-07-28-fleetstickers",
+   "city": "Corpus Christi",
+   "date": "2026-07-28",
+   "title": "Let city staff renew registrations for city vehicles",
+   "description": "Pays the county tax office $350 so city employees can process registration stickers for city vehicles.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 28, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422451&GUID=2E9B05A0-2306-4EBC-B448-A12132E6FB4A"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "City vehicle registrations",
+   "instrument": "Resolution",
+   "number": "Item 12",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-07-28-crimetax",
+   "city": "Corpus Christi",
+   "date": "2026-07-28",
+   "title": "Ask voters to keep the crime control sales tax",
+   "description": "Would put a question on the November 2026 ballot about keeping the one-eighth-cent sales tax for police for 10 more years.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 28, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422451&GUID=2E9B05A0-2306-4EBC-B448-A12132E6FB4A"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Crime tax election, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 19",
+   "didNot": "This was the first of two steps. It did not call the election.",
+   "next": "Council called the election on August 11, 2026, and voters kept the tax that November.",
+   "conflict": null,
+   "checked": "2026-12-29",
+   "nextSources": [
+    {
+     "label": "City of Corpus Christi, Nov. 2026",
+     "url": "https://www.corpuschristitx.gov/news/posts/city-of-corpus-christi-statement-on-propositions-a-and-b-election-results/"
+    }
+   ]
+  },
+  {
+   "id": "cc-2026-07-28-charterlater",
+   "city": "Corpus Christi",
+   "date": "2026-07-28",
+   "title": "Leave charter changes for the next council",
+   "description": "Vaughn, Paxson and Hernandez had asked for ten changes on the November 2026 ballot, including four-year terms, higher pay and a two-thirds vote to remove a member. This has the next council form a committee to look at them instead.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 28, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422451&GUID=2E9B05A0-2306-4EBC-B448-A12132E6FB4A"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Charter changes",
+   "instrument": "Motion",
+   "number": "Item 20",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-07-28-donation",
+   "city": "Corpus Christi",
+   "date": "2026-07-28",
+   "title": "Take a donation to apply for a desalination grant",
+   "description": "Voices for Coastal Bend Energy offered to pay for the city’s application for federal money for the Inner Harbor plant. Mayor Guajardo asked for the vote.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, July 28, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422451&GUID=2E9B05A0-2306-4EBC-B448-A12132E6FB4A"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "Desalination grant donation",
+   "instrument": "Motion",
+   "number": "Item 21",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-08-07-remove",
+   "city": "Corpus Christi",
+   "date": "2026-08-07",
+   "title": "Remove Mayor Guajardo from office",
+   "description": "This came at the end of a hearing on a resident’s petition about a $2 million hotel incentive. Six members decided it.",
+   "outcome": "Failed. She stayed in office.",
+   "note": "Barrera and Roy recused themselves from the hearing. Council voted on removal three times, once for each question in the petition. The first two were 2–4. On the third, Hernandez also voted no, so it was 1–5.",
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "absent",
+    "Barrera": "recused",
+    "Scott": "no",
+    "Vaughn": "no",
+    "Roy": "recused",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Aug. 7, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1429980&GUID=7C6B34E9-5271-4FDB-AEAC-0AFA84130109"
+    },
+    {
+     "label": "Texas Tribune, Aug. 2026",
+     "url": "https://lufkindailynews.com/news_reuters/state/controversy-around-mayor-may-have-effects-on-corpus-christi-elections/article_a4dd43d9-7968-558f-a391-bf31cd429a31.html"
+    },
+    {
+     "label": "City Secretary, Aug. 7, 2026",
+     "url": "https://www.corpuschristitx.gov/news/posts/city-statement-statement-from-the-city-secretary-regarding-action-taken-during-special-city-council-meeting"
+    }
+   ],
+   "topic": "Mayor’s removal hearing",
+   "said": [],
+   "short": "Vote to remove the mayor",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": "She won another term as mayor in December 2026.",
+   "conflict": null,
+   "checked": "2026-12-29",
+   "needed": 5,
+   "nextSources": [
+    {
+     "label": "KIII, Dec. 2026",
+     "url": "https://www.kiiitv.com/article/news/politics/seven-new-members-set-join-corpus-christi-city-council-after-runoff-elections-southtexas-inner-harbor-desalination/503-93979334-e726-4ac5-aa20-a9d9295e653c"
+    }
+   ]
+  },
+  {
+   "id": "cc-2026-08-07-suspend",
+   "city": "Corpus Christi",
+   "date": "2026-08-07",
+   "title": "Suspend Mayor Guajardo for 30 days",
+   "description": "Council found that she mishandled her duties over a $2 million hotel incentive. This was a decision by council. It was not a court ruling, and the Texas Tribune reported that the findings are not criminal charges.",
+   "outcome": "Approved the suspension.",
+   "note": "Barrera and Roy recused themselves from the hearing. Mayor Guajardo did not vote. She has said the claims against her had no merit.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "absent",
+    "Barrera": "recused",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "recused",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Aug. 7, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1429980&GUID=7C6B34E9-5271-4FDB-AEAC-0AFA84130109"
+    },
+    {
+     "label": "Texas Tribune, Aug. 2026",
+     "url": "https://lufkindailynews.com/news_reuters/state/controversy-around-mayor-may-have-effects-on-corpus-christi-elections/article_a4dd43d9-7968-558f-a391-bf31cd429a31.html"
+    },
+    {
+     "label": "City Secretary, Aug. 7, 2026",
+     "url": "https://www.corpuschristitx.gov/news/posts/city-statement-statement-from-the-city-secretary-regarding-action-taken-during-special-city-council-meeting"
+    },
+    {
+     "label": "Texas Tribune",
+     "url": "https://www.texastribune.org/?p=224806"
+    }
+   ],
+   "topic": "Mayor’s removal hearing",
+   "said": [],
+   "short": "Mayor’s 30-day suspension",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": "Kaylynn Paxson ran the meetings while the mayor was out. Mayor Guajardo was back by September 8, 2026.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-08-07-reprimand",
+   "city": "Corpus Christi",
+   "date": "2026-08-07",
+   "title": "Reprimand Mayor Guajardo",
+   "description": "A formal statement of disapproval, tied to her sworn testimony about the hotel incentive. This was a decision by council. It was not a court ruling, and the Texas Tribune reported that the findings are not criminal charges.",
+   "outcome": "Approved the reprimand.",
+   "note": "Barrera and Roy recused themselves from the hearing. Mayor Guajardo did not vote. She has said the claims against her had no merit. A second reprimand, over keeping information confidential, failed 3–3.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "absent",
+    "Barrera": "recused",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "recused",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Aug. 7, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1429980&GUID=7C6B34E9-5271-4FDB-AEAC-0AFA84130109"
+    },
+    {
+     "label": "Texas Tribune, Aug. 2026",
+     "url": "https://lufkindailynews.com/news_reuters/state/controversy-around-mayor-may-have-effects-on-corpus-christi-elections/article_a4dd43d9-7968-558f-a391-bf31cd429a31.html"
+    },
+    {
+     "label": "City Secretary, Aug. 7, 2026",
+     "url": "https://www.corpuschristitx.gov/news/posts/city-statement-statement-from-the-city-secretary-regarding-action-taken-during-special-city-council-meeting"
+    },
+    {
+     "label": "Texas Tribune",
+     "url": "https://www.texastribune.org/?p=224806"
+    }
+   ],
+   "topic": "Mayor’s removal hearing",
+   "said": [],
+   "short": "Mayor’s reprimand",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-08-11-beachfee",
+   "city": "Corpus Christi",
+   "date": "2026-08-11",
+   "title": "Raise the beach parking permit from $12 to $20",
+   "description": "Raises the price of the permit people need to park on the beach.",
+   "outcome": "Passed.",
+   "note": "The first vote, on July 28, was 5–4. Vaughn and Paxson went from no to yes. Mayor Guajardo voted no then and missed this one.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "absent",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Aug. 11, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425581&GUID=76E7EC56-BF2E-4660-B8DC-5EB3E8C12D49"
+    },
+    {
+     "label": "Corpus Christi council minutes, July 28, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422451&GUID=2E9B05A0-2306-4EBC-B448-A12132E6FB4A"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Beach parking permit",
+   "instrument": "Ordinance",
+   "number": "Item 11",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-08-11-ratecap27",
+   "city": "Corpus Christi",
+   "date": "2026-08-11",
+   "title": "Cap the 2027 property tax rate and set hearings",
+   "description": "Says the rate won’t go above $0.599774 per $100 of value, and sets the public hearings.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "absent",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Aug. 11, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425581&GUID=76E7EC56-BF2E-4660-B8DC-5EB3E8C12D49"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2027 tax rate hearings",
+   "instrument": "Resolution",
+   "number": "Item 25",
+   "didNot": "It did not set the rate.",
+   "next": "Council set the rate on September 8, 2026.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-08-11-fairwater",
+   "city": "Corpus Christi",
+   "date": "2026-08-11",
+   "title": "Let voters decide on the Fair Water Amendment",
+   "description": "Residents gathered signatures to end a program that let large industrial users pay to skip drought charges. The other choice in front of council was to say state law kept it off the ballot.",
+   "outcome": "Put it on the November 2026 ballot.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "absent",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Aug. 11, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425581&GUID=76E7EC56-BF2E-4660-B8DC-5EB3E8C12D49"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Fair Water Amendment",
+   "instrument": "Ordinance",
+   "number": "Item 28",
+   "didNot": null,
+   "next": "Voters passed it with 68% of the vote.",
+   "conflict": null,
+   "checked": "2026-12-29",
+   "nextSources": [
+    {
+     "label": "Caller Times, Nov. 2026",
+     "url": "https://www.yahoo.com/news/politics/articles/proposition-end-drought-benefit-industry-051339076.html"
+    }
+   ]
+  },
+  {
+   "id": "cc-2026-08-25-settle",
+   "city": "Corpus Christi",
+   "date": "2026-08-25",
+   "title": "Settle the hotel incentive lawsuit",
+   "description": "Pays $450,000 in lawyers’ fees to the person who sued. The case against the city and Mayor Guajardo gets dropped.",
+   "outcome": "Approved the settlement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "absent",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "absent",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Aug. 25, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422454&GUID=E26C80E6-3CA3-4624-B2E4-9CB62B9132ED"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "Hotel lawsuit settlement",
+   "instrument": "Motion",
+   "number": "Item 17",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-09-01-budget27a",
+   "city": "Corpus Christi",
+   "date": "2026-09-01",
+   "title": "Take the first vote on the 2027 budget",
+   "description": "Covers the city’s day-to-day budget and its building projects budget for the year starting October 1, 2026.",
+   "outcome": "Moved both ahead to a final vote.",
+   "note": "The two votes had the same names, so they are listed once.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "absent",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 1, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425588&GUID=31E44297-EAE4-45CB-B254-AE2962362054"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2027 budget, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 3",
+   "didNot": "This was the first of two steps. It did not set the budget.",
+   "next": "The day-to-day budget passed 8–0 on September 8, 2026, after council changed the staff raise. The projects budget passed 5–3.",
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-09-01-desal78",
+   "city": "Corpus Christi",
+   "date": "2026-09-01",
+   "title": "Sign a $78.6 million desalination contract",
+   "description": "Would have paid Corpus Christi Desalination Partners to take the Inner Harbor plant to 60% design and build a small test plant.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "absent",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 1, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425588&GUID=31E44297-EAE4-45CB-B254-AE2962362054"
+    }
+   ],
+   "topic": "Desalination",
+   "said": [],
+   "short": "Desalination contract, Desal Partners",
+   "instrument": "Ordinance",
+   "number": "Item 22",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-09-08-raises",
+   "city": "Corpus Christi",
+   "date": "2026-09-08",
+   "title": "Tie part of city workers’ raises to performance",
+   "description": "Changes a 3% raise for all city workers to 1% for everyone in October, and up to 2% more in January based on reviews.",
+   "outcome": "Approved the change.",
+   "note": "Council then passed the whole budget with this change, 8–0. Mayor Guajardo abstained. An earlier version of the budget had passed 5–3 that day, before council voted to take it up again.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 3,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "yes",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 8, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425590&GUID=82D1FF25-1ADF-4400-B82A-6B96F833B439"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2027 staff raises",
+   "instrument": "Motion",
+   "number": "Item 4",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-09-08-projects27",
+   "city": "Corpus Christi",
+   "date": "2026-09-08",
+   "title": "Approve the 2027 building projects budget",
+   "description": "Sets what the city will spend on building projects for the year starting October 1, 2026.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 3,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 8, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425590&GUID=82D1FF25-1ADF-4400-B82A-6B96F833B439"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2027 projects budget",
+   "instrument": "Ordinance",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-09-08-taxrate27",
+   "city": "Corpus Christi",
+   "date": "2026-09-08",
+   "title": "Set the 2027 property tax rate",
+   "description": "Keeps the rate at $0.599774 per $100 of value, 0.5% above the rate that would bring in the same money as last year.",
+   "outcome": "Passed.",
+   "note": "The tax rate takes a 60% vote, which is six of nine. It fell short at 4–4 earlier in the meeting, then council voted again. The first vote, on September 1, was 7–1 and Cantu voted no.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 8, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425590&GUID=82D1FF25-1ADF-4400-B82A-6B96F833B439"
+    },
+    {
+     "label": "Corpus Christi council minutes, Sept. 1, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425588&GUID=31E44297-EAE4-45CB-B254-AE2962362054"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Property tax rate, 2027",
+   "instrument": "Ordinance",
+   "number": "Item 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29",
+   "needed": 6
+  },
+  {
+   "id": "cc-2026-09-08-airportparking",
+   "city": "Corpus Christi",
+   "date": "2026-09-08",
+   "title": "Raise long-term parking rates at the airport",
+   "description": "Would have changed what drivers pay for long-term parking at the Corpus Christi airport.",
+   "outcome": "Failed.",
+   "note": "It passed its first vote on September 1, 6–2. Paxson and Cantu went from yes to no.",
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 4,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 8, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425590&GUID=82D1FF25-1ADF-4400-B82A-6B96F833B439"
+    },
+    {
+     "label": "Corpus Christi council minutes, Sept. 1, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425588&GUID=31E44297-EAE4-45CB-B254-AE2962362054"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Airport parking rates",
+   "instrument": "Ordinance",
+   "number": "Item 8",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-09-08-fees27",
+   "city": "Corpus Christi",
+   "date": "2026-09-08",
+   "title": "Raise or change four sets of city fees",
+   "description": "Covers mulch, compost and transfer station fees; sports fields and after-school drop-in; fire department service calls; and permits for oversized loads.",
+   "outcome": "Passed all four.",
+   "note": "These were four votes with the same names, so they are listed once. Two of them had a first vote on September 1, where Paxson also voted no.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 8, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425590&GUID=82D1FF25-1ADF-4400-B82A-6B96F833B439"
+    },
+    {
+     "label": "Corpus Christi council minutes, Sept. 1, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425588&GUID=31E44297-EAE4-45CB-B254-AE2962362054"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2027 city fees",
+   "instrument": "Ordinance",
+   "number": "Item 9",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-09-08-annexfee",
+   "city": "Corpus Christi",
+   "date": "2026-09-08",
+   "title": "Charge a fee to ask to join the city",
+   "description": "Adds a fee for landowners who ask the city to annex their land.",
+   "outcome": "Passed.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 8, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425590&GUID=82D1FF25-1ADF-4400-B82A-6B96F833B439"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Annexation fee",
+   "instrument": "Ordinance",
+   "number": "Item 12",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-09-08-blockpay",
+   "city": "Corpus Christi",
+   "date": "2026-09-08",
+   "title": "Block payment on the hotel incentive",
+   "description": "Pulls the money for the Homewood Suites incentive and tells the city manager not to pay it.",
+   "outcome": "Passed.",
+   "note": "Council first passed this on August 25, 5–2, then voted twice more so the public could speak. The five yes votes and two no votes were the same people every time.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 2
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "abstain",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "abstain",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 8, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425590&GUID=82D1FF25-1ADF-4400-B82A-6B96F833B439"
+    },
+    {
+     "label": "Corpus Christi council minutes, Aug. 25, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422454&GUID=E26C80E6-3CA3-4624-B2E4-9CB62B9132ED"
+    },
+    {
+     "label": "Corpus Christi council minutes, Sept. 1, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425588&GUID=31E44297-EAE4-45CB-B254-AE2962362054"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Homewood Suites payment",
+   "instrument": "Ordinance",
+   "number": "Item 21",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-09-08-procurement",
+   "city": "Corpus Christi",
+   "date": "2026-09-08",
+   "title": "Form a group to review how the city hires designers",
+   "description": "Would have set up a committee to look at how the city picks architects and engineers. Paxson asked for it.",
+   "outcome": "Failed.",
+   "note": "On August 25, council put this off, 6–1. Hernandez voted no on waiting.",
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 7,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "no",
+    "Roy": "no",
+    "Campos": "no",
+    "Cantu": "no",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Sept. 8, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1425590&GUID=82D1FF25-1ADF-4400-B82A-6B96F833B439"
+    },
+    {
+     "label": "Corpus Christi council minutes, Aug. 25, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1422454&GUID=E26C80E6-3CA3-4624-B2E4-9CB62B9132ED"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Hiring review committee",
+   "instrument": "Resolution",
+   "number": "Item 30",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-10-20-tuloso",
+   "city": "Corpus Christi",
+   "date": "2026-10-20",
+   "title": "Change a special permit on Tuloso Road",
+   "description": "Would have given the owner the version of the permit staff and the planning commission recommended against.",
+   "outcome": "Failed on a tie.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "absent",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "no",
+    "Paxson": "no",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Oct. 20, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1432448&GUID=CBE04983-D594-4D2F-9308-D1FEC4BA6326"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "2060 Tuloso Road",
+   "instrument": "Rezoning",
+   "number": "Item 13",
+   "didNot": null,
+   "next": "Council then approved a different version, 8–0, as a first vote.",
+   "conflict": null,
+   "checked": "2026-12-29",
+   "needed": 6
+  },
+  {
+   "id": "cc-2026-10-27-evangelinelease",
+   "city": "Corpus Christi",
+   "date": "2026-10-27",
+   "title": "Lease two groundwater wells for $1 million",
+   "description": "Leases groundwater rights for two existing wells from Evangeline/Laguna LP for a year, renewing on its own after that.",
+   "outcome": "Approved the lease.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Oct. 27, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1432513&GUID=31779173-8782-4B97-9B1A-735952D4E13B"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Evangeline well lease",
+   "instrument": "Resolution",
+   "number": "Item 5",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29",
+   "needed": 6
+  },
+  {
+   "id": "cc-2026-11-17-camera",
+   "city": "Corpus Christi",
+   "date": "2026-11-17",
+   "title": "Change the camera angle during public comment",
+   "description": "Campos, Paxson and Vaughn asked for the discussion. The minutes don’t say what the new angle would have been.",
+   "outcome": "Failed on a tie.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "absent",
+    "Scott": "absent",
+    "Vaughn": "no",
+    "Roy": "no",
+    "Campos": "yes",
+    "Cantu": "absent",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Nov. 17, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1438303&GUID=4E547202-50D0-4298-BED3-9A56F486B175"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Public comment camera",
+   "instrument": "Motion",
+   "number": "Item 12",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-12-01-aquifergoals",
+   "city": "Corpus Christi",
+   "date": "2026-12-01",
+   "title": "Support new long-term groundwater goals for the region",
+   "description": "Backs the goals that regional planners proposed for how much water should stay in the ground over time.",
+   "outcome": "Approved the support.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "no",
+    "Roy": "yes",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "no"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Dec. 1, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1462459&GUID=3F2F41A1-045E-40CD-81F6-7066FF243028"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Regional groundwater goals",
+   "instrument": "Resolution",
+   "number": "Item 10",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "cc-2026-12-01-celanese",
+   "city": "Corpus Christi",
+   "date": "2026-12-01",
+   "title": "Sell river water to a Celanese plant for 25 years",
+   "description": "Would sell up to 700 million gallons of untreated Nueces River water a year to Ticona Polymers, part of Celanese. The company pays for a set amount each month whether it uses it or not.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Guajardo": "yes",
+    "Barrera": "yes",
+    "Scott": "yes",
+    "Vaughn": "yes",
+    "Roy": "yes",
+    "Campos": "no",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Corpus Christi council minutes, Dec. 1, 2026",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1462459&GUID=3F2F41A1-045E-40CD-81F6-7066FF243028"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Celanese water contract, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 12",
+   "didNot": "This was the first of two steps. It did not sign the contract.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-29",
+   "needed": 6
+  },
+  {
+   "id": "cc-2026-12-15-evangelinepay",
+   "city": "Corpus Christi",
+   "date": "2026-12-15",
+   "title": "Pay $113 million for groundwater before permits are done",
+   "description": "Would pay about two-thirds of the price for the Evangeline groundwater rights when the sale closes, before the drilling permits are approved. The city manager had asked council to wait.",
+   "outcome": "Approved. Mayor Guajardo vetoed it on December 21, 2026.",
+   "note": "The five who voted yes leave council on January 11, 2027.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": false,
+   "votes": {
+    "Guajardo": "no",
+    "Barrera": "no",
+    "Scott": "no",
+    "Vaughn": "yes",
+    "Roy": "no",
+    "Campos": "yes",
+    "Cantu": "yes",
+    "Paxson": "yes",
+    "Hernandez": "yes"
+   },
+   "sources": [
+    {
+     "label": "KRIS 6, Dec. 15, 2026",
+     "url": "https://www.kristv.com/running-dry/corpus-christi-council-approves-evangeline-laguna-water-rights-closing"
+    },
+    {
+     "label": "Caller Times, Dec. 2026",
+     "url": "https://www.yahoo.com/news/us/articles/council-agrees-surprise-vote-pay-011058341.html"
+    },
+    {
+     "label": "KRIS 6, Dec. 21, 2026",
+     "url": "https://www.kristv.com/running-dry/corpus-christi-mayor-guajardo-vetoes-113-million-evangeline-water-rights-payment"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [
+    {
+     "who": "Barrera",
+     "text": "Said the vote went against the results of the December runoff.",
+     "source": {
+      "label": "KRIS 6, Dec. 15, 2026",
+      "url": "https://www.kristv.com/running-dry/corpus-christi-council-approves-evangeline-laguna-water-rights-closing"
+     }
+    },
+    {
+     "who": "Guajardo",
+     "text": "Said in her veto that contract talks were still going, a new council was coming in and the deal was risky for water customers.",
+     "source": {
+      "label": "KRIS 6, Dec. 21, 2026",
+      "url": "https://www.kristv.com/running-dry/corpus-christi-mayor-guajardo-vetoes-113-million-evangeline-water-rights-payment"
+     }
+    }
+   ],
+   "short": "Evangeline payment",
+   "instrument": "Ordinance",
+   "number": null,
+   "didNot": null,
+   "next": "Under the charter, a majority of council can undo a veto. If the veto stands, it can’t come back for six months without the mayor’s say.",
+   "conflict": null,
+   "checked": null,
+   "nextSources": [
+    {
+     "label": "Caller Times, Dec. 2026",
+     "url": "https://www.yahoo.com/news/politics/articles/corpus-christi-mayor-vetoes-113-212850162.html"
+    }
+   ]
   }
  ]
 }

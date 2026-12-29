@@ -1,5 +1,6 @@
 import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
+import type { CSSProperties } from 'react'
 import { CityName } from '../../components/CityName'
 import { CopyLink } from '../../components/CopyLink'
 import { PhoneVote } from '../../components/Phone'
@@ -11,6 +12,9 @@ import { Scoreboard } from '../../components/Scoreboard'
 import { Sources } from '../../components/Sources'
 import { called, data, EVIDENCE, evidenceOf, formatDate, heldBy, membersOf, standIn, tiesOnly, result, slug, yesMeant, type Vote, neither } from '../../lib/council'
 import { pairsFor } from '../../lib/links-between'
+
+/** Letters in the longest word, which sets how big the headline can be. */
+const longest = (title: string) => Math.max(...title.split(/[\s–-]+/).map((w) => w.length))
 
 const KIND: Record<string, string> = {
   Motion: 'A motion is a request for council to act. If it fails, nothing changes.',
@@ -41,7 +45,7 @@ export default function Decision({ id }: { id: string }) {
       <div className="band story-top">
         <div>
           <p className="crumb"><Link href="/decisions">All votes</Link> <CityName city={vote.city} /> <span>{formatDate(vote.date)}</span></p>
-          <h1><span className="slab">{vote.title}</span></h1>
+          <h1 style={{ '--longest': longest(vote.title) } as CSSProperties}><span className="slab">{vote.title}</span></h1>
           <p className="intro">{vote.description}{yesMeant(vote) && <> <strong>{yesMeant(vote)}</strong></>}</p>
           {vote.instrument && <p className="note">{KIND[vote.instrument]}{vote.number && (vote.number.startsWith('Item ') ? ` Agenda item${/ (to|and) /.test(vote.number) ? 's' : ''} ${vote.number.slice(5)}.` : ` City number ${vote.number}.`)}</p>}
         </div>

@@ -10,7 +10,7 @@ const font = (file, name, weight, style = 'normal') => ({ name, weight, style, d
 const fonts = [font('kanit', 'Kanit', 900, 'italic'), font('barlow-600', 'Barlow', 600), font('barlow-800', 'Barlow', 800), font('marker', 'Marker', 400)]
 
 // The same color each city has on the site.
-const COLOR = { 'San Antonio': '#ffe600', Austin: '#ff5c9e', Houston: '#b9a2ff', Dallas: '#9ea3ad', 'Fort Worth': '#c9f0ff', 'El Paso': '#bd8449', Laredo: '#b3b552', McAllen: '#e2b877', Brownsville: '#ff9b8e', Midland: '#6cb8ff', Odessa: '#8fdc4a' }
+const COLOR = { 'San Antonio': '#ffe600', Austin: '#ff5c9e', Houston: '#b9a2ff', Dallas: '#9ea3ad', 'Fort Worth': '#c9f0ff', 'El Paso': '#bd8449', 'Corpus Christi': '#a9f0b4', Laredo: '#b3b552', McAllen: '#e2b877', Brownsville: '#ff9b8e', Midland: '#6cb8ff', Odessa: '#8fdc4a' }
 const INK = '#15121c', SKY = '#35d3c3'
 const MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
 const day = (d) => `${MONTHS[Number(d.slice(5, 7)) - 1]} ${Number(d.slice(8))}, ${d.slice(0, 4)}`
@@ -48,7 +48,7 @@ function card(v) {
       sign(`${v.passed ? 'Passed' : 'Failed'} ${v.tally.yes}–${v.tally.no}`, 60, '#fff', INK, -2),
       ...(v.tally.abstain ? [sign(`${v.tally.abstain} abstained`, 42, INK, '#ffe600', 1.5)] : []),
       ...(out ? [sign(`${out} recused`, 42, INK, '#ff5c9e', -1.5)] : [])),
-    el({ fontSize: 29 }, early ? `This was the ${early} vote, not the last one. See what happened next.` : 'See who said yes, who said no and who sat it out.'),
+    el({ fontSize: 29 }, early ? `This was the ${early} vote, not the last one. See what happened next.` : /vetoed/.test(v.outcome) ? 'The mayor vetoed it afterward. See what happened next.' : 'See who said yes, who said no and who sat it out.'),
     foot('#fff'))
 }
 

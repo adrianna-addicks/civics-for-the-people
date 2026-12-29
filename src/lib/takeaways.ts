@@ -23,6 +23,13 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
     ['ep-2026-06-09-meta', 'Meta data center deal', 'trying to end the Meta data center deal'],
     ['ep-2026-08-18-budget27', '2027 budget', 'the 2027 budget'],
   ],
+  'Corpus Christi': [
+    ['cc-2025-10-21-evangeline', '$169.5 million groundwater purchase', 'buying groundwater rights for $169.5 million'],
+    ['cc-2026-08-07-suspend', 'Mayor’s 30-day suspension', 'suspending Mayor Guajardo for 30 days'],
+    ['cc-2026-08-11-fairwater', 'Fair Water Amendment on the ballot', 'putting the Fair Water Amendment on the ballot'],
+    ['cc-2026-09-01-desal78', '$78.6 million desalination contract', 'signing a $78.6 million desalination contract'],
+    ['cc-2026-09-08-taxrate27', '2027 property tax rate', 'the 2027 property tax rate'],
+  ],
   Laredo: [
     ['lar-2025-02-11-bond', '$417 million bond package', 'putting a $417 million bond package on the ballot'],
     ['lar-2025-10-27-mural', '“Defund the Wall” mural', 'following the state’s order to remove a street mural'],
@@ -81,7 +88,7 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
   ],
 }
 
-const ABOUT: Record<string, string> = { 'Bridges and border': 'bridges and the border', 'Water supply': 'the water supply', Arena: 'the arena', 'City Hall': 'the City Hall building', 'Convention center': 'the convention center', 'Deck plaza': 'the I-10 deck plaza', 'Gas and electric': 'gas and electric cases', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats', 'Business rules': 'business rules' }
+const ABOUT: Record<string, string> = { Desalination: 'desalination', 'Mayor’s removal hearing': 'the mayor’s removal hearing', 'Bridges and border': 'bridges and the border', 'Water supply': 'the water supply', Arena: 'the arena', 'City Hall': 'the City Hall building', 'Convention center': 'the convention center', 'Deck plaza': 'the I-10 deck plaza', 'Gas and electric': 'gas and electric cases', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats', 'Business rules': 'business rules' }
 const list = (n: string[]) => (n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} and ${n[n.length - 1]}`)
 const times = (n: number) => (n === 1 ? 'once' : n === 2 ? 'twice' : `${n} times`)
 

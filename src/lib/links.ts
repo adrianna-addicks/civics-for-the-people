@@ -6,6 +6,7 @@ export const LOOKUP: Record<City, string> = {
   Houston: 'https://www.houstontx.gov/council/whoismycm.html',
   Dallas: 'https://dallasgis.maps.arcgis.com/apps/instant/sidebar/index.html?appid=1c2709d11a3c4525b3916bccb6b860fd',
   'El Paso': 'https://gis.elpasotexas.gov/districting/',
+  'Corpus Christi': 'https://www.arcgis.com/apps/mapviewer/index.html?webmap=29c1301be7294443b4543c98edd2df01',
   Laredo: 'https://maps.openlaredo.com/apps/a28f2ba1a7b34620a97ac50d39da7000/explore',
   'Fort Worth': 'https://www.fortworthtexas.gov/government/districts',
   McAllen: 'https://www.mcallen.net/images/default-source/city-commission/electiondistrictsall.png?sfvrsn=2',
@@ -16,7 +17,7 @@ export const LOOKUP: Record<City, string> = {
 }
 
 /** What the reader has to do once there. McAllen posts a picture and Brownsville a page that leads to its map. */
-export const LOOKUP_SAYS = (city: City) => (city === 'McAllen' ? 'Open the city’s district map and find your street' : city === 'Brownsville' ? 'Open the city’s page about its district map, then follow it to the map' : city === 'Laredo' ? 'Open the city’s district map' : 'Look up your address on the city’s site')
+export const LOOKUP_SAYS = (city: City) => (city === 'McAllen' ? 'Open the city’s district map and find your street' : city === 'Brownsville' ? 'Open the city’s page about its district map, then follow it to the map' : city === 'Laredo' || city === 'Corpus Christi' ? 'Open the city’s district map' : 'Look up your address on the city’s site')
 
 /** Each city has its own page of rules. Without a city, the list of all of them. */
 export const powerPath = (city: City | null) => (city ? `/power/${slug(city)}` : '/power')
