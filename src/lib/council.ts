@@ -194,5 +194,5 @@ export const SEARCHED: Partial<Record<City, { no: number; of: number; exact?: bo
 /** One plain sentence on how many votes had a no, for any page that shows a city’s votes. */
 export function howCommon(city: City) {
   const s = SEARCHED[city]
-  return s ? `${s.exact ? '' : 'About '}${s.no} of roughly ${s.of.toLocaleString('en-US')} recorded ${city} votes had a no, or about ${Math.round((100 * s.no) / s.of)}%.` : `Most recorded ${city} votes had no one against. The full number was not counted.`
+  return s ? `${s.exact ? '' : 'About '}${s.no} of roughly ${s.of.toLocaleString('en-US')} recorded ${city} votes got a no, or about ${Math.round((100 * s.no) / s.of)}%.` : `Most ${city} votes don’t get a no. The full number was not counted.`
 }

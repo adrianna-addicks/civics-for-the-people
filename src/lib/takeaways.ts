@@ -98,7 +98,7 @@ export function takeaways(id: string): { points: Point[]; stands: Stand[]; facts
   const points: Point[] = []
 
   const w = sided.filter(won).length
-  points.push({ lead: `The result matched ${name}’s vote ${w} of ${sided.length} times.`, rest: tiesOnly(me) ? 'The mayor votes only to break a tie, so the result always matches.' : 'It passed when they voted yes, or failed when they voted no.' })
+  points.push({ lead: `It went ${name}’s way ${w} of ${sided.length} times.`, rest: tiesOnly(me) ? 'The mayor votes only to break a tie, so it always goes the mayor’s way.' : 'They said yes and it passed, or they said no and it failed.' })
 
   const pairs = others.map((o) => ({ id: o.id, ...sharedVotes(id, o.id, votes) })).filter((p) => p.shared >= 10)
   const rate = (p: { same: number; shared: number }) => p.same / p.shared
@@ -112,11 +112,11 @@ export function takeaways(id: string): { points: Point[]; stands: Stand[]; facts
   const told = (r: number) => list(topics.filter((x) => share(x) === r).map((x) => `${ABOUT[x.t]} (${x.won} of ${x.of})`))
   const differ = topics.length > 1 && top !== low
   if (differ) {
-    points.push({ lead: `The result matched most often on ${told(top)}.`, rest: `Least often on ${told(low)}.` })
+    points.push({ lead: `Went their way most on ${told(top)}.`, rest: `Least on ${told(low)}.` })
   }
 
   const close = sided.filter((v) => byOne(v))
-  if (close.length && !tiesOnly(me)) points.push({ lead: `When one vote decided it, the result matched ${close.filter(won).length} of ${close.length} times.`, rest: me.city === 'San Antonio' || me.city === 'Austin' ? 'It takes six yes votes to pass. These got exactly six, or stopped at five.' : 'One vote the other way would have changed the result.' })
+  if (close.length && !tiesOnly(me)) points.push({ lead: `When it came down to one vote, it went their way ${close.filter(won).length} of ${close.length} times.`, rest: me.city === 'San Antonio' || me.city === 'Austin' ? 'It takes six yes votes to pass. These got exactly six, or stopped at five.' : 'One vote the other way would have changed the result.' })
 
   const alone = sided.filter((v) => !others.some((o) => seatVote(v, o.id) === v.votes[id]))
   points.push(alone.length

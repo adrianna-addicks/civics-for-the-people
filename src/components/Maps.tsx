@@ -45,7 +45,7 @@ export function Maps({ city }: { city: City }) {
             : `A line means the same vote at least ${AT_LEAST}% of the time. Tap a name.`}
         </p>
         <Ring members={members} votes={votes} threshold={AT_LEAST} selected={who} onSelect={setWho} />
-        <p className="note">From {votes.length} votes with at least one yes and one no. Names sit in district order. Voting alike does not show that members worked together.</p>
+        <p className="note">This is a count of who said yes and who said no on {votes.length} votes. Names sit in district order. Voting alike does not show that members worked together.</p>
         <p><Link href={who ? `/together#${slug(who)}` : '/together'}>Compare any two members</Link></p>
       </div>
     </div>

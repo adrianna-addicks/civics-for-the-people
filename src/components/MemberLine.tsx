@@ -47,9 +47,9 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen, part, o
       {part === 'know' && <Takeaways id={person.id} />}
       {part === 'said' && <Said key={person.id} id={person.id} votes={votes} />}
       {part === 'order' && <>
-      <p className="lede">Newest first. The line runs left when the result matched {called(person.id)}’s vote, right when it didn’t, and down the middle when they didn’t vote yes or no.</p>
+      <p className="lede">Newest first. Left means it went {called(person.id)}’s way. Right means it didn’t. The middle means they didn’t say yes or no.</p>
       {pick}
-      <div className="path-head" aria-hidden="true"><span>Result matched their vote</span><span>Result didn’t match</span></div>
+      <div className="path-head" aria-hidden="true"><span>Went their way</span><span>Didn’t go their way</span></div>
       <ol className="path">
         {rows.map((v, i) => {
           const p = v.votes[person.id]

@@ -119,7 +119,7 @@ export function PhoneVotes() {
           <ul className="doors"><li className="own"><Link href={`/decisions/${all[0].id}`}><span>Newest vote<small>Then tap Next vote</small></span></Link></li><li><a href="#followed"><span>What happened next<small>Found for {c.found} of {c.passed} votes that passed</small></span></a></li></ul>
           <h2>Pick a subject</h2>
           <ul className="doors">{topics.map((t) => <li key={t}><a href={`#subject-${slug(t)}`}><span>{t}<small>{all.filter((v) => v.topic === t).length} {all.filter((v) => v.topic === t).length === 1 ? 'vote' : 'votes'}</small></span></a></li>)}</ul>
-          <p className="tell">These are {all.length} {city} votes with at least one yes and one no, so this is not a full record. {howCommon(city)} <a href="#full">See them in one list</a></p>
+          <p className="tell">{all.length} {city} votes, and who said yes and who said no. If nobody said no, it’s not here. {howCommon(city)} <a href="#full">See them in one list</a></p>
         </>
       )}
       {known && (
@@ -146,7 +146,7 @@ export function SearchBox({ city, typed, onType, found }: { city: City; typed: s
   return (
     <form className="search" role="search" onSubmit={(e) => { e.preventDefault(); (document.activeElement as HTMLElement | null)?.blur() }}>
       <label>Search {city} votes <input type="search" value={typed} placeholder="Try: police, taxes, housing" enterKeyHint="search" autoComplete="off" onChange={(e) => onType(e.target.value)} /></label>
-      <p aria-live="polite">{found === null ? '' : found ? `${found} ${found === 1 ? 'vote' : 'votes'} found` : 'No votes found. Try one word, or pick a subject. Votes with no one against are not on this site.'}</p>
+      <p aria-live="polite">{found === null ? '' : found ? `${found} ${found === 1 ? 'vote' : 'votes'} found` : 'No votes found. Try one word, or pick a subject. If nobody said no, it’s not here.'}</p>
     </form>
   )
 }
@@ -205,13 +205,13 @@ export function PhoneMember({ id }: { id: string }) {
       <ul className="all-votes big">{stands.map((s) => <li key={s.vote.id}><Link href={`/decisions/${s.vote.id}`}>{s.title}</Link> <b className={s.word === 'Yes' ? 'yes' : s.word === 'No' ? 'no' : 'none'}>{s.word}</b></li>)}</ul>
       <details><summary>Voting summary</summary>
         <dl className="usual">
-          <div><dt>Result matched their vote</dt><dd>{facts.won}</dd></div>
+          <div><dt>Went their way</dt><dd>{facts.won}</dd></div>
           <div><dt>Votes most like</dt><dd>{facts.most}</dd></div>
           <div><dt>Votes least like</dt><dd>{facts.least}</dd></div>
-          {facts.best && <div><dt>Result matched most often on</dt><dd>{facts.best}</dd></div>}
-          {facts.worst && <div><dt>Result matched least often on</dt><dd>{facts.worst}</dd></div>}
+          {facts.best && <div><dt>Went their way most on</dt><dd>{facts.best}</dd></div>}
+          {facts.worst && <div><dt>Went their way least on</dt><dd>{facts.worst}</dd></div>}
         </dl>
-        <p className="tell">From votes with at least one yes and one no. Most council votes have no one voting no, and those aren’t listed here.</p>
+        <p className="tell">This is a count of who said yes and who said no. If nobody said no, it’s not here.</p>
       </details>
       <details><summary>Term limits</summary><p className="tell">{t.note}{t.unsure && <> Know for sure? <Link href="/report">Send a correction</Link>.</>}</p></details>
       <h2>Every vote on file</h2>

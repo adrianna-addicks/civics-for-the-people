@@ -27,7 +27,7 @@ export default function CityHome({ city }: { city: City }) {
         <div>
           <CitySwitch city={city} onPick={(c) => router.push(cityPath(c))} />
           <h1>{city}</h1>
-          <p className="intro">{members.length} people on council. {votes.length} votes with at least one yes and one no, from {meetings(votes)} meetings between {formatDate(votes[votes.length - 1].date)} and {formatDate(votes[0].date)}. {howCommon(city)}</p>
+          <p className="intro">{members.length} people on council. {votes.length} votes from {meetings(votes)} meetings between {formatDate(votes[votes.length - 1].date)} and {formatDate(votes[0].date)}. See who said yes and who said no. {howCommon(city)}</p>
         </div>
         <Sticker city={city} />
       </div>
@@ -49,9 +49,9 @@ export default function CityHome({ city }: { city: City }) {
       </section>
 
       <section aria-labelledby="mayor" className="pull">
-        <h2 id="mayor">{tiesOnly(mayor) ? 'Ties the mayor has broken' : 'Times the result differed from the mayor’s vote'}</h2>
+        <h2 id="mayor">{tiesOnly(mayor) ? 'Ties the mayor has broken' : 'When it didn’t go the mayor’s way'}</h2>
         <dl><div><dt><Link href={`/members/${slug(mayor.id)}`}>{called(mayor.id)}</Link></dt><dd>{tiesOnly(mayor) ? `${lost.of} of ${votes.length}` : `${lost.lost} of ${lost.of}`}</dd></div></dl>
-        <p className="note">Counts only votes on this site, which all had at least one yes and one no. Most council votes have no one voting no, and those aren’t listed here.</p>
+        <p className="note">This is a count of who said yes and who said no. If nobody said no, it’s not here.</p>
         <p><Link href={`${powerPath(city)}#mayor`}>What the mayor can and can’t do</Link></p>
       </section>
 

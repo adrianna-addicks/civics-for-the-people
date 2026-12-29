@@ -57,9 +57,9 @@ export default function CityPower({ city }: { city: City }) {
           <div className="cant"><h3>Can’t</h3><ul>{m.cant.map((x) => <li key={x}>{x}</li>)}</ul></div>
         </div>
         <p className="lede">These are the main powers, not every one.</p>
-        <h3 className="path-title">Votes that passed when the mayor voted no</h3>
-        {tiesOnly(boss) ? <p className="lede">{called(boss.id)} votes only to break a tie, so the result always matches the mayor’s vote.</p>
-          : lost.length ? <><p className="lede">In each of these, {called(boss.id)} voted no and it passed. Newest first.</p><ul className="plain">{lost.map((v) => <li key={v.id}><Link href={`/decisions/${v.id}`}>{v.title}</Link>. {result(v)}.</li>)}</ul></>
+        <h3 className="path-title">The mayor said no and it passed anyway</h3>
+        {tiesOnly(boss) ? <p className="lede">{called(boss.id)} votes only to break a tie, so it always goes the mayor’s way.</p>
+          : lost.length ? <><p className="lede">{called(boss.id)} said no to each of these. Newest first.</p><ul className="plain">{lost.map((v) => <li key={v.id}><Link href={`/decisions/${v.id}`}>{v.title}</Link>. {result(v)}.</li>)}</ul></>
             : <p className="lede">None on this site so far.</p>}
         <Sources items={MAYOR_FROM[city]} />
       </section>

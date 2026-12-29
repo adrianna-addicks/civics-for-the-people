@@ -45,7 +45,7 @@ export default function Method() {
 
       <section aria-labelledby="choose">
         <h2 id="choose">How votes are chosen</h2>
-        <p>The rule is the same in every city. The goal is to list every vote with at least one yes and one no, whatever the subject, if the record says who voted which way. Some may have been missed. That includes rezonings and contracts. Votes that drew only abstentions are left out, and so are votes where everyone voted no.</p>
+        <p>The rule is the same in every city. If at least one person said yes and at least one said no, the vote goes on the list, whatever the subject, as long as the record says who voted which way. Some may have been missed. That includes rezonings and contracts. Votes that drew only abstentions are left out, and so are votes where everyone voted no.</p>
         <p>Most council votes have no one against. This is how many recorded votes were searched, and how many had a no. The counts are rounded.</p>
         <div className="follow-wrap"><table className="follow-table">
           <caption className="sr">Votes searched and votes with a no, by city</caption>
@@ -67,7 +67,7 @@ export default function Method() {
         <p>For Midland, all posted council minutes from January 14, 2025 to October 27, 2026 were searched. About 36 of roughly 700 recorded votes had a no, and they appear here as {byCity('Midland').length} entries. Minutes for November 17, 2026 have since been posted and are not in this list yet. Minutes for December 15 are not posted.</p>
         <p>For Odessa, all posted council minutes from November 26, 2024 to November 24, 2026 were searched. 19 of roughly 770 recorded votes had a no, and they appear here as {byCity('Odessa').length} entries. On June 23, 2026, a motion to pull a $3 million road item failed, but the minutes do not say who voted which way, so it is not listed. Minutes for December 8, 2026 are not posted.</p>
         <p>Known gaps: San Antonio’s and Austin’s December 2026 minutes are not posted. San Antonio’s three votes from December 17, 2026 come from news coverage. The cities’ lists cover different months, so be careful comparing totals.</p>
-        <p>Councils aren’t expected to agree. A no is a normal part of the job, not a sign that something went wrong. Most votes have no one voting no, and this site leaves those out, so it can’t show how often members vote the same way overall.</p>
+        <p>This is a count of who said yes and who said no. Nobody expects a council to agree on everything. Most votes don’t get a single no, and those aren’t here, so don’t read this as how often they vote alike overall.</p>
       </section>
 
       <section aria-labelledby="followups">
@@ -100,7 +100,7 @@ export default function Method() {
           <li><a href="/data/votes.csv" download>Spreadsheet (CSV)</a>. One row for each person on each vote. Opens in Excel, Numbers or Google Sheets.</li>
           <li><a href="/data/votes.json" download>Full file (JSON)</a>. Everything, including sources and follow-ups. For programmers.</li>
         </ul>
-        <p>Both files list only votes with at least one yes and one no. Don’t use them to work out attendance, or how often members vote the same way overall.</p>
+        <p>Both files are a count of who said yes and who said no. If nobody said no, it’s not in there. Don’t use them to work out attendance, or how often members vote alike overall.</p>
       </section>
 
       <section aria-labelledby="words">

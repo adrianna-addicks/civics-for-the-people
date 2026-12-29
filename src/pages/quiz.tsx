@@ -164,7 +164,7 @@ export default function Quiz() {
               </ul>
             </>
           ) : <p>You weren’t sure on any of them, so there is nothing to compare. </p>}
-          <p><strong>What this can’t tell you.</strong> Five votes, each with at least one yes and one no, say very little about who represents you well. This is not a voting guide.</p>
+          <p><strong>What this can’t tell you.</strong> Five votes say very little about who represents you well. This is not a voting guide.</p>
           <p><Link href={councilPath(city)}>Find your own district’s record</Link></p>
           <div className="answers">
             <button className="next" onClick={share}>{shared ? 'Link copied' : 'Share this quiz'}</button>
