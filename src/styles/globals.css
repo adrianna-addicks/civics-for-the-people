@@ -1352,3 +1352,4 @@ main .cities button { font-size: clamp(28px, 3.9vw, 50px); }
 .parts.pairs-of button[aria-pressed='true'] { color: #fff; background: var(--ink); }
 
 .topics.years-row { margin-top: 10px; }
+.cover-foot .aim { grid-column: 1 / -1; flex-basis: 100%; order: 3; max-width: 62ch; }

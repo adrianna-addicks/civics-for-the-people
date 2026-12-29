@@ -69,6 +69,7 @@ export function PhoneHome({ surprise }: { surprise: (city: City | null) => void 
           <li><Link href={powerPath(city)}><span>Who runs the city<small>What the mayor and council do</small></span></Link></li>
         </ul>
         <button className="surprise" onClick={() => surprise(city)}>Show a random vote</button>
+        <p className="tell aim">This is a sample, not the whole picture. The goal is to keep going back for past votes and show them in maps and charts, so you have another way to get informed.</p>
       </div>
     </>
   )

@@ -35,6 +35,7 @@ export default function Method() {
     <Layout title="Sources and methods" path="/method" description="How votes are chosen, how each fact is checked and what the labels mean." doors={DOORS}>
       <h1>Sources and methods</h1>
       <p className="intro">Every fact here should lead you to a record you can open. This page explains how votes are picked, how they are checked, and what is still missing.</p>
+      <p className="intro">This is a sample, not the whole picture. The goal is to keep going back for past votes and show them in maps and charts, so you have another way to get informed.</p>
 
       <section aria-labelledby="labels">
         <h2 id="labels">What the labels mean</h2>
@@ -67,7 +68,7 @@ export default function Method() {
         <p>For Midland, all posted council minutes from January 14, 2025 to October 27, 2026 were searched. About 36 of roughly 700 recorded votes had a no, and they appear here as {byCity('Midland').length} entries. Minutes for November 17, 2026 have since been posted and are not in this list yet. Minutes for December 15 are not posted.</p>
         <p>For Odessa, all posted council minutes from November 26, 2024 to November 24, 2026 were searched. 19 of roughly 770 recorded votes had a no, and they appear here as {byCity('Odessa').length} entries. On June 23, 2026, a motion to pull a $3 million road item failed, but the minutes do not say who voted which way, so it is not listed. Minutes for December 8, 2026 are not posted.</p>
         <p>Known gaps: San Antonio’s and Austin’s December 2026 minutes are not posted. San Antonio’s three votes from December 17, 2026 come from news coverage. The cities’ lists cover different months, so be careful comparing totals.</p>
-        <p>This is a count of who said yes and who said no. Nobody expects a council to agree on everything. Most votes don’t get a single no, and those aren’t here, so don’t read this as how often they vote alike overall.</p>
+        <p>This is a sample, not the whole picture. It’s a count of who said yes and who said no. Nobody expects a council to agree on everything. Most votes don’t get a single no, and those aren’t here, so don’t read this as how often they vote alike overall.</p>
       </section>
 
       <section aria-labelledby="followups">

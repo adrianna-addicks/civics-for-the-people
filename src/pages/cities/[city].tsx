@@ -27,7 +27,7 @@ export default function CityHome({ city }: { city: City }) {
         <div>
           <CitySwitch city={city} onPick={(c) => router.push(cityPath(c))} />
           <h1>{city}</h1>
-          <p className="intro">{members.length} people on council. {votes.length} votes from {meetings(votes)} meetings between {formatDate(votes[votes.length - 1].date)} and {formatDate(votes[0].date)}. See who said yes and who said no. {howCommon(city)}</p>
+          <p className="intro">{members.length} people on council. {votes.length} votes from {meetings(votes)} meetings between {formatDate(votes[votes.length - 1].date)} and {formatDate(votes[0].date)}. See who said yes and who said no. {howCommon(city)} It’s a sample, not the whole picture.</p>
         </div>
         <Sticker city={city} />
       </div>
