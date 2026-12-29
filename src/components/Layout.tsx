@@ -15,7 +15,7 @@ const NAV: { href: string; label: string; ask: string; says: string; also: strin
   { href: '/decisions', label: 'Votes', ask: 'Look up a vote', says: 'By subject, newest first', also: ['/votes'] },
   { href: '/together', label: 'Compare members', ask: 'Compare members', says: 'How often any two vote the same way', also: [] },
   { href: '/power', label: 'Who runs the city', ask: 'Who runs the city', says: 'What the mayor, council and city manager do', also: [] },
-  { href: '/more', label: 'More', ask: 'More', says: '', also: ['/patterns', '/quiz', '/method', '/about', '/report'] },
+  { href: '/more', label: 'More', ask: 'More', says: '', also: ['/patterns', '/quiz', '/method', '/report'] },
 ]
 
 /** Big plain choices for the computer pages. `not` leaves out the page you are on. */
@@ -97,7 +97,7 @@ export function Layout({ title, description, path, image = '/share.png', childre
       {path !== '/' && path !== '/more' && !path.startsWith('/cities') && <aside className="keep-going" aria-labelledby="keep-going"><h2 id="keep-going">Other pages</h2><Doors not={here?.href} /></aside>}
       <footer><div className="footer-in">
         <p>Run and paid for by Adrianna Addicks, a San Antonio resident. Records updated {formatDate(data.asOf)}.</p>
-        <p><Link href="/about">About</Link> <Link href="/method">Sources and methods</Link> <Link href="/report">Report an error</Link></p>
+        <p><Link href="/method">Sources and methods</Link> <Link href="/report">Report an error</Link></p>
       </div></footer>
       <PhoneTabs />
     </>

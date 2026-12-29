@@ -22,7 +22,6 @@ Live site: https://www.civicsforthepeople.org
 | `/power/compare` | Two cities' rules side by side |
 | `/together` | Compare any two members: bars, a grid of every pair, and the web. `#castillo` opens a member, `#castillo+galvan` a pair |
 | `/more` | The phone menu. Phones (760px and under) get their own view: `src/components/Phone.tsx`, `src/styles/phone.css`, `src/lib/place.tsx` |
-| `/about` | Who runs the site and who pays for it |
 | `/report` | How to report an error, by email |
 
 Houston's districts are letters. `districtNumber` counts them (A is 1) and `districtName` turns the number back into what people see.

@@ -11,7 +11,6 @@ const REST: [string, string, string][] = [
   ['/districts', 'Find a district', `Every council member in all ${CITIES.length} cities`],
   ['/#full', 'Full home page', 'Map of cities, mayors and related votes'],
   ['/method', 'Sources and methods', 'Where these records come from'],
-  ['/about', 'About this site', 'Who runs it and who pays for it'],
   ['/report', 'Report an error', 'Tell us if something is wrong'],
 ]
 
