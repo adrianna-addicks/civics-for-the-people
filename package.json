@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "check": "node scripts/check-data.mjs",
+    "check:austin": "node scripts/check-austin.mjs",
     "build": "node scripts/check-data.mjs && next build && node scripts/sitemap.mjs"
   },
   "dependencies": {

@@ -9,7 +9,7 @@ export function Reasons({ vote, members }: { vote: Vote; members: Official[] }) 
   const first = vote.said[0].source
   const oneSource = vote.said.every((s) => s.source.url === first.url)
   const sides = (['yes', 'no', 'abstain', 'absent'] as const)
-    .map((kind) => ({ kind, said: [...members.flatMap((m) => vote.said.filter((s) => s.who === m.id && kindOf(vote.votes[m.id]) === kind).map((s) => ({ ...s, name: fullName(m), seat: seatLabel(m) }))), ...(vote.former ?? []).flatMap((f) => vote.said.filter((s) => s.who === f.name && kindOf(f.vote) === kind).map((s) => ({ ...s, name: f.name, seat: `${f.seat} then` })))] }))
+    .map((kind) => ({ kind, said: [...members.flatMap((m) => vote.said.filter((s) => s.who === m.id && kindOf(vote.votes[m.id]) === kind).map((s) => ({ ...s, name: fullName(m), seat: seatLabel(m) }))), ...[...(vote.temporary ? [vote.temporary] : []), ...(vote.former ?? [])].flatMap((f) => vote.said.filter((s) => s.who === f.id && kindOf(f.vote) === kind).map((s) => ({ ...s, name: f.name, seat: `${f.seat} then` })))] }))
     .filter((s) => s.said.length || ((s.kind === 'yes' || s.kind === 'no') && vote.tally[s.kind] > 0))
   return (
     <>

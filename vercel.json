@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/decisions/au-2025-07-24-cyber",
+      "destination": "/decisions/au-2025-07-24-ccmanage",
+      "permanent": true
+    }
+  ]
+}

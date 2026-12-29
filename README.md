@@ -42,7 +42,15 @@ Each vote has the full roll call, its sources, and these fields:
 - A member's vote can be `unrecorded`: the minutes do not say how, or whether, that person voted. McAllen's often do this for whoever ran the meeting.
 - `temporary`: a vote cast by someone who held a seat that day but is not on today's council.
 
-Run `npm run check` after any change. The build stops if a roll call does not match its tally or has no source.
+Run `npm run check` after any change. The build stops if:
+
+- a roll call does not match its tally, or a vote has no source
+- a vote says anything other than yes, no, abstain, absent, recused, on leave, before, unrecorded or no tie
+- two votes or two officials share an id
+- a vote's id does not match its city and date (`au-2025-01-30-art` has to be Austin, January 30, 2025)
+- a statement's `who` is not the id of someone on that vote. Temporary and former members have an `id` of their own.
+
+`npm run check:austin` is optional and needs the internet. It compares Austin votes with the city's own voting list, member by member, and shows any divided vote in the city's list that is missing here. `scripts/austin-items.json` ties our votes to the city's item numbers. Match new ones by reading the city's description, never by the votes alone. The approved minutes are the official record, so read them before changing anything.
 
 Rules: never invent a figure, never count an absence or abstention as a no, never add proposed and paid money together, and say "not on file" when something is missing.
 

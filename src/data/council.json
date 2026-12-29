@@ -2101,11 +2101,11 @@
    "checked": "2026-12-28"
   },
   {
-   "id": "au-2025-07-24-cyber",
+   "id": "au-2025-07-24-ccmanage",
    "city": "Austin",
    "date": "2025-07-24",
-   "title": "Computer network security contract",
-   "description": "Up to $1,776,000 over five years for systems that spot threats on the city’s computer network, from Cloud Ingenuity.",
+   "title": "Add $25 million to the Convention Center management contract",
+   "description": "Raises a contract with Project Control of Texas, which helps manage the building of the new Austin Convention Center, to as much as $55 million. The city said it does not raise the project’s total budget.",
    "outcome": "Passed.",
    "note": null,
    "passed": true,
@@ -2132,17 +2132,32 @@
     {
      "label": "July 24, 2025 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=458616"
+    },
+    {
+     "label": "City of Austin voting list",
+     "url": "https://data.austintexas.gov/d/3c89-i35a"
     }
    ],
    "topic": "City contracts",
    "said": [],
-   "short": "Network security",
+   "short": "Convention Center management",
    "instrument": "Motion",
    "number": null,
    "didNot": null,
-   "next": null,
-   "conflict": null,
-   "checked": "2026-12-28"
+   "next": "The old building is gone and the new one is going up. As of October 2026, the project’s own site said it was on track to open in early 2029.",
+   "conflict": "In the line that records this vote, the minutes name a different company, Cloud Ingenuity. That looks like a copying mistake. Cloud Ingenuity’s own contract was the item before, and it passed 11 to 0. The city’s voting list also puts the no vote on this contract.",
+   "checked": "2026-12-29",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "Unconventional ATX, site progress",
+     "url": "https://unconventionalatx.com/site-progress/"
+    },
+    {
+     "label": "Community Impact, Feb. 16, 2026",
+     "url": "https://communityimpact.com/austin/south-central-austin/government/2026/02/16/court-sides-with-austin-in-convention-center-petition-dispute-pac-to-push-for-november-election"
+    }
+   ]
   },
   {
    "id": "au-2025-07-24-nelray",
@@ -3688,6 +3703,10 @@
     {
      "label": "February 26, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=470031"
+    },
+    {
+     "label": "City of Austin voting list",
+     "url": "https://data.austintexas.gov/d/3c89-i35a"
     }
    ],
    "topic": "City contracts",
@@ -3697,7 +3716,7 @@
    "number": null,
    "didNot": null,
    "next": "On May 7, 2026, council approved offering $350,000 to end the case. Whether the Shields accepted is not on file.",
-   "conflict": "The minutes give the count as 9 to 2 but name only eight yes votes. Velásquez is not named on either side. This site counts him as a yes because the totals call for it.",
+   "conflict": "The minutes give the count as 9 to 2 but name only eight yes votes. Velásquez is not named on either side. This site counts him as a yes because the totals call for it. The city’s voting list also shows him as a yes.",
    "checked": "2026-12-28",
    "nextStatus": "Offer approved",
    "nextSources": [
@@ -5171,6 +5190,10 @@
     {
      "label": "July 30, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=480198"
+    },
+    {
+     "label": "City of Austin voting list",
+     "url": "https://data.austintexas.gov/d/3c89-i35a"
     }
    ],
    "topic": "Council rules",
@@ -5180,7 +5203,7 @@
    "number": null,
    "didNot": "It did not change the charter by itself.",
    "next": null,
-   "conflict": "The minutes list Fuentes as voting no, and also say she was off the dais. This site uses the listed vote. It failed either way.",
+   "conflict": "The minutes list Fuentes as voting no, and also say she was off the dais. This site uses the listed vote. It failed either way. The city’s voting list also shows her as a no.",
    "checked": "2026-12-26"
   },
   {
@@ -5303,6 +5326,10 @@
     {
      "label": "July 30, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=480198"
+    },
+    {
+     "label": "City of Austin voting list",
+     "url": "https://data.austintexas.gov/d/3c89-i35a"
     }
    ],
    "topic": "Council rules",
@@ -5312,7 +5339,7 @@
    "number": null,
    "didNot": "It did not change the charter by itself.",
    "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
-   "conflict": "The minutes give a 9–2 count but name only eight different yes votes, with Vela listed twice. Duchen is the only member not named, so this site counts Duchen as a yes.",
+   "conflict": "The minutes give a 9–2 count but name only eight different yes votes, with Vela listed twice. Duchen is the only member not named, so this site counts Duchen as a yes. The city’s voting list also shows Duchen as a yes.",
    "checked": "2026-12-26"
   },
   {
@@ -5738,7 +5765,7 @@
    "title": "2026-27 tax increase",
    "description": "Sets the property tax rate at about 58 cents per $100 of property value.",
    "outcome": "Adopted. The city’s minutes call it effectively an 8.3% increase.",
-   "note": "The 3.5% often quoted in the news is the state’s limit on how much more a city can raise without an election. It is not how much this rate went up. Siegel was off the dais for this vote.",
+   "note": "The 3.5% often quoted in the news is the state’s limit on how much more a city can raise without an election. It is not how much this rate went up. Siegel was off the dais for this vote. Members voted the same way on a second step, ratifying the increase, so it appears once.",
    "passed": true,
    "tally": {
     "yes": 8,
@@ -6610,6 +6637,10 @@
     {
      "label": "October 8, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=483851"
+    },
+    {
+     "label": "City of Austin voting list",
+     "url": "https://data.austintexas.gov/d/3c89-i35a"
     }
    ],
    "topic": "Business deals",
@@ -6619,7 +6650,7 @@
    "number": "20261008-002",
    "didNot": null,
    "next": null,
-   "conflict": "The minutes list Duchen as making the motion to approve and also as the one no vote.",
+   "conflict": "The minutes list Duchen as making the motion to approve and also as the one no vote. The city’s voting list also shows Duchen as a no.",
    "checked": "2026-12-28"
   },
   {
@@ -6830,6 +6861,10 @@
     {
      "label": "November 5, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=485886"
+    },
+    {
+     "label": "City of Austin voting list",
+     "url": "https://data.austintexas.gov/d/3c89-i35a"
     }
    ],
    "topic": "Business deals",
@@ -6839,7 +6874,7 @@
    "number": "20261105-024",
    "didNot": null,
    "next": null,
-   "conflict": "The minutes give the count as 9 to 0 but also say Duchen voted no. This site counts his no.",
+   "conflict": "The minutes give the count as 9 to 0 but also say Duchen voted no. This site counts his no. The city’s voting list also shows it.",
    "checked": "2026-12-28"
   },
   {
@@ -8546,12 +8581,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "yes"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -8607,12 +8644,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "absent"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -8685,12 +8724,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "yes"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -8763,12 +8804,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "yes"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -8834,12 +8877,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "yes"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -8927,12 +8972,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "yes"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -8998,12 +9045,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "yes"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -9094,12 +9143,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "absent"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -9148,12 +9199,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "absent"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -9208,12 +9261,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "no"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -9271,12 +9326,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "yes"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -9325,12 +9382,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Vasquez",
      "name": "Gilbert Vasquez",
      "seat": "District 3",
      "holds": "Pierce",
      "vote": "yes"
     },
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -9394,6 +9453,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Connell",
      "name": "Greg Connell",
      "seat": "District 4",
      "holds": "Kennedy",
@@ -9510,6 +9570,7 @@
    "conflict": null,
    "checked": "2026-12-28",
    "temporary": {
+    "id": "Castillo-Anguiano",
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
     "holds": "McKee-Rodriguez",
@@ -9570,6 +9631,7 @@
     }
    ],
    "temporary": {
+    "id": "Castillo-Anguiano",
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
     "holds": "McKee-Rodriguez",
@@ -9653,6 +9715,7 @@
     }
    ],
    "temporary": {
+    "id": "Castillo-Anguiano",
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
     "holds": "McKee-Rodriguez",
@@ -9794,6 +9857,7 @@
    "conflict": null,
    "checked": "2026-12-28",
    "temporary": {
+    "id": "Castillo-Anguiano",
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
     "holds": "McKee-Rodriguez",
@@ -9864,6 +9928,7 @@
    "conflict": null,
    "checked": "2026-12-26",
    "temporary": {
+    "id": "Castillo-Anguiano",
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
     "holds": "McKee-Rodriguez",
@@ -9914,6 +9979,7 @@
    "conflict": null,
    "checked": "2026-12-26",
    "temporary": {
+    "id": "Castillo-Anguiano",
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
     "holds": "McKee-Rodriguez",
@@ -9973,6 +10039,7 @@
    "conflict": null,
    "checked": "2026-12-26",
    "temporary": {
+    "id": "Castillo-Anguiano",
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
     "holds": "McKee-Rodriguez",
@@ -13650,12 +13717,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -13714,12 +13783,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -13778,12 +13849,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -13842,12 +13915,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -13906,12 +13981,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -13970,12 +14047,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14034,12 +14113,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14104,12 +14185,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14168,12 +14251,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14269,12 +14354,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14333,12 +14420,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14397,12 +14486,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14461,12 +14552,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14525,12 +14618,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14595,12 +14690,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14659,12 +14756,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14723,12 +14822,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14787,12 +14888,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14851,12 +14954,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14915,12 +15020,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -14979,12 +15086,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15043,12 +15152,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15107,12 +15218,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15171,12 +15284,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15235,12 +15350,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15299,12 +15416,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15363,12 +15482,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15427,12 +15548,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15491,12 +15614,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15555,12 +15680,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15619,12 +15746,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15683,12 +15812,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15747,12 +15878,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15811,12 +15944,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15875,12 +16010,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -15939,12 +16076,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16010,12 +16149,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16074,12 +16215,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16138,12 +16281,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16202,12 +16347,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16266,12 +16413,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16336,12 +16485,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16400,12 +16551,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16464,12 +16617,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16528,12 +16683,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16603,12 +16760,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16667,12 +16826,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16731,12 +16892,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16795,12 +16958,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16859,12 +17024,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16923,12 +17090,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -16987,12 +17156,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17051,12 +17222,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17121,12 +17294,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17185,12 +17360,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17249,12 +17426,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17321,12 +17500,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17386,12 +17567,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17451,12 +17634,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17519,12 +17704,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17587,7 +17774,7 @@
      }
     },
     {
-     "who": "Abbie Kamin",
+     "who": "Kamin",
      "text": "Worried it would push homeless people to other parts of the city.",
      "source": {
       "label": "Community Impact, July 16, 2025",
@@ -17604,12 +17791,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17697,12 +17886,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17761,12 +17952,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17840,12 +18033,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17904,12 +18099,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -17972,12 +18169,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -18036,12 +18235,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -18100,12 +18301,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -18175,12 +18378,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -18245,12 +18450,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -18330,12 +18537,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -18398,12 +18607,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -18462,12 +18673,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "absent"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -18526,12 +18739,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -18590,12 +18805,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "yes"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -18654,12 +18871,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
     },
     {
+     "id": "Plummer",
      "name": "Letitia Plummer",
      "seat": "At-Large Position 4",
      "holds": "Salinas",
@@ -18718,6 +18937,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
@@ -18776,6 +18996,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
@@ -18834,6 +19055,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
@@ -18917,6 +19139,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
@@ -18979,6 +19202,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
@@ -19074,6 +19298,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
@@ -19139,6 +19364,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Kamin",
      "name": "Abbie Kamin",
      "seat": "District C",
      "holds": "Panzarella",
@@ -19611,12 +19837,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "yes"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -19665,12 +19893,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "yes"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -19719,12 +19949,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "unrecorded"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -19773,12 +20005,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "unrecorded"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -19842,12 +20076,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "no"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -19896,12 +20132,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "yes"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -19950,12 +20188,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "yes"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20004,12 +20244,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "no"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20058,12 +20300,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "no"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20122,12 +20366,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "no"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20176,12 +20422,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "no"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20245,12 +20493,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "yes"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20299,12 +20549,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "no"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20354,12 +20606,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "yes"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20419,12 +20673,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "yes"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20473,12 +20729,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "yes"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20527,12 +20785,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "abstain"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20592,12 +20852,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "no"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20647,6 +20909,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20707,6 +20970,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20755,6 +21019,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20803,6 +21068,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -20851,6 +21117,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -21059,12 +21326,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "yes"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -21122,12 +21391,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "yes"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -21176,12 +21447,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "yes"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -21236,12 +21509,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "yes"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -21306,12 +21581,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "yes"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -21369,12 +21646,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "yes"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -21446,12 +21725,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "no"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -21500,12 +21781,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "no"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -21574,12 +21857,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "no"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -21637,12 +21922,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "yes"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -21711,12 +21998,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "yes"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -21779,12 +22068,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "De los Santos",
      "name": "Roy De los Santos",
      "seat": "District 3",
      "holds": "De León",
      "vote": "yes"
     },
     {
+     "id": "Gowen",
      "name": "Rose Gowen",
      "seat": "At-Large B",
      "holds": "Galonsky",
@@ -22897,12 +23188,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "unrecorded"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -22951,12 +23244,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "no"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -23005,12 +23300,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "yes"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -23059,12 +23356,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Quintanilla",
      "name": "Omar Quintanilla",
      "seat": "District 3",
      "holds": "Rios",
      "vote": "yes"
     },
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -23122,6 +23421,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -23170,6 +23470,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -23218,6 +23519,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Haddad",
      "name": "Victor “Seby” Haddad",
      "seat": "District 5",
      "holds": "Fallek",
@@ -23270,18 +23572,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "yes"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "absent"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -23338,18 +23643,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "yes"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "yes"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -23413,18 +23721,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "yes"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "no"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -23484,18 +23795,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "yes"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "yes"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -23548,18 +23862,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "absent"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "no"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -23612,18 +23929,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "yes"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "no"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -23676,18 +23996,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "yes"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "yes"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -23778,18 +24101,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "yes"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "absent"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -23849,18 +24175,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "yes"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "absent"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -23913,18 +24242,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "no"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "no"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -23977,18 +24309,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "yes"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "yes"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24041,18 +24376,21 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Bivens",
      "name": "Gyna Bivens",
      "seat": "District 5",
      "holds": "Peoples",
      "vote": "absent"
     },
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "yes"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24135,12 +24473,14 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Williams",
      "name": "Jared Williams",
      "seat": "District 6",
      "holds": "Mia Hall",
      "vote": "yes"
     },
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24204,6 +24544,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24256,6 +24597,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24353,6 +24695,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24418,6 +24761,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24481,6 +24825,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24571,6 +24916,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24623,6 +24969,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24676,6 +25023,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24728,6 +25076,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24787,6 +25136,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24845,6 +25195,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",
@@ -24897,6 +25248,7 @@
    "checked": "2026-12-28",
    "former": [
     {
+     "id": "Blaylock",
      "name": "Alan Blaylock",
      "seat": "District 10",
      "holds": "Jamieson",

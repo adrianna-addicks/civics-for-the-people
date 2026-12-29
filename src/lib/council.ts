@@ -4,13 +4,14 @@ export type City = 'San Antonio' | 'Austin' | 'Houston' | 'Dallas' | 'Fort Worth
 export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave' | 'before' | 'unrecorded' | 'no tie'
 export interface Source { label: string; url: string }
 export interface Official { id: string; name: string; city: City; seat: string; status: string | null; statusSource: Source | null }
+/** `who` is always an id: an official’s, or the `id` of a temporary or former member on that vote. */
 export interface Statement { who: string; text: string; source: Source }
 export interface Vote {
   id: string; city: City; date: string; topic: string | null; title: string; short: string; description: string
   /** Someone who held a seat that day but is not on today's council. */
-  temporary?: { name: string; seat: string; holds: string; vote: Position }
+  temporary?: { id: string; name: string; seat: string; holds: string; vote: Position }
   /** People who held a seat that day and have since been replaced. `holds` is whoever has the seat now. */
-  former?: { name: string; seat: string; holds: string; vote: Position }[]
+  former?: { id: string; name: string; seat: string; holds: string; vote: Position }[]
   /** Yes votes required, when it is not the usual number. */
   needed?: number
   outcome: string; note: string | null; passed: boolean; official: boolean
