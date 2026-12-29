@@ -41,7 +41,7 @@ export default function Member({ id }: { id: string }) {
       <section aria-labelledby="part">
         <h2 id="part">Participation</h2>
         <dl className="counts">{counts.filter(([, c]) => c > 0).map(([label, c]) => <div key={label}><dt>{label}</dt><dd>{c}</dd></div>)}</dl>
-        <p className="note">Being absent, recused or abstaining are different things, and none of them is a no. Recused means the member stepped aside from that vote, usually because of a conflict of interest. This covers only the votes on file, so it is not an attendance rate. {howCommon(m.city)} The rest are not counted here.</p>
+        <p className="note">Being absent, recused or abstaining are different things, and none of them is a no. Recused means the member stepped aside from that vote, usually because of a conflict of interest. This covers only the votes on file, so it is not an attendance rate. {howCommon(m.city)}</p>
       </section>
 
       <section aria-labelledby="record">

@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'
 import { useHash } from '../lib/hash'
-import { followCount, followUp, beforeJoining, search, shortOf, stageOf, cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtName, districtNumber, formatDate, fullName, membersOf, yesMeant, result, seatLabel, seatVote, slug, type City, type Vote, howCommon } from '../lib/council'
+import { followCount, followUp, beforeJoining, search, shortOf, stageOf, cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtName, districtNumber, formatDate, fullName, membersOf, yesMeant, result, seatLabel, seatVote, slug, type City, type Vote, howCommon, ONLY_CAST } from '../lib/council'
 import { LOOKUP, LOOKUP_SAYS, powerPath } from '../lib/links'
 import { COMING } from '../lib/texas'
 import { usePlace } from '../lib/place'
@@ -211,7 +211,7 @@ export function PhoneMember({ id }: { id: string }) {
           {facts.best && <div><dt>Went their way most on</dt><dd>{facts.best}</dd></div>}
           {facts.worst && <div><dt>Went their way least on</dt><dd>{facts.worst}</dd></div>}
         </dl>
-        <p className="tell">This is a count of who said yes and who said no. If nobody said no, it’s not here.</p>
+        <p className="tell">This is a count of who said yes and who said no. If nobody said no, it’s not here. {ONLY_CAST}</p>
       </details>
       <details><summary>Term limits</summary><p className="tell">{t.note}{t.unsure && <> Know for sure? <Link href="/report">Send a correction</Link>.</>}</p></details>
       <h2>Every vote on file</h2>

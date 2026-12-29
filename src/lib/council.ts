@@ -192,7 +192,9 @@ export const SEARCHED: Partial<Record<City, { no: number; of: number; exact?: bo
   Laredo: { no: 55, of: 1240, exact: true }, McAllen: { no: 35, of: 900 }, Brownsville: { no: 35, of: 1000 }, Midland: { no: 36, of: 700 }, Odessa: { no: 19, of: 770, exact: true },
 }
 /** One plain sentence on how many votes had a no, for any page that shows a city’s votes. */
+/** Why Mayor Johnson’s total is 92 when Dallas has 131 votes listed. */
+export const ONLY_CAST = '“Their way” counts only the times they said yes or no, so votes they missed or sat out aren’t in it.'
 export function howCommon(city: City) {
-  const s = SEARCHED[city]
-  return s ? `${s.exact ? '' : 'About '}${s.no} of roughly ${s.of.toLocaleString('en-US')} recorded ${city} votes got a no, or about ${Math.round((100 * s.no) / s.of)}%.` : `Most ${city} votes don’t get a no. The full number was not counted.`
+  const s = SEARCHED[city], here = byCity(city).length
+  return s ? `${s.exact ? '' : 'About '}${s.no} of roughly ${s.of.toLocaleString('en-US')} recorded ${city} votes got a no, or about ${Math.round((100 * s.no) / s.of)}%.${s.no - here >= 5 ? ` There are ${here} here, mostly because repeats and votes that go together are listed once.` : ''}` : `Most ${city} votes don’t get a no. The full number was not counted.`
 }

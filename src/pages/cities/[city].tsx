@@ -51,7 +51,7 @@ export default function CityHome({ city }: { city: City }) {
       <section aria-labelledby="mayor" className="pull">
         <h2 id="mayor">{tiesOnly(mayor) ? 'Ties the mayor has broken' : 'When it didn’t go the mayor’s way'}</h2>
         <dl><div><dt><Link href={`/members/${slug(mayor.id)}`}>{called(mayor.id)}</Link></dt><dd>{tiesOnly(mayor) ? `${lost.of} of ${votes.length}` : `${lost.lost} of ${lost.of}`}</dd></div></dl>
-        <p className="note">This is a count of who said yes and who said no. If nobody said no, it’s not here.</p>
+        <p className="note">This is a count of who said yes and who said no. If nobody said no, it’s not here. {!tiesOnly(mayor) && '“The mayor’s way” counts only the times the mayor said yes or no, so votes the mayor missed or sat out aren’t in it. Some records don’t say how the mayor voted, and those are left out too.'}</p>
         <p><Link href={`${powerPath(city)}#mayor`}>What the mayor can and can’t do</Link></p>
       </section>
 

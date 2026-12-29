@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { byCity, called, cityClass, data, fullName, slug } from '../lib/council'
+import { byCity, called, cityClass, data, fullName, slug, ONLY_CAST } from '../lib/council'
 import { LIMITS, TERMS } from '../lib/terms'
 import { Sources } from './Sources'
 import { takeaways } from '../lib/takeaways'
@@ -65,7 +65,7 @@ export function Takeaways({ id, level: H = 'h3' }: { id: string; level?: 'h2' | 
         <button onClick={copy}>{state === 'copied' ? 'Copied' : 'Copy this summary'}</button>
         <span aria-live="polite">{state === 'copied' ? <span className="sr">Copied</span> : state === 'failed' ? 'Copying is blocked in this browser. Select the text instead.' : ''}</span>
       </p>
-      <p className="note">{joined ? `Most of this council’s five key votes came before ${called(id)} joined, so this shows votes since then.` : 'Everyone on this council gets the same five votes. This site picked them because they involve big money, taxes or subjects that reach many residents. They are not a ranking.'} This is a count of who said yes and who said no. If nobody said no, it’s not here. Reasons are paraphrased, and some votes have none on file.</p>
+      <p className="note">{joined ? `Most of this council’s five key votes came before ${called(id)} joined, so this shows votes since then.` : 'Everyone on this council gets the same five votes. This site picked them because they involve big money, taxes or subjects that reach many residents. They are not a ranking.'} This is a count of who said yes and who said no. If nobody said no, it’s not here. {ONLY_CAST} Reasons are paraphrased, and some votes have none on file.</p>
     </div>
   )
 }
