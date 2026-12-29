@@ -2,7 +2,8 @@ import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { data, formatDate } from '../lib/council'
+import { data, formatDate, type City } from '../lib/council'
+import { powerPath } from '../lib/links'
 import { PhoneBar, PhoneTabs } from './Phone'
 
 export const SITE = 'https://www.civicsforthepeople.org'
@@ -18,8 +19,9 @@ const NAV: { href: string; label: string; ask: string; says: string; also: strin
 ]
 
 /** Big plain choices for the computer pages. `not` leaves out the page you are on. */
-export function Doors({ not, city }: { not?: string; city?: string }) {
-  return <ul className="doors in-row">{NAV.filter((n) => n.href !== '/more' && n.href !== not).map((n) => <li key={n.href}><Link href={city === 'Houston' && n.href === '/power' ? '/power#houston' : n.href}><span>{n.ask}<small>{city === 'Houston' && n.href === '/power' ? 'What the mayor and council do' : n.says}</small></span></Link></li>)}</ul>
+export function Doors({ not, city }: { not?: string; city?: City }) {
+  const own = city && powerPath(city)
+  return <ul className="doors in-row">{NAV.filter((n) => n.href !== '/more' && n.href !== not).map((n) => <li key={n.href}><Link href={own && n.href === '/power' ? own : n.href}><span>{n.ask}<small>{city === 'Houston' && n.href === '/power' ? 'What the mayor and council do' : n.says}</small></span></Link></li>)}</ul>
 }
 
 interface Props { title: string; description: string; path: string; image?: string; children: ReactNode; className?: string
@@ -31,7 +33,7 @@ interface Props { title: string; description: string; path: string; image?: stri
 export interface Door { id: string; name: string; says?: string }
 
 export function Layout({ title, description, path, image = '/share.png', children, className, phone, doors, lead }: Props) {
-  const at = useRouter().pathname
+  const { pathname: at, events } = useRouter()
   const main = useRef<HTMLElement>(null)
   const short = !!(phone || doors)
   const [open, setOpen] = useState<string | null>(null)
@@ -53,8 +55,9 @@ export function Layout({ title, description, path, image = '/share.png', childre
     }
     if (window.location.hash) read()
     window.addEventListener('hashchange', read)
-    return () => window.removeEventListener('hashchange', read)
-  }, [path, short, doors])
+    events.on('hashChangeComplete', read)
+    return () => { window.removeEventListener('hashchange', read); events.off('hashChangeComplete', read) }
+  }, [path, short, doors, events])
 
   const mode = !short ? undefined : !open ? 'short' : open === 'full' ? 'full' : 'one'
   const next = doors && doors[doors.findIndex((d) => d.id === open) + 1]

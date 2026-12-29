@@ -59,6 +59,13 @@ Pushing `main` deploys to Vercel. Pushing any other branch makes a separate prev
 - December 28, 2026: the front page became "Pick your city." The district map, member cards and newest votes moved to each city's page.
 - December 28, 2026: the short magazine headlines (`headlines.json`). Reviewers found them slower to understand than the plain titles, and some read as taking a side. Every vote now leads with its plain title.
 
+### Changed after the December 29, 2026 review
+
+- "What it did" is hidden on vote pages where it said only "Passed." or "Failed." It repeated the result. The description at the top still says what the vote was about.
+- The fixed list of San Antonio and Austin votes the mayor lost is replaced by a list for whichever city the reader picks, worked out from the vote records.
+- "Most often on the losing side" now ranks by share of votes, not by count, so longer-serving members are not singled out. It needs at least 10 votes.
+- "Decided by one vote" in El Paso leaves out votes where one switch would only have made a tie, because the mayor breaks ties.
+
 ## License
 
 MIT

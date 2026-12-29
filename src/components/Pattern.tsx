@@ -10,6 +10,7 @@ export function Pattern({ city }: { city: City }) {
   const best = Math.max(...pairs.map(rate)), worst = Math.min(...pairs.map(rate))
   const at = (r: number) => pairs.filter((p) => rate(p) === r).sort((a, b) => b.shared - a.shared)
   const against = members.map((m) => ({ m, n: outvoted(m.id).lost, of: outvoted(m.id).of })).sort((a, b) => b.n - a.n)
+  const heavy = against.filter((x) => x.of >= 10 && !tiesOnly(x.m)), top = Math.max(...heavy.map((x) => x.n / x.of)), losing = heavy.filter((x) => x.n / x.of === top)
   const boss = against.find((x) => x.m.id === mayor.id)!
   const one = votes.filter((v) => byOne(v)).length
   const Name = ({ id }: { id: string }) => <Link href={`/members/${slug(id)}`}>{called(id)}</Link>
@@ -20,11 +21,11 @@ export function Pattern({ city }: { city: City }) {
       <dl>
         <div><dt>Vote alike most often</dt><dd><Pairs of={at(best)} /></dd></div>
         <div><dt>Vote alike least often</dt><dd><Pairs of={at(worst)} /></dd></div>
-        <div><dt>Most often on the losing side</dt><dd><Name id={against[0].m.id} />, on <b>{against[0].n} of {against[0].of}</b> votes.</dd></div>
+        <div><dt>Most often on the losing side</dt><dd>{losing.map((x) => <span key={x.m.id} className="line"><Name id={x.m.id} />, on <b>{x.n} of {x.of}</b> votes, or {Math.round(top * 100)}%.</span>)}</dd></div>
         <div><dt>The mayor</dt><dd>{tiesOnly(mayor) ? <><Name id={mayor.id} /> votes only to break ties, <b>{boss.of}</b> so far.</> : <><Name id={mayor.id} /> was on the losing side of <b>{boss.n} of {boss.of}</b>.</>}</dd></div>
-        <div><dt>Decided by one vote</dt><dd><b>{one} of {votes.length}</b>. {city === 'San Antonio' || city === 'Austin' ? 'It takes six yes votes to pass. These got just enough, or fell short with five, sometimes because others abstained.' : 'One vote the other way would have changed the result.'}</dd></div>
+        <div><dt>Decided by one vote</dt><dd><b>{one} of {votes.length}</b>. {city === 'San Antonio' || city === 'Austin' ? 'It takes six yes votes to pass. These got just enough, or fell short with five, sometimes because others abstained.' : 'One vote the other way would have changed the result.'}{tiesOnly(mayor) && ' Votes where a switch would only have made a tie are not counted, because the mayor breaks ties.'}</dd></div>
       </dl>
-      <p className="note">From {votes.length} votes where members disagreed, at {meetings(votes)} meetings. Pairs need at least 10 votes in common.</p>
+      <p className="note">From {votes.length} votes where members disagreed, at {meetings(votes)} meetings. Pairs need at least 10 votes in common, and members need at least 10 votes.</p>
     </div>
   )
 }

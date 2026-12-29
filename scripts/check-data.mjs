@@ -21,7 +21,7 @@ for (const vote of data.votes) {
     if (gap < 0 || short > blank) errors.push(`${vote.id}: roll call does not match the tally for ${key}`)
   }
   if (!vote.short) errors.push(`${vote.id}: no short title`)
-  for (const s of vote.said) if (!roster.includes(s.who) || !s.source?.url) errors.push(`${vote.id}: statement from ${s.who} is not attributable`)
+  for (const s of vote.said) if (!(roster.includes(s.who) || (vote.former ?? []).some((f) => f.name === s.who)) || !s.source?.url) errors.push(`${vote.id}: statement from ${s.who} is not attributable`)
   if (!vote.sources.length) errors.push(`${vote.id}: no source`)
 }
 

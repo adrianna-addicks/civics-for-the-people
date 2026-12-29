@@ -6,6 +6,7 @@ import { PairCard } from '../components/PairCard'
 import { Pattern } from '../components/Pattern'
 import { Sources } from '../components/Sources'
 import { CITIES, cityClass, data, formatDate, result, type Vote } from '../lib/council'
+import { usePlace } from '../lib/place'
 import { ACROSS, AFTER, AGENDA, KIND, PAIRS, type Kind } from '../lib/links-between'
 
 const find = (id: string) => data.votes.find((v) => v.id === id) as Vote
@@ -20,6 +21,7 @@ const DOORS = [
 ]
 
 export default function Patterns() {
+  const { city: home } = usePlace(), cities = home ? [home, ...CITIES.filter((c) => c !== home)] : CITIES
   return (
     <Layout title="Related votes" path="/patterns" image="/share-patterns.png" description="Which council decisions in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo, McAllen, Brownsville, Midland and Odessa relate to each other, and what each city did after the vote." doors={DOORS} lead="Votes by the same council on the same subject, and what happened after.">
       <div className="band">
@@ -30,7 +32,7 @@ export default function Patterns() {
       <section aria-labelledby="pattern">
         <h2 id="pattern">Members who vote alike</h2>
         <p className="lede">Most council votes are unanimous, so those are left out. These counts come only from votes where at least one member disagreed.</p>
-        <div className="two">{CITIES.map((c) => <Pattern key={c} city={c} />)}</div>
+        <div className="two">{cities.map((c) => <Pattern key={c} city={c} />)}</div>
         <p><Link href="/together">Compare any two members</Link></p>
       </section>
 
@@ -38,7 +40,7 @@ export default function Patterns() {
         <h2 id="pairs">Related votes by city</h2>
         <p className="lede">Each box compares two votes by the same council on the same subject. The label in the middle tells you how they fit:</p>
         <dl className="kinds">{KINDS.map((k) => <div key={k}><dt className={`verb ${k}`}>{KIND[k].label}</dt><dd><strong>{KIND[k].means}</strong> {KIND[k].example}</dd></div>)}</dl>
-        {CITIES.map((c) => (
+        {cities.map((c) => (
           <div key={c} className={`topic by-city ${cityClass(c)}`}>
             <h3>{c}</h3>
             <ul className="pairs">{KINDS.flatMap((k) => PAIRS.filter((p) => p.city === c && p.kind === k)).map((p) => <PairCard key={p.a + p.b} pair={p} />)}</ul>
@@ -64,7 +66,7 @@ export default function Patterns() {
             </ul>
           </div>
         ))}
-        <p className="note">Houston, Dallas, Fort Worth, El Paso, Laredo, McAllen, Brownsville, Midland and Odessa follow-ups have not been checked yet. “Not on file” means nothing was found yet. It does not mean the city did nothing.</p>
+        <p className="note">This list covers only San Antonio and Austin so far. In the other cities, some vote pages say what happened next. “Not on file” means nothing was found yet. It does not mean the city did nothing.</p>
       </section>
 
       <section aria-labelledby="agenda">

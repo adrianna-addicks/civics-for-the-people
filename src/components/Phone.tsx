@@ -1,8 +1,9 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'
-import { cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtName, districtNumber, formatDate, fullName, membersOf, yesMeant, result, seatLabel, seatVote, slug, type City, type Vote } from '../lib/council'
-import { LOOKUP, LOOKUP_SAYS } from '../lib/links'
+import { useHash } from '../lib/hash'
+import { beforeJoining, search, shortOf, stageOf, cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtName, districtNumber, formatDate, fullName, membersOf, yesMeant, result, seatLabel, seatVote, slug, type City, type Vote } from '../lib/council'
+import { LOOKUP, LOOKUP_SAYS, powerPath } from '../lib/links'
 import { COMING } from '../lib/texas'
 import { usePlace } from '../lib/place'
 import { takeaways } from '../lib/takeaways'
@@ -61,8 +62,9 @@ export function PhoneHome({ surprise }: { surprise: (city: City | null) => void 
         <h1>Look something up</h1>
         <ul className="doors">
           <li className="own"><Link href={me ? `/members/${slug(me.id)}` : '/districts'}><span>{me ? fullName(me) : 'Find my council member'}<small>{me ? `Your council member, ${me.seat}` : 'Pick your district'}</small></span></Link></li>
-          <li className="sky"><Link href="/decisions"><span>Look up a vote<small>By subject, or newest first</small></span></Link></li>
-          <li><Link href={city === 'Houston' ? '/power#houston' : '/power'}><span>Who runs the city<small>What the mayor and council do</small></span></Link></li>
+          {me && city && membersOf(city).some(isAtLarge) && <li><Link href="/districts"><span>Who else represents you<small>The mayor and {membersOf(city).filter(isAtLarge).length} members elected by the whole city</small></span></Link></li>}
+          <li className="sky"><Link href="/decisions"><span>Look up a vote<small>Search, or pick a subject</small></span></Link></li>
+          <li><Link href={powerPath(city)}><span>Who runs the city<small>What the mayor and council do</small></span></Link></li>
         </ul>
         <button className="surprise" onClick={() => surprise(city)}>Show a random vote</button>
       </div>
@@ -79,9 +81,10 @@ export function PhoneDistricts() {
   const go = (id: string) => { if (!me) setMember(id); router.push(`/members/${slug(id)}`) }
   return (
     <div className={cityClass(city)}>
-      <h1>{me ? 'Council members' : 'Tap your district'}</h1>
+      <h1>{me ? (city === 'McAllen' || city === 'Brownsville' ? 'City commissioners' : 'Council members') : 'Tap your district'}</h1>
       <p className="tell">{me ? 'Tap anyone to see how they vote.' : 'This phone will remember it. You can look at everyone else after.'}</p>
       <div className="numbers">{members.filter((m) => districtNumber(m)).map((m) => <button key={m.id} aria-pressed={m.id === member} onClick={() => go(m.id)}><span className="sr">District </span><b>{districtName(m.city, districtNumber(m))}</b> <span>{called(m.id)}{m.id === member && <small>Yours</small>}</span></button>)}</div>
+      {city === 'Fort Worth' && <p className="tell">There is no District 1. The charter gives that number to the mayor’s seat.</p>}
       <ul className="doors">
         <li><Link href={`/members/${slug(mayor.id)}`}><span>{fullName(mayor)}<small>Elected by the whole city</small></span></Link></li>
         {members.filter(isAtLarge).map((m) => <li key={m.id}><Link href={`/members/${slug(m.id)}`}><span>{fullName(m)}<small>At-large, elected by the whole city</small></span></Link></li>)}
@@ -94,27 +97,58 @@ export function PhoneDistricts() {
 
 export function PhoneVotes() {
   const { city: home } = usePlace(), city = home ?? 'San Antonio'
-  const [topic, setTopic] = useState<string | null>(null)
-  const all = byCity(city), topics = topicsOf(all)
-  const on = topic && topics.includes(topic) ? topic : null
+  const [typed, setTyped] = useState('')
+  const all = byCity(city), topics = topicsOf(all), hash = useHash()
+  // Each subject has its own address, so Back returns to it.
+  const on = topics.find((t) => hash === `subject-${slug(t)}`) ?? null
+  const found = typed.trim() ? search(all, typed) : null
   return (
     <div className={cityClass(city)}>
       <h1>{on ?? 'Look up a vote'}</h1>
       {!on && (
         <>
+          <SearchBox city={city} typed={typed} onType={setTyped} found={found?.length ?? null} />
+        </>
+      )}
+      {!on && found && <VoteDoors votes={found} />}
+      {!on && !found && (
+        <>
           <ul className="doors"><li className="own"><Link href={`/decisions/${all[0].id}`}><span>Newest vote<small>Then tap Next vote</small></span></Link></li></ul>
           <h2>Pick a subject</h2>
-          <ul className="doors">{topics.map((t) => <li key={t}><button onClick={() => { setTopic(t); window.scrollTo(0, 0) }}><span>{t}<small>{all.filter((v) => v.topic === t).length} {all.filter((v) => v.topic === t).length === 1 ? 'vote' : 'votes'}</small></span></button></li>)}</ul>
+          <ul className="doors">{topics.map((t) => <li key={t}><a href={`#subject-${slug(t)}`}><span>{t}<small>{all.filter((v) => v.topic === t).length} {all.filter((v) => v.topic === t).length === 1 ? 'vote' : 'votes'}</small></span></a></li>)}</ul>
           <p className="tell">These are {all.length} {city} votes where members disagreed, so this is not a full record. <a href="#full">See them in one list</a></p>
         </>
       )}
       {on && (
         <>
-          <button className="back" onClick={() => { setTopic(null); window.scrollTo(0, 0) }}>All subjects</button>
-          <ul className="doors">{all.filter((v) => v.topic === on).map((v) => <li key={v.id}><Link href={`/decisions/${v.id}`}><span>{v.title}<small>{result(v)}, {formatDate(v.date)}</small></span></Link></li>)}</ul>
+          <a className="back" href="#subjects">All subjects</a>
+          <VoteDoors votes={all.filter((v) => v.topic === on)} />
         </>
       )}
     </div>
+  )
+}
+
+const VoteDoors = ({ votes }: { votes: Vote[] }) => <ul className="doors">{votes.map((v) => <li key={v.id}><Link href={`/decisions/${v.id}`}><span>{v.title}<small>{result(v)}, {formatDate(v.date)}</small></span></Link></li>)}</ul>
+
+/** Finds votes in one city by the words in them. */
+export function SearchBox({ city, typed, onType, found }: { city: City; typed: string; onType: (s: string) => void; found: number | null }) {
+  return (
+    <form className="search" role="search" onSubmit={(e) => { e.preventDefault(); (document.activeElement as HTMLElement | null)?.blur() }}>
+      <label>Search {city} votes <input type="search" value={typed} placeholder="Try: police, taxes, housing" enterKeyHint="search" autoComplete="off" onChange={(e) => onType(e.target.value)} /></label>
+      <p aria-live="polite">{found === null ? '' : found ? `${found} ${found === 1 ? 'vote' : 'votes'} found` : 'No votes found. Try one word, or pick a subject. Votes where everyone agreed are not on this site.'}</p>
+    </form>
+  )
+}
+
+/** Lets a first-time reader pick a district without leaving the vote. */
+function PickHere({ city }: { city: City }) {
+  const { setMember } = usePlace()
+  return (
+    <details className="pick-here"><summary>How did your member vote?</summary>
+      <p className="tell">Tap your district. This phone will remember it. Not sure? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">{LOOKUP_SAYS(city)}</a>, then come back.</p>
+      <div className="numbers">{membersOf(city).filter((m) => districtNumber(m)).map((m) => <button key={m.id} onClick={() => setMember(m.id)}><span className="sr">District </span><b>{districtName(city, districtNumber(m))}</b> <span>{called(m.id)}</span></button>)}</div>
+    </details>
   )
 }
 
@@ -129,15 +163,17 @@ export function PhoneVote({ vote }: { vote: Vote }) {
       <p className="crumb"><CityName city={vote.city} /> <span>{formatDate(vote.date)}</span></p>
       <h1>{vote.title}</h1>
       <p className="tell">{vote.description}{yesMeant(vote) && <> <strong>{yesMeant(vote)}</strong></>}</p>
-      <p className={vote.passed ? 'came-out passed' : 'came-out failed'}><b>{vote.passed ? 'Passed' : 'Failed'}</b> <span>{vote.tally.yes} yes, {vote.tally.no} no</span></p>
+      <p className={vote.passed ? 'came-out passed' : 'came-out failed'}><b>{vote.passed ? (stageOf(vote) ? `Passed ${stageOf(vote)} vote` : 'Passed') : 'Failed'}</b> <span>{vote.tally.yes} yes, {vote.tally.no} no{shortOf(vote) && `. ${shortOf(vote)}`}</span></p>
+      {stageOf(vote) && !vote.next && <p className="tell">This was not the final vote. This site lists final votes only when members disagreed.</p>}
       {me && mine
-        ? <p className={`mine ${COLOR[mine] ?? 'none'}`}><span>{temp ? temp.name : called(me.id)}<small>{temp ? `Held ${me.seat} that day` : me.seat === 'Mayor' ? 'Elected citywide' : `Your member, ${me.seat}`}</small></span> <b>{describe(mine).replace('Voted ', '')}</b></p>
-        : <ul className="doors"><li><Link href="/districts"><span>How did your member vote?<small>Pick your district</small></span></Link></li></ul>}
+        ? <p className={`mine ${COLOR[mine] ?? 'none'}`} role="status"><span>{temp ? temp.name : called(me.id)}<small>{temp ? `Held ${me.seat} that day` : me.seat === 'Mayor' ? 'Elected citywide' : `Your member, ${me.seat}`}</small></span> <b>{describe(mine).replace('Voted ', '')}</b></p>
+        : <PickHere city={vote.city} />}
+      {vote.next && <p className="tell"><strong>What happened next:</strong> {vote.next}</p>}
       <details><summary>See how everyone voted</summary>
         <ul className="all-votes">{members.map((m) => { const p = seatVote(vote, m.id); return <li key={m.id}><Link href={`/members/${slug(m.id)}`}>{standIn(vote, m.id)?.name ?? called(m.id)}</Link> <b className={COLOR[p] ?? 'none'}>{describe(p).replace('Voted ', '')}</b></li> })}</ul>
       </details>
       <ul className="doors">
-        <li><a href="#full"><span>Full details<small>Reasons, what happened next, and sources</small></span></a></li>
+        <li><a href="#full"><span>Full details<small>Reasons and sources</small></span></a></li>
         <li className="own"><Link href={next ? `/decisions/${next.id}` : '/decisions'}><span>{next ? 'Next vote' : 'That’s all of them. Pick a subject'}</span></Link></li>
       </ul>
     </div>
@@ -170,7 +206,7 @@ export function PhoneMember({ id }: { id: string }) {
       </details>
       <details><summary>Term limits</summary><p className="tell">{t.note}{t.unsure && <> Know for sure? <Link href="/report">Send a correction</Link>.</>}</p></details>
       <h2>Every vote on file</h2>
-      {subjects.map((s) => { const of = votes.filter((v) => (v.topic ?? 'Other') === s); return <details key={s}><summary>{s} ({of.length})</summary><ul className="entries">{of.map((v) => <MemberVote key={v.id} vote={v} id={id} />)}</ul></details> })}
+      {subjects.map((s) => { const of = votes.filter((v) => (v.topic ?? 'Other') === s); const early = of.filter((v) => beforeJoining(v, id)).length; return <details key={s}><summary>{s} ({early ? `${of.length - early}, plus ${early} before joining` : of.length})</summary><ul className="entries">{of.map((v) => <MemberVote key={v.id} vote={v} id={id} />)}</ul></details> })}
       <ul className="doors">
         <li><Link href={`/together#${slug(id)}`}><span>Compare with other members<small>How often they vote the same way</small></span></Link></li>
         <li className="own"><Link href={`/members/${slug(after.id)}`}><span>Next: {called(after.id)}<small>{seatLabel(after)}</small></span></Link></li>

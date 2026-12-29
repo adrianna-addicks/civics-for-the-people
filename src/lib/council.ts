@@ -67,11 +67,14 @@ export const seatVote = (v: Vote, id: string): Position => standIn(v, id)?.vote 
 
 export const kindOf = (p: Position) => (took(p) ? p : 'absent') as 'yes' | 'no' | 'abstain' | 'absent'
 
+/** Some laws need more than one vote. This says when the vote on file was not the last one. */
+export const stageOf = (v: Vote) => (v.passed && /first (of two votes|vote)\b|ahead to a final vote/.test(v.outcome) ? 'first' : v.passed && /second of three votes/.test(v.outcome) ? 'second' : null)
+
 /** A vote can fail with more yes than no votes, so those also say how many abstained. */
-export const result = (v: Vote) => `${v.passed ? 'Passed' : 'Failed'} ${v.tally.yes}\u2060–\u2060${v.tally.no}${!v.passed && v.tally.yes > v.tally.no && v.tally.abstain ? `, ${v.tally.abstain} abstained` : ''}`
+export const result = (v: Vote) => `${v.passed ? (stageOf(v) ? `Passed a ${stageOf(v)} vote` : 'Passed') : 'Failed'} ${v.tally.yes}\u2060–\u2060${v.tally.no}${!v.passed && v.tally.yes > v.tally.no && v.tally.abstain ? `, ${v.tally.abstain} abstained` : ''}`
 
 /** For motions to wait, refuse or undo something, says what a yes vote meant. */
-export const yesMeant = (v: Vote) => (/^(Turn down|Refuse|Reject|Deny|Drop|Wait|Put off|Postpone|Delay|Stop|Hold the|Take .* (out|off)|Pause|Let old|No objection)/.test(v.title) && !v.title.startsWith('No ') ? `A yes vote was a vote to ${v.title[0].toLowerCase()}${v.title.slice(1)}.` : null)
+export const yesMeant = (v: Vote) => (/^(Turn down|Keep the airport|Keep WestStar|Keep parking|Refuse|Reject|Deny|Drop|Wait|Put off|Postpone|Delay|Stop|Hold the|Take .* (out|off)|Pause|Let old|No objection)/.test(v.title) && !v.title.startsWith('No ') ? `A yes vote was a vote to ${v.title[0].toLowerCase()}${v.title.slice(1)}.` : null)
 
 export const describe = (p: Position) =>
   ({ yes: 'Voted yes', no: 'Voted no', abstain: 'Abstained', absent: 'Did not vote', recused: 'Recused', 'on leave': 'On leave', before: 'Not on council yet', unrecorded: 'Vote not recorded', 'no tie': 'No tie to break' })[p]
@@ -113,7 +116,26 @@ export const districtCount = (city: City) => membersOf(city).filter((o) => distr
 
 /** Yes votes it took to pass. San Antonio and Austin need six of eleven. Laredo needs five, however many show up. Everywhere else it is more than half of those voting. */
 export const needed = (v: Vote) => v.needed ?? (v.city === 'San Antonio' || v.city === 'Austin' ? 6 : v.city === 'Laredo' ? 5 : Math.floor((v.tally.yes + v.tally.no + v.tally.abstain) / 2) + 1)
-export const byOne = (v: Vote) => v.tally.yes === needed(v) - (v.passed ? 0 : 1)
+/** True when one member switching sides would have changed the result. In El Paso, a switch that makes a tie goes to the mayor, so only a one-vote gap counts. */
+export const byOne = (v: Vote) => (TIES_ONLY.includes(v.city) ? Math.abs(v.tally.yes - v.tally.no) === 1 : v.tally.yes === needed(v) - (v.passed ? 0 : 1))
+/** Said on failed votes that needed more than the usual yes votes, or got more yes than no. */
+export const shortOf = (v: Vote) => (!v.passed && (v.needed || v.tally.yes > v.tally.no) ? `Needed ${needed(v)} yes votes` : null)
+/** True when the outcome says something the result and the description do not. */
+export const tells = (v: Vote) => !/^(Passed|Failed|Approved|Both passed|Both failed|All passed)( it| both)?\.$/.test(v.outcome)
+
+/** Everyday words for things the city calls something else. */
+const ALSO: Record<string, string[]> = { homelessness: ['homeless', 'encampment'], homeless: ['encampment'], dei: ['diversity'], cops: ['police'], immigration: ['ice', 'immigrant'], trash: ['garbage', 'waste'], taxes: ['tax'], apartments: ['apartment', 'housing'], airbnb: ['short-term rental'], stadium: ['arena'], bus: ['transit'], cameras: ['camera'] }
+const fold = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+/** Votes that match every word typed. Words match from their start, so "ice" does not find "police". */
+export function search(votes: Vote[], typed: string) {
+  const words = fold(typed).split(/[^a-z0-9$.-]+/).filter(Boolean)
+  if (!words.length) return votes
+  const tests = words.map((w) => {
+    const stem = w.length > 5 ? w.replace(/(ness|ing|ies|es|s)$/, '') : w.length > 3 ? w.replace(/s$/, '') : w
+    return [stem, ...(ALSO[w] ?? [])].map((x) => new RegExp(`(^|[^a-z0-9])${x.replace(/[.$]/g, '\\$&')}${x.length < 4 ? '($|[^a-z0-9])' : ''}`))
+  })
+  return votes.filter((v) => { const text = fold([v.title, v.short, v.description, v.topic, v.note, v.outcome].join(' ')); return tests.every((any) => any.some((t) => t.test(text))) })
+}
 
 export function sharedVotes(a: string, b: string, votes: Vote[]) {
   const both = votes.filter((v) => took(v.votes[a]) && took(v.votes[b]))

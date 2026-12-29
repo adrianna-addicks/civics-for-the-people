@@ -264,13 +264,13 @@ export const VALLEY: { group: string; rows: [question: string, mcallen: string, 
   ] },
   { group: 'The mayor', rows: [
     ['Does the mayor vote?', 'The mayor can vote on everything, but often does not appear in the vote count.', 'Yes, once, like everyone else.'],
-    ['Can the mayor veto?', 'Yes. Three-fourths of the commissioners can override it.', 'The charter does not give the mayor a veto.'],
+    ['Can the mayor veto?', 'Yes. Three-fourths of the commissioners can override it, which is five of six.', 'The charter does not give the mayor a veto.'],
     ['What does the job pay?', '$600 a year. Commissioners get $5 a meeting, for up to two meetings a month.', '$40,000 a year, and $25,000 for commissioners. In November 2026, voters raised it to $62,500 and $50,000, but only for people elected later.'],
   ] },
   { group: 'Running the city', rows: [
     ['Who hires the city manager?', 'The commission. It can fire the officials it appoints at any time, without giving a reason.', 'The commission. It takes a majority vote and 30 days’ notice to remove one.'],
     ['Who picks the city attorney?', 'The commission. It also picks the police and fire chiefs.', 'The commission. The city manager picks the rest of the staff.'],
-    ['How many votes does it take to pass something?', 'More than half of the members there and voting. Going against the planning board on zoning usually takes six of seven.', 'A new law or resolution takes four of seven, no matter how many show up. Other items take more than half of those there.'],
+    ['How many votes does it take to pass something?', 'More than half of the members there and voting. Going against the planning board on zoning usually takes six of seven.', 'A new law or resolution takes four of seven, no matter how many show up. The minutes show one first vote carrying with three. Other items take more than half of those there.'],
     ['Who can call a special meeting?', 'The charter leaves this to the commission.', 'The mayor, the city manager or any two commissioners.'],
   ] },
 ]
@@ -307,8 +307,14 @@ export const MAYOR: Record<City, { votes: string; veto: string; runs: string; ca
   'Fort Worth': { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item', 'Call a special meeting', DISASTER], cant: ['Veto what council passes', 'Pick the people who run departments', 'Keep an item off the agenda if a third of council signs a proposal'], more: 'fort-worth' },
   'El Paso': { votes: 'Only to break a tie', veto: 'Yes', runs: 'City manager', can: ['Run council meetings', 'Break a tie', 'Veto what council passes. It takes six of the eight members to undo a veto', 'Propose laws, and pick people for city boards if council agrees', 'Call a special meeting', DISASTER], cant: ['Vote when there is no tie', 'Veto a vote to fire the city manager or city attorney', 'Run the city day to day'], more: 'el-paso' },
   Laredo: { votes: 'Yes', veto: 'Yes', runs: 'City manager', can: ['Run council meetings', 'Vote on every item', 'Veto what council passes. Five council members can undo a veto', 'Make motions and add items to the agenda', DISASTER], cant: ['Pass anything without four more votes', 'Veto a vote to fire the city manager', 'Run city departments'], more: 'laredo' },
-  McAllen: { votes: 'Yes', veto: 'Yes', runs: 'City manager', can: ['Vote on every item', 'Veto what the commission passes. Three-fourths of the commissioners can undo a veto', DISASTER], cant: ['Hire the city manager, city attorney or police and fire chiefs alone. The commission does that'], more: 'valley' },
+  McAllen: { votes: 'Yes', veto: 'Yes', runs: 'City manager', can: ['Vote on every item', 'Veto what the commission passes. Five of the six commissioners can undo a veto', DISASTER], cant: ['Hire the city manager, city attorney or police and fire chiefs alone. The commission does that'], more: 'valley' },
   Brownsville: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item', 'Call a special meeting', DISASTER], cant: ['Veto what the commission passes', 'Hire the city manager or city attorney alone. The commission does that'], more: 'valley' },
   Midland: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item', DISASTER], cant: ['Veto what council passes', 'Hire or fire the city manager alone. Council does that'], more: 'west' },
   Odessa: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item', DISASTER], cant: ['Veto what council passes', 'Hire or fire the city manager alone. Council does that'], more: 'west' },
+}
+
+/** Where each city's list of mayor powers comes from. */
+const STATE = MAYOR_SOURCES[0]
+export const MAYOR_FROM: Record<City, Source[]> = {
+  'San Antonio': [CODE, STAFF, ...MAYOR_SOURCES], Austin: [ATX2, ATX5, STATE], Houston: [...HOUSTON_SOURCES, STATE], Dallas: [...DALLAS_SOURCES, STATE], 'Fort Worth': [...FORT_WORTH_SOURCES, STATE], 'El Paso': [...EL_PASO_SOURCES, STATE], Laredo: [...LAREDO_SOURCES, STATE], McAllen: [...VALLEY_SOURCES.slice(0, 2), STATE], Brownsville: [...VALLEY_SOURCES.slice(2), STATE], Midland: [WEST_SOURCES[0], STATE], Odessa: [...WEST_SOURCES.slice(1), STATE],
 }

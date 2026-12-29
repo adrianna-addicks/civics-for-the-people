@@ -13,7 +13,7 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
     ['hou-2024-06-12-firebonds', 'Firefighter back pay bonds', 'borrowing $650 million for firefighters’ back pay'],
     ['hou-2025-07-16-sidewalks', 'All-day sidewalk ban', 'banning sitting or lying on some sidewalks all day'],
     ['hou-2025-08-13-stormhousing', 'Storm money for housing', 'putting more storm recovery money into housing'],
-    ['hou-2026-04-08-ice', 'Limits on police and ICE', 'limiting how long police hold people for ICE'],
+    ['hou-2026-04-08-ice', 'Limits on police and ICE (changed two weeks later)', 'limiting how long police hold people for ICE, which council changed two weeks later'],
     ['hou-2026-06-10-budget', '2027 budget and trash fee', 'the 2027 budget and trash fee'],
   ],
   'El Paso': [

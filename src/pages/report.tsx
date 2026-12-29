@@ -7,8 +7,8 @@ export default function Report() {
   return (
     <Layout title="Report an error" path="/report" description="Found a mistake, or named on this site and want to respond? Here is how to reach us.">
       <h1>Report an error</h1>
-      <p className="intro">Tell us. If you’re named on this site, you can also ask for a correction or for added context.</p>
-      <p className="report-email">{EMAIL}</p>
+      <p className="intro">Email us. If you’re named on this site, you can also ask for a correction or for added context.</p>
+      <p><a className="report-email" href={`mailto:${EMAIL}?subject=Error%20on%20Civics%20for%20the%20People`}>{EMAIL.split('@')[0]}@<wbr />{EMAIL.split('@')[1]}</a></p>
       <p className="report-go">
         <button onClick={copy}>{state === 'copied' ? 'Address copied' : 'Copy the address'}</button>
         <span className="sr" aria-live="polite">{state === 'copied' ? 'Address copied' : state === 'failed' ? 'Copying is blocked in this browser.' : ''}</span>

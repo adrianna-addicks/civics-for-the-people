@@ -1,12 +1,12 @@
 import Link from 'next/link'
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { CityName } from '../components/CityName'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
-import { byCity, CITIES, cityClass, slug, type City } from '../lib/council'
+import { byCity, called, CITIES, cityClass, membersOf, result, slug, tiesOnly, type City } from '../lib/council'
 import { CitySwitch } from '../components/PickCity'
 import { usePlace } from '../lib/place'
-import { ATX2, ATX5, CHARTERS, CHIEFS, CODE, DIFFER, DIFFER_SOURCES, erasOf, DALLAS, DALLAS_SOURCES, EL_PASO, EL_PASO_SOURCES, EVERYONE, FORT_WORTH, LAREDO, LAREDO_SOURCES, FORT_WORTH_SOURCES, HOUSTON, HOUSTON_SOURCES, MAYOR_SOURCES, SHELVED, STAFF, isTimed, MAYOR, TIMED, VALLEY, VALLEY_SOURCES, WEST, WEST_SOURCES, type Timed } from '../lib/power'
+import { ATX2, ATX5, CHARTERS, CHIEFS, CODE, DIFFER, DIFFER_SOURCES, erasOf, DALLAS, DALLAS_SOURCES, EL_PASO, EL_PASO_SOURCES, EVERYONE, FORT_WORTH, LAREDO, LAREDO_SOURCES, FORT_WORTH_SOURCES, HOUSTON, HOUSTON_SOURCES, MAYOR_FROM, SHELVED, STAFF, isTimed, MAYOR, TIMED, VALLEY, VALLEY_SOURCES, WEST, WEST_SOURCES, type Timed } from '../lib/power'
 
 const ties = byCity('El Paso').filter((v) => v.votes['Renard Johnson'] !== 'no tie')
 
@@ -26,6 +26,11 @@ const DOORS = [
   { id: 'gaps', name: 'What this page leaves out', says: 'And how it was checked' },
 ]
 
+/** The section that holds each city's own rules. */
+const ownDoor = (c: City) => DOORS.find((d) => d.id === MAYOR[c].more)!
+/** The reader's city first, then the rest. */
+const doorsFor = (c: City | null) => { if (!c) return DOORS; const first = [ownDoor(c), DOORS.find((d) => d.id === 'mayor')!]; return [...first, ...DOORS.filter((d) => !first.includes(d))] }
+
 export default function Power() {
   const [city, setCity] = useState<Timed>('San Antonio')
   // #history-austin picks a city. #austin-1909 picks a city and opens that era.
@@ -44,10 +49,12 @@ export default function Power() {
   const [mine, setMine] = useState<City>('San Antonio')
   useEffect(() => { if (home) setMine(home) }, [home])
   useEffect(() => { if (isTimed(home) && !/^#(history-|austin|san-antonio)/.test(window.location.hash)) setCity(home) }, [home])
+  const doors = useMemo(() => doorsFor(home), [home])
+  const boss = membersOf(mine)[0], lost = byCity(mine).filter((v) => v.votes[boss.id] === 'no' && v.passed).slice(0, 4)
   const openAll = () => document.querySelectorAll<HTMLDetailsElement>('details.era').forEach((d) => { d.open = true })
   useEffect(() => { window.addEventListener('beforeprint', openAll); return () => window.removeEventListener('beforeprint', openAll) }, [])
   return (
-    <Layout title="Who runs the city" path="/power" description="What the city charters of San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo, McAllen, Brownsville, Midland and Odessa say about who holds power, and how each council came to be." doors={DOORS} lead={<>Council makes the decisions. In most of these cities, a city manager hired by council carries them out. In Houston, the mayor does. If you want a rule changed, start with <Link href="/districts">your council member</Link>.</>}>
+    <Layout title="Who runs the city" path="/power" description="What the city charters of San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo, McAllen, Brownsville, Midland and Odessa say about who holds power, and how each council came to be." doors={doors} lead={<>Council makes the decisions. In most of these cities, a city manager hired by council carries them out. In Houston, the mayor does. If you want a rule changed, start with <Link href="/districts">your council member</Link>.</>}>
       <h1>Who runs the city</h1>
       <p className="intro">Council makes the decisions. In most of these cities, a city manager hired by council carries them out. In <a href="#houston">Houston</a>, the mayor does. If you want a rule changed, start with <Link href="/districts">your council member</Link>. In most of these cities, the mayor votes like any other member. In <a href="#el-paso">El Paso</a>, the mayor votes only to break a tie.</p>
       <p className="lede">These rules come from each city’s charter, the city’s constitution.</p>
@@ -79,19 +86,16 @@ export default function Power() {
           <thead><tr><th scope="col">City</th><th scope="col">Mayor votes?</th><th scope="col">Mayor can veto?</th><th scope="col">Who runs the city day to day?</th></tr></thead>
           <tbody>{CITIES.map((c) => <tr key={c}><th scope="row">{c}</th><td>{MAYOR[c].votes}</td><td>{MAYOR[c].veto}</td><td>{MAYOR[c].runs}</td></tr>)}</tbody>
         </table>
-        <Sources items={[CODE, STAFF, ATX2, ATX5, ...MAYOR_SOURCES]} />
-        <h3 className="path-title">San Antonio and Austin votes the mayor lost</h3>
-        <p className="lede">In each of these, the mayor voted no and council passed it anyway.</p>
-        <ul className="plain">
-          <li><CityName city="San Antonio" /> Council voted 7–3 to require its approval of <Link href="/decisions/sa-2026-10-21-tri">who leads the bond committees</Link>.</li>
-          <li><CityName city="San Antonio" /> Council voted 9–2 to set the rules for <Link href="/decisions/sa-2025-09-18-requests">how members bring up new ideas</Link>.</li>
-          <li><CityName city="Austin" /> Council voted 8–2 to ask voters to let <Link href="/decisions/au-2026-07-30-attorney">council pick the city attorney</Link>. One member didn’t take a side.</li>
-          <li><CityName city="Austin" /> Council voted 8–2 to ask voters to change <Link href="/decisions/au-2026-07-30-petitions">when resident petitions go on the ballot</Link>. One member didn’t take a side.</li>
-        </ul>
+        <h3 className="path-title">{mine} votes the mayor lost</h3>
+        {tiesOnly(boss) ? <p className="lede">{called(boss.id)} votes only to break a tie, so the mayor’s side always wins those votes.</p>
+          : lost.length ? <><p className="lede">In each of these, {called(boss.id)} voted no and it passed anyway. Newest first.</p><ul className="plain">{lost.map((v) => <li key={v.id}><Link href={`/decisions/${v.id}`}>{v.title}</Link>. {result(v)}.</li>)}</ul></>
+            : <p className="lede">None on this site so far.</p>}
+        <Sources items={MAYOR_FROM[mine]} />
       </section>
 
       <section aria-labelledby="differ">
         <h2 id="differ">San Antonio and Austin: rules that differ</h2>
+        <p><a href="#mayor">See what the mayor can and can’t do</a></p>
         <table className="differ" role="table">
           <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th>{TIMED.map((c) => <th scope="col" role="columnheader" key={c} className={cityClass(c)}><CityName city={c} /></th>)}</tr></thead>
           {DIFFER.map((g) => (
@@ -106,6 +110,7 @@ export default function Power() {
 
       <section aria-labelledby="houston">
         <h2 id="houston">Houston</h2>
+        <p><a href="#mayor">See what the mayor can and can’t do</a></p>
         <p className="lede">Houston works differently from the other cities here. It has no city manager. The mayor runs the city, leads council meetings and votes, all at once. Council has 17 people, counting the mayor.</p>
         <table className="differ one" role="table">
           <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th><th scope="col" role="columnheader" className="city-hou"><CityName city="Houston" /></th></tr></thead>
@@ -122,6 +127,7 @@ export default function Power() {
 
       <section aria-labelledby="dallas">
         <h2 id="dallas">Dallas</h2>
+        <p><a href="#mayor">See what the mayor can and can’t do</a></p>
         <p className="lede">Fifteen votes, and a city manager council hired. The mayor has one vote and no veto, but picks who leads every council committee.</p>
         <table className="differ one" role="table">
           <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th><th scope="col" role="columnheader" className="city-dal"><CityName city="Dallas" /></th></tr></thead>
@@ -138,6 +144,7 @@ export default function Power() {
 
       <section aria-labelledby="fort-worth">
         <h2 id="fort-worth">Fort Worth</h2>
+        <p><a href="#mayor">See what the mayor can and can’t do</a></p>
         <p className="lede">Fort Worth works a lot like San Antonio: 11 votes, and a city manager council hired. The big difference is time. Everyone is up for election every two years, and there is no limit on how long someone can serve.</p>
         <table className="differ one" role="table">
           <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th><th scope="col" role="columnheader" className="city-ftw"><CityName city="Fort Worth" /></th></tr></thead>
@@ -154,6 +161,7 @@ export default function Power() {
 
       <section aria-labelledby="el-paso">
         <h2 id="el-paso">El Paso</h2>
+        <p><a href="#mayor">See what the mayor can and can’t do</a></p>
         <p className="lede">Eight members vote. The mayor runs the meetings, steps in only to break a tie, and can veto. A city manager runs the city.</p>
         <table className="differ one" role="table">
           <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th><th scope="col" role="columnheader" className="city-elp"><CityName city="El Paso" /></th></tr></thead>
@@ -170,6 +178,7 @@ export default function Power() {
 
       <section aria-labelledby="laredo">
         <h2 id="laredo">Laredo</h2>
+        <p><a href="#mayor">See what the mayor can and can’t do</a></p>
         <p className="lede">Nine people vote: eight members and the mayor. It takes five yes votes to pass anything. A city manager runs the city.</p>
         <table className="differ one" role="table">
           <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th><th scope="col" role="columnheader" className="city-lar"><CityName city="Laredo" /></th></tr></thead>
@@ -186,6 +195,7 @@ export default function Power() {
 
       <section aria-labelledby="valley">
         <h2 id="valley">McAllen and Brownsville</h2>
+        <p><a href="#mayor">See what the mayor can and can’t do</a></p>
         <p className="lede">Here, council is called the city commission, and its members are commissioners. Both cities have seven, counting the mayor. Both hire a city manager to run the city.</p>
         <table className="differ" role="table">
           <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th>{(['McAllen', 'Brownsville'] as const).map((c) => <th scope="col" role="columnheader" key={c} className={cityClass(c)}><CityName city={c} /></th>)}</tr></thead>
@@ -202,6 +212,7 @@ export default function Power() {
 
       <section aria-labelledby="west">
         <h2 id="west">Midland and Odessa</h2>
+        <p><a href="#mayor">See what the mayor can and can’t do</a></p>
         <p className="lede">Both have seven people on council, with one vote each. The mayor is one of them. Council hires a city manager to run the city.</p>
         <table className="differ" role="table">
           <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th>{(['Midland', 'Odessa'] as const).map((c) => <th scope="col" role="columnheader" key={c} className={cityClass(c)}><CityName city={c} /></th>)}</tr></thead>

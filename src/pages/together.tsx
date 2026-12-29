@@ -70,7 +70,7 @@ export default function Together() {
         <h2 id="answer" aria-live="polite">{rated.length === 0 ? <>{called(who)} did not take a position on any of these votes.</> : all1 ? <>{called(who)} has only {rated[0].shared === 1 ? 'one vote' : `${Math.max(...rated.map((r) => r.shared))} votes`} here so far. That is too few to compare.</> : most.length === rated.length ? <>{called(who)} matched everyone equally often on these votes.</> : <><span>{rate(most[0]) < 0.5 ? <>{called(who)} has no close match. The nearest is</> : <>{called(who)} votes most like</>} <b>{names(most.map((r) => r.id))}</b>.</span> <span>Least like <b>{names(least.map((r) => r.id))}</b>.</span></>}</h2>
         <p className="only"><label>Count <select value={topic ?? ''} onChange={(e) => { setTopic(e.target.value || null); setOther(null) }}><option value="">all {all.length} votes</option>{topics.map((t) => <option key={t} value={t}>only {t.toLowerCase()} ({all.filter((v) => v.topic === t).length})</option>)}</select></label>{votes.length < 10 && <span> This is a small number of votes, so it may not show a pattern.</span>}</p>
         {rated.length > 0 && <><p className="duo-key"><span><i className="yes-same" /> Times they voted the same</span> <span><i className="not-same" /> Times they voted differently</span></p>
-        <p className="hint">Click any name to see the votes.</p></>}
+        <p className="hint">Choose any name to see the votes.</p></>}
         {(all1 ? [['', () => true] as (typeof GROUPS)[number]] : GROUPS).map(([name, fits]) => { const group = rated.filter((r) => fits(rate(r) * 100)); return group.length > 0 && (
           <div key={name} className="matches">
             <h3>{all1 ? 'Votes so far' : name}</h3>

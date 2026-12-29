@@ -11562,7 +11562,7 @@
    "city": "San Antonio",
    "date": "2026-09-10",
    "title": "Three-year contract with the police union",
-   "description": "A labor agreement with the San Antonio Police Officers’ Association from October 2026 through September 2029.",
+   "description": "A labor agreement with the San Antonio Police Officers’ Association from October 2026 through September 2029. It raises officers’ base pay 16.5% over the three years. The cost is about $102.3 million in total.",
    "outcome": "Passed.",
    "note": null,
    "passed": true,
@@ -11589,6 +11589,14 @@
     {
      "label": "September 10, 2026 minutes",
      "url": "https://webapp9.sanantonio.gov/ArchSearch_mod/Viewer2.aspx?Id={982EBC29-69EF-4560-9B60-7E4EB0B487AB}&DocTitle=City%20Council%20Record&PageNo=&TotalPages=&MimeType=application/pdf&RelatedDocs="
+    },
+    {
+     "label": "San Antonio Report, Sept. 10, 2026",
+     "url": "https://sanantonioreport.org/san-antonio-city-council-approves-102m-police-union-contract/"
+    },
+    {
+     "label": "City of San Antonio, July 17, 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/City-Police-Officers-Association-Reach-Tentative-Contract-Agreement"
     }
    ],
    "topic": "Public safety",
@@ -16932,7 +16940,7 @@
    "title": "Ban sitting or lying on some sidewalks all day",
    "description": "Houston already banned sitting or lying on sidewalks in some areas from 7 a.m. to 11 p.m. This made it all day and night in downtown and East Downtown.",
    "outcome": "Passed the change.",
-   "note": "Kamin, who has since left council, voted no. She worried it would push homeless people to other parts of the city.",
+   "note": null,
    "passed": true,
    "tally": {
     "yes": 14,
@@ -16974,6 +16982,14 @@
     {
      "who": "Carter",
      "text": "Said it would help keep people from dying on the street.",
+     "source": {
+      "label": "Community Impact, July 16, 2025",
+      "url": "https://communityimpact.com/houston/heights-river-oaks-montrose/government/2025/07/16/houston-bans-public-sleeping-in-downtown-east-end-areas-247"
+     }
+    },
+    {
+     "who": "Abbie Kamin",
+     "text": "Worried it would push homeless people to other parts of the city.",
      "source": {
       "label": "Community Impact, July 16, 2025",
       "url": "https://communityimpact.com/houston/heights-river-oaks-montrose/government/2025/07/16/houston-bans-public-sleeping-in-downtown-east-end-areas-247"
@@ -19186,7 +19202,7 @@
    "title": "Let a La Lomita Road lot skip the subdivision process",
    "description": "Lets a 0.64-acre lot at 11505 North La Lomita Road skip the usual steps for dividing land. The owner has to give up some land for the road and meet other city rules.",
    "outcome": "Allowed it, with conditions. City staff had recommended saying no.",
-   "note": "Zamora said he had a conflict of interest and did not vote.",
+   "note": "Zamora said he had a conflict of interest and did not vote. The minutes call it abstaining, so this page does too.",
    "passed": true,
    "tally": {
     "yes": 4,
@@ -21859,7 +21875,7 @@
    "title": "Limit where self-storage can open",
    "description": "New zoning rules for self-storage. The city was worried about having too many in one area.",
    "outcome": "Approved the first of two votes.",
-   "note": null,
+   "note": "Brownsville’s charter takes four yes votes to pass a new law. The minutes say this first vote carried with three, and they do not explain why.",
    "passed": true,
    "tally": {
     "yes": 3,
@@ -22172,7 +22188,7 @@
    "title": "Rezone downtown under the new city code",
    "description": "Moves dozens of blocks of downtown from older kinds of zoning into one new “city core” district. It carries out McAllen’s new development code, which sets what can be built where.",
    "outcome": "Approved the rezoning, as the planning board had recommended.",
-   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded. Zamora first moved to put it off for a workshop, and no one seconded it.",
+   "note": "The minutes count one vote fewer than the people there, and do not say who did not vote. Mayor Villalobos ran the meeting, so that vote is marked as not recorded. Zamora’s motion to put it off got no second.",
    "passed": true,
    "tally": {
     "yes": 4,
@@ -22196,7 +22212,16 @@
     }
    ],
    "topic": "Land use",
-   "said": [],
+   "said": [
+    {
+     "who": "Zamora",
+     "text": "Wanted to put it off and hold a workshop first.",
+     "source": {
+      "label": "McAllen commission minutes, Feb. 23, 2026",
+      "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17309,plainText=false)"
+     }
+    }
+   ],
    "short": "Downtown rezoning",
    "instrument": "Rezoning",
    "number": "REZ2026-0010",
@@ -30705,7 +30730,7 @@
    "id": "dal-2026-09-23-ph1",
    "city": "Dallas",
    "date": "2026-09-23",
-   "title": "Hold the Harwood Street name change",
+   "title": "Put off the Harwood Street name change",
    "description": "A proposal to rename part of North Harwood Street “Exchange Place.” After it fell short, this vote kept it alive for a later meeting.",
    "outcome": "Held it for a later vote.",
    "note": "The name change itself got a 9–5 vote that day and failed. It needed three-fourths of council.",
