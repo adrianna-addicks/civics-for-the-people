@@ -22,6 +22,7 @@ Live site: https://www.civicsforthepeople.org
 | `/power/compare` | Two cities' rules side by side |
 | `/together` | Compare any two members: bars, a grid of every pair, and the web. `#castillo` opens a member, `#castillo+galvan` a pair |
 | `/more` | The phone menu. Phones (760px and under) get their own view: `src/components/Phone.tsx`, `src/styles/phone.css`, `src/lib/place.tsx` |
+| `/about` | Who runs the site and who pays for it |
 | `/report` | How to report an error, by email |
 
 Houston's districts are letters. `districtNumber` counts them (A is 1) and `districtName` turns the number back into what people see.
@@ -51,6 +52,8 @@ Run `npm run check` after any change. The build stops if:
 - a statement's `who` is not the id of someone on that vote. Temporary and former members have an `id` of their own.
 
 `npm run check:austin` is optional and needs the internet. It compares Austin votes with the city's own voting list, member by member, and shows any divided vote in the city's list that is missing here. `scripts/austin-items.json` ties our votes to the city's item numbers. Match new ones by reading the city's description, never by the votes alone. The approved minutes are the official record, so read them before changing anything.
+
+`scripts/export-data.mjs` writes the download files, `/data/votes.csv` and `/data/votes.json`, before each build. `SEARCHED` in `src/lib/council.ts` holds how many votes were searched in each city; keep it in step with the methods page. `cityList` is the day an Austin vote was compared with the city's voting list and matched.
 
 Rules: never invent a figure, never count an absence or abstention as a no, never add proposed and paid money together, and say "not on file" when something is missing.
 

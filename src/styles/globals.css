@@ -1350,3 +1350,5 @@ main .cities button { font-size: clamp(28px, 3.9vw, 50px); }
 @media (max-width: 1000px) { .city-list.three { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .rules dl { padding: 0 14px 6px; } .parts.pairs-of { grid-template-columns: 1fr; } .parts.pairs-of button { border-right: 0; } .parts.pairs-of button + button { border-top: 4px solid var(--ink); } }
 .parts.pairs-of button[aria-pressed='true'] { color: #fff; background: var(--ink); }
+
+.topics.years-row { margin-top: 10px; }

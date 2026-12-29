@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'
 import { useHash } from '../lib/hash'
-import { followCount, followUp, beforeJoining, search, shortOf, stageOf, cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtName, districtNumber, formatDate, fullName, membersOf, yesMeant, result, seatLabel, seatVote, slug, type City, type Vote } from '../lib/council'
+import { followCount, followUp, beforeJoining, search, shortOf, stageOf, cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtName, districtNumber, formatDate, fullName, membersOf, yesMeant, result, seatLabel, seatVote, slug, type City, type Vote, howCommon } from '../lib/council'
 import { LOOKUP, LOOKUP_SAYS, powerPath } from '../lib/links'
 import { COMING } from '../lib/texas'
 import { usePlace } from '../lib/place'
@@ -119,7 +119,7 @@ export function PhoneVotes() {
           <ul className="doors"><li className="own"><Link href={`/decisions/${all[0].id}`}><span>Newest vote<small>Then tap Next vote</small></span></Link></li><li><a href="#followed"><span>What happened next<small>Found for {c.found} of {c.passed} votes that passed</small></span></a></li></ul>
           <h2>Pick a subject</h2>
           <ul className="doors">{topics.map((t) => <li key={t}><a href={`#subject-${slug(t)}`}><span>{t}<small>{all.filter((v) => v.topic === t).length} {all.filter((v) => v.topic === t).length === 1 ? 'vote' : 'votes'}</small></span></a></li>)}</ul>
-          <p className="tell">These are {all.length} {city} votes where members disagreed, so this is not a full record. <a href="#full">See them in one list</a></p>
+          <p className="tell">These are {all.length} {city} votes where members disagreed, so this is not a full record. {howCommon(city)} <a href="#full">See them in one list</a></p>
         </>
       )}
       {known && (

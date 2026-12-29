@@ -10,7 +10,7 @@ import { Maps } from '../../components/Maps'
 import { PairCard } from '../../components/PairCard'
 import { PhoneHome } from '../../components/Phone'
 import { CitySwitch } from '../../components/PickCity'
-import { byCity, called, CITIES, cityClass, cityPath, data, formatDate, meetings, membersOf, outvoted, slug, tiesOnly, type City } from '../../lib/council'
+import { byCity, called, CITIES, cityClass, cityPath, data, formatDate, meetings, membersOf, outvoted, slug, tiesOnly, type City, howCommon } from '../../lib/council'
 import { powerPath } from '../../lib/links'
 import { PAIRS } from '../../lib/links-between'
 import { usePlace } from '../../lib/place'
@@ -27,7 +27,7 @@ export default function CityHome({ city }: { city: City }) {
         <div>
           <CitySwitch city={city} onPick={(c) => router.push(cityPath(c))} />
           <h1>{city}</h1>
-          <p className="intro">{members.length} people on council. {votes.length} votes where they didn’t all agree, from {meetings(votes)} meetings between {formatDate(votes[votes.length - 1].date)} and {formatDate(votes[0].date)}.</p>
+          <p className="intro">{members.length} people on council. {votes.length} votes where they didn’t all agree, from {meetings(votes)} meetings between {formatDate(votes[votes.length - 1].date)} and {formatDate(votes[0].date)}. {howCommon(city)}</p>
         </div>
         <Sticker city={city} />
       </div>

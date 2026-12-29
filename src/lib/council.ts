@@ -21,6 +21,8 @@ export interface Vote {
   didNot: string | null; next: string | null; conflict: string | null; checked: string | null
   /** Where the follow-up comes from, a short status for the After the vote page, and a later vote that settled it. */
   nextSources?: Source[]; nextStatus?: string; nextVote?: string
+  /** The day this roll call was compared with the city’s own voting list and matched. See scripts/check-austin.mjs. */
+  cityList?: string
   votes: Record<string, Position>; said: Statement[]; sources: Source[]
 }
 
@@ -181,4 +183,16 @@ export function topicsOf(votes: Vote[]): string[] {
   const n = new Map<string, number>()
   for (const v of votes) if (v.topic) n.set(v.topic, (n.get(v.topic) ?? 0) + 1)
   return [...n].sort((a, b) => b[1] - a[1]).map(([t]) => t)
+}
+
+/** How many recorded votes were read to find the ones listed here, and how many had a no. Both are rounded counts from the search.
+ *  Update them with the matching paragraph on the methods page. El Paso’s total was not counted. */
+export const SEARCHED: Partial<Record<City, { no: number; of: number; exact?: boolean }>> = {
+  'San Antonio': { no: 80, of: 1450 }, Austin: { no: 180, of: 3300 }, Houston: { no: 100, of: 5700 }, Dallas: { no: 140, of: 1850 }, 'Fort Worth': { no: 40, of: 1500 },
+  Laredo: { no: 55, of: 1240, exact: true }, McAllen: { no: 35, of: 900 }, Brownsville: { no: 35, of: 1000 }, Midland: { no: 36, of: 700 }, Odessa: { no: 19, of: 770, exact: true },
+}
+/** One plain sentence on how common disagreement is, for any page that shows a city’s votes. */
+export function howCommon(city: City) {
+  const s = SEARCHED[city]
+  return s ? `${s.exact ? '' : 'About '}${s.no} of roughly ${s.of.toLocaleString('en-US')} recorded ${city} votes had a no, or about ${Math.round((100 * s.no) / s.of)}%.` : `Most recorded ${city} votes had no one against. The full number was not counted.`
 }

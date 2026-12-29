@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { Layout } from '../components/Layout'
-import { byCity, CITIES, data, EVIDENCE, evidenceOf, FOLLOW, followCount, meetings, type Evidence, type FollowUp } from '../lib/council'
+import { byCity, CITIES, data, EVIDENCE, evidenceOf, FOLLOW, followCount, formatDate, meetings, membersOf, SEARCHED, sharedVotes, slug, type Evidence, type FollowUp } from '../lib/council'
 
 const WORDS: [string, string][] = [
   ['Proposal', 'An idea on the table. Nothing has changed.'],
@@ -20,6 +20,7 @@ const DOORS = [
   { id: 'choose', name: 'How votes are chosen' },
   { id: 'followups', name: 'What happened after the vote' },
   { id: 'numbers', name: 'How to read the numbers' },
+  { id: 'download', name: 'Download the data' },
   { id: 'words', name: 'Glossary' },
   { id: 'rules', name: 'Rules this site follows' },
 ]
@@ -27,6 +28,8 @@ const DOORS = [
 export default function Method() {
   const all = data.votes
   const count = (e: Evidence) => all.filter((v) => evidenceOf(v) === e).length
+  const [, a, b] = membersOf('Midland'), mid = byCity('Midland'), both = (p: string) => mid.filter((v) => v.votes[a.id] === p && v.votes[b.id] === p).length
+  const ex = { city: 'Midland', a: a.id, b: b.id, yes: both('yes'), no: both('no'), both: both('abstain'), ...sharedVotes(a.id, b.id, mid) }
   const sa = byCity('San Antonio'), f = followCount(all)
   return (
     <Layout title="Sources and methods" path="/method" description="How votes are chosen, how each fact is checked and what the labels mean." doors={DOORS}>
@@ -43,6 +46,13 @@ export default function Method() {
       <section aria-labelledby="choose">
         <h2 id="choose">How votes are chosen</h2>
         <p>The rule is the same in every city. The goal is to list every vote with at least one yes and one no, whatever the subject, if the record says who voted which way. Some may have been missed. That includes rezonings and contracts. Votes that drew only abstentions are left out, and so are votes where everyone voted no.</p>
+        <p>Most council votes have no one against. This is how many recorded votes were searched, and how many had a no. The counts are rounded.</p>
+        <div className="follow-wrap"><table className="follow-table">
+          <caption className="sr">Votes searched and votes with a no, by city</caption>
+          <thead><tr><th scope="col">City</th><th scope="col">Recorded votes searched</th><th scope="col">Had a no</th><th scope="col">Share</th><th scope="col">Listed on this site</th></tr></thead>
+          <tbody>{CITIES.map((c) => { const s = SEARCHED[c]; return <tr key={c}><th scope="row">{c}</th><td>{s ? s.of.toLocaleString('en-US') : 'Not counted'}</td><td>{s ? s.no : 'Not counted'}</td><td>{s ? `About ${Math.round((100 * s.no) / s.of)}%` : ''}</td><td>{byCity(c).length}</td></tr> })}</tbody>
+        </table></div>
+        <p>Fewer are listed than had a no because closely related votes are listed once. The cities cover different dates, so don’t use this table to rank them.</p>
         <p>Closely related votes at one meeting, such as several steps on one rezoning, are listed once when the same people voted yes and no. Separate decisions, such as a budget and a tax rate, get their own pages even when the votes match. That means one meeting can add several matching votes to a member’s count. When a rezoning or ordinance came up more than once and the same people voted no, only the last vote is listed. Votes on how to run a meeting, such as ending debate or splitting up a question, are left out unless they decided whether an item moved ahead. Budget changes that council passed and then took back are left out too.</p>
         <p>San Antonio’s {sa.length} entries come from only {meetings(sa)} meetings, so they are not {sa.length} independent tests of anything.</p>
         <p>For San Antonio, all posted council minutes since Mayor Jones took office on June 18, 2025 were searched, zoning sessions included. About 80 of roughly 1,450 recorded votes had a no. The full minutes for October 1 and 29 and November 5 and 17, 2026 are not posted, so each ordinance and resolution the archive showed was read instead. Two numbers from November 5 could not be found.</p>
@@ -76,10 +86,21 @@ export default function Method() {
       <section aria-labelledby="numbers">
         <h2 id="numbers">How to read the numbers</h2>
         <p><strong>Same vote.</strong> Two members match when both vote yes, both vote no or both abstain. Votes either one missed are left out. It shows what they did, not why.</p>
+        <p><strong>An example you can check.</strong> {ex.a} and {ex.b} are both on {ex.city}’s council. They both voted yes, no or abstain on {ex.shared} of the {ex.city} votes here. They both said yes {ex.yes} times and both said no {ex.no} {ex.no === 1 ? 'time' : 'times'}{ex.both > 0 && `, and both abstained ${ex.both} ${ex.both === 1 ? 'time' : 'times'}`}. That is {ex.same} matches out of {ex.shared}, or {Math.round((100 * ex.same) / ex.shared)}%. <Link href={`/together#${slug(ex.a)}+${slug(ex.b)}`}>See this pair</Link></p>
         <p><strong>Out of.</strong> 80% of 5 votes and 80% of 100 votes are not equally strong. That is why the count always sits beside the percentage.</p>
         <p><strong>Taking part.</strong> Counts only the votes on file. It is not an attendance rate.</p>
         <p><strong>Money.</strong> Proposed, authorized, signed and paid amounts are never added together.</p>
         <p>There are no scores, grades or political labels here.</p>
+      </section>
+
+      <section aria-labelledby="download">
+        <h2 id="download">Download the data</h2>
+        <p>Every vote on this site, for all {CITIES.length} cities, as of {formatDate(data.asOf)}.</p>
+        <ul className="plain">
+          <li><a href="/data/votes.csv" download>Spreadsheet (CSV)</a>. One row for each person on each vote. Opens in Excel, Numbers or Google Sheets.</li>
+          <li><a href="/data/votes.json" download>Full file (JSON)</a>. Everything, including sources and follow-ups. For programmers.</li>
+        </ul>
+        <p>Both files list only votes where members disagreed. Don’t use them to work out attendance, or how often a council agrees overall.</p>
       </section>
 
       <section aria-labelledby="words">
@@ -99,7 +120,7 @@ export default function Method() {
         <p><strong>Right to respond.</strong> Anyone named here can ask for a correction or for added context. <Link href="/report">Report an error</Link>.</p>
         <p><strong>Privacy.</strong> No account, no ads and no saved quiz answers.</p>
         <p><strong>Access.</strong> Pages are built to work by keyboard, on a phone and with a screen reader. Tell us where they don’t.</p>
-        <p><strong>Who runs it.</strong> Adrianna Addicks, a San Antonio resident. She pays for it herself.</p>
+        <p><strong>Who runs it.</strong> Adrianna Addicks, a San Antonio resident. She pays for it herself. <Link href="/about">About this site</Link></p>
       </section>
     </Layout>
   )

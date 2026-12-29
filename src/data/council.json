@@ -954,7 +954,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-01-30-appeal",
@@ -998,7 +999,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-02-27-strdate",
@@ -1091,7 +1093,8 @@
    "next": null,
    "conflict": null,
    "checked": "2026-12-28",
-   "needed": 9
+   "needed": 9,
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-03-06-infill",
@@ -1135,7 +1138,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-03-06-knox",
@@ -1179,7 +1183,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-03-27-ccdesign",
@@ -1234,7 +1239,8 @@
      "label": "Community Impact, Feb. 16, 2026",
      "url": "https://communityimpact.com/austin/south-central-austin/government/2026/02/16/court-sides-with-austin-in-convention-center-petition-dispute-pac-to-push-for-november-election"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-03-27-plates",
@@ -1289,7 +1295,8 @@
      "label": "KUT, Feb. 12, 2026",
      "url": "https://www.kut.org/text/crime-justice/2026-02-12/austin-tx-apd-flock-cameras-license-plate-readers"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-04-10-codes",
@@ -1333,7 +1340,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-04-10-hartwait",
@@ -1377,7 +1385,8 @@
    "didNot": null,
    "next": "On May 22, council put it off again.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-04-24-tech",
@@ -1421,7 +1430,8 @@
    "didNot": "These are limits. They do not show how much has been spent.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-05-22-schedule",
@@ -1465,7 +1475,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-05-22-capssmall",
@@ -1619,7 +1630,8 @@
      "label": "KUT, March 25, 2026",
      "url": "https://www.kut.org/transportation/2026-03-25/austin-tx-cap-and-stitch-costs-i35-expansion-parks"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-05-22-capsbudget",
@@ -1674,7 +1686,8 @@
      "label": "KUT, March 25, 2026",
      "url": "https://www.kut.org/transportation/2026-03-25/austin-tx-cap-and-stitch-costs-i35-expansion-parks"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-05-22-plancap",
@@ -1817,7 +1830,8 @@
      "label": "KUT, March 25, 2026",
      "url": "https://www.kut.org/transportation/2026-03-25/austin-tx-cap-and-stitch-costs-i35-expansion-parks"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-05-22-hartwait",
@@ -1867,7 +1881,8 @@
      "label": "June 5, 2025 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=456264"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-06-05-fm620",
@@ -1911,7 +1926,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-06-05-cczoning",
@@ -1955,7 +1971,8 @@
    "didNot": "It started the process. It did not rezone the land.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-06-05-capsborrow",
@@ -2010,7 +2027,8 @@
      "label": "KUT, March 25, 2026",
      "url": "https://www.kut.org/transportation/2026-03-25/austin-tx-cap-and-stitch-costs-i35-expansion-parks"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-06-05-eastave",
@@ -2054,7 +2072,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-07-24-robot",
@@ -2098,7 +2117,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-07-24-ccmanage",
@@ -2157,7 +2177,8 @@
      "label": "Community Impact, Feb. 16, 2026",
      "url": "https://communityimpact.com/austin/south-central-austin/government/2026/02/16/court-sides-with-austin-in-convention-center-petition-dispute-pac-to-push-for-november-election"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-07-24-nelray",
@@ -2201,7 +2222,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-07-24-lakeshore",
@@ -2245,7 +2267,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-08-13-moves",
@@ -2663,7 +2686,8 @@
    "didNot": "It does not show what was actually spent.",
    "next": "Part of this budget depended on a property tax election in November 2025.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-08-13-fees",
@@ -2762,7 +2786,8 @@
      "label": "City memo, Nov. 25, 2026",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=486425"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-08-13-spay",
@@ -2806,7 +2831,8 @@
    "didNot": null,
    "next": "The rule change came to council on September 25, 2025.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-08-13-backup",
@@ -2861,7 +2887,8 @@
      "label": "The Bond Buyer, Nov. 2025",
      "url": "https://www.bondbuyer.com/news/austin-city-council-oks-amended-fy-2026-budget"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-08-28-logix",
@@ -2905,7 +2932,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-08-28-guidance",
@@ -2949,7 +2977,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-08-28-lamar",
@@ -2993,7 +3022,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-09-11-strduchen",
@@ -3217,7 +3247,8 @@
    "didNot": null,
    "next": "The city bought it for a homeless services center. In November 2026 the city added $2 million for renovations, with opening set for August 2027.",
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-10-23-concessions",
@@ -3262,7 +3293,8 @@
    "next": "Council passed the rules on November 6, 2025.",
    "conflict": null,
    "checked": "2026-12-28",
-   "nextVote": "au-2025-11-06-concessions"
+   "nextVote": "au-2025-11-06-concessions",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-10-23-rosewood",
@@ -3312,7 +3344,8 @@
      "label": "November 20, 2025 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=466438"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-11-06-concessions",
@@ -3356,7 +3389,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-11-20-westcampus",
@@ -3400,7 +3434,8 @@
    "didNot": null,
    "next": "On December 11, 2025, council corrected the description of its borders. That vote also had one no, from Duchen.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2025-12-11-doj",
@@ -3444,7 +3479,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-01-22-transfers",
@@ -3669,7 +3705,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-02-26-shield",
@@ -3724,7 +3761,8 @@
      "label": "May 7, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=477773"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-02-26-noise",
@@ -3812,7 +3850,8 @@
    "didNot": "It was the first of the votes the city takes on a rezoning.",
    "next": "On March 12, 2026, council turned the plan change down.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-03-12-lobby",
@@ -3856,7 +3895,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-03-12-montopolis",
@@ -3900,7 +3940,8 @@
    "didNot": null,
    "next": "Council had approved it on a first vote two weeks earlier, 7 to 3.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-03-12-e22nd",
@@ -3944,7 +3985,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-03-26-middle",
@@ -3988,7 +4030,8 @@
    "didNot": "It did not change any zoning yet.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-03-26-schools",
@@ -4032,7 +4075,8 @@
    "didNot": "It did not buy any campus or spend money.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-03-26-parking",
@@ -4076,7 +4120,8 @@
    "didNot": "They did not change any rules yet.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-03-26-signsnotice",
@@ -4120,7 +4165,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-03-26-downtown",
@@ -4164,7 +4210,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-03-26-mlkwait",
@@ -4253,7 +4300,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-03-26-signslimit",
@@ -4352,7 +4400,8 @@
      "label": "Community Impact, April 1, 2026",
      "url": "https://communityimpact.com/austin/central-austin/government/2026/04/01/council-clears-way-for-scores-of-digital-ad-kiosks-across-austin"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-05-07-homes",
@@ -4396,7 +4445,8 @@
    "didNot": "It did not change the rules yet. It started the process of writing them.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-05-21-density",
@@ -4440,7 +4490,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-05-21-height",
@@ -4536,7 +4587,8 @@
    "didNot": null,
    "next": "Council went on to prepare a parks and libraries bond, and voters approved $295 million on November 3, 2026.",
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-05-28-bondpkg",
@@ -4613,7 +4665,8 @@
    "didNot": "It did not call an election. It told staff to prepare one for a later vote.",
    "next": "On August 4, council directed staff to prepare the bond ordinance, 8 to 3.",
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-23-dogshead",
@@ -4702,7 +4755,8 @@
    "didNot": null,
    "next": "Council approved the preliminary financing plan the same day. The city’s steps call for a final plan to come back to council.",
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-23-dogsplan",
@@ -4750,7 +4804,8 @@
    "didNot": null,
    "next": "This was the preliminary plan. The city’s steps call for a final plan to come back to council.",
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-23-fourunit",
@@ -4798,7 +4853,8 @@
    "didNot": "It did not change the building code yet. It asked staff to work on it.",
    "next": "In November 2026 the city held an information session on proposed rules for buildings with three or four homes.",
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-23-dogsmoney",
@@ -4886,7 +4942,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-23-guadalupe",
@@ -4936,7 +4993,8 @@
      "label": "September 10, 2026 minutes",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=482888"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-30-weekly",
@@ -4980,7 +5038,8 @@
    "didNot": "It did not change the charter by itself.",
    "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-30-rules",
@@ -5024,7 +5083,8 @@
    "didNot": "It did not change the charter by itself.",
    "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-30-campaign",
@@ -5068,7 +5128,8 @@
    "didNot": "It did not change the charter by itself.",
    "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-30-petitions",
@@ -5112,7 +5173,8 @@
    "didNot": "It did not change the charter by itself.",
    "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-30-recallkeep",
@@ -5204,7 +5266,8 @@
    "didNot": "It did not change the charter by itself.",
    "next": null,
    "conflict": "The minutes list Fuentes as voting no, and also say she was off the dais. This site uses the listed vote. It failed either way. The city’s voting list also shows her as a no.",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-30-attorney",
@@ -5248,7 +5311,8 @@
    "didNot": "It did not change the charter by itself.",
    "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-30-finance",
@@ -5292,7 +5356,8 @@
    "didNot": "It did not change the charter by itself.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-07-30-cleanup",
@@ -5340,7 +5405,8 @@
    "didNot": "It did not change the charter by itself.",
    "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
    "conflict": "The minutes give a 9–2 count but name only eight different yes votes, with Vela listed twice. Duchen is the only member not named, so this site counts Duchen as a yes. The city’s voting list also shows Duchen as a yes.",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-08-04-bond",
@@ -5449,7 +5515,8 @@
    "didNot": "It did not call the election. It told the city manager to prepare the ordinance.",
    "next": "On August 6, council voted 11–0 to call the election. Voters approved both measures on November 3, 2026, by about 60% each: $260 million for parks and $35 million for libraries. The percentages come from early results.",
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-08-04-libraries",
@@ -5663,7 +5730,8 @@
    "didNot": "It did not move call takers that day. It set up the office and started the transition.",
    "next": "In September 2026 the city’s consultant recommended keeping 911 call taking inside the police department.",
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-08-12-budget",
@@ -5756,7 +5824,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-08-12-taxrate",
@@ -5804,7 +5873,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-08-12-911fund",
@@ -6200,7 +6270,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-08-27-visit",
@@ -6244,7 +6315,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-08-27-software",
@@ -6288,7 +6360,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-08-27-airport",
@@ -6332,7 +6405,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-08-27-liquor",
@@ -6376,7 +6450,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-08-27-transit",
@@ -6420,7 +6495,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-09-24-health",
@@ -6464,7 +6540,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-09-24-sickle",
@@ -6508,7 +6585,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-09-24-condemn",
@@ -6552,7 +6630,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-09-24-rosedale",
@@ -6603,7 +6682,8 @@
      "label": "Community Impact, Sept. 25, 2026",
      "url": "https://communityimpact.com/central-austin/development/austin-council-gives-final-ok-to-rosedale-school-rezoning/"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-10-08-rally",
@@ -6651,7 +6731,8 @@
    "didNot": null,
    "next": null,
    "conflict": "The minutes list Duchen as making the motion to approve and also as the one no vote. The city’s voting list also shows Duchen as a no.",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-10-08-loop360",
@@ -6695,7 +6776,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-10-08-rosewood",
@@ -6739,7 +6821,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-11-05-dogsmoney",
@@ -6783,7 +6866,8 @@
    "didNot": "It did not hand out any money yet. The amount depends on future growth.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-11-05-noah",
@@ -6875,7 +6959,8 @@
    "didNot": null,
    "next": null,
    "conflict": "The minutes give the count as 9 to 0 but also say Duchen voted no. This site counts his no. The city’s voting list also shows it.",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-11-19-boardwalk",
@@ -6919,7 +7004,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-11-19-power",
@@ -6963,7 +7049,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-11-19-hearing",
@@ -7014,7 +7101,8 @@
      "label": "City of Austin, Dec. 3, 2026 meeting papers",
      "url": "https://services.austintexas.gov/edims/document.cfm?id=486309"
     }
-   ]
+   ],
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-11-19-condemn",
@@ -7058,7 +7146,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "au-2026-11-19-davis",
@@ -7102,7 +7191,8 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "cityList": "2026-12-29"
   },
   {
    "id": "mi-2025-02-11-bakery",

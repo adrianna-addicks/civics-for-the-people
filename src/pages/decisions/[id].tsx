@@ -78,6 +78,7 @@ export default function Decision({ id }: { id: string }) {
       <section aria-labelledby="evidence">
         <h2 id="evidence">Sources</h2>
         <p><strong>{EVIDENCE[e].label}.</strong> {vote.conflict ?? EVIDENCE[e].means}</p>
+        {vote.cityList && <p>Every member’s vote here also matches <a href="https://data.austintexas.gov/d/3c89-i35a">{vote.city}’s own voting list</a>, compared on {formatDate(vote.cityList)}.</p>}
         <Sources items={vote.sources} />
         <CopyLink path={`/decisions/${id}`} label="Copy a link to this decision" />
         <p className="note">See any member’s record: {members.map((m, i) => <span key={m.id}>{i > 0 && ', '}<Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></span>)}</p>
