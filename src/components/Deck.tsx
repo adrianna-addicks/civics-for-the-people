@@ -10,7 +10,7 @@ export function Deck({ city }: { city: City }) {
   return (
     <>
       <p className="lede">{city} is divided into {districtCount(city)} districts. Each district elects its own council member, and the whole city elects {names([mayor, ...large].map(fullName))}. That makes {members.length} people{tiesOnly(mayor) ? `. The ${districtCount(city)} members vote, and the mayor breaks ties.` : ', with one vote each.'}</p>
-      <p className="lede">Each card shows how that person voted the {byCity(city).length} times members disagreed. “Other” means they did not vote yes or no. Tap a card to see each vote.</p>
+      <p className="lede">Each card shows how that person voted on the {byCity(city).length} {city} votes here. Each one had at least one yes and one no. “Other” means they did not vote yes or no. Tap a card to see each vote.</p>
       <ul className="deck">
         {members.map((m) => <li key={m.id}><Card member={m} /></li>)}
         <li><Link href={`/quiz#${slug(city)}`} className="card you"><span className="card-top"><b>?</b><span>Your seat</span></span><span className="you-ask">How would you vote?</span><span className="card-name">You</span><span className="card-stats"><span>Take the quiz</span></span></Link></li>

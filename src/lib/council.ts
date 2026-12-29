@@ -159,7 +159,7 @@ export function sharedVotes(a: string, b: string, votes: Vote[]) {
 }
 export const strength = (shared: number) => (shared < 10 ? 'Under 10' : shared < 30 ? '10 to 29' : '30 or more')
 
-/** Yes and no votes where the member ended up on the other side of the result. */
+/** Yes and no votes that did not match the result. */
 export function outvoted(id: string) {
   const city = data.officials.find((o) => o.id === id)!.city
   const cast = byCity(city).filter((v) => v.votes[id] === 'yes' || v.votes[id] === 'no')
@@ -191,7 +191,7 @@ export const SEARCHED: Partial<Record<City, { no: number; of: number; exact?: bo
   'San Antonio': { no: 80, of: 1450 }, Austin: { no: 180, of: 3300 }, Houston: { no: 100, of: 5700 }, Dallas: { no: 140, of: 1850 }, 'Fort Worth': { no: 40, of: 1500 },
   Laredo: { no: 55, of: 1240, exact: true }, McAllen: { no: 35, of: 900 }, Brownsville: { no: 35, of: 1000 }, Midland: { no: 36, of: 700 }, Odessa: { no: 19, of: 770, exact: true },
 }
-/** One plain sentence on how common disagreement is, for any page that shows a city’s votes. */
+/** One plain sentence on how many votes had a no, for any page that shows a city’s votes. */
 export function howCommon(city: City) {
   const s = SEARCHED[city]
   return s ? `${s.exact ? '' : 'About '}${s.no} of roughly ${s.of.toLocaleString('en-US')} recorded ${city} votes had a no, or about ${Math.round((100 * s.no) / s.of)}%.` : `Most recorded ${city} votes had no one against. The full number was not counted.`

@@ -21,11 +21,11 @@ export function Pattern({ city }: { city: City }) {
       <dl>
         <div><dt>Vote alike most often</dt><dd><Pairs of={at(best)} /></dd></div>
         <div><dt>Vote alike least often</dt><dd><Pairs of={at(worst)} /></dd></div>
-        <div><dt>Most often on the losing side</dt><dd>{losing.map((x) => <span key={x.m.id} className="line"><Name id={x.m.id} />, on <b>{x.n} of {x.of}</b> votes, or {Math.round(top * 100)}%.</span>)}</dd></div>
-        <div><dt>The mayor</dt><dd>{tiesOnly(mayor) ? <><Name id={mayor.id} /> votes only to break ties, <b>{boss.of}</b> so far.</> : <><Name id={mayor.id} /> was on the losing side of <b>{boss.n} of {boss.of}</b>.</>}</dd></div>
+        <div><dt>Result differed from their vote most often</dt><dd>{losing.map((x) => <span key={x.m.id} className="line"><Name id={x.m.id} />, on <b>{x.n} of {x.of}</b> votes, or {Math.round(top * 100)}%.</span>)}</dd></div>
+        <div><dt>The mayor</dt><dd>{tiesOnly(mayor) ? <><Name id={mayor.id} /> votes only to break ties, <b>{boss.of}</b> so far.</> : <><Name id={mayor.id} /> voted differently from the result on <b>{boss.n} of {boss.of}</b>.</>}</dd></div>
         <div><dt>Decided by one vote</dt><dd><b>{one} of {votes.length}</b>. {city === 'San Antonio' || city === 'Austin' ? 'It takes six yes votes to pass. These got just enough, or fell short with five, sometimes because others abstained.' : 'One vote the other way would have changed the result.'}{tiesOnly(mayor) && ' Votes where a switch would only have made a tie are not counted, because the mayor breaks ties.'}</dd></div>
       </dl>
-      <p className="note">From {votes.length} votes where members disagreed, at {meetings(votes)} meetings. Pairs need at least 10 votes in common, and members need at least 10 votes.</p>
+      <p className="note">From {votes.length} votes with at least one yes and one no, at {meetings(votes)} meetings. Pairs need at least 10 votes in common, and members need at least 10 votes.</p>
     </div>
   )
 }

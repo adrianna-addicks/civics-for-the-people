@@ -14,7 +14,7 @@ interface Props {
 
 const list = (names: string[]) => names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`
 
-/** Left when this member's side won, right when it lost, middle when they took no side. */
+/** Left when the result matched this member's vote, right when it did not, middle when they did not vote yes or no. */
 function lane(v: Vote, id: string) {
   const p = v.votes[id]
   if (p !== 'yes' && p !== 'no') return 50
@@ -47,9 +47,9 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen, part, o
       {part === 'know' && <Takeaways id={person.id} />}
       {part === 'said' && <Said key={person.id} id={person.id} votes={votes} />}
       {part === 'order' && <>
-      <p className="lede">Newest first. The line runs left when {called(person.id)}’s side won, right when it lost, and down the middle when they took no side.</p>
+      <p className="lede">Newest first. The line runs left when the result matched {called(person.id)}’s vote, right when it didn’t, and down the middle when they didn’t vote yes or no.</p>
       {pick}
-      <div className="path-head" aria-hidden="true"><span>Their side won</span><span>Their side lost</span></div>
+      <div className="path-head" aria-hidden="true"><span>Result matched their vote</span><span>Result didn’t match</span></div>
       <ol className="path">
         {rows.map((v, i) => {
           const p = v.votes[person.id]

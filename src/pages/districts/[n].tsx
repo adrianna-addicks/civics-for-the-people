@@ -15,7 +15,7 @@ export default function District({ city, n }: { city: City; n: number }) {
   const votes = byCity(city), name = districtName(city, n)
   const { box, districts } = MAPS[city]
   return (
-    <Layout title={`${city} District ${name}`} path={districtPath(city, n)} description={`How ${city}’s District ${name} seat voted when council members disagreed, and who holds it.`}>
+    <Layout title={`${city} District ${name}`} path={districtPath(city, n)} description={`How ${city}’s District ${name} seat voted on items with at least one yes and one no, and who holds it.`}>
       <div className={`band district-head ${cityClass(city)}`}>
         <div>
           <p className="crumb"><Link className="all-members" href={councilPath(city)}>All districts</Link> <CityName city={city} /></p>
@@ -36,7 +36,7 @@ export default function District({ city, n }: { city: City; n: number }) {
 
       <section aria-labelledby="seat">
         <h2 id="seat">How this seat voted</h2>
-        <p className="lede">{votes.length} votes where members disagreed, from {meetings(votes)} meetings. They were picked for that reason, so they are not the seat’s full record.</p>
+        <p className="lede">{votes.length} votes with at least one yes and one no, from {meetings(votes)} meetings. They were picked for that reason, so they are not the seat’s full record.</p>
         <ul className="entries">
           {votes.map((v) => <MemberVote key={v.id} vote={v} id={member.id} seat={seatVote(v, member.id)} />)}
         </ul>

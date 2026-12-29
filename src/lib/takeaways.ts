@@ -98,7 +98,7 @@ export function takeaways(id: string): { points: Point[]; stands: Stand[]; facts
   const points: Point[] = []
 
   const w = sided.filter(won).length
-  points.push({ lead: `On the winning side ${w} of ${sided.length} times.`, rest: tiesOnly(me) ? 'The mayor votes only to break a tie, so the mayor’s side always wins.' : `That is how often the result matched ${name}’s vote.` })
+  points.push({ lead: `The result matched ${name}’s vote ${w} of ${sided.length} times.`, rest: tiesOnly(me) ? 'The mayor votes only to break a tie, so the result always matches.' : 'It passed when they voted yes, or failed when they voted no.' })
 
   const pairs = others.map((o) => ({ id: o.id, ...sharedVotes(id, o.id, votes) })).filter((p) => p.shared >= 10)
   const rate = (p: { same: number; shared: number }) => p.same / p.shared
@@ -112,16 +112,16 @@ export function takeaways(id: string): { points: Point[]; stands: Stand[]; facts
   const told = (r: number) => list(topics.filter((x) => share(x) === r).map((x) => `${ABOUT[x.t]} (${x.won} of ${x.of})`))
   const differ = topics.length > 1 && top !== low
   if (differ) {
-    points.push({ lead: `Most often on the winning side: ${told(top)}.`, rest: `Least often: ${told(low)}.` })
+    points.push({ lead: `The result matched most often on ${told(top)}.`, rest: `Least often on ${told(low)}.` })
   }
 
   const close = sided.filter((v) => byOne(v))
-  if (close.length && !tiesOnly(me)) points.push({ lead: `When one vote decided it, won ${close.filter(won).length} of ${close.length}.`, rest: me.city === 'San Antonio' || me.city === 'Austin' ? 'It takes six yes votes to pass. These got exactly six, or stopped at five.' : 'One vote the other way would have changed the result.' })
+  if (close.length && !tiesOnly(me)) points.push({ lead: `When one vote decided it, the result matched ${close.filter(won).length} of ${close.length} times.`, rest: me.city === 'San Antonio' || me.city === 'Austin' ? 'It takes six yes votes to pass. These got exactly six, or stopped at five.' : 'One vote the other way would have changed the result.' })
 
   const alone = sided.filter((v) => !others.some((o) => seatVote(v, o.id) === v.votes[id]))
   points.push(alone.length
-    ? { lead: `Only member on that side ${times(alone.length)}.`, rest: 'No one else voted the same way on:', votes: alone }
-    : { lead: 'Never the only member on a side.', rest: `Someone else always voted the same way as ${name}.` })
+    ? { lead: `The only one to vote that way ${times(alone.length)}.`, rest: 'No one else voted the same way on:', votes: alone }
+    : { lead: 'Never the only one to vote a certain way.', rest: `Someone else always voted the same way as ${name}.` })
 
   // Someone who joined after most of the five gets their own newest votes instead of a list of blanks.
   const missed = BIG[me.city].filter(([v]) => beforeJoining(votes.find((x) => x.id === v)!, id)).length

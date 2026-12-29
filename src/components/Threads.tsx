@@ -123,14 +123,14 @@ export function Threads({ members, votes, selected, onSelect }: Props) {
   return (
     <section aria-labelledby="threads">
       <h2 id="threads">Members who vote alike</h2>
-      <p className="lede">Each line joins two people who usually vote the same way. A thicker line means they agree more often. Names sit in district order, so where someone sits means nothing. Voting alike does not show that people worked together.</p>
+      <p className="lede">Each line joins two people who usually vote the same way. A thicker line means they do it more often. Names sit in district order, so where someone sits means nothing. Voting alike does not show that people worked together.</p>
       <div className="topics" role="group" aria-label="Issue">
         {[null, ...topics].map((t) => (
           <button key={t ?? 'all'} aria-pressed={topic === t} onClick={() => setTopic(t)}>{t ?? 'All votes'}</button>
         ))}
       </div>
       <label className="slider">
-        <span>Show people who agree at least</span>
+        <span>Show people who voted the same way at least</span>
         <input type="range" min={50} max={100} step={5} value={threshold} onChange={(e) => setThreshold(Number(e.target.value))} />
         <output>{threshold}% of the time</output>
       </label>

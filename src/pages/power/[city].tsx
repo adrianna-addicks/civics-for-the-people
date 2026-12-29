@@ -13,7 +13,7 @@ import { ATX2, ATX5, CHARTERS, CHIEFS, CODE, erasOf, EVERYONE, isTimed, MAYOR, M
 const ties = byCity('El Paso').filter((v) => v.votes['Renard Johnson'] !== 'no tie').length
 /** A vote on this site where one of the rules decided the outcome. */
 const SHOWN: Partial<Record<City, ReactNode>> = {
-  Houston: <>Running the city does not mean winning every vote. Council voted 9–5 to pass <Link href="/decisions/hou-2024-12-11-fifth">the Fifth Ward tax zone budget</Link> with Mayor Whitmire voting no.</>,
+  Houston: <>Running the city does not mean every vote goes the mayor’s way. Council voted 9–5 to pass <Link href="/decisions/hou-2024-12-11-fifth">the Fifth Ward tax zone budget</Link> with Mayor Whitmire voting no.</>,
   Dallas: <>The 12-vote rule has decided votes. <Link href="/decisions/dal-2026-09-16-8">A new Office of Real Estate</Link> got ten votes out of 15 and still failed.</>,
   'Fort Worth': <>The mayor can lose. Council voted 6–4 to <Link href="/decisions/fw-2025-05-20-redistricting">oppose new county commissioner maps</Link> with Mayor Parker voting no.</>,
   'El Paso': <>Ties come up often. Mayor Johnson has broken {ties} of them on this site, such as <Link href="/decisions/ep-2025-12-01-gas">turning down a gas rate settlement</Link>.</>,
@@ -57,9 +57,9 @@ export default function CityPower({ city }: { city: City }) {
           <div className="cant"><h3>Can’t</h3><ul>{m.cant.map((x) => <li key={x}>{x}</li>)}</ul></div>
         </div>
         <p className="lede">These are the main powers, not every one.</p>
-        <h3 className="path-title">Votes the mayor lost</h3>
-        {tiesOnly(boss) ? <p className="lede">{called(boss.id)} votes only to break a tie, so the mayor’s side always wins those votes.</p>
-          : lost.length ? <><p className="lede">In each of these, {called(boss.id)} voted no and it passed anyway. Newest first.</p><ul className="plain">{lost.map((v) => <li key={v.id}><Link href={`/decisions/${v.id}`}>{v.title}</Link>. {result(v)}.</li>)}</ul></>
+        <h3 className="path-title">Votes that passed when the mayor voted no</h3>
+        {tiesOnly(boss) ? <p className="lede">{called(boss.id)} votes only to break a tie, so the result always matches the mayor’s vote.</p>
+          : lost.length ? <><p className="lede">In each of these, {called(boss.id)} voted no and it passed. Newest first.</p><ul className="plain">{lost.map((v) => <li key={v.id}><Link href={`/decisions/${v.id}`}>{v.title}</Link>. {result(v)}.</li>)}</ul></>
             : <p className="lede">None on this site so far.</p>}
         <Sources items={MAYOR_FROM[city]} />
       </section>

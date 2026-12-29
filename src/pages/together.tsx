@@ -57,7 +57,7 @@ export default function Together() {
   const about = topic ? `votes on ${topic === '911 dispatch' ? topic : topic.toLowerCase()}` : 'votes'
 
   return (
-    <Layout title="Compare members" path="/together" className={`together ${cityClass(city)}`} description="Pick a council member and see who usually votes the same way, who doesn’t, and which votes they split on.">
+    <Layout title="Compare members" path="/together" className={`together ${cityClass(city)}`} description="Pick a council member and see who usually votes the same way, who doesn’t, and where they voted differently.">
       <h1>Compare members</h1>
       <CitySwitch city={city} onPick={(c) => { start(c); remember(c); window.history.replaceState(window.history.state, '', window.location.pathname) }} />
 
@@ -90,7 +90,7 @@ export default function Together() {
           </div>
         ) })}
         {few.length > 0 && !all1 && <p className="note">Not enough votes together yet to compare with {names(few.map((r) => r.id))}.</p>}
-        <p className="note">Counts only {about} where council members disagreed, because most council votes are unanimous. Votes either one missed are left out. An abstention matches only another abstention. Voting alike does not show that people worked together.</p>
+        <p className="note">Counts only {about} with at least one yes and one no. Most council votes have no one voting no, so those are left out. Votes either one missed are left out. An abstention matches only another abstention. Voting alike does not show that people worked together.</p>
       </section>
 
       <section aria-labelledby="whole" className="whole">

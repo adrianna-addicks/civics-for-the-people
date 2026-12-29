@@ -34,7 +34,7 @@ export default function Patterns() {
 
       <section aria-labelledby="pattern">
         <h2 id="pattern">Members who vote alike</h2>
-        <p className="lede">Most council votes are unanimous, so those are left out. These counts come only from votes where at least one member disagreed.</p>
+        <p className="lede">These counts come only from votes with at least one yes and one no. Most council votes have no one voting no, so those are left out.</p>
         <div className="two">{cities.map((c) => <Pattern key={c} city={c} />)}</div>
         <p><Link href="/together">Compare any two members</Link></p>
       </section>

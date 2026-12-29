@@ -88,7 +88,7 @@ export default function Votes() {
           <h1 className="sr">How city council votes in {city}</h1>
           <CitySwitch className="cities" city={city} onPick={choose} />
           <p className="intro">
-            {votes.length} votes where {city} council members disagreed, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}. See how each member voted.
+            {votes.length} {city} council votes with at least one yes and one no, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}. See how each member voted.
           </p>
         </header>
 
@@ -108,10 +108,10 @@ export default function Votes() {
           <div className="about">
             <p>{PICKED[city]} Votes at one meeting on the same subject with the same yes and no votes are often listed once.</p>
             <p>
-              Most council votes are unanimous, so these make members look more divided than they usually are. They cannot measure who holds power.
-              {city === 'Austin' && <> In 2026, Austin’s council agreed on all but 99 of 1,372 votes, according to <a href="https://austincurrent.org/2026/12/17/austin-council-meeting-consensus-2026-watson-adler/" target="_blank" rel="noreferrer">Austin Current</a>.</>}
+              A no is a normal part of how a council works. Most votes have no one voting no, and those aren’t listed here, so this can’t show how often members vote the same way overall. It can’t measure who holds power either.
+              {city === 'Austin' && <> In 2026, everyone on Austin’s council voted the same way on all but 99 of 1,372 votes, according to <a href="https://austincurrent.org/2026/12/17/austin-council-meeting-consensus-2026-watson-adler/" target="_blank" rel="noreferrer">Austin Current</a>.</>}
             </p>
-            <p>Two members agree when both vote yes, both vote no or both abstain. Absences do not count. Voting alike does not show that members worked together.</p>
+            <p>Two members match when both vote yes, both vote no or both abstain. Absences do not count. Voting alike does not show that members worked together.</p>
             <p>{city === 'Laredo' ? 'Votes come from the city’s online voting record and minutes.' : 'Votes come from city minutes and vote sheets.'}{city === 'San Antonio' && ' The December 17, 2026 votes come from news coverage until the city posts its minutes.'} Statements are paraphrased; follow the source for the full record.</p>
             <p>District shapes are simplified from the city’s boundary file.{city === 'Austin' && ' Austin’s file credits Citygate GIS, the Travis County Clerk and the City of Austin.'}</p>
             <p>Updated {formatDate(data.asOf)}. <Link href="/report">Report an error</Link></p>

@@ -19,7 +19,7 @@ export function Takeaways({ id, level: H = 'h3' }: { id: string; level?: 'h2' | 
     `• ${mayor ? 'Before this job' : 'Before council'}: ${t.before}`, `• ${mayor ? 'Mayor' : 'On council'} since ${t.since}. Term: ${t.term.toLowerCase()}. Ends: ${t.ends}. Terms left after this one: ${t.left}.`, `• ${t.note}`, '',
     `${listName}:`, ...stands.map((s) => `• ${s.word} ${s.link} ${s.about}. It ${s.vote.passed ? 'passed' : 'failed'}.${s.why ? ` Reason given: ${s.why}` : ''}`), '',
     'Voting summary:', ...points.map((p) => `• ${p.lead} ${p.rest}${p.votes ? ` ${p.votes.map((v) => v.title).join('; ')}.` : ''}`), '',
-    `Based on ${total} votes where members disagreed. ${window.location.origin}/members/${slug(id)}`,
+    `Based on ${total} votes with at least one yes and one no. ${window.location.origin}/members/${slug(id)}`,
   ].join('\n')
   const copy = async () => { try { await navigator.clipboard.writeText(text()); setState('copied') } catch { setState('failed') } }
   return (
@@ -50,22 +50,22 @@ export function Takeaways({ id, level: H = 'h3' }: { id: string; level?: 'h2' | 
 
       <p className="take-sub">Voting summary</p>
       <dl className="stats">
-        <div><dt>On the winning side</dt><dd>{facts.won}</dd></div>
-        {facts.close && <div><dt>Won when one vote decided it</dt><dd>{facts.close}</dd></div>}
+        <div><dt>Result matched their vote</dt><dd>{facts.won}</dd></div>
+        {facts.close && <div><dt>Result matched when one vote decided it</dt><dd>{facts.close}</dd></div>}
         <div><dt>{facts.alone.length === 1 ? 'Time' : 'Times'} no one else voted the same way</dt><dd>{facts.alone.length}</dd></div>
       </dl>
       <dl className="ends">
         <div><dt>Votes most like</dt><dd>{facts.most}</dd></div>
         <div><dt>Votes least like</dt><dd>{facts.least}</dd></div>
-        {facts.best && <div><dt>Most often on the winning side</dt><dd>{facts.best}</dd></div>}
-        {facts.worst && <div><dt>Least often on the winning side</dt><dd>{facts.worst}</dd></div>}
+        {facts.best && <div><dt>Result matched most often on</dt><dd>{facts.best}</dd></div>}
+        {facts.worst && <div><dt>Result matched least often on</dt><dd>{facts.worst}</dd></div>}
       </dl>
       {facts.alone.length > 0 && <details key={`${id}-alone`}><summary><span>{facts.alone.length === 1 ? 'The vote' : `The ${facts.alone.length} votes`} where no one else voted like {called(id)}</span></summary><ul>{facts.alone.map((v) => <li key={v.id}><Link href={`/decisions/${v.id}`}>{v.title}</Link></li>)}</ul></details>}
       <p className="take-foot">
         <button onClick={copy}>{state === 'copied' ? 'Copied' : 'Copy this summary'}</button>
         <span aria-live="polite">{state === 'copied' ? <span className="sr">Copied</span> : state === 'failed' ? 'Copying is blocked in this browser. Select the text instead.' : ''}</span>
       </p>
-      <p className="note">{joined ? `Most of this council’s five key votes came before ${called(id)} joined, so this shows votes since then.` : 'Everyone on this council gets the same five votes. This site picked them because they involve big money, taxes or subjects that reach many residents. They are not a ranking.'} Counts come from {total} votes where members disagreed. Most council votes are unanimous. Reasons are paraphrased, and some votes have none on file.</p>
+      <p className="note">{joined ? `Most of this council’s five key votes came before ${called(id)} joined, so this shows votes since then.` : 'Everyone on this council gets the same five votes. This site picked them because they involve big money, taxes or subjects that reach many residents. They are not a ranking.'} Counts come from {total} votes with at least one yes and one no. Most council votes have no one voting no, and those aren’t listed here. Reasons are paraphrased, and some votes have none on file.</p>
     </div>
   )
 }

@@ -23,9 +23,9 @@ export default function Decisions() {
   const inYear = year && years.includes(year) ? all.filter((v) => v.date.startsWith(year)) : all
   const found = search(topic ? inYear.filter((v) => v.topic === topic) : inYear, typed), shown = known ? found.filter((v) => followUp(v) === 'found') : found
   return (
-    <Layout title="Look up a vote" path="/decisions" description="Council votes where members disagreed: what it did, who voted for it, and what happened next." phone={<PhoneVotes />}>
+    <Layout title="Look up a vote" path="/decisions" description="Council votes with at least one yes and one no: what each one did, who voted for it, and what happened next." phone={<PhoneVotes />}>
       <h1>Look up a vote</h1>
-      <p className="intro">Votes where council members disagreed, newest first. Open one to see what it did, what it did not do, and what happened next.</p>
+      <p className="intro">Council votes with at least one yes and one no, newest first. Open one to see what it did, what it did not do, and what happened next.</p>
       <CitySwitch city={city} onPick={(c) => { setCity(c); setTopic(null); setTyped(''); remember(c) }} />
       <SearchBox city={city} typed={typed} onType={(s) => { setTyped(s); setTopic(null) }} found={typed.trim() ? shown.length : null} />
       <div className="topics" role="group" aria-label="Subject">
@@ -37,7 +37,7 @@ export default function Decisions() {
       <p className="known"><label><input type="checkbox" checked={known} onChange={(e) => setKnown(e.target.checked)} /> Show only votes with a follow-up</label> <span>Found for {c.found} of the {c.passed} {city} votes that passed. <Link href="/method#followups">What this means</Link></span></p>
       {known && !shown.length && <p>No follow-ups found here yet. Uncheck the box to see every vote.</p>}
       {!known && !typed.trim() && !shown.length && <p>No {city} votes on this subject that year. Pick another year or subject.</p>}
-      {shown.length > 0 && <p className="note">{shown.length} {city} {shown.length === 1 ? 'vote' : 'votes'}, {formatDate(shown[shown.length - 1].date)} to {formatDate(shown[0].date)}. Picked because members disagreed, so this is not a full voting record. {howCommon(city)} <Link href="/method#download">Download the data</Link></p>}
+      {shown.length > 0 && <p className="note">{shown.length} {city} {shown.length === 1 ? 'vote' : 'votes'}, {formatDate(shown[shown.length - 1].date)} to {formatDate(shown[0].date)}. Each had at least one yes and one no, so this is not a full voting record. {howCommon(city)} <Link href="/method#download">Download the data</Link></p>}
       <ul className={`entries ${cityClass(city)}`}>{(every ? shown : shown.slice(0, 8)).map((v) => <DecisionRow key={v.id} vote={v} />)}</ul>
       {!every && shown.length > 8 && <p className="show-all"><button className="primary" onClick={() => setEvery(true)}>Show all {shown.length}</button></p>}
     </Layout>

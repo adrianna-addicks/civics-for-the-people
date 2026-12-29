@@ -23,13 +23,13 @@ export default function Member({ id }: { id: string }) {
   const d = districtNumber(m)
   const counts: [string, number][] = [['Voted yes', n('yes')], ['Voted no', n('no')], ['Abstained', n('abstain')], ['Recused', n('recused')], ['On leave', n('on leave')], ['Absent', n('absent')], ['No tie to break', n('no tie')], ['Vote not recorded', n('unrecorded')], ['Seat held by someone else', notSeated], ['Not on council yet', n('before')]]
   return (
-    <Layout title={fullName(m)} path={`/members/${slug(id)}`} description={`How ${fullName(m)} voted when ${m.city} council members disagreed, what they said, and where to check it.`} phone={<PhoneMember id={id} />}>
+    <Layout title={fullName(m)} path={`/members/${slug(id)}`} description={`How ${fullName(m)} voted on ${m.city} council items with at least one yes and one no, what they said, and where to check it.`} phone={<PhoneMember id={id} />}>
       <div className="band plate">
         <div>
           <p className="crumb"><Link className="all-members" href={councilPath(m.city)}>All council members</Link> <CityName city={m.city} /> <span>{seatLabel(m)}</span></p>
           <h1>{fullName(m)}</h1>
           {tiesOnly(m) && <p className="plainly tie-note">{called(id)} votes only when council ties.</p>}
-          <p className="intro">Voted or abstained on {took} of {open} {m.city} votes where members disagreed{joinedAfter > 0 ? ' while in this seat' : `, from ${meetings(votes)} meetings`}.{n('unrecorded') > 0 && ` The city’s record does not say how this seat voted on ${n('unrecorded')} more.`}{d > 0 && <> <Link href={districtPath(m.city, d)}>See District {districtName(m.city, d)}</Link></>}</p>
+          <p className="intro">Voted or abstained on {took} of {open} {m.city} votes with at least one yes and one no{joinedAfter > 0 ? ' while in this seat' : `, from ${meetings(votes)} meetings`}.{n('unrecorded') > 0 && ` The city’s record does not say how this seat voted on ${n('unrecorded')} more.`}{d > 0 && <> <Link href={districtPath(m.city, d)}>See District {districtName(m.city, d)}</Link></>}</p>
         </div>
         <Card member={m} link={false} />
       </div>

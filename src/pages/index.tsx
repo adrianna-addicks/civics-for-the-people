@@ -53,9 +53,9 @@ export default function Home() {
       </div>
 
       <section aria-labelledby="mayors" className="pull">
-        <h2 id="mayors">Mayors on the losing side of a divided vote</h2>
+        <h2 id="mayors">How often the result differed from the mayor’s vote</h2>
         <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
-        <p className="note">Counts only votes on this site where members disagreed. Most council votes are unanimous. The lists cover different months and subjects, so this is not a ranking. El Paso’s mayor votes only to break a tie, and McAllen’s record rarely says how the mayor voted, so neither is listed. <Link href="/patterns">See which members vote alike</Link></p>
+        <p className="note">Counts only votes on this site, which all had at least one yes and one no. Most council votes have no one voting no, and those aren’t listed here. The lists cover different months and subjects, so this is not a ranking. El Paso’s mayor votes only to break a tie, and McAllen’s record rarely says how the mayor voted, so neither is listed. <Link href="/patterns">See which members vote alike</Link></p>
         <p><Link href="/power">What each mayor can and can’t do</Link></p>
       </section>
 
