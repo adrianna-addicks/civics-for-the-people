@@ -25261,9 +25261,10 @@
    "instrument": "Ordinance",
    "number": "Item 5",
    "didNot": null,
-   "next": null,
+   "next": "Council passed the next budget in September 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "dal-2026-09-16-4"
   },
   {
    "id": "dal-2025-09-17-6",
@@ -25313,9 +25314,10 @@
    "instrument": "Ordinance",
    "number": "Item 6 and 7",
    "didNot": null,
-   "next": null,
+   "next": "Council set a slightly lower rate for 2027.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "dal-2026-09-16-taxrate"
   },
   {
    "id": "dal-2025-09-17-8",
@@ -25365,9 +25367,10 @@
    "instrument": "Ordinance",
    "number": "Item 8",
    "didNot": null,
-   "next": null,
+   "next": "Council changed the fees again for 2027.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "dal-2026-09-16-7"
   },
   {
    "id": "dal-2025-09-24-9",
@@ -25469,9 +25472,15 @@
    "instrument": "Motion to refer",
    "number": "Item 10",
    "didNot": null,
-   "next": null,
+   "next": "No later council vote on this turned up in the city’s voting record, which runs through November 10, 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ]
   },
   {
    "id": "dal-2025-09-24-17",
@@ -25521,9 +25530,16 @@
    "instrument": "Agreement",
    "number": "Item 17",
    "didNot": null,
-   "next": null,
+   "next": "A longer lease for the academy at the Women’s Museum was on the December 10, 2025 agenda. It was taken off without a vote.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not settled",
+   "nextSources": [
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ]
   },
   {
    "id": "dal-2025-09-24-18",
@@ -25625,9 +25641,16 @@
    "instrument": "Agreement",
    "number": "Item 52",
    "didNot": null,
-   "next": null,
+   "next": "On October 1, 2026, city staff showed a new plan. Cars heading downtown on the Jefferson viaduct would pass under the convention center and come out at Lamar Street. Cars leaving downtown would use the Houston viaduct. No final decision is on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "New plan shown",
+   "nextSources": [
+    {
+     "label": "Advocate Oak Cliff, Oct. 2026",
+     "url": "https://oakcliff.advocatemag.com/2026/10/proposed-jefferson-houston-viaduct-updates/"
+    }
+   ]
   },
   {
    "id": "dal-2025-09-24-74",
@@ -26190,9 +26213,16 @@
    "instrument": "Rezoning",
    "number": "Z-25-000085",
    "didNot": null,
-   "next": null,
+   "next": "H-E-B owns the land. As of December 2025, the store was expected to open in 2028.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "The Real Deal, Dec. 18, 2025",
+     "url": "https://therealdeal.com/texas/dallas/2025/12/18/texas-grocer-h-e-b-buys-dallas-office-property/"
+    }
+   ]
   },
   {
    "id": "dal-2025-12-10-13",
@@ -26242,9 +26272,16 @@
    "instrument": "Agreement",
    "number": "Item 13",
    "didNot": null,
-   "next": null,
+   "next": "In May 2026, Housing Forward said every homeless camp downtown had been closed for good. That is the nonprofit’s own count.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "WFAA, May 2026",
+     "url": "https://www.wfaa.com/article/news/local/dallas-county/dallas-nonprofit-asks-county-to-let-voters-decide-on-homeless-tax-after-a-drop-in-downtown-street-count/287-2f41fc0d-c34b-4c44-8544-5d9b251763de"
+    }
+   ]
   },
   {
    "id": "dal-2025-12-10-14",
@@ -26346,9 +26383,20 @@
    "instrument": "Ordinance",
    "number": "Item 48",
    "didNot": null,
-   "next": null,
+   "next": "The first kiosks went live in Deep Ellum on June 9, 2026. The contract allows up to 50 a year, and 150 in all.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Started",
+   "nextSources": [
+    {
+     "label": "City of Dallas, June 11, 2026",
+     "url": "https://content.govdelivery.com/accounts/TXDALLAS/bulletins/41a4d84"
+    },
+    {
+     "label": "City of Dallas memo, April 17, 2026",
+     "url": "https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/Digital%20Kiosk%20-%20Phase%20IV%20Implementation%20Memo%20signed.pdf"
+    }
+   ]
   },
   {
    "id": "dal-2025-12-10-57",
@@ -26450,9 +26498,20 @@
    "instrument": "Resolution",
    "number": "Item 86",
    "didNot": null,
-   "next": null,
+   "next": "The pension board approved the deal 6–5 the next day, which ended the lawsuit. The state’s pension review board accepted the plan in March 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Done",
+   "nextSources": [
+    {
+     "label": "WFAA, Dec. 2025",
+     "url": "https://www.wfaa.com/article/news/local/dallas-county/dallas-city-council-funding-plan-dallas-police-and-fire-pension-system/287-0072d4a9-1c6f-44f8-b813-636a2994996f"
+    },
+    {
+     "label": "The Dallas Express, Dec. 2026",
+     "url": "https://dallasexpress.com/city/dallas-wants-a-property-tax-cap-exception-as-police-fire-pension-gap-tops-3-7-billion"
+    }
+   ]
   },
   {
    "id": "dal-2026-01-28-16",
@@ -26866,9 +26925,16 @@
    "instrument": "Resolution",
    "number": "Item 44",
    "didNot": "It states a position. It does not change how DART is run.",
-   "next": null,
+   "next": "As of May 2026, the DART board was working toward the change. It takes a new state law, so the Texas Legislature has to act.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Needs state law",
+   "nextSources": [
+    {
+     "label": "DART update to a Dallas council committee, May 18, 2026",
+     "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/A%20-%20Quarterly%20Dallas%20Area%20Rapid%20Transit%20Update%2005182026.pdf"
+    }
+   ]
   },
   {
    "id": "dal-2026-02-25-3",
@@ -26970,9 +27036,16 @@
    "instrument": "Motion",
    "number": "Item 49",
    "didNot": null,
-   "next": null,
+   "next": "Council hired Callan LLC as pension adviser on June 24, 2026, 14–0. The cost is up to $628,000 if every extra year is used.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Done",
+   "nextSources": [
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ]
   },
   {
    "id": "dal-2026-02-25-62",
@@ -27233,9 +27306,16 @@
    "instrument": "Motion",
    "number": "Item 9",
    "didNot": null,
-   "next": null,
+   "next": "The site is now part of a private plan for 257 apartments. In September 2026, council said 13–0 that it had no objection to the developer seeking state tax credits.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "New plan",
+   "nextSources": [
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ]
   },
   {
    "id": "dal-2026-03-25-10",
@@ -27281,9 +27361,16 @@
    "instrument": "Motion to amend",
    "number": "Item 10",
    "didNot": "It did not decide who gets the job.",
-   "next": null,
+   "next": "Council hired Linbeck Group on April 8, 2026, 14–0. In September it approved up to $28 million for the work, 13–0.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ]
   },
   {
    "id": "dal-2026-03-25-11",
@@ -27437,9 +27524,20 @@
    "instrument": "Agreement",
    "number": "Item 53",
    "didNot": null,
-   "next": null,
+   "next": "Work at the site began in May 2026. The team expects to move in in April 2027.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "Advocate Oak Cliff, June 11, 2026",
+     "url": "https://oakcliff.advocatemag.com/2026/06/construction-of-dallas-wings-practice-facility-to-begin-soon/"
+    },
+    {
+     "label": "KERA, July 3, 2026",
+     "url": "https://www.keranews.org/sports/2026-07-03/dallas-wings-look-future-oaklawn-practice-facility"
+    }
+   ]
   },
   {
    "id": "dal-2026-04-08-z21",
@@ -27749,9 +27847,15 @@
    "instrument": "Motion to refer",
    "number": "Item 12",
    "didNot": "It did not pass the new rules.",
-   "next": null,
+   "next": "No later council vote on this turned up in the city’s voting record, which runs through November 10, 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ]
   },
   {
    "id": "dal-2026-04-22-19",
@@ -28057,9 +28161,16 @@
    "instrument": "Motion to postpone",
    "number": "Item 5",
    "didNot": null,
-   "next": null,
+   "next": "Council approved the grant on June 10, 2026, 15–0.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Approved",
+   "nextSources": [
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ]
   },
   {
    "id": "dal-2026-05-13-9",
@@ -29196,9 +29307,15 @@
    "instrument": "Motion",
    "number": "Item 58",
    "didNot": null,
-   "next": null,
+   "next": "No later council vote on this turned up in the city’s voting record, which runs through November 10, 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ]
   },
   {
    "id": "dal-2026-06-24-60",
@@ -29248,9 +29365,15 @@
    "instrument": "Motion to deny",
    "number": "Item 60",
    "didNot": null,
-   "next": null,
+   "next": "No later council vote on this turned up in the city’s voting record, which runs through November 10, 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ]
   },
   {
    "id": "dal-2026-06-24-83",
@@ -29401,9 +29524,16 @@
    "instrument": "Motion",
    "number": "Item 90",
    "didNot": null,
-   "next": null,
+   "next": "On October 1, 2026, city staff showed a new plan. Cars heading downtown on the Jefferson viaduct would pass under the convention center and come out at Lamar Street. Cars leaving downtown would use the Houston viaduct. No final decision is on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "New plan shown",
+   "nextSources": [
+    {
+     "label": "Advocate Oak Cliff, Oct. 2026",
+     "url": "https://oakcliff.advocatemag.com/2026/10/proposed-jefferson-houston-viaduct-updates/"
+    }
+   ]
   },
   {
    "id": "dal-2026-06-24-91",
@@ -29661,9 +29791,15 @@
    "instrument": "Motion to refer",
    "number": "Z-25-000223",
    "didNot": null,
-   "next": null,
+   "next": "No later council vote on this turned up in the city’s voting record, which runs through November 10, 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ]
   },
   {
    "id": "dal-2026-08-12-z2",
@@ -29821,9 +29957,16 @@
    "instrument": "Motion",
    "number": "Item 5",
    "didNot": "It did not accept any money.",
-   "next": null,
+   "next": "The city was not picked. The Justice Department chose Jacksonville, Jackson, St. Louis and East Baton Rouge Parish.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not picked",
+   "nextSources": [
+    {
+     "label": "U.S. Justice Department, fall 2026",
+     "url": "https://www.justice.gov/opa/pr/justice-department-announces-nearly-300-million-awards-four-model-cities-combat-violent"
+    }
+   ]
   },
   {
    "id": "dal-2026-08-12-7",
@@ -31815,9 +31958,10 @@
    "instrument": "Motion",
    "number": "Item 34",
    "didNot": null,
-   "next": null,
+   "next": "Council did the same for the 2026 police budget.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2026-01-20-seized26"
   },
   {
    "id": "ep-2025-02-03-decktirz",
@@ -32138,9 +32282,10 @@
    "instrument": "Motion",
    "number": "Item 25",
    "didNot": null,
-   "next": null,
+   "next": "Council added a travel fund to the 2026 budget, then ended it a year later.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2025-08-18-travel26"
   },
   {
    "id": "ep-2025-03-18-taxiway",
@@ -32573,9 +32718,20 @@
    "instrument": "Agreement",
    "number": "Item 18 and 19",
    "didNot": null,
-   "next": null,
+   "next": "Building started in November 2025. The opening has moved from 2026 to late 2027, and the expected cost has grown to about $160 million.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Delayed",
+   "nextSources": [
+    {
+     "label": "El Paso Inc., June 2026",
+     "url": "https://www.elpasoinc.com/news/local_news/venu-boosts-investment-in-sunset-amphitheater-to-160m-opening-pushed-to-2027/article_c5a22c6d-2f91-4214-af39-fc3f67a16237.html"
+    },
+    {
+     "label": "KTSM, Nov. 19, 2025",
+     "url": "https://www.ktsm.com/local/el-paso-news/sunset-amphitheater-in-northeast-el-paso-breaks-ground/"
+    }
+   ]
   },
   {
    "id": "ep-2025-04-29-tirzboard",
@@ -32665,9 +32821,10 @@
    "instrument": "Motion to amend",
    "number": "Item 24",
    "didNot": null,
-   "next": null,
+   "next": "Council adopted its full meeting rules two weeks later.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2025-05-13-rules2"
   },
   {
    "id": "ep-2025-04-29-rules1",
@@ -32988,9 +33145,16 @@
    "instrument": "Motion",
    "number": "Item EX1",
    "didNot": null,
-   "next": null,
+   "next": "In March 2026, council approved $128 million to design and build it. It is expected to be done in 2029.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "El Paso Matters, March 6, 2026",
+     "url": "https://elpasomatters.org/2026/03/06/el-paso-news-texas-tech-tthep-fox-cancer-center-el-paso-electric-texas-gas-service/"
+    }
+   ]
   },
   {
    "id": "ep-2025-05-13-speakwhen",
@@ -33034,9 +33198,10 @@
    "instrument": "Motion to amend",
    "number": "Item 1",
    "didNot": null,
-   "next": null,
+   "next": "Council adopted its full meeting rules the same day.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2025-05-13-rules2"
   },
   {
    "id": "ep-2025-05-13-rules2",
@@ -33512,9 +33677,10 @@
    "instrument": "Resolution",
    "number": "Item 43",
    "didNot": null,
-   "next": null,
+   "next": "Council passed the next budget in August 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2026-08-18-budget27"
   },
   {
    "id": "ep-2025-08-19-tax26",
@@ -33562,9 +33728,10 @@
    "instrument": "Ordinance",
    "number": "Item 44 and 45",
    "didNot": null,
-   "next": null,
+   "next": "Council raised the rate for 2027.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2026-08-18-tax27"
   },
   {
    "id": "ep-2025-08-19-uptown",
@@ -33663,9 +33830,16 @@
    "instrument": "Motion to delete",
    "number": "Item 48 and 49",
    "didNot": null,
-   "next": null,
+   "next": "Council asked staff to come back with a plan for hearing from residents. No later vote is on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "El Paso Matters, Aug. 19, 2025",
+     "url": "https://elpasomatters.org/2025/08/19/el-paso-city-council-casitas-zoning-parking-items-deleted/"
+    }
+   ]
   },
   {
    "id": "ep-2025-08-19-parking",
@@ -33709,9 +33883,16 @@
    "instrument": "Motion to delete",
    "number": "Item 50",
    "didNot": null,
-   "next": null,
+   "next": "Council asked staff to come back with a plan for hearing from residents. No later vote is on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "El Paso Matters, Aug. 19, 2025",
+     "url": "https://elpasomatters.org/2025/08/19/el-paso-city-council-casitas-zoning-parking-items-deleted/"
+    }
+   ]
   },
   {
    "id": "ep-2025-08-19-sound",
@@ -35823,9 +36004,20 @@
    "instrument": "Motion",
    "number": "Item 23",
    "didNot": null,
-   "next": null,
+   "next": "As of August 2026, the city still counted the bill as unpaid. It puts the amount at $569,204.63. News station KVIA found the city never talked about costs with the campaign before the rally.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not paid",
+   "nextSources": [
+    {
+     "label": "KVIA, Aug. 4, 2026",
+     "url": "https://kvia.com/politics/2026/08/04/city-council-to-consider-next-steps-on-campaign-bill-policy/"
+    },
+    {
+     "label": "KVIA, June 2, 2026",
+     "url": "https://kvia.com/for/2026/06/02/abc-7-investigation-spurs-el-paso-proposal-to-shift-campaign-event-costs-to-candidates-after-trump-rally/"
+    }
+   ]
   },
   {
    "id": "ep-2026-03-03-flockban",
@@ -36163,9 +36355,20 @@
    "instrument": "Motion to delete",
    "number": "Item 30",
    "didNot": null,
-   "next": null,
+   "next": "The city can’t rename the highway itself. That takes the state legislature. In March 2026, State Rep. Vince Perez said he planned to file a bill.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Up to the state",
+   "nextSources": [
+    {
+     "label": "KTSM, March 30, 2026",
+     "url": "https://www.yahoo.com/news/articles/el-paso-city-rep-explains-182826396.html"
+    },
+    {
+     "label": "KVIA, March 20, 2026",
+     "url": "https://kvia.com/news/2026/03/20/city-of-el-paso-making-changes-amid-chavez-allegations/"
+    }
+   ]
   },
   {
    "id": "ep-2026-04-01-spokesperson",
@@ -36301,9 +36504,20 @@
    "instrument": "Motion",
    "number": "Item EX2",
    "didNot": null,
-   "next": null,
+   "next": "All sides reached a settlement in May 2026. In June, a judge told the state it should approve the plan, with some changes. The final decision is not on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Settled",
+   "nextSources": [
+    {
+     "label": "KVIA, June 11, 2026",
+     "url": "https://kvia.com/news/business-technology/2026/06/11/el-paso-electric-nears-approval-for-308-million-to-improve-power-grid/"
+    },
+    {
+     "label": "DocketWatcher, June 1, 2026",
+     "url": "https://docketwatcher26.substack.com/p/docketwatcher-puct-daily-brief-612026"
+    }
+   ]
   },
   {
    "id": "ep-2026-04-14-deckmou",
@@ -36935,9 +37149,10 @@
    "instrument": "Motion",
    "number": "Item 1",
    "didNot": null,
-   "next": null,
+   "next": "Council passed the 2027 budget in August 2026. It was smaller than first proposed.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2026-08-18-budget27"
   },
   {
    "id": "ep-2026-06-09-campaigns",
@@ -38113,9 +38328,16 @@
    "instrument": "Motion",
    "number": "Item EX3",
    "didNot": null,
-   "next": null,
+   "next": "The state approved the plant on December 3, 2026. Meta has to pay all of its costs.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "State approved it",
+   "nextSources": [
+    {
+     "label": "Utility Dive, Dec. 2026",
+     "url": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/"
+    }
+   ]
   },
   {
    "id": "ep-2026-09-28-secret1298",
@@ -38481,9 +38703,16 @@
    "instrument": "Motion to amend",
    "number": "Item 27",
    "didNot": null,
-   "next": null,
+   "next": "On December 14, 2026, staff told council what they found at five of the eight buildings. They looked only at what could be seen.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "KFOX14/CBS4, Dec. 2026",
+     "url": "https://cbs4local.com/news/local/el-paso-identifies-safety-concerns-in-downtown-buildings-following-october-collapse"
+    }
+   ]
   },
   {
    "id": "ep-2026-10-27-trucks",
@@ -38665,9 +38894,16 @@
    "instrument": "Motion",
    "number": "Item 3",
    "didNot": null,
-   "next": null,
+   "next": "El Paso is on the Pentagon’s list, along with sites in 17 other states. A choice is expected in June 2027.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Waiting",
+   "nextSources": [
+    {
+     "label": "Fox 4, Dec. 2026",
+     "url": "https://www.fox4news.com/news/el-paso-competes-massive-new-u-s-military-base-house-up-25000-troops-texas"
+    }
+   ]
   },
   {
    "id": "ep-2026-11-23-ysleta",
@@ -40517,9 +40753,16 @@
    "instrument": "Resolution",
    "number": "Item 40",
    "didNot": "It was an application. The money had not been awarded.",
-   "next": null,
+   "next": "The city was not picked. The Justice Department chose Jacksonville, Jackson, St. Louis and East Baton Rouge Parish.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not picked",
+   "nextSources": [
+    {
+     "label": "U.S. Justice Department, fall 2026",
+     "url": "https://www.justice.gov/opa/pr/justice-department-announces-nearly-300-million-awards-four-model-cities-combat-violent"
+    }
+   ]
   },
   {
    "id": "lar-2026-10-05-legacy",
