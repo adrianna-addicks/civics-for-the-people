@@ -16,6 +16,13 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
     ['hou-2026-04-08-ice', 'Limits on police and ICE', 'limiting how long police hold people for ICE'],
     ['hou-2026-06-10-budget', '2027 budget and trash fee', 'the 2027 budget and trash fee'],
   ],
+  'Fort Worth': [
+    ['fw-2024-12-10-mercy', 'Mercy Culture shelter', 'allowing a shelter at Mercy Culture Church'],
+    ['fw-2025-08-05-dei', 'Suspending diversity programs', 'suspending the city’s diversity programs'],
+    ['fw-2025-09-30-meetings26', '2026 meeting schedule', 'holding fewer public comment meetings'],
+    ['fw-2026-08-25-blackmountain', 'Black Mountain data center', 'the new plan for the Black Mountain data center'],
+    ['fw-2026-09-15-taxrate27', '2027 tax rate', 'raising the property tax rate'],
+  ],
   McAllen: [
     ['mc-2024-09-09-buddyowens', 'Business zoning on Buddy Owens', 'allowing business and homes on Buddy Owens Boulevard'],
     ['mc-2024-09-23-shelter', 'Animal shelter architects', 'hiring architects for a new animal shelter'],

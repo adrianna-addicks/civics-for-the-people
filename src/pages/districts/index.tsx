@@ -3,7 +3,7 @@ import { useRouter } from 'next/router'
 import { useEffect, useState } from 'react'
 import { PhoneDistricts } from '../../components/Phone'
 import { Layout } from '../../components/Layout'
-import { CITIES, cityClass, councilPath, isAtLarge, districtName, districtNumber, districtPath, fullName, membersOf, slug, type City } from '../../lib/council'
+import { CITIES, cityClass, councilPath, isAtLarge, districtName, districtNumber, firstDistrict, districtPath, fullName, membersOf, slug, type City } from '../../lib/council'
 import { CitySwitch } from '../../components/PickCity'
 import { MAPS } from '../../lib/districts'
 import { usePlace } from '../../lib/place'
@@ -25,14 +25,14 @@ export default function Districts() {
   const choose = (c: City) => { setCity(c); remember(c); window.history.replaceState(window.history.state, '', councilPath(c)) }
   const members = membersOf(city), { box, districts } = MAPS[city]
   return (
-    <Layout title="Find your district" path="/districts" description="Council districts in San Antonio, Austin, Houston, McAllen, Brownsville, Midland and Odessa: who holds each seat and how it voted." phone={<PhoneDistricts />}>
+    <Layout title="Find your district" path="/districts" description="Council districts in San Antonio, Austin, Houston, Fort Worth, McAllen, Brownsville, Midland and Odessa: who holds each seat and how it voted." phone={<PhoneDistricts />}>
       <h1>Find your district</h1>
       <p className="intro">Tap the map or pick a number. Not sure? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">Look up your address on the city’s site</a>, then come back.</p>
       <CitySwitch city={city} onPick={choose} />
       <div className={`pick ${cityClass(city)}`}>
         <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="img" aria-label={`Map of ${city}’s council districts. The list beside it has the same links.`}>
-          {districts.map((d, i) => <path key={i} d={d.shape} onClick={() => router.push(districtPath(city, i + 1))}><title>{`District ${districtName(city, i + 1)}`}</title></path>)}
-          {districts.map((d, i) => <text key={i} x={d.x} y={d.y + 4}>{i + 1}</text>)}
+          {districts.map((d, i) => <path key={i} d={d.shape} onClick={() => router.push(districtPath(city, i + firstDistrict(city)))}><title>{`District ${districtName(city, i + firstDistrict(city))}`}</title></path>)}
+          {districts.map((d, i) => <text key={i} x={d.x} y={d.y + 4}>{districtName(city, i + firstDistrict(city))}</text>)}
         </svg>
         <ul className="seats">
           {members.map((m) => {
@@ -41,7 +41,7 @@ export default function Districts() {
           })}
         </ul>
       </div>
-      <p>{members.some(isAtLarge) ? 'The mayor and at-large members are elected by the whole city. Each has one vote, the same as each district.' : 'The mayor is elected by the whole city and has one vote, the same as each district.'}</p>
+      <p>{members.some(isAtLarge) ? 'The mayor and at-large members are elected by the whole city. Each has one vote, the same as each district.' : 'The mayor is elected by the whole city and has one vote, the same as each district.'}{city === 'Fort Worth' && ' There is no District 1. The charter gives that number to the mayor’s seat.'}</p>
     </Layout>
   )
 }

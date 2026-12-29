@@ -554,6 +554,94 @@
    "seat": "At-Large B",
    "status": null,
    "statusSource": null
+  },
+  {
+   "id": "Parker",
+   "name": "Mattie Parker",
+   "city": "Fort Worth",
+   "seat": "Mayor",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Flores",
+   "name": "Carlos Flores",
+   "city": "Fort Worth",
+   "seat": "District 2",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Crain",
+   "name": "Michael D. Crain",
+   "city": "Fort Worth",
+   "seat": "District 3",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Lauersdorf",
+   "name": "Charlie Lauersdorf",
+   "city": "Fort Worth",
+   "seat": "District 4",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Peoples",
+   "name": "Deborah Peoples",
+   "city": "Fort Worth",
+   "seat": "District 5",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Mia Hall",
+   "name": "Mia Hall",
+   "city": "Fort Worth",
+   "seat": "District 6",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Macy Hill",
+   "name": "Macy Hill",
+   "city": "Fort Worth",
+   "seat": "District 7",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Nettles",
+   "name": "Chris Nettles",
+   "city": "Fort Worth",
+   "seat": "District 8",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Beck",
+   "name": "Elizabeth M. Beck",
+   "city": "Fort Worth",
+   "seat": "District 9",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Jamieson",
+   "name": "Chris Jamieson",
+   "city": "Fort Worth",
+   "seat": "District 10",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Jeanette Martinez",
+   "name": "Jeanette Martinez",
+   "city": "Fort Worth",
+   "seat": "District 11",
+   "status": null,
+   "statusSource": null
   }
  ],
  "votes": [
@@ -21944,6 +22032,2164 @@
      "vote": "no"
     }
    ]
+  },
+  {
+   "id": "fw-2024-01-23-paxton",
+   "city": "Fort Worth",
+   "date": "2024-01-23",
+   "title": "Back the city’s lawsuit against the attorney general",
+   "description": "The city had already sued Texas Attorney General Ken Paxton under the state’s public records law. This vote gave council’s backing to the lawsuit after the fact.",
+   "outcome": "Backed the lawsuit.",
+   "note": "The minutes do not say which records the case is about.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Jan. 23, 2024",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2024/1/1408_M_CITY_COUNCIL_24-01-23_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "Lawsuit against the attorney general",
+   "instrument": "Resolution",
+   "number": "M&C 24-0005",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "yes"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "absent"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2024-04-09-fitzgerald",
+   "city": "Fort Worth",
+   "date": "2024-04-09",
+   "title": "Pay outside lawyers $1.1 million more in the Fitzgerald case",
+   "description": "Adds $1.1 million to what the city can pay the law firm Carter Arnett. The firm is defending the city in a lawsuit by former police chief Joel Fitzgerald.",
+   "outcome": "Approved the money. The total could reach $2 million.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, April 9, 2024",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2024/4/1423_M_CITY_COUNCIL_24-04-09_Meeting_Minutes.pdf"
+    },
+    {
+     "label": "Fort Worth Star-Telegram, April 2024",
+     "url": "https://news.yahoo.com/fort-worth-approves-spending-additional-002836633.html"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "Fitzgerald lawsuit costs",
+   "instrument": "Resolution",
+   "number": "M&C 24-0264",
+   "didNot": "It did not settle the lawsuit.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "yes"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "yes"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2024-05-14-trash",
+   "city": "Fort Worth",
+   "date": "2024-05-14",
+   "title": "Change the city’s trash contract",
+   "description": "Changes the contract with Waste Management, which picks up trash and recycling. The changes cover the part on hiring minority-owned and women-owned businesses, plus other terms.",
+   "outcome": "Approved the changes.",
+   "note": "A motion to wait until June 11 failed first, 4–7. Flores, Crain, Williams and Nettles voted for it.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, May 14, 2024",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2024/5/1438_M_CITY_COUNCIL_24-05-14_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Trash contract",
+   "instrument": "Motion",
+   "number": "M&C 24-0436",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "yes"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "no"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2024-05-14-denver",
+   "city": "Fort Worth",
+   "date": "2024-05-14",
+   "title": "Approve a Denver trip for two members",
+   "description": "Lets council members Crain and Blaylock travel to a conference in Denver on May 15 to 17, 2024. The hosts were Community Leaders of America and the Forum of Community Leaders.",
+   "outcome": "Approved the travel.",
+   "note": "The minutes do not give a cost.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "no",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, May 14, 2024",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2024/5/1438_M_CITY_COUNCIL_24-05-14_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Denver conference trip",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "yes"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "yes"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2024-08-13-mcpherson",
+   "city": "Fort Worth",
+   "date": "2024-08-13",
+   "title": "Allow detached rentals on McPherson Road",
+   "description": "Changes 12.2 acres at 1700 McPherson Road from shops to a development of separate homes on one property. Lennar Homes was part of the request.",
+   "outcome": "Approved the rezoning. The city’s zoning commission had recommended saying no.",
+   "note": "The minutes list this case as ZC-24-054, but the motion says ZC-24-047.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "absent",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Aug. 13, 2024",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2024/8/1451_M_CITY_COUNCIL_24-08-13_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "McPherson Road homes",
+   "instrument": "Rezoning",
+   "number": "ZC-24-054",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "absent"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "no"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2024-09-17-rockcreek",
+   "city": "Fort Worth",
+   "date": "2024-09-17",
+   "title": "Allow a data center off Chisholm Trail Parkway",
+   "description": "Lets a data center go up on 120.9 acres at 10375 Old Granbury Road. Council added rules on height, construction traffic, walls around the generators, trees and open space.",
+   "outcome": "Approved it with those rules. The zoning commission had recommended saying no.",
+   "note": "The minutes say Beck seconded the motion and then stepped away before the vote. They also say Williams made the motion and then voted no.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "absent",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "absent",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Sept. 17, 2024",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2024/9/1459_M_CITY_COUNCIL_24-09-17_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Data centers",
+   "said": [],
+   "short": "Old Granbury Road data center",
+   "instrument": "Rezoning",
+   "number": "ZC-24-031",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "yes"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "no"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2024-10-15-meetings25",
+   "city": "Fort Worth",
+   "date": "2024-10-15",
+   "title": "Set the 2025 meeting schedule",
+   "description": "Sets the dates for council meetings and work sessions in 2025.",
+   "outcome": "Adopted the schedule.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Oct. 15, 2024",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2024/10/1472_M_CITY_COUNCIL_24-10-15_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "2025 meeting schedule",
+   "instrument": "Resolution",
+   "number": "24-4572",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "yes"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "yes"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2024-12-10-mercy",
+   "city": "Fort Worth",
+   "date": "2024-12-10",
+   "title": "Allow a shelter at Mercy Culture Church",
+   "description": "Changes the site plan for Mercy Culture Church so it can add a building in the Oakhurst neighborhood. The plan is a shelter for people who survived human trafficking.",
+   "outcome": "Approved the site plan. The zoning commission had recommended saying no.",
+   "note": "A motion to turn it down failed first, 4–6, with the same people on each side.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "no",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "no",
+    "Jamieson": "before",
+    "Jeanette Martinez": "no"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Dec. 10, 2024",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2024/12/1530_M_CITY_COUNCIL_24-12-10_Meeting_Minutes.pdf"
+    },
+    {
+     "label": "KERA and Fort Worth Report, Dec. 2024",
+     "url": "https://www.keranews.org/news/2024-12-11/mercy-culture-gets-greenlight-from-fort-worth-council-to-build-human-trafficking-shelter"
+    }
+   ],
+   "topic": "Land use",
+   "said": [
+    {
+     "who": "Parker",
+     "text": "Said the law favors the church, so saying no could mean losing a lawsuit at taxpayers’ expense.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Dec. 2024",
+      "url": "https://www.keranews.org/news/2024-12-11/mercy-culture-gets-greenlight-from-fort-worth-council-to-build-human-trafficking-shelter"
+     }
+    },
+    {
+     "who": "Crain",
+     "text": "Said the plan fits the rules, and that he went by facts instead of feelings.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Dec. 2024",
+      "url": "https://www.keranews.org/news/2024-12-11/mercy-culture-gets-greenlight-from-fort-worth-council-to-build-human-trafficking-shelter"
+     }
+    },
+    {
+     "who": "Jeanette Martinez",
+     "text": "Said the neighbors’ worries about the site were fair and that politics had shaped the vote.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Dec. 2024",
+      "url": "https://www.keranews.org/news/2024-12-11/mercy-culture-gets-greenlight-from-fort-worth-council-to-build-human-trafficking-shelter"
+     }
+    },
+    {
+     "who": "Nettles",
+     "text": "Agreed that politics played a part.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Dec. 2024",
+      "url": "https://www.keranews.org/news/2024-12-11/mercy-culture-gets-greenlight-from-fort-worth-council-to-build-human-trafficking-shelter"
+     }
+    }
+   ],
+   "short": "Mercy Culture shelter",
+   "instrument": "Site plan",
+   "number": "SP-24-013",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "yes"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "absent"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2024-12-10-chapa",
+   "city": "Fort Worth",
+   "date": "2024-12-10",
+   "title": "Hire Jay Chapa as city manager",
+   "description": "Hires Jesus “Jay” Chapa as city manager. The city manager runs the city day to day and answers to council.",
+   "outcome": "Hired him.",
+   "note": "Williams tried twice to slow it down. A motion to restart the search with more public input failed 3–8. A motion to wait until January 28 failed 2–9. The minutes say he had stepped away for the final vote, so he is marked as not voting.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Dec. 10, 2024",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2024/12/1530_M_CITY_COUNCIL_24-12-10_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Hiring the city manager",
+   "instrument": "Resolution",
+   "number": "24-4783",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "yes"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "absent"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-01-14-parkerhenderson",
+   "city": "Fort Worth",
+   "date": "2025-01-14",
+   "title": "Allow duplexes on Parker Henderson Road",
+   "description": "Changes 3.7 acres at 4800 and 4900 Parker Henderson Road from single-family homes to duplexes.",
+   "outcome": "Approved the rezoning, as the zoning commission had recommended.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Jan. 14, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/1/1532_M_CITY_COUNCIL_25-01-14_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Parker Henderson duplexes",
+   "instrument": "Rezoning",
+   "number": "ZC-24-144",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "no"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "no"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-01-14-woodhaven",
+   "city": "Fort Worth",
+   "date": "2025-01-14",
+   "title": "Put off the Woodhaven golf course plan",
+   "description": "A plan for homes, shops and open land on 150 acres of a former golf course in Woodhaven. This vote put the decision off for four weeks.",
+   "outcome": "Put off the vote to February 11, 2025.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "abstain",
+    "Lauersdorf": "yes",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "no",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Jan. 14, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/1/1532_M_CITY_COUNCIL_25-01-14_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Woodhaven golf course, on hold",
+   "instrument": "Motion to postpone",
+   "number": "ZC-24-147",
+   "didNot": "It did not decide whether the plan could go ahead.",
+   "next": "Council took it up again on February 11 with changes to what could be built.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "yes"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "yes"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-02-25-irmapark",
+   "city": "Fort Worth",
+   "date": "2025-02-25",
+   "title": "Back four affordable housing projects, but not Irma Park",
+   "description": "Developers seeking state tax credits for affordable housing asked the city for support. This vote backed four projects and dropped a fifth, Irma Park.",
+   "outcome": "Backed four projects and waived some city fees for them.",
+   "note": "A motion to back all five tied 5–5 and failed. Mayor Parker, Lauersdorf, Nettles, Beck and Martinez voted for it.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "no",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "before",
+    "Mia Hall": "before",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "no",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Feb. 25, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/2/1540_M_CITY_COUNCIL_25-02-25_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "2025 housing support",
+   "instrument": "Resolution",
+   "number": "M&C 25-0107",
+   "didNot": "It did not support Irma Park.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Gyna Bivens",
+     "seat": "District 5",
+     "holds": "Peoples",
+     "vote": "absent"
+    },
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "yes"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-05-20-redistricting",
+   "city": "Fort Worth",
+   "date": "2025-05-20",
+   "title": "Oppose new county commissioner maps",
+   "description": "Says the city opposes Tarrant County’s plan to redraw the lines for county commissioners in the middle of the decade.",
+   "outcome": "Passed the resolution.",
+   "note": "Council first voted 9–1, with Blaylock against, to skip its own waiting period and take the item up that day.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "no",
+    "Flores": "yes",
+    "Crain": "absent",
+    "Lauersdorf": "no",
+    "Peoples": "yes",
+    "Mia Hall": "before",
+    "Macy Hill": "no",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, May 20, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/5/1567_M_CITY_COUNCIL_25-05-20_Meeting_Minutes.pdf"
+    },
+    {
+     "label": "KERA and Fort Worth Report, May 2025",
+     "url": "https://www.keranews.org/government/2025-05-21/fort-worth-council-narrowly-opposes-tarrant-county-redistricting-along-partisan-lines"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [
+    {
+     "who": "Nettles",
+     "text": "Said new lines could slow down road and building projects in the city.",
+     "source": {
+      "label": "KERA and Fort Worth Report, May 2025",
+      "url": "https://www.keranews.org/government/2025-05-21/fort-worth-council-narrowly-opposes-tarrant-county-redistricting-along-partisan-lines"
+     }
+    },
+    {
+     "who": "Parker",
+     "text": "Did not like how the county went about it, but said she could not sign the resolution as written.",
+     "source": {
+      "label": "KERA and Fort Worth Report, May 2025",
+      "url": "https://www.keranews.org/government/2025-05-21/fort-worth-council-narrowly-opposes-tarrant-county-redistricting-along-partisan-lines"
+     }
+    },
+    {
+     "who": "Lauersdorf",
+     "text": "Said the resolution would not change what the county did.",
+     "source": {
+      "label": "KERA and Fort Worth Report, May 2025",
+      "url": "https://www.keranews.org/government/2025-05-21/fort-worth-council-narrowly-opposes-tarrant-county-redistricting-along-partisan-lines"
+     }
+    }
+   ],
+   "short": "County redistricting",
+   "instrument": "Resolution",
+   "number": "CP-333",
+   "didNot": "It has no power over the county. It states a position.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Jared Williams",
+     "seat": "District 6",
+     "holds": "Mia Hall",
+     "vote": "yes"
+    },
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-06-24-deiwait",
+   "city": "Fort Worth",
+   "date": "2025-06-24",
+   "title": "Wait on ending diversity programs",
+   "description": "Puts off a decision on suspending the city’s diversity, equity and inclusion programs until August. The federal government had made ending them a condition of its funding.",
+   "outcome": "Put off the vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "no",
+    "Peoples": "yes",
+    "Mia Hall": "yes",
+    "Macy Hill": "no",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, June 24, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/6/1581_M_CITY_COUNCIL_25-06-24_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Diversity programs, on hold",
+   "instrument": "Motion to postpone",
+   "number": "25-5257",
+   "didNot": "It did not keep or end the programs.",
+   "next": "Council suspended the programs on August 5.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-06-24-fedex",
+   "city": "Fort Worth",
+   "date": "2025-06-24",
+   "title": "Let FedEx park trucks on Martin Street",
+   "description": "Lets FedEx park semi-trucks and trailers on 9.4 acres at 4700 Martin Street. It had asked for five years. Council gave it two.",
+   "outcome": "Approved it for two years.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, June 24, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/6/1581_M_CITY_COUNCIL_25-06-24_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "FedEx truck parking",
+   "instrument": "Conditional use permit",
+   "number": "ZC-25-032",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-08-05-dei",
+   "city": "Fort Worth",
+   "date": "2025-08-05",
+   "title": "Suspend the city’s diversity programs",
+   "description": "Stops enforcing city rules on diversity, equity and inclusion so the city can keep getting federal money. City leaders said $277 million in grants was at risk.",
+   "outcome": "Suspended the rules.",
+   "note": "A version that would have brought the question back to council if the federal rules changed failed 4–7. Mayor Parker, Flores, Crain and Martinez voted for it.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "no",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "no",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Aug. 5, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/8/1594_M_CITY_COUNCIL_25-08-05_Meeting_Minutes.pdf"
+    },
+    {
+     "label": "KERA and Fort Worth Report, Aug. 2025",
+     "url": "https://www.keranews.org/government/2025-08-06/fort-worth-suspends-dei-initiatives-to-comply-with-trump-orders-creates-small-business-program"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Parker",
+     "text": "Said she could not put federal money for a million residents at risk.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Aug. 2025",
+      "url": "https://www.keranews.org/government/2025-08-06/fort-worth-suspends-dei-initiatives-to-comply-with-trump-orders-creates-small-business-program"
+     }
+    },
+    {
+     "who": "Macy Hill",
+     "text": "Called it a question of paying for basic services, not politics.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Aug. 2025",
+      "url": "https://www.keranews.org/government/2025-08-06/fort-worth-suspends-dei-initiatives-to-comply-with-trump-orders-creates-small-business-program"
+     }
+    },
+    {
+     "who": "Jeanette Martinez",
+     "text": "Said she was thinking of families living paycheck to paycheck who count on that help.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Aug. 2025",
+      "url": "https://www.keranews.org/government/2025-08-06/fort-worth-suspends-dei-initiatives-to-comply-with-trump-orders-creates-small-business-program"
+     }
+    },
+    {
+     "who": "Nettles",
+     "text": "Said voting yes would go against his morals, and that the city could sue or raise taxes instead.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Aug. 2025",
+      "url": "https://www.keranews.org/government/2025-08-06/fort-worth-suspends-dei-initiatives-to-comply-with-trump-orders-creates-small-business-program"
+     }
+    },
+    {
+     "who": "Peoples",
+     "text": "Said she was standing up to federal overreach.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Aug. 2025",
+      "url": "https://www.keranews.org/government/2025-08-06/fort-worth-suspends-dei-initiatives-to-comply-with-trump-orders-creates-small-business-program"
+     }
+    }
+   ],
+   "short": "Suspending diversity programs",
+   "instrument": "Resolution",
+   "number": "25-5258",
+   "didNot": null,
+   "next": "The same night, council created a program that gives small businesses an edge on city contracts.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-08-05-smallbiz",
+   "city": "Fort Worth",
+   "date": "2025-08-05",
+   "title": "Create a small business program",
+   "description": "Creates a program that gives small businesses an edge in winning city contracts. It replaces help for minority-owned and women-owned businesses that council had just suspended.",
+   "outcome": "Created the program.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Aug. 5, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/8/1594_M_CITY_COUNCIL_25-08-05_Meeting_Minutes.pdf"
+    },
+    {
+     "label": "KERA and Fort Worth Report, Aug. 2025",
+     "url": "https://www.keranews.org/government/2025-08-06/fort-worth-suspends-dei-initiatives-to-comply-with-trump-orders-creates-small-business-program"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [
+    {
+     "who": "Mia Hall",
+     "text": "Voted yes, and wants the city to keep checking how it compares with the old program.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Aug. 2025",
+      "url": "https://www.keranews.org/government/2025-08-06/fort-worth-suspends-dei-initiatives-to-comply-with-trump-orders-creates-small-business-program"
+     }
+    }
+   ],
+   "short": "Small business program",
+   "instrument": "Ordinance",
+   "number": "25-5258",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-09-16-budget26",
+   "city": "Fort Worth",
+   "date": "2025-09-16",
+   "title": "Pass the 2026 budget and tax rate",
+   "description": "Sets the city budget for the year starting October 2025. The property tax rate dropped slightly, to 67 cents for every $100 a property is worth. Some city fees went up.",
+   "outcome": "Passed the budget and the tax rate.",
+   "note": "Council took three votes: the tax rate, the budget, and a required vote on raising more property tax money overall. All three were 10–1.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "yes",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Sept. 16, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/9/1597_M_CITY_COUNCIL_25-09-16_Meeting_Minutes.pdf"
+    },
+    {
+     "label": "KERA and Fort Worth Report, Sept. 2025",
+     "url": "https://www.keranews.org/government/2025-09-17/fort-worth-council-cuts-tax-rate-increases-service-fees-for-homeowners-in-2026-budget"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2026 budget",
+   "instrument": "Ordinance",
+   "number": "25-5445, 25-5441 and 25-5446",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-09-30-meetings26",
+   "city": "Fort Worth",
+   "date": "2025-09-30",
+   "title": "Hold fewer public comment meetings",
+   "description": "Sets the 2026 meeting schedule. It cut the meetings where people can speak on any topic from 15 to 10 a year.",
+   "outcome": "Adopted the schedule.",
+   "note": "A version that added public comment to daytime meetings failed 4–7, with the same people on each side.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "no",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "no",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Sept. 30, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/9/1600_M_CITY_COUNCIL_25-09-30_Meeting_Minutes.pdf"
+    },
+    {
+     "label": "KERA and Fort Worth Report, Oct. 2025",
+     "url": "https://www.keranews.org/government/2025-10-03/fort-worth-reduces-how-often-residents-can-bring-concerns-to-council-in-public-comments"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [
+    {
+     "who": "Crain",
+     "text": "Said people can already reach him easily, and those nights could go to neighborhood meetings.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Oct. 2025",
+      "url": "https://www.keranews.org/government/2025-10-03/fort-worth-reduces-how-often-residents-can-bring-concerns-to-council-in-public-comments"
+     }
+    },
+    {
+     "who": "Lauersdorf",
+     "text": "Said there is no back-and-forth at public comment, and he would rather meet people one on one.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Oct. 2025",
+      "url": "https://www.keranews.org/government/2025-10-03/fort-worth-reduces-how-often-residents-can-bring-concerns-to-council-in-public-comments"
+     }
+    },
+    {
+     "who": "Mia Hall",
+     "text": "Said one night a month would clash with county and school board meetings.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Oct. 2025",
+      "url": "https://www.keranews.org/government/2025-10-03/fort-worth-reduces-how-often-residents-can-bring-concerns-to-council-in-public-comments"
+     }
+    },
+    {
+     "who": "Nettles",
+     "text": "Said it helps to hear in public from people in other districts.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Oct. 2025",
+      "url": "https://www.keranews.org/government/2025-10-03/fort-worth-reduces-how-often-residents-can-bring-concerns-to-council-in-public-comments"
+     }
+    }
+   ],
+   "short": "2026 meeting schedule",
+   "instrument": "Resolution",
+   "number": "25-5420",
+   "didNot": null,
+   "next": "After complaints, council voted 11–0 in January 2026 to let people speak on any topic at 20 meetings a year.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-09-30-appraisalpicks",
+   "city": "Fort Worth",
+   "date": "2025-09-30",
+   "title": "Nominate people for the county appraisal board",
+   "description": "Names the city’s picks for the Tarrant Appraisal District board. That office sets the property values that taxes are based on.",
+   "outcome": "Approved the nominees.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Sept. 30, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/9/1600_M_CITY_COUNCIL_25-09-30_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Appraisal board nominees",
+   "instrument": "Resolution",
+   "number": "25-5458",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-10-21-consent",
+   "city": "Fort Worth",
+   "date": "2025-10-21",
+   "title": "Pass the routine items in one vote",
+   "description": "Approves the consent agenda, a list of routine items that council passes together without discussing each one.",
+   "outcome": "Approved the list.",
+   "note": "The minutes do not say why Peoples voted no.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Oct. 21, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/10/1603_M_CITY_COUNCIL_25-10-21_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Routine items, October 21",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-10-21-westside",
+   "city": "Fort Worth",
+   "date": "2025-10-21",
+   "title": "Rename part of White Settlement Road",
+   "description": "Renames about a mile of White Settlement Road, from University Drive to North Henderson Street, as Westside Drive. A large development called Westside Village is planned there.",
+   "outcome": "Approved the new name.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "no",
+    "Peoples": "yes",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Oct. 21, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/10/1603_M_CITY_COUNCIL_25-10-21_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Westside Drive",
+   "instrument": "Ordinance",
+   "number": "M&C 25-0986",
+   "didNot": "The rest of White Settlement Road keeps its name.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "fw-2025-11-04-appraisalvotes",
+   "city": "Fort Worth",
+   "date": "2025-11-04",
+   "title": "Cast the city’s votes for the appraisal board",
+   "description": "Each local government gets a share of votes for the Tarrant Appraisal District board. This gave all of Fort Worth’s, counted at 281, to one candidate.",
+   "outcome": "Cast the votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Nov. 4, 2025",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2025/11/1614_M_CITY_COUNCIL_25-11-04_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Appraisal board votes",
+   "instrument": "Resolution",
+   "number": "25-5518",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "recused"
+    }
+   ]
+  },
+  {
+   "id": "fw-2026-02-10-housing4and7",
+   "city": "Fort Worth",
+   "date": "2026-02-10",
+   "title": "Turn down housing support in Districts 4 and 7",
+   "description": "Developers seeking state tax credits for affordable housing asked the city for support. Council voted separately on the projects in Districts 4 and 7. These votes were on saying no.",
+   "outcome": "Turned down support for the projects in both districts.",
+   "note": "The two districts were voted on one at a time, with the same result: 8–3.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "no",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Feb. 10, 2026",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2026/2/1623_M_CITY_COUNCIL_26-02-10_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "2026 housing support, Districts 4 and 7",
+   "instrument": "Motion",
+   "number": "M&C 26-0118",
+   "didNot": null,
+   "next": "The same night, everyone voted to support the projects in Districts 2, 3, 5, 6 and 8.",
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2026-03-10-substation",
+   "city": "Fort Worth",
+   "date": "2026-03-10",
+   "title": "Allow an electric substation on Parker Henderson Road",
+   "description": "Lets Oncor build an electric substation on 5.3 acres at 5621 Parker Henderson Road.",
+   "outcome": "Approved it for a substation only.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "absent",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "no",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "yes",
+    "Jamieson": "before",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, March 10, 2026",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2026/3/1633_M_CITY_COUNCIL_26-03-10_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Parker Henderson substation",
+   "instrument": "Rezoning",
+   "number": "ZC-26-002",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "former": [
+    {
+     "name": "Alan Blaylock",
+     "seat": "District 10",
+     "holds": "Jamieson",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "fw-2026-06-09-carwash",
+   "city": "Fort Worth",
+   "date": "2026-06-09",
+   "title": "Allow a car wash on Altamesa Boulevard",
+   "description": "A permit for an automated car wash at 180 Altamesa Boulevard.",
+   "outcome": "Approved the permit, as the zoning commission had recommended.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "yes",
+    "Mia Hall": "no",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "yes",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, June 9, 2026",
+     "url": "https://fortworthgov.legistar1.com/fortworthgov/meetings/2026/6/1645_M_CITY_COUNCIL_26-06-09_Meeting_Minutes.pdf"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Altamesa car wash",
+   "instrument": "Conditional use permit",
+   "number": "ZC-26-048",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "fw-2026-06-23-dean1",
+   "city": "Fort Worth",
+   "date": "2026-06-23",
+   "title": "Pay more for Aaron Dean’s lawyer",
+   "description": "Raises the limit from $100,000 to $200,000 for a lawyer representing Aaron Dean. He is the former Fort Worth officer convicted of manslaughter for killing Atatiana Jefferson in her home.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "absent",
+    "Peoples": "no",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "yes",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, June 23, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/097c4dd4-9511-43b5-b149-962e58bd4c6a"
+    },
+    {
+     "label": "KERA, Aug. 2026",
+     "url": "https://www.keranews.org/news/2026-08-12/fort-worth-city-council-reapproves-increased-legal-fees-for-ex-police-officer-aaron-dean"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "Aaron Dean legal fees, first vote",
+   "instrument": "Motion",
+   "number": "M&C 26-0525",
+   "didNot": null,
+   "next": "Nettles later said he voted yes by mistake. Council took it up again in August.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "fw-2026-08-11-dean2",
+   "city": "Fort Worth",
+   "date": "2026-08-11",
+   "title": "Pay more for Aaron Dean’s lawyer, second vote",
+   "description": "The same increase council passed in June. Everyone agreed to vote on it again after Nettles said his first vote was a mistake.",
+   "outcome": "Approved the money again.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "no",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "no",
+    "Beck": "yes",
+    "Jamieson": "yes",
+    "Jeanette Martinez": "no"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Aug. 11, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/1b1ce55f-8841-48a6-9800-cef3828507ee"
+    },
+    {
+     "label": "KERA, Aug. 2026",
+     "url": "https://www.keranews.org/news/2026-08-12/fort-worth-city-council-reapproves-increased-legal-fees-for-ex-police-officer-aaron-dean"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [
+    {
+     "who": "Nettles",
+     "text": "Said state law makes the city pay, and that lawmakers should change it.",
+     "source": {
+      "label": "KERA, Aug. 2026",
+      "url": "https://www.keranews.org/news/2026-08-12/fort-worth-city-council-reapproves-increased-legal-fees-for-ex-police-officer-aaron-dean"
+     }
+    },
+    {
+     "who": "Jeanette Martinez",
+     "text": "Said she had thought hard about her June vote and her commitment to social justice.",
+     "source": {
+      "label": "KERA, Aug. 2026",
+      "url": "https://www.keranews.org/news/2026-08-12/fort-worth-city-council-reapproves-increased-legal-fees-for-ex-police-officer-aaron-dean"
+     }
+    }
+   ],
+   "short": "Aaron Dean legal fees, second vote",
+   "instrument": "Motion",
+   "number": "M&C 26-0525",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "fw-2026-08-11-dccommission",
+   "city": "Fort Worth",
+   "date": "2026-08-11",
+   "title": "Create a data center commission",
+   "description": "Creates a commission to study data centers and advise the city on rules for them. Council changed the plan so that two added seats go to community members with experience in the subject.",
+   "outcome": "Created the commission.",
+   "note": "Council voted 10–0 on one section by itself. Macy Hill recused herself from that part.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "yes",
+    "Mia Hall": "yes",
+    "Macy Hill": "no",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "yes",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Aug. 11, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/1b1ce55f-8841-48a6-9800-cef3828507ee"
+    }
+   ],
+   "topic": "Data centers",
+   "said": [],
+   "short": "Data center commission",
+   "instrument": "Resolution",
+   "number": "26-6071",
+   "didNot": "It did not set any new rules for data centers.",
+   "next": "The same night, council agreed with no one against to start the legal steps for a 90-day pause on new data centers.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "fw-2026-08-11-dcfiling",
+   "city": "Fort Worth",
+   "date": "2026-08-11",
+   "title": "Make data centers show their plans up front",
+   "description": "Sets what a company has to turn in when it applies to build a data center.",
+   "outcome": "Passed the rules.",
+   "note": "Macy Hill had moved to loosen some of the requirements. Council passed the original version instead.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "yes",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "no",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Aug. 11, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/1b1ce55f-8841-48a6-9800-cef3828507ee"
+    },
+    {
+     "label": "Community Impact, Aug. 2026",
+     "url": "https://communityimpact.com/keller-roanoke-northeast-fort-worth/government/fort-worth-city-council-approves-steps-to-start-moratorium-process-on-data-centers/"
+    }
+   ],
+   "topic": "Data centers",
+   "said": [],
+   "short": "Data center applications",
+   "instrument": "Ordinance",
+   "number": "26-6072",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "fw-2026-08-11-oneminute",
+   "city": "Fort Worth",
+   "date": "2026-08-11",
+   "title": "Cut public comments to one minute",
+   "description": "Gave each person one minute to speak during public comments that night.",
+   "outcome": "Set the limit for that meeting.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "no",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "no",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "yes",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Aug. 11, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/1b1ce55f-8841-48a6-9800-cef3828507ee"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "One-minute limit",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": "It did not change the limit for other meetings.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "fw-2026-08-25-blackmountain",
+   "city": "Fort Worth",
+   "date": "2026-08-25",
+   "title": "Approve a new plan for the Black Mountain data center",
+   "description": "A new site plan for 187 acres off Lon Stephenson Road. It allows an electric substation and buildings up to 70 feet tall, and keeps the data center at least 300 feet from homes.",
+   "outcome": "Approved the plan.",
+   "note": "Council voted twice, on the plan and then on the ordinance. Both were 7–4 with the same people on each side.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "no",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "no",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "no",
+    "Jamieson": "yes",
+    "Jeanette Martinez": "no"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Aug. 25, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/1af598de-f9db-4c1f-b45b-88d5449eda1d"
+    },
+    {
+     "label": "KERA and Fort Worth Report, Aug. 2026",
+     "url": "https://www.keranews.org/news/2026-08-26/fort-worth-oks-10b-data-center-site-plan-with-more-green-space-distance-from-homes"
+    }
+   ],
+   "topic": "Data centers",
+   "said": [
+    {
+     "who": "Mia Hall",
+     "text": "Said she backs a pause on data centers, but this one was already far along, so her goal was the plan that would disturb its neighbors the least.",
+     "source": {
+      "label": "KERA and Fort Worth Report, Aug. 2026",
+      "url": "https://www.keranews.org/news/2026-08-26/fort-worth-oks-10b-data-center-site-plan-with-more-green-space-distance-from-homes"
+     }
+    }
+   ],
+   "short": "Black Mountain data center",
+   "instrument": "Ordinance",
+   "number": "ZC-26-041",
+   "didNot": "It did not decide whether a data center can go there. Earlier votes had already allowed that.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "fw-2026-09-15-fees27",
+   "city": "Fort Worth",
+   "date": "2026-09-15",
+   "title": "Set city fees for 2027",
+   "description": "Sets what the city charges for its services in 2027. Council added free entry to the Nature Center for military veterans.",
+   "outcome": "Passed the fees.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "no",
+    "Lauersdorf": "yes",
+    "Peoples": "yes",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "yes",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Sept. 15, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/991e62d5-3483-475d-a9ed-a0f6431548e0"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [],
+   "short": "2027 city fees",
+   "instrument": "Ordinance",
+   "number": "26-6087",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "fw-2026-09-15-taxrate27",
+   "city": "Fort Worth",
+   "date": "2026-09-15",
+   "title": "Raise the property tax rate",
+   "description": "Sets the 2027 property tax rate at 70.565 cents for every $100 a property is worth, up from 67 cents.",
+   "outcome": "Raised the rate.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "no",
+    "Lauersdorf": "no",
+    "Peoples": "yes",
+    "Mia Hall": "yes",
+    "Macy Hill": "no",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "no",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Sept. 15, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/991e62d5-3483-475d-a9ed-a0f6431548e0"
+    },
+    {
+     "label": "Community Impact, Sept. 2026",
+     "url": "https://communityimpact.com/keller-roanoke-northeast-fort-worth/government/fort-worth-officials-pass-4-35b-budget-approve-property-tax-rate-increase/"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Lauersdorf",
+     "text": "Said the people he heard from did not support raising the rate.",
+     "source": {
+      "label": "Community Impact, Sept. 2026",
+      "url": "https://communityimpact.com/keller-roanoke-northeast-fort-worth/government/fort-worth-officials-pass-4-35b-budget-approve-property-tax-rate-increase/"
+     }
+    }
+   ],
+   "short": "2027 tax rate",
+   "instrument": "Ordinance",
+   "number": "26-6096",
+   "didNot": "It does not mean every bill goes up. The average homeowner’s bill was expected to drop about $8, because home values fell.",
+   "next": "Everyone voted for the $4.35 billion budget that night.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "fw-2026-09-15-revenue27",
+   "city": "Fort Worth",
+   "date": "2026-09-15",
+   "title": "Sign off on collecting more property tax",
+   "description": "State law asks for a separate vote when a budget brings in more property tax money than the year before. This is that vote.",
+   "outcome": "Passed it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "yes",
+    "Peoples": "yes",
+    "Mia Hall": "yes",
+    "Macy Hill": "no",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "no",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Sept. 15, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/991e62d5-3483-475d-a9ed-a0f6431548e0"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2027 property tax money",
+   "instrument": "Resolution",
+   "number": "26-6089",
+   "didNot": "It did not change the tax rate. That was a separate vote.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "fw-2026-09-15-nlc",
+   "city": "Fort Worth",
+   "date": "2026-09-15",
+   "title": "Back Peoples for a national cities board",
+   "description": "Supports Deborah Peoples’s bid for a role with the National League of Cities, a group that speaks for city governments.",
+   "outcome": "Backed her.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Parker": "yes",
+    "Flores": "yes",
+    "Crain": "yes",
+    "Lauersdorf": "no",
+    "Peoples": "yes",
+    "Mia Hall": "yes",
+    "Macy Hill": "yes",
+    "Nettles": "yes",
+    "Beck": "yes",
+    "Jamieson": "yes",
+    "Jeanette Martinez": "yes"
+   },
+   "sources": [
+    {
+     "label": "Fort Worth council minutes, Sept. 15, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/991e62d5-3483-475d-a9ed-a0f6431548e0"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "National League of Cities seat",
+   "instrument": "Resolution",
+   "number": "26-6101",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
   }
  ]
 }

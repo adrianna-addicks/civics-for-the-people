@@ -5,13 +5,14 @@ import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
 import { CITIES, cityClass, slug, type City } from '../lib/council'
 import { usePlace } from '../lib/place'
-import { ATX2, ATX5, CHARTERS, CHIEFS, CODE, DIFFER, DIFFER_SOURCES, erasOf, EVERYONE, HOUSTON, HOUSTON_SOURCES, MAYOR_SOURCES, SHELVED, STAFF, isTimed, TIMED, VALLEY, VALLEY_SOURCES, WEST, WEST_SOURCES, type Timed } from '../lib/power'
+import { ATX2, ATX5, CHARTERS, CHIEFS, CODE, DIFFER, DIFFER_SOURCES, erasOf, EVERYONE, FORT_WORTH, FORT_WORTH_SOURCES, HOUSTON, HOUSTON_SOURCES, MAYOR_SOURCES, SHELVED, STAFF, isTimed, TIMED, VALLEY, VALLEY_SOURCES, WEST, WEST_SOURCES, type Timed } from '../lib/power'
 
 const DOORS = [
   { id: 'chain', name: 'Who’s in charge?', says: 'Voters, council, city manager' },
   { id: 'mayor', name: 'What can a mayor do?', says: 'And what they can’t' },
   { id: 'differ', name: 'San Antonio vs. Austin', says: 'Where the rules differ' },
   { id: 'houston', name: 'Houston', says: 'The mayor runs the city' },
+  { id: 'fort-worth', name: 'Fort Worth', says: 'No term limits, and no District 1' },
   { id: 'valley', name: 'McAllen and Brownsville', says: 'Where one mayor has a veto' },
   { id: 'west', name: 'Midland and Odessa', says: 'Same idea, seven votes instead of eleven' },
   { id: 'history', name: 'How council changed', says: 'From 1731 in San Antonio, 1839 in Austin' },
@@ -38,15 +39,15 @@ export default function Power() {
   const openAll = () => document.querySelectorAll<HTMLDetailsElement>('details.era').forEach((d) => { d.open = true })
   useEffect(() => { window.addEventListener('beforeprint', openAll); return () => window.removeEventListener('beforeprint', openAll) }, [])
   return (
-    <Layout title="Who runs the city?" path="/power" description="What the city charters of San Antonio, Austin, Houston, McAllen, Brownsville, Midland and Odessa say about who holds power, and how each council came to be." doors={DOORS} lead={<>Not the mayor alone. Council decides, and in most of these cities a city manager it hired carries it out. In Houston, the mayor does. If you want a rule changed, start with <Link href="/districts">your council member</Link>.</>}>
+    <Layout title="Who runs the city?" path="/power" description="What the city charters of San Antonio, Austin, Houston, Fort Worth, McAllen, Brownsville, Midland and Odessa say about who holds power, and how each council came to be." doors={DOORS} lead={<>Not the mayor alone. Council decides, and in most of these cities a city manager it hired carries it out. In Houston, the mayor does. If you want a rule changed, start with <Link href="/districts">your council member</Link>.</>}>
       <h1>Who runs the city?</h1>
       <p className="intro">Not the mayor alone. Council decides. In most of these cities, a city manager hired by council carries it out. In <a href="#houston">Houston</a>, the mayor does. If you want a rule changed, start with <Link href="/districts">your council member</Link>. Each member has one vote, and so does the mayor.</p>
       <p className="lede">These rules come from each city’s charter, which works like a constitution.</p>
-      <nav className="jump" aria-label="On this page"><a href="#chain">Who’s in charge</a><a href="#mayor">What a mayor can do</a><a href="#differ">San Antonio vs. Austin</a><a href="#houston">Houston</a><a href="#valley">McAllen and Brownsville</a><a href="#west">Midland and Odessa</a><a href="#history">History</a></nav>
+      <nav className="jump" aria-label="On this page"><a href="#chain">Who’s in charge</a><a href="#mayor">What a mayor can do</a><a href="#differ">San Antonio vs. Austin</a><a href="#houston">Houston</a><a href="#fort-worth">Fort Worth</a><a href="#valley">McAllen and Brownsville</a><a href="#west">Midland and Odessa</a><a href="#history">History</a></nav>
 
       <section aria-labelledby="chain">
         <h2 id="chain">Who’s in charge of whom</h2>
-        <p className="lede">This is the same in San Antonio and Austin. The others work much the same way with seven votes. See the rules for <a href="#valley">McAllen and Brownsville</a> and for <a href="#west">Midland and Odessa</a>. <a href="#houston">Houston is the exception</a>.</p>
+        <p className="lede">This is the same in San Antonio, Austin and <a href="#fort-worth">Fort Worth</a>. The others work much the same way with seven votes. See the rules for <a href="#valley">McAllen and Brownsville</a> and for <a href="#west">Midland and Odessa</a>. <a href="#houston">Houston is the exception</a>.</p>
         <ol className="chain">
           <li><h3>Voters</h3><p>Elect 10 council members, one per district, and a mayor citywide. Voters also have to approve any change to the charter. They can collect signatures to pass or undo many city laws, though not all. San Antonio leaves out taxes, spending and zoning, for example. They can also vote a member out early, called a recall. It starts with signatures from 10% of the voters that member represents.</p></li>
           <li className="has-seats"><h3>Council</h3><p>Eleven people with one vote each. The mayor is one of them. Six votes pass most things. An emergency law, which takes effect right away, needs eight. Council also picks a few officials itself, such as the city clerk and the auditor.</p>
@@ -105,6 +106,22 @@ export default function Power() {
         <Sources items={HOUSTON_SOURCES} />
       </section>
 
+      <section aria-labelledby="fort-worth">
+        <h2 id="fort-worth">Fort Worth</h2>
+        <p className="lede">Fort Worth works a lot like San Antonio: 11 votes, and a city manager council hired. The big difference is time. Everyone is up for election every two years, and there is no limit on how long someone can serve.</p>
+        <table className="differ one" role="table">
+          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th><th scope="col" role="columnheader" className="city-ftw"><CityName city="Fort Worth" /></th></tr></thead>
+          {FORT_WORTH.map((g) => (
+            <tbody role="rowgroup" key={g.group}>
+              <tr role="row" className="group"><th scope="rowgroup" role="rowheader" colSpan={2}>{g.group}</th></tr>
+              {g.rows.map(([q, a]) => <tr role="row" key={q}><th scope="row" role="rowheader">{q}</th><td role="cell" data-city="Fort Worth">{a}</td></tr>)}
+            </tbody>
+          ))}
+        </table>
+        <p className="lede">The mayor can lose. Council voted 6–4 to <Link href="/decisions/fw-2025-05-20-redistricting">oppose new county commissioner maps</Link> with Mayor Parker voting no.</p>
+        <Sources items={FORT_WORTH_SOURCES} />
+      </section>
+
       <section aria-labelledby="valley">
         <h2 id="valley">McAllen and Brownsville</h2>
         <p className="lede">Here, council is called the city commission, and its members are commissioners. Both cities have seven, counting the mayor. Both hire a city manager to run the city.</p>
@@ -152,7 +169,7 @@ export default function Power() {
 
       <section aria-labelledby="read">
         <h2 id="read">Read the charters yourself</h2>
-        <ul className="plain">{CITIES.map((c) => <li key={c}><a href={CHARTERS[c]}>{c}’s charter</a>{c === 'Midland' ? ', on the city’s website' : c === 'San Antonio' || c === 'Houston' || c === 'McAllen' ? ', in the city’s online code' : ', in the city’s online code. It doesn’t show the November 2026 changes yet'}</li>)}</ul>
+        <ul className="plain">{CITIES.map((c) => <li key={c}><a href={CHARTERS[c]}>{c}’s charter</a>{c === 'Midland' ? ', on the city’s website' : c === 'San Antonio' || c === 'Houston' || c === 'Fort Worth' || c === 'McAllen' ? ', in the city’s online code' : ', in the city’s online code. It doesn’t show the November 2026 changes yet'}</li>)}</ul>
       </section>
 
       <section aria-labelledby="gaps">
@@ -160,6 +177,7 @@ export default function Power() {
         <p>This is a summary of each charter, not the whole thing, and it is not legal advice. The San Antonio parts were checked against the current charter, Articles II to V, on December 27, 2026. What it says about Austin’s council and city manager was checked against Articles II and V that same day. The Austin parts on recalls and the city auditor come from the city’s 2023 copy, with the changes voters approved in 2026. A court stopped a charter vote planned for 2024, so nothing on that ballot took effect then.</p>
         <Sources items={[SHELVED]} />
         <p>The Houston part comes from Articles V, VI, VII and VII-a of the charter in the city’s online code, read on December 28, 2026.</p>
+        <p>The Fort Worth part comes from the city’s charter in its online code, which was current through September 29, 2026, and from council’s own rules. It was read on December 28, 2026.</p>
         <p>The McAllen and Brownsville parts come from each city’s charter in its online code, read on December 28, 2026. McAllen’s charter says little about the city manager, so that part comes from the city’s own website. Brownsville voters approved 15 charter changes in November 2026. The ones listed here come from the city’s official vote count, which is still a draft, and the online charter may not show them yet.</p>
         <p>The Midland and Odessa parts come from each city’s posted charter, read on December 28, 2026. Midland’s copy is marked revised in 1996, so later changes could be missing. For Odessa, the changes voters approved in November 2026 come from the city’s own ballot summary and official vote count.</p>
         <p>The timelines cover the big turning points, not every election. For San Antonio’s years under Spain, the 1772 and 1790 stories come from a local historian’s reading of the original letters.</p>

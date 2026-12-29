@@ -27,7 +27,7 @@ for (const vote of data.votes) {
 
 // Every decision named on the Patterns page has to exist, in the right city.
 const links = readFileSync(new URL('../src/lib/links-between.ts', import.meta.url), 'utf8')
-for (const [id] of links.matchAll(/\b(sa|au|hou|mc|bv|mi|od)-\d{4}-\d\d-\d\d-[a-z0-9-]+/g)) if (!data.votes.some((v) => v.id === id)) errors.push(`links-between.ts: no vote ${id}`)
+for (const [id] of links.matchAll(/\b(sa|au|hou|fw|mc|bv|mi|od)-\d{4}-\d\d-\d\d-[a-z0-9-]+/g)) if (!data.votes.some((v) => v.id === id)) errors.push(`links-between.ts: no vote ${id}`)
 
 if (errors.length) {
   console.error(errors.join('\n'))

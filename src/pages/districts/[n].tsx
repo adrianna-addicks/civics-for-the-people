@@ -6,7 +6,7 @@ import { Layout } from '../../components/Layout'
 import { MemberPicker } from '../../components/MemberPicker'
 import { MemberVote } from '../../components/MemberVote'
 import { Takeaways } from '../../components/Takeaways'
-import { byCity, CITIES, councilPath, districtCount, cityClass, districtName, districtNumber, districtPath, fullName, meetings, membersOf, seatVote, slug, type City } from '../../lib/council'
+import { byCity, CITIES, councilPath, districtCount, cityClass, districtName, districtNumber, firstDistrict, districtPath, fullName, meetings, membersOf, seatVote, slug, type City } from '../../lib/council'
 import { MAPS } from '../../lib/districts'
 import { LOOKUP } from '../../lib/links'
 
@@ -26,7 +26,7 @@ export default function District({ city, n }: { city: City; n: number }) {
           <CopyLink path={districtPath(city, n)} label={`Copy a link to District ${name}`} />
         </div>
         <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="img" aria-label={`District ${name} on the ${city} map`}>
-          {districts.map((d, i) => <path key={i} className={i + 1 === n ? 'here' : undefined} d={d.shape} />)}
+          {districts.map((d, i) => <path key={i} className={i + firstDistrict(city) === n ? 'here' : undefined} d={d.shape} />)}
         </svg>
       </div>
 
@@ -55,7 +55,7 @@ export default function District({ city, n }: { city: City; n: number }) {
   )
 }
 
-export const getStaticPaths: GetStaticPaths = () => ({ paths: CITIES.flatMap((c) => Array.from({ length: districtCount(c) }, (_, i) => ({ params: { n: districtPath(c, i + 1).split('/')[2] } }))), fallback: false })
+export const getStaticPaths: GetStaticPaths = () => ({ paths: CITIES.flatMap((c) => Array.from({ length: districtCount(c) }, (_, i) => ({ params: { n: districtPath(c, i + firstDistrict(c)).split('/')[2] } }))), fallback: false })
 export const getStaticProps: GetStaticProps = ({ params }) => {
   const at = String(params!.n), city = CITIES.find((c) => at.startsWith(`${slug(c)}-`)) ?? 'San Antonio'
   const last = at.split('-').pop()!

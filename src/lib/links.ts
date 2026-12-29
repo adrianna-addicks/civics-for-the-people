@@ -4,6 +4,7 @@ import type { City } from './council'
 export const LOOKUP: Record<City, string> = {
   'San Antonio': 'https://gis.sanantonio.gov/mycouncilmember/default.html',
   Houston: 'https://www.houstontx.gov/council/whoismycm.html',
+  'Fort Worth': 'https://www.fortworthtexas.gov/government/districts',
   McAllen: 'https://mcallen.net/departments/commission',
   Brownsville: 'https://www.brownsvilletx.gov/',
   Midland: 'https://experience.arcgis.com/experience/51f9828625bf4824860ac33fc1186665',

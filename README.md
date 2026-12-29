@@ -1,6 +1,6 @@
 # Civics for the People
 
-How city councils in San Antonio, Austin, Houston, McAllen, Brownsville, Midland and Odessa vote, who votes together, and whether one decision backs up, clashes with or was chosen instead of another.
+How city councils in San Antonio, Austin, Houston, Fort Worth, McAllen, Brownsville, Midland and Odessa vote, who votes together, and whether one decision backs up, clashes with or was chosen instead of another.
 
 Live site: https://www.civicsforthepeople.org
 

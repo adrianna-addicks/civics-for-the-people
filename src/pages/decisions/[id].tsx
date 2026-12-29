@@ -20,6 +20,7 @@ const KIND: Record<string, string> = {
   Ordinance: 'An ordinance is a local law or a formal approval, such as a budget or a purchase.',
   Variance: 'A variance is permission to skip a city rule in one case.',
   'Conditional use permit': 'This kind of permit allows something the zoning does not, with conditions.',
+  'Site plan': 'A site plan shows what can be built on a property and where.',
   Rezoning: 'Zoning decides what can be built or opened on a piece of land.',
   Censure: 'A censure is a formal reprimand. It does not remove anyone from office.',
 }

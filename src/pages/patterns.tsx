@@ -21,7 +21,7 @@ const DOORS = [
 
 export default function Patterns() {
   return (
-    <Layout title="How one vote leads to another" path="/patterns" image="/share-patterns.png" description="Which council decisions in San Antonio, Austin, Houston, McAllen, Brownsville, Midland and Odessa back each other up, clash, or were chosen over something else, and what each city did after the vote." doors={DOORS} lead="Some decisions back each other up. Some clash. See how they connect and what the city did next.">
+    <Layout title="How one vote leads to another" path="/patterns" image="/share-patterns.png" description="Which council decisions in San Antonio, Austin, Houston, Fort Worth, McAllen, Brownsville, Midland and Odessa back each other up, clash, or were chosen over something else, and what each city did after the vote." doors={DOORS} lead="Some decisions back each other up. Some clash. See how they connect and what the city did next.">
       <div className="band">
         <h1><span className="slab">How one vote leads to another</span></h1>
         <p className="intro">Some decisions back each other up. Some clash. See how they connect, what the city did next, and how San Antonio and Austin compare.</p>
@@ -64,12 +64,12 @@ export default function Patterns() {
             </ul>
           </div>
         ))}
-        <p className="note">Houston, McAllen, Brownsville, Midland and Odessa follow-ups have not been checked yet. “Not on file” means nothing was found yet. It does not mean the city did nothing.</p>
+        <p className="note">Houston, Fort Worth, McAllen, Brownsville, Midland and Odessa follow-ups have not been checked yet. “Not on file” means nothing was found yet. It does not mean the city did nothing.</p>
       </section>
 
       <section aria-labelledby="agenda">
         <h2 id="agenda">Can they go around the mayor?</h2>
-        <p className="lede">Yes, in San Antonio, Austin, Houston and Brownsville. McAllen’s charter does not say. Midland’s and Odessa’s rules have not been checked yet. If the mayor has not put something on the agenda, council members have a way to do it themselves.</p>
+        <p className="lede">Yes, in San Antonio, Austin, Houston, Fort Worth and Brownsville. McAllen’s charter does not say. Midland’s and Odessa’s rules have not been checked yet. If the mayor has not put something on the agenda, council members have a way to do it themselves.</p>
         <div className="two">
           {AGENDA.map((a) => (
             <div key={a.city} className="panel agenda">

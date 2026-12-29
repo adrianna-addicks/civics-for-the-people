@@ -4,6 +4,9 @@ import type { City, Source } from './council'
 export interface Term { before: string; since: string; term: string; ends: string; left: string; note: string; unsure?: boolean; sources: Source[] }
 const s = (label: string, url: string): Source => ({ label, url })
 
+const FWCH = s('Fort Worth charter, Chapter III', 'https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-78')
+const FWOFF = s('City of Fort Worth, elected officials', 'https://www.fortworthtexas.gov/government/elected-officials')
+const FWJOBS = s('Fort Worth Report, June 2023', 'https://fortworthreport.org/2023/06/27/outside-employment-poses-ethical-questions-for-city-council-how-will-fort-worths-mayor-navigate-her-big-new-job/')
 const MCAL = s('City of McAllen, list of elected officials', "https://mcallen.net/docs/default-source/city-secretary/reports/current-elected-official's-list--on-web.pdf?sfvrsn=8")
 const MCAC = s('McAllen charter, Article 3, Section 9', 'https://ecode360.com/43386347')
 const MC25 = s('The Monitor, Feb. 2025', 'https://myrgv.com/featured/2025/02/20/candidates-set-for-mcallen-municipal-election/')
@@ -79,6 +82,18 @@ export const TERMS: Record<string, Term> = {
   Salinas: { before: 'Trial attorney.', since: 'Jan. 2026', term: 'Finishing another member’s', ends: 'Jan. 2028', left: 'Unclear', unsure: true, note: 'It’s unclear if one more term is allowed or two. The charter counts a term if someone serves at least half of it. Salinas took office January 6, 2026, days after the halfway point.', sources: [houb('4'), s('Ballotpedia', 'https://ballotpedia.org/Alejandra_Salinas'), HOUC] },
   Alcorn: { ...hou2, before: 'Longtime City Hall staff member who worked on budgets and flood recovery.', sources: [houb('5'), HOU20, HOUC] },
 
+  Parker: { before: 'Chief of staff at Cook Children’s, a hospital system, a part-time job she held while mayor in 2023.', since: 'June 2021', term: 'Third', ends: 'May 2027', left: 'No limit', note: 'The job is on the ballot in May 2027. Fort Worth has no term limits.', sources: [FWJOBS, FWOFF, FWCH] },
+  Flores: { before: 'Engineer. Worked for Lockheed Martin and Raytheon.', since: '2017', term: 'Fifth', ends: 'May 2027', left: 'No limit', note: 'The seat is on the ballot in May 2027. Fort Worth has no term limits.', sources: [s('City of Fort Worth, Carlos Flores', 'https://www.fortworthtexas.gov/government/elected-officials/carlos-flores'), FWOFF, FWCH] },
+  Crain: { before: 'Real estate broker. Worked for a former mayor and two members of Congress.', since: '2021', term: 'Third', ends: 'May 2027', left: 'No limit', note: 'The seat is on the ballot in May 2027. Fort Worth has no term limits.', sources: [s('Fort Worth Business Press, 2021', 'https://fortworthbusiness.com/?p=109388'), FWOFF, FWCH] },
+  Lauersdorf: { before: 'Marine veteran. Owner of a real estate photography company.', since: 'May 2023', term: 'Second', ends: 'May 2027', left: 'No limit', note: 'The seat is on the ballot in May 2027. Fort Worth has no term limits.', sources: [FWJOBS, s('Fort Worth Inc., 2023', 'https://fortworthinc.com/news/two-new-members-take-their-seats-on-the-fort-worth-city-coun/'), FWOFF, FWCH] },
+  Peoples: { before: 'Retired AT&T executive.', since: 'May 2025', term: 'First', ends: 'May 2027', left: 'No limit', note: 'The seat is on the ballot in May 2027. Fort Worth has no term limits.', sources: [FWOFF, FWCH] },
+  'Mia Hall': { before: 'Runs strategic recruitment for Fort Worth ISD. Former teacher, principal and Crowley ISD school board member.', since: 'June 2025', term: 'First', ends: 'May 2027', left: 'No limit', note: 'The seat is on the ballot in May 2027. Fort Worth has no term limits.', sources: [s('City of Fort Worth, Mia Hall', 'https://www.fortworthtexas.gov/government/elected-officials/mia-hall'), FWOFF, FWCH] },
+  'Macy Hill': { before: 'Ran an advising business for charities and donors.', since: 'May 2023', term: 'Second', ends: 'May 2027', left: 'No limit', note: 'The seat is on the ballot in May 2027. Fort Worth has no term limits.', sources: [FWJOBS, FWOFF, FWCH] },
+  Nettles: { before: 'Pastor. Owner of an after-school child care center.', since: 'June 2021', term: 'Third', ends: 'May 2027', left: 'No limit', note: 'The seat is on the ballot in May 2027. Fort Worth has no term limits.', sources: [FWJOBS, FWOFF, FWCH] },
+  Beck: { before: 'Attorney and military veteran.', since: 'June 2021', term: 'Third', ends: 'May 2027', left: 'No limit', note: 'The seat is on the ballot in May 2027. Fort Worth has no term limits.', sources: [FWOFF, FWCH] },
+  Jamieson: { before: 'Business owner.', since: 'May 2026', term: 'Finishing another member’s', ends: 'May 2027', left: 'No limit', note: 'Won a special election for the seat Alan Blaylock left. It is on the ballot again in May 2027. Fort Worth has no term limits.', sources: [s('KERA, March 2026', 'https://www.keranews.org/elections-2026/2026-03-09/with-filing-closed-two-candidates-seek-fort-worth-city-council-district-10-seat'), FWOFF, FWCH] },
+  'Jeanette Martinez': { before: 'Executive administrator for a Tarrant County commissioner.', since: 'June 2023', term: 'Second', ends: 'May 2027', left: 'No limit', note: 'The seat is on the ballot in May 2027. Fort Worth has no term limits.', sources: [FWJOBS, FWOFF, FWCH] },
+
   Villalobos: { before: 'Attorney. City commissioner for three years before becoming mayor.', since: 'June 2021', term: 'Second', ends: 'May 2029', left: '1', note: 'Can run for one more four-year term. Time as a commissioner does not count toward the limit for mayor.', sources: [s('McAllen Chamber of Commerce, 2021', 'https://mcallenchamber.com/news/people-you-should-know-mayor-javier-villalobos-city-commissioner-district-1-tony-aguirre-city-commissioner-district-6-pepe-cabeza-de-vaca/'), MCAL, MCAC] },
   Aguirre: { before: 'Business owner. Served about 27 years on the city’s public utility board.', since: '2021', term: 'Second', ends: 'May 2029', left: '1', note: 'Can run for one more four-year term.', sources: [s('McAllen Chamber of Commerce, 2021', 'https://mcallenchamber.com/news/people-you-should-know-mayor-javier-villalobos-city-commissioner-district-1-tony-aguirre-city-commissioner-district-6-pepe-cabeza-de-vaca/'), MC25, MCAL, MCAC] },
   Zamora: { before: 'Prosecutor for the Hidalgo County District Attorney for 23 years. Part owner of Zamora’s Restaurant.', since: '2017', term: 'Third', ends: 'May 2029', left: '0', note: 'In the third term, which is the limit for commissioners.', sources: [s('The Monitor, Jan. 2021', 'https://myrgv.com/local-news/2021/01/25/mcallen-district-2-commissioner-to-seek-reelection/'), MCAL, MCAC] },
@@ -120,6 +135,10 @@ export const LIMITS: Record<City, { text: string; sources: Source[] }> = {
   'San Antonio': {
     text: 'Members can serve eight years. Terms used to be two years long. Voters made them four years in 2024, and terms already served still count. Time as mayor is counted separately. Council later moved the next election to November 2029, with the new term starting that December.',
     sources: [s('City charter, Section 20', 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH_ARTIIIMUEL'), s('Resolution 2025-12-18-0048R', 'https://webapp9.sanantonio.gov/FileNetArchive/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D/%7BA027EB9B-0000-C018-91BB-3CCD6A98BCA1%7D.pdf')],
+  },
+  'Fort Worth': {
+    text: 'There are no term limits. Every seat, the mayor’s included, is up for election every two years. The next election is in May 2027.',
+    sources: [FWCH],
   },
   McAllen: {
     text: 'Members can win three four-year terms. Time as a commissioner and time as mayor are counted separately. Finishing someone else’s term does not count.',

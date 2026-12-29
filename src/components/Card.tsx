@@ -1,11 +1,11 @@
 import Link from 'next/link'
-import { byCity, districtName, districtNumber, fullName, isAtLarge, slug, standIn, type Official, type Position } from '../lib/council'
+import { byCity, districtName, districtNumber, firstDistrict, fullName, isAtLarge, slug, standIn, type Official, type Position } from '../lib/council'
 import { MAPS } from '../lib/districts'
 
 /** The outline of one district, or of the whole city for a mayor, cropped to fill its frame. */
 function Shape({ member }: { member: Official }) {
   const n = districtNumber(member), all = MAPS[member.city].districts
-  const shapes = n ? [all[n - 1]] : all
+  const shapes = n ? [all[n - firstDistrict(member.city)]] : all
   const points = shapes.flatMap((s) => [...s.shape.matchAll(/(-?[\d.]+)[ ,](-?[\d.]+)/g)].map((p) => [Number(p[1]), Number(p[2])]))
   const xs = points.map((p) => p[0]), ys = points.map((p) => p[1])
   const x = Math.min(...xs), y = Math.min(...ys), w = Math.max(...xs) - x, h = Math.max(...ys) - y, pad = Math.max(w, h) * 0.04

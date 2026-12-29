@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { called, describe, formatDate, fullName, kindOf, result, seatVote, standIn, heldBy, isAtLarge, districtName, districtNumber, type Official, type Vote } from '../lib/council'
+import { called, describe, formatDate, fullName, kindOf, result, seatVote, standIn, heldBy, isAtLarge, districtName, districtNumber, firstDistrict, type Official, type Vote } from '../lib/council'
 import { MAPS } from '../lib/districts'
 import { LOOKUP } from '../lib/links'
 import { useShorter } from './Shorter'
@@ -17,7 +17,8 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
   const vote = votes.find((v) => v.id === id) ?? votes[0]
   const mayor = members.find((m) => m.seat === 'Mayor')!
   const citywide = members.filter((m) => m === mayor || isAtLarge(m))
-  const districts = shapes.map((d, i) => ({ ...d, number: i + 1, member: members.find((m) => districtNumber(m) === i + 1)!, name: districtName(votes[0].city, i + 1) }))
+  const first = firstDistrict(votes[0].city)
+  const districts = shapes.map((d, i) => ({ ...d, number: i + first, member: members.find((m) => districtNumber(m) === i + first)!, name: districtName(votes[0].city, i + first) }))
 
   return (
     <section aria-labelledby="where">
