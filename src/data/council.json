@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28",
+ "asOf": "2026-12-29",
  "officials": [
   {
    "id": "Jones",
@@ -1529,9 +1529,20 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "In 2026, council kept its $104 million commitment and did not take up a smaller plan. That pays for the supports. More than $600 million for the decks themselves has not been found.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "Community Impact, 2026",
+     "url": "https://communityimpact.com/east-austin/transportation/austin-will-commit-104m-to-support-future-i-35-decks-council-declines-scaled-down-alternative/"
+    },
+    {
+     "label": "KUT, March 25, 2026",
+     "url": "https://www.kut.org/transportation/2026-03-25/austin-tx-cap-and-stitch-costs-i35-expansion-parks"
+    }
+   ]
   },
   {
    "id": "au-2025-05-22-caps",
@@ -1573,9 +1584,20 @@
    "instrument": "Resolution",
    "number": "20250522-042",
    "didNot": "It did not pay for parks or buildings on top of the decks.",
-   "next": null,
+   "next": "In 2026, council kept its $104 million commitment and did not take up a smaller plan. That pays for the supports. More than $600 million for the decks themselves has not been found.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "Community Impact, 2026",
+     "url": "https://communityimpact.com/east-austin/transportation/austin-will-commit-104m-to-support-future-i-35-decks-council-declines-scaled-down-alternative/"
+    },
+    {
+     "label": "KUT, March 25, 2026",
+     "url": "https://www.kut.org/transportation/2026-03-25/austin-tx-cap-and-stitch-costs-i35-expansion-parks"
+    }
+   ]
   },
   {
    "id": "au-2025-05-22-capsbudget",
@@ -1617,9 +1639,20 @@
    "instrument": "Ordinance",
    "number": "20250522-043",
    "didNot": null,
-   "next": null,
+   "next": "In 2026, council kept its $104 million commitment and did not take up a smaller plan. That pays for the supports. More than $600 million for the decks themselves has not been found.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "Community Impact, 2026",
+     "url": "https://communityimpact.com/east-austin/transportation/austin-will-commit-104m-to-support-future-i-35-decks-council-declines-scaled-down-alternative/"
+    },
+    {
+     "label": "KUT, March 25, 2026",
+     "url": "https://www.kut.org/transportation/2026-03-25/austin-tx-cap-and-stitch-costs-i35-expansion-parks"
+    }
+   ]
   },
   {
    "id": "au-2025-05-22-plancap",
@@ -1749,9 +1782,20 @@
    "instrument": "Resolution",
    "number": "20250522-105",
    "didNot": null,
-   "next": null,
+   "next": "In 2026, council kept its $104 million commitment and did not take up a smaller plan. That pays for the supports. More than $600 million for the decks themselves has not been found.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "Community Impact, 2026",
+     "url": "https://communityimpact.com/east-austin/transportation/austin-will-commit-104m-to-support-future-i-35-decks-council-declines-scaled-down-alternative/"
+    },
+    {
+     "label": "KUT, March 25, 2026",
+     "url": "https://www.kut.org/transportation/2026-03-25/austin-tx-cap-and-stitch-costs-i35-expansion-parks"
+    }
+   ]
   },
   {
    "id": "au-2025-05-22-hartwait",
@@ -1925,9 +1969,20 @@
    "instrument": "Resolution",
    "number": "20250605-032",
    "didNot": null,
-   "next": null,
+   "next": "In 2026, council kept its $104 million commitment and did not take up a smaller plan. That pays for the supports. More than $600 million for the decks themselves has not been found.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "Community Impact, 2026",
+     "url": "https://communityimpact.com/east-austin/transportation/austin-will-commit-104m-to-support-future-i-35-decks-council-declines-scaled-down-alternative/"
+    },
+    {
+     "label": "KUT, March 25, 2026",
+     "url": "https://www.kut.org/transportation/2026-03-25/austin-tx-cap-and-stitch-costs-i35-expansion-parks"
+    }
+   ]
   },
   {
    "id": "au-2025-06-05-eastave",
@@ -2189,9 +2244,20 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Voters turned down the tax increase behind this budget in November 2025, and council passed a smaller one that month. Whether this money stayed in is not on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Budget redone",
+   "nextSources": [
+    {
+     "label": "City of Austin, Nov. 20, 2025",
+     "url": "https://www.austintexas.gov/communications/news/austin-city-council-approves-amended-fiscal-year-2025-2026-budget"
+    },
+    {
+     "label": "The Bond Buyer, Nov. 2025",
+     "url": "https://www.bondbuyer.com/news/austin-city-council-oks-amended-fy-2026-budget"
+    }
+   ]
   },
   {
    "id": "au-2025-08-13-additions",
@@ -2233,9 +2299,20 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Voters turned down the tax increase behind this budget in November 2025, and council passed a smaller one that month. Whether this money stayed in is not on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Budget redone",
+   "nextSources": [
+    {
+     "label": "City of Austin, Nov. 20, 2025",
+     "url": "https://www.austintexas.gov/communications/news/austin-city-council-approves-amended-fiscal-year-2025-2026-budget"
+    },
+    {
+     "label": "The Bond Buyer, Nov. 2025",
+     "url": "https://www.bondbuyer.com/news/austin-city-council-oks-amended-fy-2026-budget"
+    }
+   ]
   },
   {
    "id": "au-2025-08-13-services",
@@ -2277,9 +2354,20 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Voters turned down the tax increase behind this budget in November 2025, and council passed a smaller one that month. Whether this money stayed in is not on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Budget redone",
+   "nextSources": [
+    {
+     "label": "City of Austin, Nov. 20, 2025",
+     "url": "https://www.austintexas.gov/communications/news/austin-city-council-approves-amended-fiscal-year-2025-2026-budget"
+    },
+    {
+     "label": "The Bond Buyer, Nov. 2025",
+     "url": "https://www.bondbuyer.com/news/austin-city-council-oks-amended-fy-2026-budget"
+    }
+   ]
   },
   {
    "id": "au-2025-08-13-advocacy",
@@ -2321,9 +2409,20 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Voters turned down the tax increase behind this budget in November 2025, and council passed a smaller one that month. Whether this money stayed in is not on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Budget redone",
+   "nextSources": [
+    {
+     "label": "City of Austin, Nov. 20, 2025",
+     "url": "https://www.austintexas.gov/communications/news/austin-city-council-approves-amended-fiscal-year-2025-2026-budget"
+    },
+    {
+     "label": "The Bond Buyer, Nov. 2025",
+     "url": "https://www.bondbuyer.com/news/austin-city-council-oks-amended-fy-2026-budget"
+    }
+   ]
   },
   {
    "id": "au-2025-08-13-prek",
@@ -2365,9 +2464,20 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Voters turned down the tax increase behind this budget in November 2025, and council passed a smaller one that month. Whether this money stayed in is not on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Budget redone",
+   "nextSources": [
+    {
+     "label": "City of Austin, Nov. 20, 2025",
+     "url": "https://www.austintexas.gov/communications/news/austin-city-council-approves-amended-fiscal-year-2025-2026-budget"
+    },
+    {
+     "label": "The Bond Buyer, Nov. 2025",
+     "url": "https://www.bondbuyer.com/news/austin-city-council-oks-amended-fy-2026-budget"
+    }
+   ]
   },
   {
    "id": "au-2025-08-13-lights",
@@ -2409,9 +2519,20 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Voters turned down the tax increase behind this budget in November 2025, and council passed a smaller one that month. Whether this money stayed in is not on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Budget redone",
+   "nextSources": [
+    {
+     "label": "City of Austin, Nov. 20, 2025",
+     "url": "https://www.austintexas.gov/communications/news/austin-city-council-approves-amended-fiscal-year-2025-2026-budget"
+    },
+    {
+     "label": "The Bond Buyer, Nov. 2025",
+     "url": "https://www.bondbuyer.com/news/austin-city-council-oks-amended-fy-2026-budget"
+    }
+   ]
   },
   {
    "id": "au-2025-08-13-energy",
@@ -2673,9 +2794,20 @@
    "instrument": "Resolution",
    "number": "20250813-023",
    "didNot": null,
-   "next": null,
+   "next": "Voters turned down the tax increase in November 2025. On November 20, council passed a smaller budget 11–0.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Voters said no",
+   "nextSources": [
+    {
+     "label": "City of Austin, Nov. 20, 2025",
+     "url": "https://www.austintexas.gov/communications/news/austin-city-council-approves-amended-fiscal-year-2025-2026-budget"
+    },
+    {
+     "label": "The Bond Buyer, Nov. 2025",
+     "url": "https://www.bondbuyer.com/news/austin-city-council-oks-amended-fy-2026-budget"
+    }
+   ]
   },
   {
    "id": "au-2025-08-28-logix",
@@ -3073,9 +3205,10 @@
    "instrument": "Motion to postpone",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Council passed the rules on November 6, 2025.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "au-2025-11-06-concessions"
   },
   {
    "id": "au-2025-10-23-rosewood",
@@ -4002,9 +4135,10 @@
    "instrument": "Motion",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Council approved the project the same day.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "au-2026-03-26-mlk"
   },
   {
    "id": "au-2026-03-26-mlk",
@@ -7001,9 +7135,20 @@
    "instrument": "Resolution",
    "number": "2025-061",
    "didNot": "It did not pay anything up front. Staff said the company has to meet its goals first.",
-   "next": null,
+   "next": "The center opened on December 18, 2025. Its indoor go-kart track opened in May 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Open",
+   "nextSources": [
+    {
+     "label": "Midland Times, Dec. 8, 2025",
+     "url": "https://midlandtimes.com/stories/676884177-cinergy-announces-date-for-midland-tall-city-entertainment-complex-opening"
+    },
+    {
+     "label": "Midland Times, May 12, 2026",
+     "url": "https://www.midlandtimes.com/cinergy-opens-adults-only-speedway-extreme-karting-track-in-midland/"
+    }
+   ]
   },
   {
    "id": "mi-2025-04-22-ports",
@@ -7081,9 +7226,16 @@
    "instrument": "Ordinance",
    "number": "10615",
    "didNot": "It was the first of two votes the city takes on most ordinances.",
-   "next": null,
+   "next": "It passed its final vote 6–0 on May 13, 2025.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Final vote passed",
+   "nextSources": [
+    {
+     "label": "Midland council minutes, May 13, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=882,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mi-2025-05-27-bigspring",
@@ -7543,9 +7695,16 @@
    "instrument": "Ordinance",
    "number": "10671",
    "didNot": "It was the first of two votes the city takes on most ordinances.",
-   "next": null,
+   "next": "It passed its final vote 7–0 on October 14, 2025.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Final vote passed",
+   "nextSources": [
+    {
+     "label": "Midland council minutes, Oct. 14, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=189,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mi-2025-10-28-gladiola",
@@ -7600,9 +7759,16 @@
    "instrument": "Ordinance",
    "number": "10685",
    "didNot": "It did not change the zoning. It was the first of two votes the city takes on most ordinances.",
-   "next": null,
+   "next": "It passed its final vote 6–0 on November 18, 2025.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Final vote passed",
+   "nextSources": [
+    {
+     "label": "Midland council minutes, Nov. 18, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3088,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mi-2026-01-13-meters",
@@ -7705,9 +7871,16 @@
    "instrument": "Motion to postpone",
    "number": "10709",
    "didNot": "It did not reject the rules. It delayed the final vote.",
-   "next": null,
+   "next": "A revised version came back to council on February 10, 2026, after feedback from council, staff and residents.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Came back",
+   "nextSources": [
+    {
+     "label": "Midland council minutes, Feb. 10, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3138,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mi-2026-01-13-drilling",
@@ -7979,9 +8152,16 @@
    "instrument": "Ordinance",
    "number": "10764",
    "didNot": "It was the first of two votes the city takes on most ordinances.",
-   "next": null,
+   "next": "On June 9, 2026, council voted 7–0 to put the main entrance on Mockingbird Lane and add stop signs. The minutes list no later vote.",
    "conflict": "The minutes record one vote, on a motion to add the conditions. They do not list a separate vote on the rezoning itself. This site counts that one vote.",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Changed",
+   "nextSources": [
+    {
+     "label": "Midland council minutes, June 9, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4359,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mi-2026-07-21-restroom",
@@ -8148,9 +8328,16 @@
    "instrument": "Ordinance",
    "number": "10812",
    "didNot": "It was the first of two votes the city takes on most ordinances.",
-   "next": null,
+   "next": "It passed its final vote 6–0 on October 27, 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Final vote passed",
+   "nextSources": [
+    {
+     "label": "Midland council minutes, Oct. 27, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6649,plainText=false)"
+    }
+   ]
   },
   {
    "id": "od-2024-11-26-severance",
@@ -10440,9 +10627,16 @@
    "instrument": "Ordinance",
    "number": "2026-05-07-0292",
    "didNot": "It did not approve later phases. Those have to come back to council. Up to $6 million is a limit, not an amount already paid.",
-   "next": null,
+   "next": "City staff said in June 2026 that a public website tracking costs, studies and construction should be ready in early 2027.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "Texas Public Radio, June 17, 2026",
+     "url": "https://www.tpr.org/text/government-politics/2026-06-17/san-antonio-inches-closer-to-buying-property-for-spurs-arena-as-it-prepares-to-talk-with-team-owners"
+    }
+   ]
   },
   {
    "id": "sa-2026-05-07-vouchers",
@@ -10549,9 +10743,20 @@
    "instrument": "Ordinance",
    "number": "2026-05-07-0291",
    "didNot": "It did not approve building anything.",
-   "next": null,
+   "next": "In June 2026, city staff said talks with the Spurs would wait until this and other studies were done. By late October the talks had started. No finished study is on file.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "San Antonio Report, June 2026",
+     "url": "https://sanantonioreport.org/san-antonio-update-spurs-arena-project-marvel/"
+    },
+    {
+     "label": "Texas Public Radio, Oct. 29, 2026",
+     "url": "https://www.tpr.org/economy-and-labor/2026-10-29/city-still-in-talks-with-the-spurs-over-new-downtown-arena-as-it-draws-up-plan-for-bigger-convention-center"
+    }
+   ]
   },
   {
    "id": "sa-2026-06-11-bondall",
@@ -10941,9 +11146,16 @@
    "instrument": "Resolution",
    "number": null,
    "didNot": "The committee advises. It does not decide.",
-   "next": null,
+   "next": "The committee has 33 seats. It is to meet once a month and report to council every six months, starting in December 2026. No report is on file.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "Focus on San Antonio, Aug. 2026",
+     "url": "https://focusonsanantonio.com/council-creates-project-marvel-advisory-panel-county-advances-coliseum-grounds-deal/"
+    }
+   ]
   },
   {
    "id": "sa-2026-08-06-marketing",
@@ -12041,9 +12253,20 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "The city sued the federal government in October 2026 to block the detention center. A federal judge put the case on hold on November 30, while federal officials study the project’s effect on the area.",
    "conflict": "The minutes say this passed 9 to 2, but the vote record lists 8 yes votes and marks Kaur absent. This site uses the listed names. It passed either way.",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextStatus": "Case on hold",
+   "nextSources": [
+    {
+     "label": "Texas Public Radio, Dec. 1, 2026",
+     "url": "https://www.kera.org/2026/12/01/federal-judge-puts-san-antonios-ice-detention-facility-lawsuit-on-hold/"
+    },
+    {
+     "label": "KSAT, Oct. 13, 2026",
+     "url": "https://www.ksat.com/news/local/2026/10/13/city-of-san-antonio-to-discuss-proposed-ice-detention-facility-on-east-side/"
+    }
+   ]
   },
   {
    "id": "sa-2026-10-08-utilities",
@@ -12353,9 +12576,20 @@
    "instrument": "Resolution",
    "number": "2026-10-15-0049R",
    "didNot": "It did not stop the detention center by itself. That is a federal project.",
-   "next": null,
+   "next": "The city sued the federal government in October 2026 to block the detention center. A federal judge put the case on hold on November 30, while federal officials study the project’s effect on the area.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextStatus": "Case on hold",
+   "nextSources": [
+    {
+     "label": "Texas Public Radio, Dec. 1, 2026",
+     "url": "https://www.kera.org/2026/12/01/federal-judge-puts-san-antonios-ice-detention-facility-lawsuit-on-hold/"
+    },
+    {
+     "label": "KSAT, Oct. 13, 2026",
+     "url": "https://www.ksat.com/news/local/2026/10/13/city-of-san-antonio-to-discuss-proposed-ice-detention-facility-on-east-side/"
+    }
+   ]
   },
   {
    "id": "sa-2026-10-15-tasers",
@@ -12680,9 +12914,15 @@
    "instrument": "Ordinance",
    "number": "2026-10-29-0638",
    "didNot": null,
-   "next": null,
+   "next": "No data center decided under these rules has been found yet.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextSources": [
+    {
+     "label": "Texas Public Radio, Oct. 29, 2026",
+     "url": "https://www.tpr.org/government-politics/2026-10-29/san-antonio-leaders-will-now-have-to-ok-every-new-data-center"
+    }
+   ]
   },
   {
    "id": "sa-2026-10-29-remove",
@@ -12890,9 +13130,15 @@
    "instrument": "Resolution",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "No new police report under this has been found yet.",
    "conflict": null,
-   "checked": null
+   "checked": null,
+   "nextSources": [
+    {
+     "label": "KSAT, Dec. 17, 2026",
+     "url": "https://www.ksat.com/news/local/2026/12/17/san-antonio-council-calls-to-abolish-ice-get-more-info-on-sapd-interactions-with-ice/"
+    }
+   ]
   },
   {
    "id": "sa-2026-12-17-abolish",
@@ -16783,7 +17029,7 @@
    "instrument": "Ordinance",
    "number": "2025-0570",
    "didNot": null,
-   "next": null,
+   "next": "Council approved the purchase the same day.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -16799,7 +17045,8 @@
      "holds": "Salinas",
      "vote": "yes"
     }
-   ]
+   ],
+   "nextVote": "hou-2025-06-25-vendor"
   },
   {
    "id": "hou-2025-06-25-vendor",
@@ -18438,7 +18685,7 @@
    "instrument": "Ordinance",
    "number": "2026-0335",
    "didNot": null,
-   "next": null,
+   "next": "The next day, the police department agreed to follow the changed ordinance. The governor had said the city would then get its $114 million back.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -18447,6 +18694,13 @@
      "seat": "District C",
      "holds": "Panzarella",
      "vote": "no"
+    }
+   ],
+   "nextStatus": "Money restored",
+   "nextSources": [
+    {
+     "label": "The Center Square, April 2026",
+     "url": "https://www.regionalmedianews.com/news/national/border/houston-officials-governor-reach-agreement-on-working-with-ice/"
     }
    ]
   },
@@ -18571,9 +18825,16 @@
    "instrument": "Ordinance",
    "number": "2026-0516",
    "didNot": "It planned spending. It does not show what was spent.",
-   "next": null,
+   "next": "The $5 trash fee began showing up on water bills in August 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Started",
+   "nextSources": [
+    {
+     "label": "City of Houston, fee questions and answers",
+     "url": "https://houstontx.gov/solidwaste/admnfee_faq08.html"
+    }
+   ]
   },
   {
    "id": "hou-2026-07-29-catalytic",
@@ -19664,7 +19925,7 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not set the cost or approve building it.",
-   "next": null,
+   "next": "In December 2024, the plan changed from replacing the old Trenton Road shelter to expanding a newer one in Edinburg. Work on that $6.1 million expansion began in September 2026. McAllen, Hidalgo County and private donors are paying for it.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -19679,6 +19940,17 @@
      "seat": "District 5",
      "holds": "Fallek",
      "vote": "no"
+    }
+   ],
+   "nextStatus": "Plan changed",
+   "nextSources": [
+    {
+     "label": "MyRGV, Dec. 3, 2024",
+     "url": "https://myrgv.com/publications/the-monitor/2024/12/03/palm-valley-mcallen-shift-focus-on-animal-shelter-renovation/"
+    },
+    {
+     "label": "KRGV, Sept. 9, 2026",
+     "url": "https://www.krgv.com/news/palm-valley-animal-society-breaks-ground-on-6-1m-facility-expansion-in-edinburg"
     }
    ]
   },
@@ -21493,9 +21765,20 @@
    "instrument": "Motion",
    "number": "064-26-EPMO-CP",
    "didNot": "It did not pay to restore the house.",
-   "next": null,
+   "next": "The house was moved to Linear Park on September 22, 2026. The restoration still has to be done.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "House moved",
+   "nextSources": [
+    {
+     "label": "BTX Today, the city’s news site",
+     "url": "https://btxtoday.com/historic-neale-house-relocated-to-linear-park/"
+    },
+    {
+     "label": "MyRGV, April 16, 2026",
+     "url": "https://myrgv.com/local-news/2026/04/16/now-or-never-brownsvilles-neale-house-rescue-coming-at-critical-juncture/"
+    }
+   ]
   },
   {
    "id": "bv-2026-04-07-neale3",
@@ -21550,9 +21833,20 @@
    "instrument": "Agreement",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "The house was moved to Linear Park on September 22, 2026. The restoration still has to be done.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "House moved",
+   "nextSources": [
+    {
+     "label": "BTX Today, the city’s news site",
+     "url": "https://btxtoday.com/historic-neale-house-relocated-to-linear-park/"
+    },
+    {
+     "label": "MyRGV, April 16, 2026",
+     "url": "https://myrgv.com/local-news/2026/04/16/now-or-never-brownsvilles-neale-house-rescue-coming-at-critical-juncture/"
+    }
+   ]
   },
   {
    "id": "bv-2026-04-07-taxi",
@@ -21615,9 +21909,16 @@
    "instrument": "Ordinance",
    "number": "2026-1788",
    "didNot": null,
-   "next": null,
+   "next": "It passed its final vote 6–0 on April 21, 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Final vote passed",
+   "nextSources": [
+    {
+     "label": "Brownsville commission minutes, April 21, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3470,plainText=false)"
+    }
+   ]
   },
   {
    "id": "bv-2026-04-21-robindale",
@@ -21784,9 +22085,16 @@
    "instrument": "Ordinance",
    "number": "2026-235.131",
    "didNot": null,
-   "next": null,
+   "next": "It passed its final vote 7–0 on November 17, 2026, along with other routine items.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Final vote passed",
+   "nextSources": [
+    {
+     "label": "Brownsville draft minutes, Nov. 17, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6471,plainText=false)"
+    }
+   ]
   },
   {
    "id": "bv-2026-11-03-quicklube",
@@ -21824,9 +22132,16 @@
    "instrument": "Ordinance",
    "number": "2026-235.132",
    "didNot": null,
-   "next": null,
+   "next": "It passed its final vote 7–0 on November 17, 2026, along with other routine items.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Final vote passed",
+   "nextSources": [
+    {
+     "label": "Brownsville draft minutes, Nov. 17, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6471,plainText=false)"
+    }
+   ]
   },
   {
    "id": "bv-2026-11-03-eventcenters",
@@ -21864,9 +22179,16 @@
    "instrument": "Ordinance",
    "number": "2026-235.133",
    "didNot": null,
-   "next": null,
+   "next": "It passed its final vote 7–0 on November 17, 2026, along with other routine items.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Final vote passed",
+   "nextSources": [
+    {
+     "label": "Brownsville draft minutes, Nov. 17, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6471,plainText=false)"
+    }
+   ]
   },
   {
    "id": "bv-2026-11-03-storage",
@@ -21875,7 +22197,7 @@
    "title": "Limit where self-storage can open",
    "description": "New zoning rules for self-storage. The city was worried about having too many in one area.",
    "outcome": "Approved the first of two votes.",
-   "note": "Brownsville’s charter takes four yes votes to pass a new law. The minutes say this first vote carried with three, and they do not explain why.",
+   "note": "Brownsville’s charter takes four yes votes to pass a new law. The minutes say this first vote carried with three, and they do not explain why. The final vote had seven.",
    "passed": true,
    "tally": {
     "yes": 3,
@@ -21904,9 +22226,16 @@
    "instrument": "Ordinance",
    "number": "2026-235.134",
    "didNot": null,
-   "next": null,
+   "next": "It passed its final vote 7–0 on November 17, 2026, along with other routine items.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Final vote passed",
+   "nextSources": [
+    {
+     "label": "Brownsville draft minutes, Nov. 17, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6471,plainText=false)"
+    }
+   ]
   },
   {
    "id": "bv-2026-11-17-carlton",
@@ -21961,9 +22290,16 @@
    "instrument": "Rezoning",
    "number": "235-2026-025",
    "didNot": null,
-   "next": null,
+   "next": "The final vote was on the December 1, 2026 agenda. The city has not posted the result.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Result not posted",
+   "nextSources": [
+    {
+     "label": "Brownsville agenda, Dec. 1, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6439,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mc-2024-02-12-lark",
@@ -22863,7 +23199,7 @@
    "instrument": "Site plan",
    "number": "SP-24-013",
    "didNot": null,
-   "next": null,
+   "next": "The church broke ground in May 2025 and expected to build in 15 to 18 months. Whether the shelter has opened is not on file.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -22884,6 +23220,13 @@
      "seat": "District 10",
      "holds": "Jamieson",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "Fort Worth Report, May 9, 2025",
+     "url": "https://fortworthreport.org/2025/05/09/mercy-culture-church-breaks-ground-on-shelter-for-human-trafficking-victims-with-plans-for-more/"
     }
    ]
   },
@@ -23212,7 +23555,7 @@
    "instrument": "Resolution",
    "number": "CP-333",
    "didNot": "It has no power over the county. It states a position.",
-   "next": null,
+   "next": "County commissioners passed the new map 3–2 on June 3, 2025. Lawsuits over it in federal and state court were dismissed later that year, so the map stayed in effect.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -23227,6 +23570,17 @@
      "seat": "District 10",
      "holds": "Jamieson",
      "vote": "no"
+    }
+   ],
+   "nextStatus": "County went ahead",
+   "nextSources": [
+    {
+     "label": "The Dallas Express, on Yahoo News, 2025",
+     "url": "https://www.yahoo.com/news/articles/tarrant-county-redistricting-lawsuits-dismissed-141554802.html"
+    },
+    {
+     "label": "KERA, Oct. 29, 2025",
+     "url": "https://www.kera.org/2025/10/29/federal-appeals-court-upholds-decision-allowing-tarrant-countys-redrawn-map-to-go-into-effect/"
     }
    ]
   },
@@ -23681,7 +24035,7 @@
    "instrument": "Resolution",
    "number": "25-5458",
    "didNot": null,
-   "next": null,
+   "next": "Council cast the city’s votes for the board in November 2025.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -23691,7 +24045,8 @@
      "holds": "Jamieson",
      "vote": "yes"
     }
-   ]
+   ],
+   "nextVote": "fw-2025-11-04-appraisalvotes"
   },
   {
    "id": "fw-2025-10-21-consent",
@@ -24198,9 +24553,10 @@
    "instrument": "Ordinance",
    "number": "26-6072",
    "didNot": null,
-   "next": null,
+   "next": "The same night, council created a commission to advise it on data center rules.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "fw-2026-08-11-dccommission"
   },
   {
    "id": "fw-2026-08-11-oneminute",
@@ -24748,9 +25104,10 @@
    "instrument": "Motion",
    "number": "Item 27",
    "didNot": "It did not set the rate. That vote came in September.",
-   "next": null,
+   "next": "Council set the rate three weeks later.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "dal-2025-09-17-6"
   },
   {
    "id": "dal-2025-09-10-z1",
@@ -25320,9 +25677,10 @@
    "instrument": "Motion",
    "number": "Item 74",
    "didNot": null,
-   "next": null,
+   "next": "The city kept buying land in Cadillac Heights in 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "dal-2026-06-24-cadillac"
   },
   {
    "id": "dal-2025-10-01-2",
@@ -26716,9 +27074,16 @@
    "instrument": "Agreement",
    "number": "Item 72 and 73",
    "didNot": null,
-   "next": null,
+   "next": "Demolition began on March 30, 2026. In June, the city manager said the new center would open in 2030 at the earliest, not 2029.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Delayed",
+   "nextSources": [
+    {
+     "label": "Dallas Morning News, June 2026",
+     "url": "https://www.dallasnews.com/news/politics/article/dallas-convention-center-delayed-2030-22309829.php"
+    }
+   ]
   },
   {
    "id": "dal-2026-03-04-1",
@@ -27744,9 +28109,10 @@
    "instrument": "Motion",
    "number": "Item 9",
    "didNot": null,
-   "next": null,
+   "next": "Two weeks later, council made the zone bigger.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "dal-2026-05-27-ph4"
   },
   {
    "id": "dal-2026-05-27-ph4",
@@ -28190,9 +28556,16 @@
    "instrument": "Resolution",
    "number": "Item 1",
    "didNot": "It did not commit the city to moving.",
-   "next": null,
+   "next": "The city manager was due to bring back options in August 2026 and missed that date. In November, one council member said she had promised them for December. No decision is on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Delayed",
+   "nextSources": [
+    {
+     "label": "Dallas Business Journal, Nov. 4, 2026",
+     "url": "https://www.bizjournals.com/dallas/news/2026/11/04/dallas-city-hall-options-expected-by-december.html"
+    }
+   ]
   },
   {
    "id": "dal-2026-06-17-2",
@@ -28242,9 +28615,16 @@
    "instrument": "Resolution",
    "number": "Item 2",
    "didNot": "It did not commit the city to moving 911.",
-   "next": null,
+   "next": "In November 2026, voters turned down a $443 million bond that included money to move the 911 center out of City Hall.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Voters said no",
+   "nextSources": [
+    {
+     "label": "Fox 4, Nov. 4, 2026",
+     "url": "https://www.fox4news.com/news/dallas-prop-a-public-safety-bond-election-results"
+    }
+   ]
   },
   {
    "id": "dal-2026-06-24-z18",
@@ -28606,9 +28986,10 @@
    "instrument": "Motion",
    "number": "Item 18",
    "didNot": null,
-   "next": null,
+   "next": "Council approved using the land in August 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "dal-2026-08-12-ph3"
   },
   {
    "id": "dal-2026-06-24-cadillac",
@@ -28658,9 +29039,10 @@
    "instrument": "Motion",
    "number": "Item 32 and 33",
    "didNot": null,
-   "next": null,
+   "next": "Council approved buying more homes and lots there in September 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "dal-2026-09-23-26"
   },
   {
    "id": "dal-2026-06-24-54",
@@ -28966,9 +29348,10 @@
    "instrument": "Motion to deny",
    "number": "Item 90",
    "didNot": null,
-   "next": null,
+   "next": "The same day, council told staff to look for other ways to use the viaducts.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "dal-2026-06-24-90b"
   },
   {
    "id": "dal-2026-06-24-90b",
@@ -29542,9 +29925,20 @@
    "instrument": "Agreement",
    "number": "Item 55",
    "didNot": null,
-   "next": null,
+   "next": "In November 2026, voters turned down a bond that included $82 million for this project. Work had already started. The city still has to find that money to finish it.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Short of money",
+   "nextSources": [
+    {
+     "label": "Yahoo News, Nov. 2026",
+     "url": "https://www.yahoo.com/news/politics/articles/keep-moving-forward-dallas-short-221852570.html"
+    },
+    {
+     "label": "Fox 4, Nov. 4, 2026",
+     "url": "https://www.fox4news.com/news/dallas-prop-a-public-safety-bond-election-results"
+    }
+   ]
   },
   {
    "id": "dal-2026-08-12-73",
@@ -29815,9 +30209,10 @@
    "instrument": "Motion",
    "number": "Item 33",
    "didNot": "It did not set the rate. That vote came in September.",
-   "next": null,
+   "next": "Council set the rate three weeks later, by one vote.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "dal-2026-09-16-taxrate"
   },
   {
    "id": "dal-2026-08-25-35",
@@ -29971,9 +30366,16 @@
    "instrument": "Resolution",
    "number": "Item 49",
    "didNot": null,
-   "next": null,
+   "next": "Voters turned down the $443 million bond on November 3, 2026. More than 56% voted against it.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Voters said no",
+   "nextSources": [
+    {
+     "label": "CBS Texas, Nov. 4, 2026",
+     "url": "https://www.cbsnews.com/texas/news/dallas-city-prop-a-public-safety-funding-vote-11-4-2026/"
+    }
+   ]
   },
   {
    "id": "dal-2026-08-25-collin",
@@ -30023,9 +30425,16 @@
    "instrument": "Resolution",
    "number": "Item 50 and 51",
    "didNot": null,
-   "next": null,
+   "next": "Voters turned down the $443 million bond on November 3, 2026. More than 56% voted against it.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Voters said no",
+   "nextSources": [
+    {
+     "label": "CBS Texas, Nov. 4, 2026",
+     "url": "https://www.cbsnews.com/texas/news/dallas-city-prop-a-public-safety-funding-vote-11-4-2026/"
+    }
+   ]
   },
   {
    "id": "dal-2026-08-25-52",
@@ -30075,9 +30484,16 @@
    "instrument": "Resolution",
    "number": "Item 52",
    "didNot": null,
-   "next": null,
+   "next": "Voters turned down the $443 million bond on November 3, 2026. More than 56% voted against it.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Voters said no",
+   "nextSources": [
+    {
+     "label": "CBS Texas, Nov. 4, 2026",
+     "url": "https://www.cbsnews.com/texas/news/dallas-city-prop-a-public-safety-funding-vote-11-4-2026/"
+    }
+   ]
   },
   {
    "id": "dal-2026-09-09-6",
@@ -31290,9 +31706,20 @@
    "instrument": "Agreement",
    "number": "Item 26",
    "didNot": null,
-   "next": null,
+   "next": "In November 2026, voters turned down a bond that included $82 million for this project. Work had already started. The city still has to find that money to finish it.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Short of money",
+   "nextSources": [
+    {
+     "label": "Yahoo News, Nov. 2026",
+     "url": "https://www.yahoo.com/news/politics/articles/keep-moving-forward-dallas-short-221852570.html"
+    },
+    {
+     "label": "Fox 4, Nov. 4, 2026",
+     "url": "https://www.fox4news.com/news/dallas-prop-a-public-safety-bond-election-results"
+    }
+   ]
   },
   {
    "id": "dal-2026-10-28-57",
@@ -31618,9 +32045,10 @@
    "instrument": "Resolution",
    "number": "Item 3",
    "didNot": null,
-   "next": null,
+   "next": "Council applied again in April 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2026-04-01-stonegarden26"
   },
   {
    "id": "ep-2025-03-18-gaddy",
@@ -32329,9 +32757,10 @@
    "instrument": "Motion",
    "number": "Item 29",
    "didNot": null,
-   "next": null,
+   "next": "Council dropped two more trail projects in January 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2026-01-20-twotrails"
   },
   {
    "id": "ep-2025-04-29-mountainriver",
@@ -32697,9 +33126,16 @@
    "instrument": "Resolution",
    "number": "Item 20",
    "didNot": null,
-   "next": null,
+   "next": "The money for the deck is not all lined up. Backers had an October 2026 deadline to raise local money. They are now working toward one in late 2027.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "El Paso Matters, Nov. 8, 2026",
+     "url": "https://elpasomatters.org/2026/11/08/el-paso-texas-deck-plaza-funding-interstate-10-legislature/"
+    }
+   ]
   },
   {
    "id": "ep-2025-06-10-avalos",
@@ -32789,9 +33225,16 @@
    "instrument": "Motion",
    "number": "Item EX5",
    "didNot": null,
-   "next": null,
+   "next": "The money for the deck is not all lined up. Backers had an October 2026 deadline to raise local money. They are now working toward one in late 2027.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "El Paso Matters, Nov. 8, 2026",
+     "url": "https://elpasomatters.org/2026/11/08/el-paso-texas-deck-plaza-funding-interstate-10-legislature/"
+    }
+   ]
   },
   {
    "id": "ep-2025-06-24-signals",
@@ -33956,9 +34399,10 @@
    "instrument": "Motion to postpone",
    "number": "Item 4",
    "didNot": null,
-   "next": null,
+   "next": "A week later, council ordered a review of how the city handles these liens.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2025-11-04-lienreview"
   },
   {
    "id": "ep-2025-10-28-roof",
@@ -34367,9 +34811,20 @@
    "instrument": "Agreement",
    "number": "Item EX2",
    "didNot": null,
-   "next": "The state approved an increase in February 2026: about 10% for small residential customers and 19% for large ones. The city then moved to appeal.",
+   "next": "The state approved an increase in February 2026: about 10% for small residential customers and 19% for large ones. The state then refused to hear the case again, and the city asked the courts to review it. No ruling is on file.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "In court",
+   "nextSources": [
+    {
+     "label": "KVIA, March 2, 2026",
+     "url": "https://kvia.com/news/top-stories/2026/03/02/city-council-votes-to-appeal-texas-gas-service-rate-case-decision/"
+    },
+    {
+     "label": "KFOX14/CBS4, March 30, 2026",
+     "url": "https://cbs4local.com/newsletter-daily/el-paso-city-council-denies-texas-gas-rate-hike-pauses-new-rates-for-45-days"
+    }
+   ]
   },
   {
    "id": "ep-2025-12-15-zoosuit",
@@ -35137,9 +35592,10 @@
    "instrument": "Motion to amend",
    "number": "Item 13",
    "didNot": null,
-   "next": null,
+   "next": "Council asked for the policy the same day and adopted it in July 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2026-02-17-dcframework"
   },
   {
    "id": "ep-2026-02-17-dcframework",
@@ -35463,9 +35919,16 @@
    "instrument": "Agreement",
    "number": "Item 25",
    "didNot": null,
-   "next": null,
+   "next": "The money for the deck is not all lined up. Backers had an October 2026 deadline to raise local money. They are now working toward one in late 2027.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "El Paso Matters, Nov. 8, 2026",
+     "url": "https://elpasomatters.org/2026/11/08/el-paso-texas-deck-plaza-funding-interstate-10-legislature/"
+    }
+   ]
   },
   {
    "id": "ep-2026-03-03-auditor",
@@ -35601,9 +36064,16 @@
    "instrument": "Resolution",
    "number": "Item 31",
    "didNot": null,
-   "next": null,
+   "next": "The money for the deck is not all lined up. Backers had an October 2026 deadline to raise local money. They are now working toward one in late 2027.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "El Paso Matters, Nov. 8, 2026",
+     "url": "https://elpasomatters.org/2026/11/08/el-paso-texas-deck-plaza-funding-interstate-10-legislature/"
+    }
+   ]
   },
   {
    "id": "ep-2026-04-01-grantadmin",
@@ -35902,9 +36372,16 @@
    "instrument": "Agreement",
    "number": "Item 32",
    "didNot": "It is not binding and does not spend any money.",
-   "next": null,
+   "next": "The money for the deck is not all lined up. Backers had an October 2026 deadline to raise local money. They are now working toward one in late 2027.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "El Paso Matters, Nov. 8, 2026",
+     "url": "https://elpasomatters.org/2026/11/08/el-paso-texas-deck-plaza-funding-interstate-10-legislature/"
+    }
+   ]
   },
   {
    "id": "ep-2026-04-27-evjoin",
@@ -36725,9 +37202,20 @@
    "instrument": "Motion to amend",
    "number": "Item 35",
    "didNot": null,
-   "next": "The full request passed the same day with no one against.",
+   "next": "The full request passed the same day with no one against. In November 2026, Meta pledged $53 million toward power bills and lower energy costs. As of December 1, the agreement itself was still not done.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not finished",
+   "nextSources": [
+    {
+     "label": "El Paso Matters, Nov. 24, 2026",
+     "url": "https://elpasomatters.org/2026/11/24/meta-el-paso-electric-data-center-texas-utility-bills-donation/"
+    },
+    {
+     "label": "KTSM, Dec. 1, 2026",
+     "url": "https://www.yahoo.com/news/us/articles/city-accepts-4m-grant-meta-231510597.html"
+    }
+   ]
   },
   {
    "id": "ep-2026-07-07-piedras",
@@ -36909,9 +37397,10 @@
    "instrument": "Ordinance",
    "number": "Item 21",
    "didNot": "It did not set the rate.",
-   "next": null,
+   "next": "Council passed a lower rate than this two weeks later: 79.8 cents, not 80.9.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "ep-2026-08-18-tax27"
   },
   {
    "id": "ep-2026-08-18-budgetfull",

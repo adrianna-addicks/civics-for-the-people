@@ -1,4 +1,5 @@
 import { Badge } from './Badge'
+import { NextSource, nextText } from './Next'
 import { bodyOf, formatDate, kindOf, membersOf, seatVote, shortOf, stageOf, tells, type Vote } from '../lib/council'
 
 /** Every decision gets a scoreboard: the count, the result, what it did, what it didn't, and what came next. */
@@ -21,7 +22,8 @@ export function Scoreboard({ vote }: { vote: Vote }) {
       <div className="board-notes">
         {tells(vote) && <><h2>What it did</h2><p>{vote.outcome}</p></>}
         {vote.didNot && <><h2>What it did not do</h2><p>{vote.didNot}</p></>}
-        <h2>What happened next</h2><p>{vote.next ?? (stageOf(vote) ? 'This was not the final vote. This site lists final votes only when members disagreed.' : 'No follow-up on file. This site has not confirmed whether it has been carried out.')}</p>
+        <h2>What happened next</h2><p>{nextText(vote) ?? 'No follow-up on file yet. This site has not confirmed whether it has been carried out.'}</p>
+        <NextSource vote={vote} />
         <p className="board-foot"><Badge vote={vote} /></p>
       </div>
     </div>

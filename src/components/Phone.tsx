@@ -9,6 +9,7 @@ import { usePlace } from '../lib/place'
 import { takeaways } from '../lib/takeaways'
 import { TERMS } from '../lib/terms'
 import { CityName } from './CityName'
+import { NextSource, nextText } from './Next'
 import { MemberVote } from './MemberVote'
 
 /** The phone version. Same addresses and same facts as the computer pages, one question per screen. */
@@ -164,11 +165,10 @@ export function PhoneVote({ vote }: { vote: Vote }) {
       <h1>{vote.title}</h1>
       <p className="tell">{vote.description}{yesMeant(vote) && <> <strong>{yesMeant(vote)}</strong></>}</p>
       <p className={vote.passed ? 'came-out passed' : 'came-out failed'}><b>{vote.passed ? (stageOf(vote) ? `Passed ${stageOf(vote)} vote` : 'Passed') : 'Failed'}</b> <span>{vote.tally.yes} yes, {vote.tally.no} no{shortOf(vote) && `. ${shortOf(vote)}`}</span></p>
-      {stageOf(vote) && !vote.next && <p className="tell">This was not the final vote. This site lists final votes only when members disagreed.</p>}
       {me && mine
         ? <p className={`mine ${COLOR[mine] ?? 'none'}`} role="status"><span>{temp ? temp.name : called(me.id)}<small>{temp ? `Held ${me.seat} that day` : me.seat === 'Mayor' ? 'Elected citywide' : `Your member, ${me.seat}`}</small></span> <b>{describe(mine).replace('Voted ', '')}</b></p>
         : <PickHere city={vote.city} />}
-      {vote.next && <p className="tell"><strong>What happened next:</strong> {vote.next}</p>}
+      {nextText(vote) && <><p className="tell"><strong>What happened next:</strong> {nextText(vote)}</p><NextSource vote={vote} /></>}
       <details><summary>See how everyone voted</summary>
         <ul className="all-votes">{members.map((m) => { const p = seatVote(vote, m.id); return <li key={m.id}><Link href={`/members/${slug(m.id)}`}>{standIn(vote, m.id)?.name ?? called(m.id)}</Link> <b className={COLOR[p] ?? 'none'}>{describe(p).replace('Voted ', '')}</b></li> })}</ul>
       </details>

@@ -7,10 +7,13 @@ import { Pattern } from '../components/Pattern'
 import { Sources } from '../components/Sources'
 import { CITIES, cityClass, data, formatDate, result, type Vote } from '../lib/council'
 import { usePlace } from '../lib/place'
-import { ACROSS, AFTER, AGENDA, KIND, PAIRS, type Kind } from '../lib/links-between'
+import { ACROSS, AGENDA, followed, type After, KIND, PAIRS, type Kind } from '../lib/links-between'
 
 const find = (id: string) => data.votes.find((v) => v.id === id) as Vote
 const KINDS = Object.keys(KIND) as Kind[]
+
+/** Votes with the same follow-up are shown once. */
+const together = (list: After[]) => { const out: (After & { votes: string[] })[] = []; for (const a of list) { const same = out.find((x) => x.text === a.text); if (same) same.votes.push(a.vote); else out.push({ ...a, votes: [a.vote] }) } return out }
 
 const DOORS = [
   { id: 'pattern', name: 'Members who vote alike', says: 'Most often and least often, by city' },
@@ -53,20 +56,20 @@ export default function Patterns() {
       <section aria-labelledby="after">
         <h2 id="after">After the vote</h2>
         <p className="lede">A vote is a decision. It does not mean the work is done. Checked {formatDate(data.asOf)}.</p>
-        {CITIES.filter((c) => AFTER.some((a) => a.city === c)).map((c) => (
+        {cities.filter((c) => followed(c).length).map((c) => (
           <div key={c} className={`topic by-city ${cityClass(c)}`}>
             <h3>{c}</h3>
             <ul className="after">
-              {AFTER.filter((a) => a.city === c).map((a) => (
+              {together(followed(c)).map((a) => (
                 <li key={a.vote}>
                   <p className="status-tag">{a.status}</p>
-                  <div><h4><Link href={`/decisions/${a.vote}`}>{find(a.vote).title}</Link></h4><p>{a.text}</p><Sources items={a.sources} /></div>
+                  <div>{a.votes.map((id) => <h4 key={id}><Link href={`/decisions/${id}`}>{find(id).title}</Link></h4>)}<p>{a.text}</p><Sources items={a.sources} /></div>
                 </li>
               ))}
             </ul>
           </div>
         ))}
-        <p className="note">This list covers only San Antonio and Austin so far. In the other cities, some vote pages say what happened next. “Not on file” means nothing was found yet. It does not mean the city did nothing.</p>
+        <p className="note">This covers the biggest votes in each city, not every vote. Votes settled by a later council vote link to it on their own pages. “Not on file” means nothing was found yet. It does not mean the city did nothing.</p>
       </section>
 
       <section aria-labelledby="agenda">

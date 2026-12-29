@@ -18,6 +18,8 @@ export interface Vote {
   /** What kind of action this was, when the record says. */
   instrument: string | null; number: string | null
   didNot: string | null; next: string | null; conflict: string | null; checked: string | null
+  /** Where the follow-up comes from, a short status for the After the vote page, and a later vote that settled it. */
+  nextSources?: Source[]; nextStatus?: string; nextVote?: string
   votes: Record<string, Position>; said: Statement[]; sources: Source[]
 }
 

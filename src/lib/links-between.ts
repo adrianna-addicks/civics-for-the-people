@@ -1,4 +1,4 @@
-import type { City, Source } from './council'
+import { data, type City, type Source } from './council'
 
 /** How one decision bears on another. This is a reading of the text and results, never of anyone's motive. */
 export type Kind = 'supports' | 'contradicts' | 'negates'
@@ -65,8 +65,7 @@ export const PAIRS: Pair[] = [
   { city: 'Austin', kind: 'negates', a: 'au-2026-08-12-reserves', b: null, says: ['Paying for library contracts from reserves', 'A $326,321 cut to those contracts'], why: 'Duchen proposed the cut. Siegel’s amendment used reserves instead.' },
 ]
 
-export type Status = 'Voters said yes' | 'Under way' | 'Delayed' | 'Not finished' | 'Consultant disagreed' | 'Not on file'
-export interface After { city: City; vote: string; status: Status; text: string; sources: Source[] }
+export interface After { city: City; vote: string; status: string; text: string; sources: Source[] }
 const s = (label: string, url: string): Source => ({ label, url })
 
 /** What the city did after the vote, as far as the record shows. */
@@ -105,5 +104,11 @@ export const AGENDA: { city: City; who: string; text: string; count: string; vot
   { city: 'Fort Worth', who: 'One-third of council', text: 'If one-third of council signs a form called a council proposal, it goes on the agenda. That is four of the 11 members. Three members can also call a special meeting, under the city charter.', count: 'No count of how often members use it has been found.', votes: ['fw-2025-05-20-redistricting'], sources: [s('Fort Worth council rules, 2025', 'https://www.fortworthtexas.gov/files/assets/public/v/1/city-secretary/documents/council-rules-amp-speaker-instructions/cc-rules-of-procedure-2025.pdf'), s('Fort Worth charter, Chapter III, Section 5', 'https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-100')] },
   { city: 'Brownsville', who: 'Two commissioners', text: 'Any two commissioners can call a special meeting, under the city charter. The mayor and the city manager can call one too.', count: 'No count of how often members use it has been found.', votes: [], sources: [s('Brownsville charter, Article V', 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH_ARTVADPR_S19INCO')] },
 ]
+
+/** Every follow-up with a source, from the list above and from the vote pages. */
+export const followed = (city: City): After[] => {
+  const own = AFTER.filter((a) => a.city === city)
+  return [...own, ...data.votes.filter((v) => v.city === city && v.next && v.nextStatus && !own.some((a) => a.vote === v.id)).sort((a, b) => b.date.localeCompare(a.date)).map((v) => ({ city, vote: v.id, status: v.nextStatus!, text: v.next!, sources: v.nextSources ?? [] }))]
+}
 
 export const pairsFor = (id: string) => PAIRS.filter((p) => p.a === id || p.b === id)
