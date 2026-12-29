@@ -1,12 +1,12 @@
 import { Badge } from './Badge'
 import { NextSource, nextText } from './Next'
-import { bodyOf, formatDate, kindOf, membersOf, seatVote, shortOf, stageOf, tells, type Vote } from '../lib/council'
+import { bodyOf, formatDate, kindOf, membersOf, neither, seatVote, shortOf, stageOf, tells, type Vote } from '../lib/council'
 
 /** Every decision gets a scoreboard: the count, the result, what it did, what it didn't, and what came next. */
 export function Scoreboard({ vote }: { vote: Vote }) {
-  const didNotVote = membersOf(vote.city).filter((m) => { const p = seatVote(vote, m.id); return kindOf(p) === 'absent' && p !== 'before' && p !== 'unrecorded' && p !== 'no tie' }).length
+  const didNotVote = membersOf(vote.city).filter((m) => { const p = seatVote(vote, m.id); return kindOf(p) === 'absent' && p !== 'recused' && p !== 'before' && p !== 'unrecorded' && p !== 'no tie' }).length
   const blank = membersOf(vote.city).filter((m) => seatVote(vote, m.id) === 'unrecorded').length
-  const others: [string, number][] = [['Abstained', vote.tally.abstain], ['Did not vote', didNotVote], ['Not recorded', blank]]
+  const others: [string, number][] = [['Abstained', vote.tally.abstain], ['Recused', neither(vote).recused], ['Did not vote', didNotVote], ['Not recorded', blank]]
   return (
     <div className="board">
       <div className="board-lights">

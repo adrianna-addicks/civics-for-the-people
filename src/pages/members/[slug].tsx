@@ -9,7 +9,7 @@ import { MemberPicker } from '../../components/MemberPicker'
 import { MemberVote } from '../../components/MemberVote'
 import { Takeaways } from '../../components/Takeaways'
 import { Sources } from '../../components/Sources'
-import { beforeJoining, byCity, called, councilPath, standIn, data, districtName, districtNumber, districtPath, fullName, howCommon, meetings, membersOf, seatLabel, sharedVotes, slug, strength, tiesOnly, topicsOf, type Position } from '../../lib/council'
+import { beforeJoining, byCity, called, councilPath, standIn, data, districtName, districtNumber, districtPath, fullName, howCommon, meetings, membersOf, seatLabel, sharedVotes, slug, strength, tiesOnly, topicsOf, type Position, ABSTAINED, RECUSED } from '../../lib/council'
 
 export default function Member({ id }: { id: string }) {
   const m = data.officials.find((o) => o.id === id)!
@@ -41,7 +41,7 @@ export default function Member({ id }: { id: string }) {
       <section aria-labelledby="part">
         <h2 id="part">Participation</h2>
         <dl className="counts">{counts.filter(([, c]) => c > 0).map(([label, c]) => <div key={label}><dt>{label}</dt><dd>{c}</dd></div>)}</dl>
-        <p className="note">Being absent, recused or abstaining are different things, and none of them is a no. Recused means the member stepped aside from that vote, usually because of a conflict of interest. This covers only the votes on file, so it is not an attendance rate. {howCommon(m.city)}</p>
+        <p className="note">{ABSTAINED} {RECUSED} Neither one is a no, and neither is being absent. This covers only the votes on file, so it is not an attendance rate. {howCommon(m.city)}</p>
       </section>
 
       <section aria-labelledby="record">

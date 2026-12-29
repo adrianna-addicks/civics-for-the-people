@@ -198,3 +198,14 @@ export function howCommon(city: City) {
   const s = SEARCHED[city], here = byCity(city).length
   return s ? `${s.exact ? '' : 'About '}${s.no} of roughly ${s.of.toLocaleString('en-US')} recorded ${city} votes got a no, or about ${Math.round((100 * s.no) / s.of)}%.${s.no - here >= 5 ? ` There are ${here} here, mostly because repeats and votes that go together are listed once.` : ''}` : `Most ${city} votes don’t get a no. The full number was not counted.`
 }
+
+/** What the two in-between answers mean, in the words used everywhere on the site. */
+export const ABSTAINED = 'Abstained means they were there but didn’t say yes or no.'
+export const RECUSED = 'Recused means they stepped out of the vote, usually because of a conflict of interest.'
+/** Abstained and recused on one vote, counting whoever held each seat that day, with the meaning of each word that applies. */
+export function neither(v: Vote) {
+  const cast = membersOf(v.city).map((o) => seatVote(v, o.id)), n = (p: Position) => cast.filter((x) => x === p).length
+  const abstained = v.tally.abstain, recused = n('recused')
+  const says = [abstained && ABSTAINED, recused && RECUSED].filter(Boolean) as string[]
+  return { abstained, recused, says: says.length ? `${says.join(' ')} ${says.length > 1 ? 'Neither one is' : 'That’s not'} a no.` : null }
+}

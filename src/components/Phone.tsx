@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'
 import { useHash } from '../lib/hash'
-import { followCount, followUp, beforeJoining, search, shortOf, stageOf, cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtName, districtNumber, formatDate, fullName, membersOf, yesMeant, result, seatLabel, seatVote, slug, type City, type Vote, howCommon, ONLY_CAST } from '../lib/council'
+import { followCount, followUp, beforeJoining, search, shortOf, stageOf, cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtName, districtNumber, formatDate, fullName, membersOf, yesMeant, result, seatLabel, seatVote, slug, type City, type Vote, howCommon, ONLY_CAST, neither } from '../lib/council'
 import { LOOKUP, LOOKUP_SAYS, powerPath } from '../lib/links'
 import { COMING } from '../lib/texas'
 import { usePlace } from '../lib/place'
@@ -168,19 +168,20 @@ export function PhoneVote({ vote }: { vote: Vote }) {
   const { member } = usePlace(), me = official(member)
   const all = byCity(vote.city), at = all.findIndex((v) => v.id === vote.id), next = all[at + 1], members = membersOf(vote.city)
   const mine = me && me.city === vote.city ? seatVote(vote, me.id) : null
-  const temp = me && standIn(vote, me.id)
+  const temp = me && standIn(vote, me.id), between = neither(vote)
   return (
     <div className={`one-vote ${cityClass(vote.city)}`}>
       <p className="crumb"><CityName city={vote.city} /> <span>{formatDate(vote.date)}</span></p>
       <h1>{vote.title}</h1>
       <p className="tell">{vote.description}{yesMeant(vote) && <> <strong>{yesMeant(vote)}</strong></>}</p>
-      <p className={vote.passed ? 'came-out passed' : 'came-out failed'}><b>{vote.passed ? (stageOf(vote) ? `Passed ${stageOf(vote)} vote` : 'Passed') : 'Failed'}</b> <span>{vote.tally.yes} yes, {vote.tally.no} no{shortOf(vote) && `. ${shortOf(vote)}`}</span></p>
+      <p className={vote.passed ? 'came-out passed' : 'came-out failed'}><b>{vote.passed ? (stageOf(vote) ? `Passed ${stageOf(vote)} vote` : 'Passed') : 'Failed'}</b> <span>{vote.tally.yes} yes, {vote.tally.no} no{between.abstained > 0 && `, ${between.abstained} abstained`}{between.recused > 0 && `, ${between.recused} recused`}{shortOf(vote) && `. ${shortOf(vote)}`}</span></p>
       {me && mine
         ? <p className={`mine ${COLOR[mine] ?? 'none'}`} role="status"><span>{temp ? temp.name : called(me.id)}<small>{temp ? `Held ${me.seat} that day` : me.seat === 'Mayor' ? 'Elected citywide' : `Your member, ${me.seat}`}</small></span> <b>{describe(mine).replace('Voted ', '')}</b></p>
         : <PickHere city={vote.city} />}
       <p className="tell"><strong>What happened next:</strong> {nextText(vote) ?? 'Not known yet. This site has no source for what came after this vote. That does not mean nothing happened.'}</p><NextSource vote={vote} />
       <details><summary>See how everyone voted</summary>
         <ul className="all-votes">{members.map((m) => { const p = seatVote(vote, m.id); return <li key={m.id}><Link href={`/members/${slug(m.id)}`}>{standIn(vote, m.id)?.name ?? called(m.id)}</Link> <b className={COLOR[p] ?? 'none'}>{describe(p).replace('Voted ', '')}</b></li> })}</ul>
+          {between.says && <p className="tell">{between.says}</p>}
       </details>
       <ul className="doors">
         <li><a href="#full"><span>Full details<small>Reasons and sources</small></span></a></li>

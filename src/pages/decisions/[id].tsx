@@ -9,7 +9,7 @@ import { Paddles } from '../../components/Paddles'
 import { Reasons } from '../../components/Reasons'
 import { Scoreboard } from '../../components/Scoreboard'
 import { Sources } from '../../components/Sources'
-import { called, data, EVIDENCE, evidenceOf, formatDate, heldBy, membersOf, standIn, tiesOnly, result, slug, yesMeant, type Vote } from '../../lib/council'
+import { called, data, EVIDENCE, evidenceOf, formatDate, heldBy, membersOf, standIn, tiesOnly, result, slug, yesMeant, type Vote, neither } from '../../lib/council'
 import { pairsFor } from '../../lib/links-between'
 
 const KIND: Record<string, string> = {
@@ -51,7 +51,8 @@ export default function Decision({ id }: { id: string }) {
         <h2 id="who">How members voted, and why</h2>
         <div className="stage"><Paddles vote={vote} members={members} /></div>
         {heldBy(vote).map((s) => <p key={s}>{s}</p>)}
-        {away.length > 0 && <p>Did not vote: {away.map((m) => `${called(m.id)} (${vote.votes[m.id]})`).join(', ')}. That is not a no vote.{away.some((m) => vote.votes[m.id] === 'recused') && ' Recused means a member stepped aside from the vote, usually because of a conflict of interest.'}</p>}
+        {away.length > 0 && <p>Did not vote: {away.map((m) => `${called(m.id)} (${vote.votes[m.id]})`).join(', ')}.{!neither(vote).recused && ' That’s not a no.'}</p>}
+        {neither(vote).says && <p>{neither(vote).says}</p>}
         {members.some((m) => vote.votes[m.id] === 'no tie') && <p>{vote.city}’s mayor votes only to break a tie, and there was no tie to break.</p>}
         {members.some((m) => tiesOnly(m) && vote.votes[m.id] !== 'no tie') && <p>{vote.city}’s mayor votes only to break a tie. This was one of those votes.</p>}
         {blank.length > 0 && <p>Not recorded: {blank.map((m) => called(m.id)).join(', ')}. The city’s record does not say whether or how {blank.length === 1 ? 'this person' : 'these people'} voted.</p>}
