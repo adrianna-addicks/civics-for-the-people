@@ -19,7 +19,7 @@ const PICKED: Record<City, string> = {
   'Fort Worth': 'Votes with at least one no that this site found in the council’s posted minutes from January 9, 2024 to November 17, 2026, on every subject. That is about 40 of roughly 1,500 recorded votes.',
   McAllen: 'Votes with at least one no that this site found in the commission’s posted minutes from January 8, 2024 to November 9, 2026, on every subject. That is about 35 of roughly 900 recorded votes. The minutes often do not say how the mayor voted, so some votes are marked “not recorded.”',
   Brownsville: 'Votes with at least one no that this site found in the commission’s posted minutes from January 2, 2024 to November 17, 2026, on every subject. That is about 35 of roughly 1,000 recorded votes.',
-  Midland: 'Votes with at least one no that this site found in council’s posted minutes from January 14, 2025 to October 27, 2026, on every subject. That is about 36 of roughly 700 recorded votes.',
+  Midland: 'Votes with at least one no that this site found in council’s posted minutes from January 14, 2025 to November 17, 2026, on every subject. That is about 36 of roughly 700 recorded votes.',
   Odessa: 'Votes with at least one no that this site found in council’s posted minutes from November 26, 2024, when Mayor Hendrick’s council began meeting, to November 24, 2026, on every subject. That is 19 of roughly 770 recorded votes.',
 }
 
