@@ -96,7 +96,7 @@ export function Layout({ title, description, path, image = '/share.png', childre
       {mode === 'one' && <p className="phone-next">{next && doors!.some((d) => d.id === open) ? <a href={`#${next.id}`}>Next: {next.name}</a> : <a href="#start">{doors ? 'Back to the list' : 'Back to the summary'}</a>}</p>}
       {path !== '/' && path !== '/more' && !path.startsWith('/cities') && <aside className="keep-going" aria-labelledby="keep-going"><h2 id="keep-going">Other pages</h2><Doors not={here?.href} /></aside>}
       <footer><div className="footer-in">
-        <p>Run and paid for by Adrianna Addicks, a San Antonio resident. Records updated {formatDate(data.asOf)}.</p>
+        <p>Run by Adrianna Addicks, a San Antonio resident. Records updated {formatDate(data.asOf)}.</p>
         <p><Link href="/method">Sources and methods</Link> <Link href="/report">Report an error</Link></p>
       </div></footer>
       <PhoneTabs />

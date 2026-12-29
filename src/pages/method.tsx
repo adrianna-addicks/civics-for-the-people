@@ -120,7 +120,7 @@ export default function Method() {
         <p><strong>Right to respond.</strong> Anyone named here can ask for a correction or for added context. <Link href="/report">Report an error</Link>.</p>
         <p><strong>Privacy.</strong> No account, no ads and no saved quiz answers.</p>
         <p><strong>Access.</strong> Pages are built to work by keyboard, on a phone and with a screen reader. Tell us where they don’t.</p>
-        <p><strong>Who runs it.</strong> Adrianna Addicks, a San Antonio resident. She pays for it herself.</p>
+        <p><strong>Who runs it.</strong> Adrianna Addicks, a San Antonio resident.</p>
       </section>
     </Layout>
   )
