@@ -1353,3 +1353,9 @@ main .cities button { font-size: clamp(28px, 3.9vw, 50px); }
 
 .topics.years-row { margin-top: 10px; }
 .cover-foot .aim { grid-column: 1 / -1; flex-basis: 100%; order: 3; max-width: 62ch; }
+
+/* The two answers that are neither a yes nor a no, smaller and side by side under the big ones. They link to what the words mean. */
+.shout .yell.sat { margin-top: 30px; font-size: min(7vw, 74px); }
+.shout .yell.sat a { gap: 14px 26px; transform: rotate(-1deg); }
+.say.abstained { color: var(--ink); background: var(--yellow); transform: rotate(-1.5deg); }
+.say.recused { color: var(--ink); background: var(--pink); transform: rotate(2deg); }

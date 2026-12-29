@@ -46,8 +46,9 @@ export default function Home() {
 
       <div className="band shout">
         <p className="yell"><Link href="/together"><span className="say yes">Voted yes.</span> <span className="say no">Voted no.</span></Link></p>
+        <p className="yell sat"><Link href="/method#words"><span className="say abstained">Abstained.</span> <span className="say recused">Recused.</span></Link></p>
         <div className="cover-foot">
-          <p>{data.votes.length} council votes from {CITIES.length} Texas cities. Look up who voted yes, who voted no, and what happened next.</p>
+          <p>{data.votes.length} council votes from {CITIES.length} Texas cities. Look up who voted yes, who voted no, who sat it out, and what happened next.</p>
           <p className="aim">This is a sample, not the whole picture. The goal is to keep going back for past votes and show them in maps and charts, so you have another way to get informed.</p>
           <p className="go"><Link href="/decisions" className="primary" onClick={surprise}>Show a random vote</Link><Link href="/quiz">Take the quiz</Link></p>
         </div>
