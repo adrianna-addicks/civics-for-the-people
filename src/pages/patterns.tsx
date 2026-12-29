@@ -5,7 +5,7 @@ import { Layout } from '../components/Layout'
 import { PairCard } from '../components/PairCard'
 import { Pattern } from '../components/Pattern'
 import { Sources } from '../components/Sources'
-import { CITIES, cityClass, data, formatDate, result, type Vote } from '../lib/council'
+import { byCity, followCount, CITIES, cityClass, data, formatDate, result, type Vote } from '../lib/council'
 import { usePlace } from '../lib/place'
 import { ACROSS, AGENDA, followed, type After, KIND, PAIRS, type Kind } from '../lib/links-between'
 
@@ -59,6 +59,7 @@ export default function Patterns() {
         {cities.filter((c) => followed(c).length).map((c) => (
           <div key={c} className={`topic by-city ${cityClass(c)}`}>
             <h3>{c}</h3>
+            <p>A follow-up was found for {followCount(byCity(c)).found} of the {followCount(byCity(c)).passed} votes on this site that passed.</p>
             <ul className="after">
               {together(followed(c)).map((a) => (
                 <li key={a.vote}>
@@ -69,7 +70,7 @@ export default function Patterns() {
             </ul>
           </div>
         ))}
-        <p className="note">This covers the biggest votes in each city, not every vote. Votes settled by a later council vote link to it on their own pages. “Not on file” means nothing was found yet. It does not mean the city did nothing.</p>
+        <p className="note">This lists only the bigger follow-ups. Smaller ones, and votes settled by a later council vote, are on their own pages. Where nothing is on file, it does not mean the city did nothing. <Link href="/method#followups">How follow-ups were found</Link></p>
       </section>
 
       <section aria-labelledby="agenda">

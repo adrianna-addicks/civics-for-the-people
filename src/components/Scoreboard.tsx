@@ -22,7 +22,7 @@ export function Scoreboard({ vote }: { vote: Vote }) {
       <div className="board-notes">
         {tells(vote) && <><h2>What it did</h2><p>{vote.outcome}</p></>}
         {vote.didNot && <><h2>What it did not do</h2><p>{vote.didNot}</p></>}
-        <h2>What happened next</h2><p>{nextText(vote) ?? 'No follow-up on file yet. This site has not confirmed whether it has been carried out.'}</p>
+        <h2>What happened next</h2><p>{nextText(vote) ?? 'Not known yet. This site has no source for what came after this vote. That does not mean nothing happened.'}</p>
         <NextSource vote={vote} />
         <p className="board-foot"><Badge vote={vote} /></p>
       </div>

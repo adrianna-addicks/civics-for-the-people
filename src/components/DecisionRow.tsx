@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { formatDate, result, stageOf, type Vote } from '../lib/council'
+import { FOLLOW, followUp, formatDate, result, stageOf, type Vote } from '../lib/council'
 import { Badge } from './Badge'
 
 export function DecisionRow({ vote, level = 'h3' }: { vote: Vote; level?: 'h3' | 'h4' }) {
@@ -10,7 +10,7 @@ export function DecisionRow({ vote, level = 'h3' }: { vote: Vote; level?: 'h3' |
       <div>
         <H><Link href={`/decisions/${vote.id}`}>{vote.title}</Link></H>
         <p>{vote.description}</p>
-        <p className="date">{formatDate(vote.date)}{stageOf(vote) && `, ${stageOf(vote)} vote`} <Badge vote={vote} /></p>
+        <p className="date">{formatDate(vote.date)}{stageOf(vote) && `, ${stageOf(vote)} vote`} <Badge vote={vote} />{followUp(vote) && <span className={`follow ${followUp(vote)}`}>{FOLLOW[followUp(vote)!].label}</span>}</p>
       </div>
     </li>
   )

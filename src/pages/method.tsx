@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { Layout } from '../components/Layout'
-import { byCity, data, EVIDENCE, evidenceOf, meetings, type Evidence } from '../lib/council'
+import { byCity, CITIES, data, EVIDENCE, evidenceOf, FOLLOW, followCount, meetings, type Evidence, type FollowUp } from '../lib/council'
 
 const WORDS: [string, string][] = [
   ['Proposal', 'An idea on the table. Nothing has changed.'],
@@ -18,6 +18,7 @@ const WORDS: [string, string][] = [
 const DOORS = [
   { id: 'labels', name: 'What the labels mean' },
   { id: 'choose', name: 'How votes are chosen' },
+  { id: 'followups', name: 'What happened after the vote' },
   { id: 'numbers', name: 'How to read the numbers' },
   { id: 'words', name: 'Glossary' },
   { id: 'rules', name: 'Rules this site follows' },
@@ -26,7 +27,7 @@ const DOORS = [
 export default function Method() {
   const all = data.votes
   const count = (e: Evidence) => all.filter((v) => evidenceOf(v) === e).length
-  const sa = byCity('San Antonio')
+  const sa = byCity('San Antonio'), f = followCount(all)
   return (
     <Layout title="Sources and methods" path="/method" description="How votes are chosen, how each fact is checked and what the labels mean." doors={DOORS}>
       <h1>Sources and methods</h1>
@@ -53,10 +54,23 @@ export default function Method() {
         <p>For Fort Worth, all posted council minutes from January 9, 2024 to November 17, 2026 were searched. About 40 of roughly 1,500 recorded votes had a no, and they appear here as {byCity('Fort Worth').length} entries. The minutes name whoever voted no, so everyone else who was there is counted as a yes. The city switched to a new records system in June 2026. For the four meetings from October 13 to November 17, 2026, the minutes were checked with the city’s own word search instead of being read page by page, and no votes against were found. A 10–1 vote from January 13, 2026 is left out because council took it back the same night. Minutes for December 2026 are not posted.</p>
         <p>For McAllen, all posted commission minutes from January 8, 2024 to November 9, 2026 were searched. About 35 of roughly 900 recorded votes had a no, and they appear here as {byCity('McAllen').length} entries. The minutes name only the members who voted no, and often count one vote fewer than the people there. In those cases, the vote of the person running the meeting is marked “not recorded.” A few counts leave out more people, and each is marked the same way. Otherwise, everyone there who is not named as voting no is counted as a yes. Minutes for January 26, September 24 and 28, November 2 and 23, and December 14, 2026 are not posted.</p>
         <p>For Brownsville, all posted commission minutes from January 2, 2024 to November 4, 2026 were searched, plus a draft for November 17. About 35 of roughly 1,000 recorded votes had a no, and they appear here as {byCity('Brownsville').length} entries. Minutes for November 19 and December 2026 are not posted.</p>
-        <p>For Midland, all posted council minutes from January 14, 2025 to October 27, 2026 were searched. About 36 of roughly 700 recorded votes had a no, and they appear here as {byCity('Midland').length} entries. Minutes for November 17 and December 15, 2026 are not posted.</p>
+        <p>For Midland, all posted council minutes from January 14, 2025 to October 27, 2026 were searched. About 36 of roughly 700 recorded votes had a no, and they appear here as {byCity('Midland').length} entries. Minutes for November 17, 2026 have since been posted and are not in this list yet. Minutes for December 15 are not posted.</p>
         <p>For Odessa, all posted council minutes from November 26, 2024 to November 24, 2026 were searched. 19 of roughly 770 recorded votes had a no, and they appear here as {byCity('Odessa').length} entries. On June 23, 2026, a motion to pull a $3 million road item failed, but the minutes do not say who voted which way, so it is not listed. Minutes for December 8, 2026 are not posted.</p>
         <p>Known gaps: San Antonio’s and Austin’s December 2026 minutes are not posted. San Antonio’s three votes from December 17, 2026 come from news coverage. The cities’ lists cover different months, so be careful comparing totals.</p>
         <p>Most council votes are unanimous. Looking only at the ones where they disagreed makes members seem more divided than they usually are.</p>
+      </section>
+
+      <section aria-labelledby="followups">
+        <h2 id="followups">What happened after the vote</h2>
+        <p>{f.passed} of the votes on this site passed. A follow-up was found for {f.found} of them. The rest are still listed, because the vote itself is on the record. Each vote that passed has one of these labels:</p>
+        <dl className="defs">{(Object.keys(FOLLOW) as FollowUp[]).map((k) => <div key={k}><dt><span className={`follow ${k}`}>{FOLLOW[k].label}</span></dt><dd>{FOLLOW[k].means} <strong>{f[k]} of {f.passed} votes.</strong></dd></div>)}</dl>
+        <p>The search was done in December 2026, with news coverage and city, state and court records. Bigger votes got more attention than small ones, such as a single rezoning or a yearly membership fee. Things may have changed since.</p>
+        <div className="follow-wrap"><table className="follow-table">
+          <caption className="sr">Follow-ups found, by city</caption>
+          <thead><tr><th scope="col">City</th><th scope="col">Votes that passed</th><th scope="col">Follow-up found</th><th scope="col">Checked, nothing found</th><th scope="col">No follow-up yet</th></tr></thead>
+          <tbody>{CITIES.map((c) => { const n = followCount(byCity(c)); return <tr key={c}><th scope="row">{c}</th><td>{n.passed}</td><td>{n.found}</td><td>{n.none}</td><td>{n.open}</td></tr> })}</tbody>
+        </table></div>
+        <p>The cities are not equally covered, so don’t use these numbers to compare how well councils follow through. McAllen’s search was the shortest. If you know what happened after a vote, <Link href="/report">send it in</Link>.</p>
       </section>
 
       <section aria-labelledby="numbers">

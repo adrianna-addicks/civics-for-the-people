@@ -72,6 +72,17 @@ export const kindOf = (p: Position) => (took(p) ? p : 'absent') as 'yes' | 'no' 
 /** Some laws need more than one vote. This says when the vote on file was not the last one. */
 export const stageOf = (v: Vote) => (v.passed && /first (of two votes|vote)\b|ahead to a final vote/.test(v.outcome) ? 'first' : v.passed && /second of three votes/.test(v.outcome) ? 'second' : null)
 
+/** Whether this site knows what came after a vote that passed. Failed votes have nothing to follow. */
+export type FollowUp = 'found' | 'none' | 'open'
+export const FOLLOW: Record<FollowUp, { label: string; means: string }> = {
+  found: { label: 'Follow-up found', means: 'The page says what happened after the vote. Most link to a source or to the later vote. Some only say how a later step in the same decision came out.' },
+  none: { label: 'Checked, nothing found', means: 'The city’s later votes or news coverage were searched for this one, and nothing turned up.' },
+  open: { label: 'No follow-up yet', means: 'Nothing is on file. Not every one of these was searched on its own, so something may have happened.' },
+}
+export const followUp = (v: Vote): FollowUp | null => (!v.passed ? null : !v.next ? 'open' : /^No (later council vote|new police report|data center)/.test(v.next) ? 'none' : 'found')
+/** How many of a list's passed votes have a follow-up. */
+export const followCount = (votes: Vote[]) => ({ found: votes.filter((v) => followUp(v) === 'found').length, none: votes.filter((v) => followUp(v) === 'none').length, open: votes.filter((v) => followUp(v) === 'open').length, passed: votes.filter((v) => v.passed).length })
+
 /** A vote can fail with more yes than no votes, so those also say how many abstained. */
 export const result = (v: Vote) => `${v.passed ? (stageOf(v) ? `Passed a ${stageOf(v)} vote` : 'Passed') : 'Failed'} ${v.tally.yes}\u2060–\u2060${v.tally.no}${!v.passed && v.tally.yes > v.tally.no && v.tally.abstain ? `, ${v.tally.abstain} abstained` : ''}`
 

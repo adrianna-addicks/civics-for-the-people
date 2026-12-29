@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'
 import { useHash } from '../lib/hash'
-import { beforeJoining, search, shortOf, stageOf, cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtName, districtNumber, formatDate, fullName, membersOf, yesMeant, result, seatLabel, seatVote, slug, type City, type Vote } from '../lib/council'
+import { followCount, followUp, beforeJoining, search, shortOf, stageOf, cityPath, topicsOf, byCity, called, councilPath, standIn, isAtLarge, CITIES, cityClass, data, describe, districtName, districtNumber, formatDate, fullName, membersOf, yesMeant, result, seatLabel, seatVote, slug, type City, type Vote } from '../lib/council'
 import { LOOKUP, LOOKUP_SAYS, powerPath } from '../lib/links'
 import { COMING } from '../lib/texas'
 import { usePlace } from '../lib/place'
@@ -103,21 +103,29 @@ export function PhoneVotes() {
   // Each subject has its own address, so Back returns to it.
   const on = topics.find((t) => hash === `subject-${slug(t)}`) ?? null
   const found = typed.trim() ? search(all, typed) : null
+  const known = hash === 'followed', c = followCount(all)
   return (
     <div className={cityClass(city)}>
-      <h1>{on ?? 'Look up a vote'}</h1>
-      {!on && (
+      <h1>{on ?? (known ? 'What happened next' : 'Look up a vote')}</h1>
+      {!on && !known && (
         <>
           <SearchBox city={city} typed={typed} onType={setTyped} found={found?.length ?? null} />
         </>
       )}
-      {!on && found && <VoteDoors votes={found} />}
-      {!on && !found && (
+      {!on && !known && found && <VoteDoors votes={found} />}
+      {!on && !known && !found && (
         <>
-          <ul className="doors"><li className="own"><Link href={`/decisions/${all[0].id}`}><span>Newest vote<small>Then tap Next vote</small></span></Link></li></ul>
+          <ul className="doors"><li className="own"><Link href={`/decisions/${all[0].id}`}><span>Newest vote<small>Then tap Next vote</small></span></Link></li><li><a href="#followed"><span>What happened next<small>Found for {c.found} of {c.passed} votes that passed</small></span></a></li></ul>
           <h2>Pick a subject</h2>
           <ul className="doors">{topics.map((t) => <li key={t}><a href={`#subject-${slug(t)}`}><span>{t}<small>{all.filter((v) => v.topic === t).length} {all.filter((v) => v.topic === t).length === 1 ? 'vote' : 'votes'}</small></span></a></li>)}</ul>
           <p className="tell">These are {all.length} {city} votes where members disagreed, so this is not a full record. <a href="#full">See them in one list</a></p>
+        </>
+      )}
+      {known && (
+        <>
+          <a className="back" href="#subjects">Look up a vote</a>
+          <p className="tell">{c.passed} {city} votes on this site passed. These are the {c.found} where this site found what came next. For the other {c.passed - c.found}, nothing is on file. That does not mean nothing happened.</p>
+          <VoteDoors votes={all.filter((v) => followUp(v) === 'found')} />
         </>
       )}
       {on && (
@@ -168,7 +176,7 @@ export function PhoneVote({ vote }: { vote: Vote }) {
       {me && mine
         ? <p className={`mine ${COLOR[mine] ?? 'none'}`} role="status"><span>{temp ? temp.name : called(me.id)}<small>{temp ? `Held ${me.seat} that day` : me.seat === 'Mayor' ? 'Elected citywide' : `Your member, ${me.seat}`}</small></span> <b>{describe(mine).replace('Voted ', '')}</b></p>
         : <PickHere city={vote.city} />}
-      {nextText(vote) && <><p className="tell"><strong>What happened next:</strong> {nextText(vote)}</p><NextSource vote={vote} /></>}
+      <p className="tell"><strong>What happened next:</strong> {nextText(vote) ?? 'Not known yet. This site has no source for what came after this vote. That does not mean nothing happened.'}</p><NextSource vote={vote} />
       <details><summary>See how everyone voted</summary>
         <ul className="all-votes">{members.map((m) => { const p = seatVote(vote, m.id); return <li key={m.id}><Link href={`/members/${slug(m.id)}`}>{standIn(vote, m.id)?.name ?? called(m.id)}</Link> <b className={COLOR[p] ?? 'none'}>{describe(p).replace('Voted ', '')}</b></li> })}</ul>
       </details>
