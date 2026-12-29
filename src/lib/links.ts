@@ -1,4 +1,4 @@
-import type { City } from './council'
+import { slug, type City } from './council'
 
 /** Official address lookups. */
 export const LOOKUP: Record<City, string> = {
@@ -18,5 +18,5 @@ export const LOOKUP: Record<City, string> = {
 /** What the reader has to do once there. McAllen posts a picture and Brownsville a page that leads to its map. */
 export const LOOKUP_SAYS = (city: City) => (city === 'McAllen' ? 'Open the city’s district map and find your street' : city === 'Brownsville' ? 'Open the city’s page about its district map, then follow it to the map' : city === 'Laredo' ? 'Open the city’s district map' : 'Look up your address on the city’s site')
 
-/** The part of the rules page about one city. San Antonio and Austin have the general page. */
-export const powerPath = (city: City | null) => ({ Houston: '/power#houston', Dallas: '/power#dallas', 'Fort Worth': '/power#fort-worth', 'El Paso': '/power#el-paso', Laredo: '/power#laredo', McAllen: '/power#valley', Brownsville: '/power#valley', Midland: '/power#west', Odessa: '/power#west' } as Partial<Record<City, string>>)[city ?? 'San Antonio'] ?? '/power'
+/** Each city has its own page of rules. Without a city, the list of all of them. */
+export const powerPath = (city: City | null) => (city ? `/power/${slug(city)}` : '/power')

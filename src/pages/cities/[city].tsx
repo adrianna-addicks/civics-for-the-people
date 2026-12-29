@@ -11,6 +11,7 @@ import { PairCard } from '../../components/PairCard'
 import { PhoneHome } from '../../components/Phone'
 import { CitySwitch } from '../../components/PickCity'
 import { byCity, called, CITIES, cityClass, cityPath, data, formatDate, meetings, membersOf, outvoted, slug, tiesOnly, type City } from '../../lib/council'
+import { powerPath } from '../../lib/links'
 import { PAIRS } from '../../lib/links-between'
 import { usePlace } from '../../lib/place'
 
@@ -51,7 +52,7 @@ export default function CityHome({ city }: { city: City }) {
         <h2 id="mayor">{tiesOnly(mayor) ? 'Ties the mayor has broken' : 'Times the mayor was on the losing side'}</h2>
         <dl><div><dt><Link href={`/members/${slug(mayor.id)}`}>{called(mayor.id)}</Link></dt><dd>{tiesOnly(mayor) ? `${lost.of} of ${votes.length}` : `${lost.lost} of ${lost.of}`}</dd></div></dl>
         <p className="note">Counts only votes on this site where members disagreed. Most council votes are unanimous.</p>
-        <p><Link href={'/power#mayor'}>{tiesOnly(mayor) ? 'What the mayor can and can’t do' : 'What the mayor can and can’t do'}</Link></p>
+        <p><Link href={`${powerPath(city)}#mayor`}>What the mayor can and can’t do</Link></p>
       </section>
 
       <section aria-labelledby="seats" className="band lineup">

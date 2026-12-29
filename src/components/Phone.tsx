@@ -24,6 +24,7 @@ export function PhoneBar({ home }: { home: boolean }) {
     setCity(c)
     // These pages belong to one city, so switching goes back to that city's list.
     if (router.pathname.startsWith('/cities')) router.push(cityPath(c))
+    else if (router.pathname === '/power/[city]') router.push(powerPath(c))
     else if (router.pathname.includes('[')) router.push(router.pathname.startsWith('/decisions') ? '/decisions' : '/districts')
   }
   return (

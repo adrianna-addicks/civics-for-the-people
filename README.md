@@ -17,7 +17,9 @@ Live site: https://www.civicsforthepeople.org
 | `/votes` | Four views, one at a time: the district map, one member, who votes alike, every vote |
 | `/quiz` | Five real votes from each city, with both sides |
 | `/method` | How votes are chosen and checked, what words mean |
-| `/power` | Who holds power under each charter, what each mayor can and can't do (`MAYOR`), and the history of each council (`src/lib/power.ts`) |
+| `/power` | Pick a city, and all mayors at a glance |
+| `/power/[city]` | One city's rules, what its mayor can and can't do (`MAYOR`, `RULES`), and council history for San Antonio and Austin (`src/lib/power.ts`) |
+| `/power/compare` | Two cities' rules side by side |
 | `/together` | Compare any two members: bars, a grid of every pair, and the web. `#castillo` opens a member, `#castillo+galvan` a pair |
 | `/more` | The phone menu. Phones (760px and under) get their own view: `src/components/Phone.tsx`, `src/styles/phone.css`, `src/lib/place.tsx` |
 | `/report` | How to report an error, by email |

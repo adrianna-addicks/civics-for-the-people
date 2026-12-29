@@ -1340,3 +1340,13 @@ main .cities button { font-size: clamp(28px, 3.9vw, 50px); }
 .follow-table th, .follow-table td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--ink); vertical-align: bottom; }
 .follow-table th:first-child { text-align: left; }
 @media (max-width: 760px) { .follow-table th, .follow-table td { padding: 7px 5px; font-size: 14px; } }
+
+/* Who runs the city: one page per city, with rules that open one subject at a time. */
+.city-list.three { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 28px 0 22px; }
+.rules dl { padding: 0 22px 10px; background: #fff; }
+.rules dl > div { padding: 14px 0; } .rules dl > div + div { border-top: 2px solid var(--ink); }
+.rules dt { font-size: 19px; font-weight: 800; line-height: 1.25; } .rules dd { max-width: 65ch; margin-top: 4px; font-size: 17px; line-height: 1.45; }
+.parts.pairs-of { max-width: 900px; }
+@media (max-width: 1000px) { .city-list.three { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .rules dl { padding: 0 14px 6px; } .parts.pairs-of { grid-template-columns: 1fr; } .parts.pairs-of button { border-right: 0; } .parts.pairs-of button + button { border-top: 4px solid var(--ink); } }
+.parts.pairs-of button[aria-pressed='true'] { color: #fff; background: var(--ink); }
