@@ -10,24 +10,25 @@ import { CitySwitch } from '../components/PickCity'
 import { usePlace } from '../lib/place'
 
 const PICKED: Record<City, string> = {
-  'San Antonio': 'Every vote with at least one no since Mayor Jones took office in June 2025 is here, whatever the subject, as far as the city has posted its records. That is about 80 of roughly 1,450 recorded votes.',
-  Austin: 'Every vote with at least one no in council’s posted minutes from January 2025 to November 19, 2026 is here, whatever the subject. That is about 180 of roughly 3,300 recorded votes.',
-  Houston: 'Every vote with at least one no in council’s posted minutes from January 2, 2024, when Mayor Whitmire’s council took office, to December 9, 2026 is here, whatever the subject. That is about 100 of roughly 5,700 recorded votes. Votes on changes to the yearly budget and building plan are missing, because the minutes do not say who voted which way.',
+  'San Antonio': 'Votes with at least one no that this site found since Mayor Jones took office in June 2025, on every subject, as far as the city has posted its records. That is about 80 of roughly 1,450 recorded votes.',
+  Austin: 'Votes with at least one no that this site found in council’s posted minutes from January 2025 to November 19, 2026, on every subject. That is about 180 of roughly 3,300 recorded votes.',
+  Houston: 'Votes with at least one no that this site found in council’s posted minutes from January 2, 2024, when Mayor Whitmire’s council took office, to December 9, 2026, on every subject. That is about 100 of roughly 5,700 recorded votes. Votes on changes to the yearly budget and building plan are missing, because the minutes do not say who voted which way.',
   Dallas: 'Votes with at least one no since the current council took office, from June 25, 2025 to October 28, 2026. That is about 140 of roughly 1,850 recorded votes. Most failed amendments are described with the vote they tried to change.',
+  Laredo: 'Votes with at least one no that this site found in the city’s online voting record from January 28, 2025 to November 13, 2026, on every subject. Some may be missing. The city’s minutes could not be opened, so these have been checked once, not twice.',
   'El Paso': 'Votes with at least one no since the current council took office, from January 22, 2025 to November 23, 2026. The mayor votes only to break a tie. Failed amendments are described with the vote they tried to change, unless the mayor broke the tie.',
-  'Fort Worth': 'Every vote with at least one no in the council’s posted minutes from January 9, 2024 to November 17, 2026 is here, whatever the subject. That is about 40 of roughly 1,500 recorded votes.',
-  McAllen: 'Every vote with at least one no in the commission’s posted minutes from January 8, 2024 to November 9, 2026 is here, whatever the subject. That is about 35 of roughly 900 recorded votes. The minutes often do not say how the mayor voted, so some votes are marked “not recorded.”',
-  Brownsville: 'Every vote with at least one no in the commission’s posted minutes from January 2, 2024 to November 17, 2026 is here, whatever the subject. That is about 35 of roughly 1,000 recorded votes.',
-  Midland: 'Every vote with at least one no in council’s posted minutes from January 14, 2025 to October 27, 2026 is here, whatever the subject. That is about 36 of roughly 700 recorded votes.',
-  Odessa: 'Every vote with at least one no in council’s posted minutes from November 26, 2024, when Mayor Hendrick’s council began meeting, to November 24, 2026 is here, whatever the subject. That is 19 of roughly 770 recorded votes.',
+  'Fort Worth': 'Votes with at least one no that this site found in the council’s posted minutes from January 9, 2024 to November 17, 2026, on every subject. That is about 40 of roughly 1,500 recorded votes.',
+  McAllen: 'Votes with at least one no that this site found in the commission’s posted minutes from January 8, 2024 to November 9, 2026, on every subject. That is about 35 of roughly 900 recorded votes. The minutes often do not say how the mayor voted, so some votes are marked “not recorded.”',
+  Brownsville: 'Votes with at least one no that this site found in the commission’s posted minutes from January 2, 2024 to November 17, 2026, on every subject. That is about 35 of roughly 1,000 recorded votes.',
+  Midland: 'Votes with at least one no that this site found in council’s posted minutes from January 14, 2025 to October 27, 2026, on every subject. That is about 36 of roughly 700 recorded votes.',
+  Odessa: 'Votes with at least one no that this site found in council’s posted minutes from November 26, 2024, when Mayor Hendrick’s council began meeting, to November 24, 2026, on every subject. That is 19 of roughly 770 recorded votes.',
 }
 
 type View = 'map' | 'member' | 'alike' | 'roll'
 const VIEWS: [View, string, string][] = [
   ['map', 'Map', 'How each district voted'],
-  ['member', 'One member', 'What to know about them'],
-  ['alike', 'Who votes alike', 'The lines between them'],
-  ['roll', 'Every vote', 'The full roll call'],
+  ['member', 'One member', 'One person’s votes'],
+  ['alike', 'Compare members', 'Who votes alike'],
+  ['roll', 'Every vote', 'How everyone voted'],
 ]
 
 /** Waits for the row to be drawn, then brings it into view. */
@@ -82,12 +83,12 @@ export default function Votes() {
   const next = VIEWS[(VIEWS.findIndex(([w]) => w === view) + 1) % VIEWS.length]
 
   return (
-    <Layout title="Vote maps" path="/votes" description="When council members in Texas cities disagree, who stands together? How each member voted, what they said, and where to check it.">
+    <Layout title="Vote maps" path="/votes" description="How each member voted, what they said, and where to check it.">
         <header>
           <h1 className="sr">How city council votes in {city}</h1>
           <CitySwitch className="cities" city={city} onPick={choose} />
           <p className="intro">
-            When {city}’s council members disagree, who stands together? Here are {votes.length} of those votes, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}, and what members said.
+            {votes.length} votes where {city} council members disagreed, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}. See how each member voted.
           </p>
         </header>
 
@@ -105,13 +106,13 @@ export default function Votes() {
         <details className="about-record">
           <summary><span>About this record</span></summary>
           <div className="about">
-            <p>{PICKED[city]} Votes at one meeting on the same subject with the same yes and no votes are listed once.</p>
+            <p>{PICKED[city]} Votes at one meeting on the same subject with the same yes and no votes are often listed once.</p>
             <p>
               Most council votes are unanimous, so these make members look more divided than they usually are. They cannot measure who holds power.
               {city === 'Austin' && <> In 2026, Austin’s council agreed on all but 99 of 1,372 votes, according to <a href="https://austincurrent.org/2026/12/17/austin-council-meeting-consensus-2026-watson-adler/" target="_blank" rel="noreferrer">Austin Current</a>.</>}
             </p>
             <p>Two members agree when both vote yes, both vote no or both abstain. Absences do not count. Voting alike does not show that members worked together.</p>
-            <p>Votes come from city minutes and vote sheets.{city === 'San Antonio' && ' The December 17, 2026 votes come from news coverage until the city posts its minutes.'} Statements are paraphrased; follow the source for the full record.</p>
+            <p>{city === 'Laredo' ? 'Votes come from the city’s online voting record.' : 'Votes come from city minutes and vote sheets.'}{city === 'San Antonio' && ' The December 17, 2026 votes come from news coverage until the city posts its minutes.'} Statements are paraphrased; follow the source for the full record.</p>
             <p>District shapes are simplified from the city’s boundary file.{city === 'Austin' && ' Austin’s file credits Citygate GIS, the Travis County Clerk and the City of Austin.'}</p>
             <p>Updated {formatDate(data.asOf)}. <Link href="/report">Report an error</Link></p>
           </div>

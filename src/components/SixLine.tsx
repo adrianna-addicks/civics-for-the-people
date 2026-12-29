@@ -15,7 +15,7 @@ export function SixLine({ vote, members }: { vote: Vote; members: Official[] }) 
   return (
     <figure className="six">
       <figcaption>
-        <strong>{members.length === 11 || vote.needed ? 'It takes' : 'This one took'} {WORDS[need]}.</strong> {yes >= need ? `This got ${yes} yes votes.` : yes === need - 1 ? 'This fell one yes vote short.' : `This got ${yes}.`}
+        <strong>{vote.city === 'San Antonio' || vote.city === 'Austin' || vote.needed ? 'It takes' : 'This one took'} {WORDS[need]}.</strong> {yes >= need ? `This got ${yes} yes votes.` : yes === need - 1 ? 'This fell one yes vote short.' : `This got ${yes}.`}
       </figcaption>
       <ol style={{ '--seats': seats.length } as CSSProperties}>{seats.map((s, i) => <li key={s.name} className={i === need - 1 ? `${s.kind} bar` : s.kind}>{s.name.replace('-', '-\u200b')}<span className="sr">: {s.blank ? 'not recorded' : s.kind}</span></li>)}</ol>
     </figure>

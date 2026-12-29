@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
-import { called, CITIES, councilPath, cityClass, data, fullName, membersOf, result, slug, type City, type Vote } from '../lib/council'
+import { called, CITIES, councilPath, cityClass, data, fullName, membersOf, result, seatVote, slug, standIn, type City, type Vote } from '../lib/council'
 import { CitySwitch } from '../components/PickCity'
 import { usePlace } from '../lib/place'
 
@@ -14,14 +14,14 @@ const QUESTIONS: Record<City, Question[]> = {
   { id: 'sa-2026-08-17-ballot', ask: 'Put the city’s share of the Spurs arena on the November ballot?', background: 'Council had approved a nonbinding outline for a $1.3 billion arena. County voters had already approved the county’s share. State law did not require a city vote.', money: 'Up to $489 million from the city.', pro: 'Residents should get the chance to say yes or no to the city’s money.', con: 'Residents had already debated and voted on the county’s part, and another vote could delay the project.' },
   { id: 'sa-2026-10-29-dc', ask: 'Require council approval for every new data center?', background: 'Council also considered a stricter version from Mayor Jones and a looser one from the Zoning Commission. Each failed by one vote.', money: 'No cost figure is on file.', pro: 'Every proposed data center should come before council.', con: 'It goes too far, sets no clear standard, and leaves businesses unsure whether they are welcome.' },
   { id: 'sa-2026-09-17-budget', ask: 'Adopt the 2027 budget, with a higher property tax rate?', background: 'The city faced a shortfall. This was the first increase in the property tax rate since 1992.', money: 'A $4.4 billion budget. About $49 more a year for the average homestead, by KSAT’s count.', pro: 'Cuts would fall hardest on low-income residents, and losing services would cost everyone in the end.', con: 'The increase squeezed the middle class on top of higher fees, and moving some costs could have shrunk the shortfall.' },
-  { id: 'sa-2026-09-17-police', ask: 'Add 10 police officers by cutting other programs and raising some fees?', background: 'Two similar budget amendments failed with the same votes. They are counted once here.', money: 'One version cost $1.6 million. The other cost about $1.16 million.', pro: 'More officers were a priority worth moving money for.', con: 'Adding officers this way was not strategic.' },
+  { id: 'sa-2026-09-17-police', ask: 'Add 10 police officers?', background: 'Two similar budget amendments failed with the same votes. They are counted once here.', money: 'One version cost $1.6 million. The other cost about $1.16 million. Both would have cut other programs and raised some fees to pay for it.', pro: 'More officers were a priority worth moving money for.', con: 'Adding officers this way was not strategic.' },
   { id: 'sa-2026-12-17-abolish', ask: 'Ask Congress to abolish Immigration and Customs Enforcement?', background: 'This was a resolution, which states a position. Council has no authority over the agency.', money: 'No city money was involved in the resolution as reported.', pro: 'It tells the federal government what this council wants, and it is one step in a longer effort.', con: 'The agency should be reformed rather than abolished, and that work belongs to Congress.' },
  ],
  Houston: [
   { id: 'hou-2024-06-12-firebonds', ask: 'Borrow up to $650 million to settle firefighters’ back pay?', background: 'Firefighters had gone years without a contract, and the city faced a court fight over what it owed them.', money: 'Up to $650 million in bonds. City officials put the full cost of the deal near $1.5 billion over 30 years, with interest.', pro: 'Waiting could mean a bigger bill if a court decides the amount.', con: 'Voters should decide, and it was unclear how the city would pay.' },
   { id: 'hou-2025-07-16-sidewalks', ask: 'Ban sitting or lying on downtown sidewalks at all hours?', background: 'The ban already ran from 7 a.m. to 11 p.m. in some areas. This made it all day and night in downtown and East Downtown.', money: 'No cost figure is on file.', pro: 'It could help keep people from dying on the street.', con: 'It could push homeless people into other parts of the city.' },
   { id: 'hou-2025-08-13-stormhousing', ask: 'Put $100 million of storm recovery money into housing?', background: 'Houston was getting $314.6 million in federal money after the 2024 windstorm and Hurricane Beryl. The first plan had $50 million for housing.', money: '$50 million more for housing, taken from backup power projects.', pro: 'It pays for both houses and apartments, half each. The minutes do not record members’ reasons.', con: 'It leaves less for backup power. The minutes do not record members’ reasons.' },
-  { id: 'hou-2026-04-08-ice', ask: 'Stop making police wait for immigration agents?', background: 'Police had been told to wait 30 minutes for agents when someone they stopped had a civil immigration warrant. The change also requires regular reports.', money: 'No cost figure was on file at the time. The governor later threatened to pull about $114 million in state money.', pro: 'It keeps officers on solving crime.', con: 'Some members said it second-guesses police officers.' },
+  { id: 'hou-2026-04-08-ice', ask: 'End the 30-minute wait for immigration agents?', background: 'Police had been told to wait 30 minutes for agents when someone they stopped had a civil immigration warrant. The change also requires regular reports.', money: 'No cost figure was on file at the time. The governor later threatened to pull about $114 million in state money.', pro: 'It keeps officers on solving crime.', con: 'Some members said it second-guesses police officers.' },
   { id: 'hou-2026-06-10-budget', ask: 'Adopt a $7.5 billion budget with a new trash fee?', background: 'The fee is $5 a month and could go up in later years.', money: '$7.5 billion in all. The fee was expected to bring in about $24 million in its first year.', pro: 'It pays for basic services without raising the property tax rate.', con: 'The city has a spending problem, and it was not clear what the fee would pay for.' },
  ],
  Dallas: [
@@ -30,6 +30,13 @@ const QUESTIONS: Record<City, Question[]> = {
   { id: 'dal-2026-09-16-4', ask: 'Pass the 2027 budget?', background: 'The city was short on money. This budget adds to police and fire, trims some other services, and puts back some library money.', money: 'About $6 billion.', pro: 'It balances a lot of competing needs.', con: 'It shortchanges animal services, eviction help and City Hall repairs.' },
   { id: 'dal-2025-10-08-28', ask: 'Let city staff approve bigger contracts on their own?', background: 'Council used to vote on contracts over $100,000. This raised the limit to $300,000, and to $500,000 for building design and construction.', money: 'It has no direct cost.', pro: 'Ten members voted yes. The minutes do not record their reasons.', con: 'Five members voted no, including Mayor Johnson. The minutes do not record their reasons.' },
   { id: 'dal-2026-03-25-53', ask: 'Help pay for a Dallas Wings facility?', background: 'The city’s pro women’s basketball team would build it on city parkland. The team has to show it can pay its share, and pay the city back if it doesn’t finish.', money: 'Up to $54.5 million from the city.', pro: '13 members voted yes. The minutes do not record their reasons.', con: 'Two members voted no. The minutes do not record their reasons.' },
+ ],
+ Laredo: [
+  { id: 'lar-2025-02-11-bond', ask: 'Put a $417 million bond package on the ballot?', background: 'A bond is borrowed money, paid back over years with property taxes. This one was for police, fire, health, streets and senior housing. A yes vote let voters decide.', money: 'Up to $417 million in borrowing, if voters agreed.', pro: 'Eight people voted yes. The record does not give their reasons.', con: 'One person voted no. The record does not give the reason.' },
+  { id: 'lar-2025-10-27-mural', ask: 'Follow the state’s order to remove a street mural?', background: 'The mural said “Defund the Wall.” It was painted in 2020 on the street outside the federal courthouse. The state had ordered political messages off roads.', money: 'The state warned the city could lose up to $1.6 billion in road money.', pro: 'Mayor Treviño said the city could not risk the road money.', con: 'Some residents asked the city to keep the mural.' },
+  { id: 'lar-2026-02-02-bar2', ask: 'Let cigar lounges serve alcohol?', background: 'City rules ban smoking anywhere that serves alcohol. This makes an exception for places that sell only cigars.', money: 'It had no direct cost listed.', pro: 'Six people voted yes. The record does not give their reasons.', con: 'Three people voted no. The record does not give their reasons.' },
+  { id: 'lar-2026-06-15-toll2', ask: 'Raise tolls on the international bridges?', background: 'Tolls go up each January from 2027 to 2029. Car tolls had not changed since 2013, or truck tolls since 2017.', money: 'By 2029, $2.75 per axle for cars and $6.25 for trucks, up from $1.75 and $4.75.', pro: 'The city says it pays for bridge repairs, upgrades and higher costs.', con: 'Mayor Treviño pointed to uncertainty over the trade deal with Mexico and Canada.' },
+  { id: 'lar-2026-10-05-legacy', ask: 'Ask the new water project to open up to more landowners?', background: 'Laredo gets all its water from the Rio Grande and wants a second source. Legacy Water Corporation is planning a groundwater project.', money: 'The goal is a lower price for water. No amount was listed.', pro: 'More sellers could mean more competition and a better price.', con: 'Two people voted no. The record does not give their reasons.' },
  ],
  'El Paso': [
   { id: 'ep-2026-06-09-meta', ask: 'Try to end the Meta data center deal?', background: 'Meta is building a data center in Northeast El Paso. In 2023, the city gave it a tax incentive deal. This would have started talks to end it.', money: 'The city’s outside lawyer warned that ending it could cost up to $800 million.', pro: 'The data center could strain the water supply and hurt air quality.', con: 'Breaking a signed deal could put taxpayers on the hook in court.' },
@@ -102,7 +109,7 @@ export default function Quiz() {
   const done = at === questions.length
   const q = questions[Math.min(at, questions.length - 1)]
   const mine = picks[at]
-  const names = (side: string) => members.filter((m) => q.vote.votes[m.id] === side).map((m) => called(m.id)).join(', ') || 'No one'
+  const names = (side: string) => members.filter((m) => seatVote(q.vote, m.id) === side).map((m) => standIn(q.vote, m.id)?.name ?? called(m.id)).join(', ') || 'No one'
   const answered = questions.map((x, i) => ({ x, pick: picks[i] })).filter((a) => a.pick && a.pick !== 'unsure')
   const share = async () => {
     const text = `Five real ${city} council votes. What would you have done?`
@@ -111,13 +118,13 @@ export default function Quiz() {
   }
 
   return (
-    <Layout title="If you had a seat at City Hall" path="/quiz" image="/share-quiz.png" className="quiz" description="Five real council votes from your city. Read both sides, cast your vote, then see what council did.">
+    <Layout title="Quiz: how would you vote?" path="/quiz" image="/share-quiz.png" className="quiz" description="Five real council votes from your city. Read both sides, cast your vote, then see what council did.">
       {at === 0 && !mine && (
         <CitySwitch city={city} onPick={start} />
       )}
       {!done ? (
         <>
-          <p className="step">If you had a seat at {city} City Hall. Vote {at + 1} of {questions.length}</p>
+          <p className="step">{city} quiz. Vote {at + 1} of {questions.length}</p>
           <h1 ref={heading} tabIndex={-1}>{q.ask}</h1>
           {!mine ? (
             <>
@@ -138,7 +145,8 @@ export default function Quiz() {
                 <h2>Voted yes</h2><p>{names('yes')}</p>
                 <h2>Voted no</h2><p>{names('no')}</p>
                 {q.vote.tally.abstain > 0 && <><h2>Abstained</h2><p>{names('abstain')}</p></>}
-                <p><Link href={`/decisions/${q.id}`}>Read the whole decision</Link></p>
+                {(['yes', 'no'] as const).some((s) => members.filter((m) => seatVote(q.vote, m.id) === s).length < q.vote.tally[s]) && <p className="note">The record does not name everyone in the count.</p>}
+                <p><Link href={`/decisions/${q.id}`}>See this vote</Link></p>
                 <Sources items={q.vote.sources} />
               </div>
               <div className="answers"><button className="next" onClick={() => setAt(at + 1)}>{at === questions.length - 1 ? 'See all five' : 'Next vote'}</button></div>
@@ -147,7 +155,7 @@ export default function Quiz() {
         </>
       ) : (
         <>
-          <h1 ref={heading} tabIndex={-1}>Your votes beside theirs</h1>
+          <h1 ref={heading} tabIndex={-1}>How your answers compare</h1>
           {answered.length > 0 ? (
             <>
               <p>You took a side on {answered.length} of {questions.length}. Members are in district order. Votes a member missed or abstained on are left out.</p>
@@ -155,12 +163,12 @@ export default function Quiz() {
                 {members.map((m) => <li key={m.id}><span>{fullName(m)}</span><span>same on {answered.filter((a) => a.x.vote.votes[m.id] === a.pick).length} of {answered.filter((a) => ['yes', 'no'].includes(a.x.vote.votes[m.id])).length}</span></li>)}
               </ul>
             </>
-          ) : <p>You weren’t sure on any of them, so there is nothing to compare. That is a fair answer.</p>}
+          ) : <p>You weren’t sure on any of them, so there is nothing to compare. </p>}
           <p><strong>What this can’t tell you.</strong> Five votes chosen because members disagreed say very little about who represents you well. This is not a voting guide.</p>
           <p><Link href={councilPath(city)}>Find your own district’s record</Link></p>
           <div className="answers">
-            <button className="next" onClick={share}>{shared ? 'Link copied' : 'Send it to a neighbor'}</button>
-            <button className="unsure" onClick={() => start(other)}>Now try {other}</button>
+            <button className="next" onClick={share}>{shared ? 'Link copied' : 'Share this quiz'}</button>
+            <button className="unsure" onClick={() => start(other)}>Try {other}</button>
             <button className="unsure" onClick={() => start(city)}>Start over</button>
           </div>
         </>

@@ -6,7 +6,7 @@ export default function Report() {
   const copy = async () => { try { await navigator.clipboard.writeText(EMAIL); setState('copied') } catch { setState('failed') } }
   return (
     <Layout title="Report an error" path="/report" description="Found a mistake, or named on this site and want to respond? Here is how to reach us.">
-      <h1>See something wrong?</h1>
+      <h1>Report an error</h1>
       <p className="intro">Tell us. If you’re named on this site, you can also ask for a correction or for added context.</p>
       <p className="report-email">{EMAIL}</p>
       <p className="report-go">

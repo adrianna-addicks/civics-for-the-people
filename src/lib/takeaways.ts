@@ -1,6 +1,6 @@
-import { byCity, byOne, called, data, describe, membersOf, seatVote, sharedVotes, tiesOnly, type City, type Vote } from './council'
+import { beforeJoining, byCity, byOne, called, data, describe, membersOf, seatVote, sharedVotes, tiesOnly, type City, type Vote } from './council'
 
-/** The same five votes for every member of a council, and the same five as the quiz, so nobody's list is hand-picked. */
+/** Five votes picked by this site for each council: big money, taxes, or subjects that reach many residents. Everyone on a council gets the same five. */
 export const BIG: Record<City, [id: string, name: string, about: string][]> = {
   'San Antonio': [
     ['sa-2026-08-17-ballot', 'Arena money on the ballot', 'putting the city’s arena money on the ballot'],
@@ -22,6 +22,13 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
     ['ep-2026-04-28-flock', 'License plate camera grants', 'applying for license plate camera grants'],
     ['ep-2026-06-09-meta', 'Meta data center deal', 'trying to end the Meta data center deal'],
     ['ep-2026-08-18-budget27', '2027 budget', 'the 2027 budget'],
+  ],
+  Laredo: [
+    ['lar-2025-02-11-bond', '$417 million bond package', 'putting a $417 million bond package on the ballot'],
+    ['lar-2025-10-27-mural', '“Defund the Wall” mural', 'following the state’s order to remove a street mural'],
+    ['lar-2026-02-02-bar2', 'Alcohol at cigar lounges', 'letting cigar lounges serve alcohol'],
+    ['lar-2026-06-15-toll2', 'Higher bridge tolls', 'raising bridge tolls'],
+    ['lar-2026-10-05-legacy', 'New water supply project', 'opening the new water supply project to more landowners'],
   ],
   Dallas: [
     ['dal-2025-10-08-28', 'Staff contract limits', 'letting staff approve bigger contracts'],
@@ -74,7 +81,7 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
   ],
 }
 
-const ABOUT: Record<string, string> = { Arena: 'the arena', 'City Hall': 'the City Hall building', 'Convention center': 'the convention center', 'Deck plaza': 'the I-10 deck plaza', 'Gas and electric': 'gas and electric cases', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats', 'Business rules': 'business rules' }
+const ABOUT: Record<string, string> = { 'Bridges and border': 'bridges and the border', 'Water supply': 'the water supply', Arena: 'the arena', 'City Hall': 'the City Hall building', 'Convention center': 'the convention center', 'Deck plaza': 'the I-10 deck plaza', 'Gas and electric': 'gas and electric cases', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats', 'Business rules': 'business rules' }
 const list = (n: string[]) => (n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} and ${n[n.length - 1]}`)
 const times = (n: number) => (n === 1 ? 'once' : n === 2 ? 'twice' : `${n} times`)
 
@@ -83,7 +90,7 @@ export interface Facts { won: string; close: string | null; alone: Vote[]; most:
 export interface Stand { title: string; word: string; link: string; about: string; why: string | null; vote: Vote }
 
 /** Plain sentences worked out from the roll calls. Every member gets the same questions, asked the same way. */
-export function takeaways(id: string): { points: Point[]; stands: Stand[]; facts: Facts } {
+export function takeaways(id: string): { points: Point[]; stands: Stand[]; facts: Facts; joined: boolean } {
   const me = data.officials.find((o) => o.id === id)!, name = called(id)
   const votes = byCity(me.city), others = membersOf(me.city).filter((o) => o.id !== id)
   const sided = votes.filter((v) => v.votes[id] === 'yes' || v.votes[id] === 'no')
@@ -97,7 +104,7 @@ export function takeaways(id: string): { points: Point[]; stands: Stand[]; facts
   const rate = (p: { same: number; shared: number }) => p.same / p.shared
   const at = (r: number) => pairs.filter((p) => rate(p) === r)
   const say = (ps: typeof pairs) => list(ps.map((p) => `${called(p.id)} (${p.same} of ${p.shared})`))
-  if (pairs.length) points.push({ lead: `Votes most like ${say(at(Math.max(...pairs.map(rate))))}.`, rest: `Votes least like ${say(at(Math.min(...pairs.map(rate))))}.` })
+  if (pairs.length) points.push({ lead: Math.max(...pairs.map(rate)) < 0.5 ? `No close match. The nearest is ${say(at(Math.max(...pairs.map(rate))))}.` : `Votes most like ${say(at(Math.max(...pairs.map(rate))))}.`, rest: `Votes least like ${say(at(Math.min(...pairs.map(rate))))}.` })
 
   const topics = Object.keys(ABOUT).map((t) => { const of = sided.filter((v) => v.topic === t); return { t, of: of.length, won: of.filter(won).length } }).filter((x) => x.of >= 4)
   const share = (x: { won: number; of: number }) => x.won / x.of
@@ -105,21 +112,25 @@ export function takeaways(id: string): { points: Point[]; stands: Stand[]; facts
   const told = (r: number) => list(topics.filter((x) => share(x) === r).map((x) => `${ABOUT[x.t]} (${x.won} of ${x.of})`))
   const differ = topics.length > 1 && top !== low
   if (differ) {
-    points.push({ lead: `Wins most on ${told(top)}.`, rest: `Wins least on ${told(low)}.` })
+    points.push({ lead: `Most often on the winning side: ${told(top)}.`, rest: `Least often: ${told(low)}.` })
   }
 
   const close = sided.filter((v) => byOne(v))
-  if (close.length && !tiesOnly(me)) points.push({ lead: `When one vote decided it, won ${close.filter(won).length} of ${close.length}.`, rest: others.length === 10 ? 'It takes six yes votes to pass. These got exactly six, or stopped at five.' : 'One vote the other way would have changed the result.' })
+  if (close.length && !tiesOnly(me)) points.push({ lead: `When one vote decided it, won ${close.filter(won).length} of ${close.length}.`, rest: me.city === 'San Antonio' || me.city === 'Austin' ? 'It takes six yes votes to pass. These got exactly six, or stopped at five.' : 'One vote the other way would have changed the result.' })
 
   const alone = sided.filter((v) => !others.some((o) => seatVote(v, o.id) === v.votes[id]))
   points.push(alone.length
-    ? { lead: `Stood alone ${times(alone.length)}.`, rest: 'No one else voted the same way on:', votes: alone }
-    : { lead: 'Never stood alone.', rest: `Someone else always voted the same way as ${name}.` })
+    ? { lead: `Only member on that side ${times(alone.length)}.`, rest: 'No one else voted the same way on:', votes: alone }
+    : { lead: 'Never the only member on a side.', rest: `Someone else always voted the same way as ${name}.` })
 
-  const stands = BIG[me.city].map(([v, title, about]) => { const vote = votes.find((x) => x.id === v)!; const p = vote.votes[id]; return { word: p === 'yes' ? 'Yes' : p === 'no' ? 'No' : describe(p), link: p === 'recused' ? 'from' : p === 'on leave' || p === 'absent' || p === 'before' || p === 'unrecorded' || p === 'no tie' ? 'for' : 'on', title, about, why: vote.said.find((s) => s.who === id)?.text ?? null, vote } })
+  // Someone who joined after most of the five gets their own newest votes instead of a list of blanks.
+  const missed = BIG[me.city].filter(([v]) => beforeJoining(votes.find((x) => x.id === v)!, id)).length
+  const own = sided.slice(0, 5)
+  const joined = missed >= 3 && own.length > 0
+  const stands = (joined ? own.map((v): [string, string, string] => [v.id, v.title, `“${v.title}”`]) : BIG[me.city]).map(([v, title, about]) => { const vote = votes.find((x) => x.id === v)!; const p = vote.votes[id]; return { word: p === 'yes' ? 'Yes' : p === 'no' ? 'No' : describe(p), link: p === 'recused' ? 'from' : p === 'on leave' || p === 'absent' || p === 'before' || p === 'unrecorded' || p === 'no tie' ? 'for' : 'on', title, about, why: vote.said.find((s) => s.who === id)?.text ?? null, vote } })
   const few = 'Too few votes so far to compare'
-  const most = pairs.length ? say(at(Math.max(...pairs.map(rate)))) : few, least = pairs.length ? say(at(Math.min(...pairs.map(rate)))) : few
+  const most = !pairs.length ? few : Math.max(...pairs.map(rate)) < 0.5 ? `No close match. The nearest is ${say(at(Math.max(...pairs.map(rate))))}` : say(at(Math.max(...pairs.map(rate)))), least = pairs.length ? say(at(Math.min(...pairs.map(rate)))) : few
   const first = (s: string) => s[0].toUpperCase() + s.slice(1)
   const facts = { won: `${w} of ${sided.length}`, close: close.length ? `${close.filter(won).length} of ${close.length}` : null, alone, most, least, best: differ ? first(told(top)) : null, worst: differ ? first(told(low)) : null }
-  return { points, stands, facts }
+  return { points, stands, facts, joined }
 }

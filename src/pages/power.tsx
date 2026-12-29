@@ -4,24 +4,26 @@ import { CityName } from '../components/CityName'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
 import { byCity, CITIES, cityClass, slug, type City } from '../lib/council'
+import { CitySwitch } from '../components/PickCity'
 import { usePlace } from '../lib/place'
-import { ATX2, ATX5, CHARTERS, CHIEFS, CODE, DIFFER, DIFFER_SOURCES, erasOf, DALLAS, DALLAS_SOURCES, EL_PASO, EL_PASO_SOURCES, EVERYONE, FORT_WORTH, FORT_WORTH_SOURCES, HOUSTON, HOUSTON_SOURCES, MAYOR_SOURCES, SHELVED, STAFF, isTimed, TIMED, VALLEY, VALLEY_SOURCES, WEST, WEST_SOURCES, type Timed } from '../lib/power'
+import { ATX2, ATX5, CHARTERS, CHIEFS, CODE, DIFFER, DIFFER_SOURCES, erasOf, DALLAS, DALLAS_SOURCES, EL_PASO, EL_PASO_SOURCES, EVERYONE, FORT_WORTH, LAREDO, LAREDO_SOURCES, FORT_WORTH_SOURCES, HOUSTON, HOUSTON_SOURCES, MAYOR_SOURCES, SHELVED, STAFF, isTimed, MAYOR, TIMED, VALLEY, VALLEY_SOURCES, WEST, WEST_SOURCES, type Timed } from '../lib/power'
 
 const ties = byCity('El Paso').filter((v) => v.votes['Renard Johnson'] !== 'no tie')
 
 const DOORS = [
-  { id: 'chain', name: 'Who’s in charge?', says: 'Voters, council, city manager' },
-  { id: 'mayor', name: 'What can a mayor do?', says: 'And what they can’t' },
-  { id: 'differ', name: 'San Antonio vs. Austin', says: 'Where the rules differ' },
-  { id: 'houston', name: 'Houston', says: 'The mayor runs the city' },
+  { id: 'chain', name: 'Voters, council, city manager', says: 'What each one does' },
+  { id: 'mayor', name: 'What the mayor can and can’t do', says: 'For your city' },
+  { id: 'differ', name: 'San Antonio and Austin', says: 'Rules compared' },
+  { id: 'houston', name: 'Houston', says: 'The mayor runs the city. No city manager' },
   { id: 'dallas', name: 'Dallas', says: '15 votes, and a mayor with no veto' },
-  { id: 'fort-worth', name: 'Fort Worth', says: 'No term limits, and no District 1' },
+  { id: 'fort-worth', name: 'Fort Worth', says: '11 votes, a city manager, no term limits' },
   { id: 'el-paso', name: 'El Paso', says: 'The mayor votes only to break a tie' },
-  { id: 'valley', name: 'McAllen and Brownsville', says: 'Where one mayor has a veto' },
-  { id: 'west', name: 'Midland and Odessa', says: 'Same idea, seven votes instead of eleven' },
-  { id: 'history', name: 'How council changed', says: 'From 1731 in San Antonio, 1839 in Austin' },
-  { id: 'read', name: 'Read the charters', says: 'The real thing, for every city' },
-  { id: 'gaps', name: 'What’s missing here', says: 'And how it was checked' },
+  { id: 'laredo', name: 'Laredo', says: 'Nine votes. Five yes votes to pass' },
+  { id: 'valley', name: 'McAllen and Brownsville', says: 'Rules compared' },
+  { id: 'west', name: 'Midland and Odessa', says: 'Rules compared' },
+  { id: 'history', name: 'Council history', says: 'San Antonio since 1731, Austin since 1839' },
+  { id: 'read', name: 'Read the charters', says: 'Links to every city’s charter' },
+  { id: 'gaps', name: 'What this page leaves out', says: 'And how it was checked' },
 ]
 
 export default function Power() {
@@ -39,21 +41,23 @@ export default function Power() {
     })
   }, [])
   const { city: home, setCity: remember } = usePlace()
+  const [mine, setMine] = useState<City>('San Antonio')
+  useEffect(() => { if (home) setMine(home) }, [home])
   useEffect(() => { if (isTimed(home) && !/^#(history-|austin|san-antonio)/.test(window.location.hash)) setCity(home) }, [home])
   const openAll = () => document.querySelectorAll<HTMLDetailsElement>('details.era').forEach((d) => { d.open = true })
   useEffect(() => { window.addEventListener('beforeprint', openAll); return () => window.removeEventListener('beforeprint', openAll) }, [])
   return (
-    <Layout title="Who runs the city?" path="/power" description="What the city charters of San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, McAllen, Brownsville, Midland and Odessa say about who holds power, and how each council came to be." doors={DOORS} lead={<>Not the mayor alone. Council decides, and in most of these cities a city manager it hired carries it out. In Houston, the mayor does. If you want a rule changed, start with <Link href="/districts">your council member</Link>.</>}>
-      <h1>Who runs the city?</h1>
-      <p className="intro">Not the mayor alone. Council decides. In most of these cities, a city manager hired by council carries it out. In <a href="#houston">Houston</a>, the mayor does. If you want a rule changed, start with <Link href="/districts">your council member</Link>. Each member has one vote, and so does the mayor.</p>
-      <p className="lede">These rules come from each city’s charter, which works like a constitution.</p>
-      <nav className="jump" aria-label="On this page"><a href="#chain">Who’s in charge</a><a href="#mayor">What a mayor can do</a><a href="#differ">San Antonio vs. Austin</a><a href="#houston">Houston</a><a href="#dallas">Dallas</a><a href="#fort-worth">Fort Worth</a><a href="#el-paso">El Paso</a><a href="#valley">McAllen and Brownsville</a><a href="#west">Midland and Odessa</a><a href="#history">History</a></nav>
+    <Layout title="Who runs the city" path="/power" description="What the city charters of San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo, McAllen, Brownsville, Midland and Odessa say about who holds power, and how each council came to be." doors={DOORS} lead={<>Council makes the decisions. In most of these cities, a city manager hired by council carries them out. In Houston, the mayor does. If you want a rule changed, start with <Link href="/districts">your council member</Link>.</>}>
+      <h1>Who runs the city</h1>
+      <p className="intro">Council makes the decisions. In most of these cities, a city manager hired by council carries them out. In <a href="#houston">Houston</a>, the mayor does. If you want a rule changed, start with <Link href="/districts">your council member</Link>. In most of these cities, the mayor votes like any other member. In <a href="#el-paso">El Paso</a>, the mayor votes only to break a tie.</p>
+      <p className="lede">These rules come from each city’s charter, the city’s constitution.</p>
+      <nav className="jump" aria-label="On this page"><a href="#chain">Voters, council, manager</a><a href="#mayor">What a mayor can do</a><a href="#differ">San Antonio and Austin</a><a href="#houston">Houston</a><a href="#dallas">Dallas</a><a href="#fort-worth">Fort Worth</a><a href="#el-paso">El Paso</a><a href="#laredo">Laredo</a><a href="#valley">McAllen and Brownsville</a><a href="#west">Midland and Odessa</a><a href="#history">History</a></nav>
 
       <section aria-labelledby="chain">
-        <h2 id="chain">Who’s in charge of whom</h2>
-        <p className="lede">This is the same in San Antonio, Austin and <a href="#fort-worth">Fort Worth</a>. <a href="#dallas">Dallas</a> works this way too, with 15 votes. In <a href="#el-paso">El Paso</a>, eight members vote and the mayor breaks ties. The others work much the same way with seven votes. See the rules for <a href="#valley">McAllen and Brownsville</a> and for <a href="#west">Midland and Odessa</a>. <a href="#houston">Houston is the exception</a>.</p>
+        <h2 id="chain">Voters, council, city manager</h2>
+        <p className="lede">This is how San Antonio and Austin work. <a href="#fort-worth">Fort Worth</a> and <a href="#dallas">Dallas</a> are set up the same way, but the number of votes and signatures differs. In <a href="#el-paso">El Paso</a>, eight members vote and the mayor breaks ties. <a href="#laredo">Laredo</a> has nine votes and needs five to pass anything. The others work much the same way with seven votes. See the rules for <a href="#valley">McAllen and Brownsville</a> and for <a href="#west">Midland and Odessa</a>. <a href="#houston">Houston is the exception</a>.</p>
         <ol className="chain">
-          <li><h3>Voters</h3><p>Elect 10 council members, one per district, and a mayor citywide. Voters also have to approve any change to the charter. They can collect signatures to pass or undo many city laws, though not all. San Antonio leaves out taxes, spending and zoning, for example. They can also vote a member out early, called a recall. It starts with signatures from 10% of the voters that member represents.</p></li>
+          <li><h3>Voters</h3><p>Elect 10 council members, one per district, and a mayor citywide. Voters also have to approve any change to the charter. They can collect signatures to pass or undo many city laws, though not all. San Antonio leaves out taxes, spending and zoning, for example. They can also vote a member out early, called a recall. In San Antonio and Austin, that starts with signatures from 10% of the voters that member represents. Other cities set their own number.</p></li>
           <li className="has-seats"><h3>Council</h3><p>Eleven people with one vote each. The mayor is one of them. Six votes pass most things. An emergency law, which takes effect right away, needs eight. Council also picks a few officials itself, such as the city clerk and the auditor.</p>
             <div className="seats11" role="img" aria-label="Eleven votes. One is the mayor’s.">{Array.from({ length: 11 }, (_, i) => <span key={i} className={i === 0 ? 'm' : undefined}>{i === 0 ? 'Mayor' : ''}</span>)}</div></li>
           <li><h3>City manager</h3><p>Hired by council, not elected. Runs the city day to day, writes the first draft of the budget, and hires and fires most of the people who run city departments.</p></li>
@@ -64,13 +68,19 @@ export default function Power() {
 
       <section aria-labelledby="mayor">
         <h2 id="mayor">What a mayor can and can’t do</h2>
-        <div className="cans">
-          <div><h3>Can</h3><ul><li>Run council meetings</li><li>Vote, once, like everyone else</li><li>Call a special meeting</li><li>Declare a local disaster. After seven days, council has to agree</li></ul></div>
-          <div className="cant"><h3>Can’t</h3><ul><li>Veto what council passes</li><li>Pass anything without five more votes</li><li>Hire or fire the people who run departments</li><li>Give orders to city staff</li></ul></div>
+        <CitySwitch city={mine} onPick={(c) => { setMine(c); remember(c) }} />
+        <div className={`cans ${cityClass(mine)}`}>
+          <div><h3>Can</h3><ul>{MAYOR[mine].can.map((x) => <li key={x}>{x}</li>)}</ul></div>
+          <div className="cant"><h3>Can’t</h3><ul>{MAYOR[mine].cant.map((x) => <li key={x}>{x}</li>)}</ul></div>
         </div>
-        <p className="lede">Austin’s charter says outright that the mayor has no veto. San Antonio’s doesn’t give the mayor one. Austin’s also puts the mayor in charge of meetings. San Antonio’s mayor runs them too, but the charter’s section on the mayor doesn’t mention it. San Antonio’s mayor also sits on the boards of CPS Energy and SAWS, the city’s power and water utilities. These lists cover the main powers, not every one. <Link href="/#mayors">See how often each mayor gets outvoted</Link>.</p>
+        <p className="lede">These are the main powers, not every one. <a href={`#${MAYOR[mine].more}`}>See more of {mine}’s rules and where they come from</a>.</p>
+        <h3 className="path-title">All cities</h3>
+        <table className="alike mayors-table">
+          <thead><tr><th scope="col">City</th><th scope="col">Mayor votes?</th><th scope="col">Mayor can veto?</th><th scope="col">Who runs the city day to day?</th></tr></thead>
+          <tbody>{CITIES.map((c) => <tr key={c}><th scope="row">{c}</th><td>{MAYOR[c].votes}</td><td>{MAYOR[c].veto}</td><td>{MAYOR[c].runs}</td></tr>)}</tbody>
+        </table>
         <Sources items={[CODE, STAFF, ATX2, ATX5, ...MAYOR_SOURCES]} />
-        <h3 className="path-title">See it in real votes</h3>
+        <h3 className="path-title">San Antonio and Austin votes the mayor lost</h3>
         <p className="lede">In each of these, the mayor voted no and council passed it anyway.</p>
         <ul className="plain">
           <li><CityName city="San Antonio" /> Council voted 7–3 to require its approval of <Link href="/decisions/sa-2026-10-21-tri">who leads the bond committees</Link>.</li>
@@ -81,7 +91,7 @@ export default function Power() {
       </section>
 
       <section aria-labelledby="differ">
-        <h2 id="differ">Where San Antonio and Austin differ</h2>
+        <h2 id="differ">San Antonio and Austin: rules that differ</h2>
         <table className="differ" role="table">
           <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th>{TIMED.map((c) => <th scope="col" role="columnheader" key={c} className={cityClass(c)}><CityName city={c} /></th>)}</tr></thead>
           {DIFFER.map((g) => (
@@ -95,7 +105,7 @@ export default function Power() {
       </section>
 
       <section aria-labelledby="houston">
-        <h2 id="houston">Houston: the mayor runs it</h2>
+        <h2 id="houston">Houston</h2>
         <p className="lede">Houston works differently from the other cities here. It has no city manager. The mayor runs the city, leads council meetings and votes, all at once. Council has 17 people, counting the mayor.</p>
         <table className="differ one" role="table">
           <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th><th scope="col" role="columnheader" className="city-hou"><CityName city="Houston" /></th></tr></thead>
@@ -158,6 +168,22 @@ export default function Power() {
         <Sources items={EL_PASO_SOURCES} />
       </section>
 
+      <section aria-labelledby="laredo">
+        <h2 id="laredo">Laredo</h2>
+        <p className="lede">Nine people vote: eight members and the mayor. It takes five yes votes to pass anything. A city manager runs the city.</p>
+        <table className="differ one" role="table">
+          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">The question</th><th scope="col" role="columnheader" className="city-lar"><CityName city="Laredo" /></th></tr></thead>
+          {LAREDO.map((g) => (
+            <tbody role="rowgroup" key={g.group}>
+              <tr role="row" className="group"><th scope="rowgroup" role="rowheader" colSpan={2}>{g.group}</th></tr>
+              {g.rows.map(([q, a]) => <tr role="row" key={q}><th scope="row" role="rowheader">{q}</th><td role="cell" data-city="Laredo">{a}</td></tr>)}
+            </tbody>
+          ))}
+        </table>
+        <p className="lede">Four yes votes are not enough, even when they win. A <Link href="/decisions/lar-2026-06-26-electionrules">vote on election rules</Link> went 4–2 in June 2026 and failed.</p>
+        <Sources items={LAREDO_SOURCES} />
+      </section>
+
       <section aria-labelledby="valley">
         <h2 id="valley">McAllen and Brownsville</h2>
         <p className="lede">Here, council is called the city commission, and its members are commissioners. Both cities have seven, counting the mayor. Both hire a city manager to run the city.</p>
@@ -190,7 +216,7 @@ export default function Power() {
       </section>
 
       <section aria-labelledby="history" className={cityClass(city)}>
-        <h2 id="history">How each council changed over time</h2>
+        <h2 id="history">Council history</h2>
         <p className="lede">San Antonio and Austin so far. The other cities’ histories are not written yet.</p>
         <div className="parts two" role="group" aria-label="City">{TIMED.map((c) => <button key={c} aria-pressed={city === c} onClick={() => { setCity(c); remember(c); window.history.replaceState(null, '', `#history-${slug(c)}`) }}>{c}</button>)}</div>
         <p className="lede">Tap a time period to see what changed. <button className="link" onClick={openAll}>Open them all</button></p>
@@ -205,7 +231,7 @@ export default function Power() {
 
       <section aria-labelledby="read">
         <h2 id="read">Read the charters yourself</h2>
-        <ul className="plain">{CITIES.map((c) => <li key={c}><a href={CHARTERS[c]}>{c}’s charter</a>{c === 'Midland' ? ', on the city’s website' : c === 'San Antonio' || c === 'Houston' || c === 'Dallas' || c === 'Fort Worth' || c === 'El Paso' || c === 'McAllen' ? ', in the city’s online code' : ', in the city’s online code. It doesn’t show the November 2026 changes yet'}</li>)}</ul>
+        <ul className="plain">{CITIES.map((c) => <li key={c}><a href={CHARTERS[c]}>{c}’s charter</a>{c === 'Midland' || c === 'Laredo' ? ', on the city’s website' : c === 'San Antonio' || c === 'Houston' || c === 'Dallas' || c === 'Fort Worth' || c === 'El Paso' || c === 'McAllen' ? ', in the city’s online code' : ', in the city’s online code. It doesn’t show the November 2026 changes yet'}</li>)}</ul>
       </section>
 
       <section aria-labelledby="gaps">
@@ -216,6 +242,7 @@ export default function Power() {
         <p>The Dallas part comes from the city’s charter in its online code, which was current through September 16, 2026, and from council’s own rules. It was read on December 28, 2026.</p>
         <p>The Fort Worth part comes from the city’s charter in its online code, which was current through September 29, 2026, and from council’s own rules. It was read on December 28, 2026.</p>
         <p>The El Paso part comes from Articles II to V of the city’s charter in its online code, which was current through December 21, 2026. It was read on December 28, 2026.</p>
+        <p>The Laredo part comes from the charter posted on the city’s website, as voters changed it in November 2024. It was read on December 28, 2026.</p>
         <p>The McAllen and Brownsville parts come from each city’s charter in its online code, read on December 28, 2026. McAllen’s charter says little about the city manager, so that part comes from the city’s own website. Brownsville voters approved 15 charter changes in November 2026. The ones listed here come from the city’s official vote count, which is still a draft, and the online charter may not show them yet.</p>
         <p>The Midland and Odessa parts come from each city’s posted charter, read on December 28, 2026. Midland’s copy is marked revised in 1996, so later changes could be missing. For Odessa, the changes voters approved in November 2026 come from the city’s own ballot summary and official vote count.</p>
         <p>The timelines cover the big turning points, not every election. For San Antonio’s years under Spain, the 1772 and 1790 stories come from a local historian’s reading of the original letters.</p>

@@ -57,8 +57,8 @@ export default function Together() {
   const about = topic ? `votes on ${topic === '911 dispatch' ? topic : topic.toLowerCase()}` : 'votes'
 
   return (
-    <Layout title="Who votes together?" path="/together" className={`together ${cityClass(city)}`} description="Pick a council member and see who usually votes the same way, who doesn’t, and which votes they split on.">
-      <h1>Who votes together?</h1>
+    <Layout title="Compare members" path="/together" className={`together ${cityClass(city)}`} description="Pick a council member and see who usually votes the same way, who doesn’t, and which votes they split on.">
+      <h1>Compare members</h1>
       <CitySwitch city={city} onPick={(c) => { start(c); remember(c); window.history.replaceState(window.history.state, '', window.location.pathname) }} />
 
       <section aria-labelledby="pick">
@@ -67,13 +67,13 @@ export default function Together() {
       </section>
 
       <section aria-labelledby="answer" className="answer">
-        <h2 id="answer" aria-live="polite">{rated.length === 0 ? <>{called(who)} did not take a position on any of these votes.</> : all1 ? <>{called(who)} has only {rated[0].shared === 1 ? 'one vote' : `${Math.max(...rated.map((r) => r.shared))} votes`} here so far. Too early to say.</> : most.length === rated.length ? <>{called(who)} matched everyone equally often on these votes.</> : <><span>{called(who)} votes most like <b>{names(most.map((r) => r.id))}</b>.</span> <span>Least like <b>{names(least.map((r) => r.id))}</b>.</span></>}</h2>
-        <p className="only"><label>Count <select value={topic ?? ''} onChange={(e) => { setTopic(e.target.value || null); setOther(null) }}><option value="">all {all.length} votes</option>{topics.map((t) => <option key={t} value={t}>only {t.toLowerCase()} ({all.filter((v) => v.topic === t).length})</option>)}</select></label>{votes.length < 10 && <span> A small number, so treat this as a hint, not proof.</span>}</p>
+        <h2 id="answer" aria-live="polite">{rated.length === 0 ? <>{called(who)} did not take a position on any of these votes.</> : all1 ? <>{called(who)} has only {rated[0].shared === 1 ? 'one vote' : `${Math.max(...rated.map((r) => r.shared))} votes`} here so far. That is too few to compare.</> : most.length === rated.length ? <>{called(who)} matched everyone equally often on these votes.</> : <><span>{rate(most[0]) < 0.5 ? <>{called(who)} has no close match. The nearest is</> : <>{called(who)} votes most like</>} <b>{names(most.map((r) => r.id))}</b>.</span> <span>Least like <b>{names(least.map((r) => r.id))}</b>.</span></>}</h2>
+        <p className="only"><label>Count <select value={topic ?? ''} onChange={(e) => { setTopic(e.target.value || null); setOther(null) }}><option value="">all {all.length} votes</option>{topics.map((t) => <option key={t} value={t}>only {t.toLowerCase()} ({all.filter((v) => v.topic === t).length})</option>)}</select></label>{votes.length < 10 && <span> This is a small number of votes, so it may not show a pattern.</span>}</p>
         {rated.length > 0 && <><p className="duo-key"><span><i className="yes-same" /> Times they voted the same</span> <span><i className="not-same" /> Times they voted differently</span></p>
         <p className="hint">Click any name to see the votes.</p></>}
-        {GROUPS.map(([name, fits]) => { const group = rated.filter((r) => fits(rate(r) * 100)); return group.length > 0 && (
+        {(all1 ? [['', () => true] as (typeof GROUPS)[number]] : GROUPS).map(([name, fits]) => { const group = rated.filter((r) => fits(rate(r) * 100)); return group.length > 0 && (
           <div key={name} className="matches">
-            <h3>{name}</h3>
+            <h3>{all1 ? 'Votes so far' : name}</h3>
             <ul>{group.map((r) => { const open = other === r.id, not = r.shared - r.same; return (
               <li key={r.id} id={open ? 'pair' : undefined}>
                 <button aria-expanded={open} onClick={() => show(open ? null : r.id)}>
@@ -94,8 +94,8 @@ export default function Together() {
       </section>
 
       <section aria-labelledby="whole" className="whole">
-        <h2 id="whole">Want to see the whole council at once?</h2>
-        <details className="view-grid"><summary><span>Show everyone in a grid</span></summary>
+        <h2 id="whole">Compare the whole council</h2>
+        <details className="view-grid"><summary><span>Show a table</span></summary>
           <p className="lede">Find one name on the left and one along the top. The number is how often they voted the same way, out of 100. Darker means more often. Click a square to see the votes.</p>
           <div className="grid-wrap"><table className="everyone-grid">
             <thead><tr><td />{members.map((m) => <th scope="col" key={m.id}><span>{called(m.id)}</span></th>)}</tr></thead>
@@ -107,7 +107,7 @@ export default function Together() {
           </table></div>
           <p className="shade-key"><span>Less often</span>{[0, 25, 50, 75, 100].map((p) => <i key={p} style={{ background: shade(p), color: p >= 60 ? '#fff' : '#15121c' }}>{p}</i>)}<span>More often</span></p>
         </details>
-        <details><summary><span>Show everyone in a web</span></summary>
+        <details><summary><span>Show a network diagram</span></summary>
           <Threads key={city} members={members} votes={all} selected={null} onSelect={(id) => { if (id) { pick(id); document.getElementById('pick')?.scrollIntoView() } }} />
         </details>
       </section>
@@ -128,11 +128,11 @@ function Pair({ a, b, votes, topics }: { a: string; b: string; votes: Vote[]; to
   return (
     <div className="versus">
       <p className="sum">{called(a)} and {called(b)} voted the same {same.length === 1 ? 'once' : `${same.length} times`} and differently {split.length === 1 ? 'once' : `${split.length} times`}.</p>
-      {split.length > 0 && <><h4>Votes they split on</h4><ul className="pair-votes">{split.slice(0, 4).map((v) => <Row key={v.id} v={v} />)}</ul></>}
+      {split.length > 0 && <><h4>Votes where they differed</h4><ul className="pair-votes">{split.slice(0, 4).map((v) => <Row key={v.id} v={v} />)}</ul></>}
       {split.length > 4 && <details><summary><span>Show the other {split.length - 4}</span></summary><ul className="pair-votes">{split.slice(4).map((v) => <Row key={v.id} v={v} />)}</ul></details>}
-      {same.length > 0 && <details><summary><span>Votes they matched on ({same.length})</span></summary><ul className="pair-votes">{same.map((v) => <Row key={v.id} v={v} />)}</ul></details>}
-      {by.length > 1 && <details><summary><span>Count it by subject</span></summary><ul className="by-subject">{by.map((x) => <li key={x.t}><span>{x.t}</span><span>same {x.same} of {x.of}</span></li>)}</ul></details>}
-      <p className="pair-links"><Link href={`/members/${slug(a)}`}>All about {called(a)}</Link> <Link href={`/members/${slug(b)}`}>All about {called(b)}</Link></p>
+      {same.length > 0 && <details><summary><span>Votes where they matched ({same.length})</span></summary><ul className="pair-votes">{same.map((v) => <Row key={v.id} v={v} />)}</ul></details>}
+      {by.length > 1 && <details><summary><span>Count by subject</span></summary><ul className="by-subject">{by.map((x) => <li key={x.t}><span>{x.t}</span><span>same {x.same} of {x.of}</span></li>)}</ul></details>}
+      <p className="pair-links"><Link href={`/members/${slug(a)}`}>{called(a)}’s record</Link> <Link href={`/members/${slug(b)}`}>{called(b)}’s record</Link></p>
     </div>
   )
 }

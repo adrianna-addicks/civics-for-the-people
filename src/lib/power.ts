@@ -94,7 +94,7 @@ export const EVERYONE: Record<Timed, Source[]> = {
 const CANVASS = s('Austin council transcript, official 2026 vote count', 'https://services.austintexas.gov/edims/document.cfm?id=485664')
 export const DIFFER_SOURCES = [CODE, STAFF, ATX2, ATX5, ATX, AUG26, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
 export const SHELVED = s('Community Impact, Oct. 2026', 'https://communityimpact.com/east-austin/election/what-austin-voters-need-to-know-about-10-ballot-propositions-from-bonds-to-charter-changes/')
-export const CHARTERS: Record<City, string> = { Houston: 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH', Dallas: 'https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-49893', 'Fort Worth': 'https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-8', 'El Paso': 'https://library.municode.com/tx/el_paso/codes/code_of_ordinances?nodeId=CH', McAllen: 'https://ecode360.com/43386347', Brownsville: 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH', Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
+export const CHARTERS: Record<City, string> = { Houston: 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH', Dallas: 'https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-49893', 'Fort Worth': 'https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-8', 'El Paso': 'https://library.municode.com/tx/el_paso/codes/code_of_ordinances?nodeId=CH', Laredo: 'https://www.cityoflaredo.com/home/showdocument?id=17662&t=638702937649856554', McAllen: 'https://ecode360.com/43386347', Brownsville: 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH', Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
 
 /** Timelines are grouped so nobody faces one long scroll. Each era starts at the year given. */
 export const ERAS: Record<Timed, { from: string; start?: string; to: string; name: string }[]> = {
@@ -179,6 +179,30 @@ export const DALLAS: { group: string; rows: [question: string, answer: string][]
     ['Who can call a special meeting?', 'The mayor, the city manager or any three council members.'],
   ] },
 ]
+export const LAREDO_SOURCES = [s('Laredo charter, as amended in 2024', 'https://www.cityoflaredo.com/home/showdocument?id=17662&t=638702937649856554'), s('Ballotpedia, 2024 vote to let the mayor vote', 'https://ballotpedia.org/City_elections_in_Laredo,_Texas_(2024)'), s('KGNS, Dec. 2026, council pay', 'https://www.kgns.tv/2026/12/08/laredo-council-directs-city-management-explain-pay-allowances-pensions/')]
+export const LAREDO: { group: string; rows: [question: string, answer: string][] }[] = [
+  { group: 'Your vote', rows: [
+    ['Who sits on council?', 'Eight members, one per district, and a mayor elected by the whole city.'],
+    ['How does someone win?', 'It takes more than half the votes. If no one gets that, there is a runoff. The mayor’s race had one in December 2026.'],
+    ['How long can someone serve?', 'Two four-year terms on council, and two as mayor.'],
+    ['Can voters remove someone early?', 'Yes. It takes signatures from 10% of registered voters in the city or district, collected in six months. It can’t start in the first or last six months of a term.'],
+    ['Can voters write a law?', 'Yes, with signatures from 10% of the city’s voters. They can also try to undo a law within 60 days.'],
+  ] },
+  { group: 'The mayor', rows: [
+    ['Does the mayor vote?', 'Yes, on everything. Before voters changed the charter in November 2024, it was only to break a tie.'],
+    ['Can the mayor veto?', 'Yes, that night or at the next regular meeting. Five council members can undo it at the same meeting. The mayor can’t veto a vote to fire the city manager.'],
+    ['What else can the mayor do?', 'Run the meetings, make motions and add items to the agenda. The mayor does not run city departments.'],
+    ['What does the job pay?', 'A base of $75,000 a year. Council members get $50,000. Allowances can come on top, and in December 2026 council asked staff to explain the rules on them.'],
+  ] },
+  { group: 'Running the city', rows: [
+    ['Who runs the city day to day?', 'A city manager. It takes five votes to hire one and six to fire one.'],
+    ['Who writes the budget?', 'The city manager. If council does not pass one in time, last year’s budget stays in place.'],
+    ['How many members have to show up?', 'Five, counting the mayor.'],
+    ['How many yes votes does it take?', 'Five, no matter how many people are there. So a 4–2 vote fails.'],
+    ['When does it take more?', 'Six votes to fire the city manager, city attorney or city secretary, or to confirm an associate judge.'],
+    ['How does an ordinance pass?', 'It has to be introduced at one meeting and voted on at a later one.'],
+  ] },
+]
 const epc = (label: string, node: string) => s(label, `https://library.municode.com/tx/el_paso/codes/code_of_ordinances?nodeId=${node}`)
 export const EL_PASO_SOURCES = [epc('El Paso charter, Article II, elections', 'CH_ARTIINOEL'), epc('Article III, City Council', 'CH_ARTIIITHCO'), epc('Article IV, the mayor', 'CH_ARTIVTHMA'), epc('Article V, the city manager', 'CH_ARTVCIMA'), s('KVIA, Dec. 2026 runoff results', 'https://kvia.com/your-voice-your-vote/2026/12/12/el-paso-city-council-runoff-results/')]
 export const EL_PASO: { group: string; rows: [question: string, answer: string][] }[] = [
@@ -240,7 +264,7 @@ export const VALLEY: { group: string; rows: [question: string, mcallen: string, 
   ] },
   { group: 'The mayor', rows: [
     ['Does the mayor vote?', 'The mayor can vote on everything, but often does not appear in the vote count.', 'Yes, once, like everyone else.'],
-    ['Can the mayor veto?', 'Yes. Three-fourths of the commissioners can override it. McAllen is the only city here where the mayor has this power.', 'The charter does not give the mayor a veto.'],
+    ['Can the mayor veto?', 'Yes. Three-fourths of the commissioners can override it.', 'The charter does not give the mayor a veto.'],
     ['What does the job pay?', '$600 a year. Commissioners get $5 a meeting, for up to two meetings a month.', '$40,000 a year, and $25,000 for commissioners. In November 2026, voters raised it to $62,500 and $50,000, but only for people elected later.'],
   ] },
   { group: 'Running the city', rows: [
@@ -272,3 +296,19 @@ export const WEST: { group: string; rows: [question: string, midland: string, od
   ] },
 ]
 export const WEST_SOURCES = [s('Midland city charter', 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter'), s('Odessa city charter, Article V', 'https://ecode360.com/39848739'), s('Odessa charter propositions, Nov. 2026', 'https://www.odessa-tx.gov/DocumentCenter/View/22045'), s('Odessa council minutes, Nov. 17, 2026, official vote count (find the date in the list)', 'https://docspublished.io/cityofodessa')]
+
+/** What each mayor can and can't do, from the same charters as the tables above. */
+const DISASTER = 'Declare a local disaster. After seven days, council has to agree'
+export const MAYOR: Record<City, { votes: string; veto: string; runs: string; can: string[]; cant: string[]; more: string }> = {
+  'San Antonio': { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Run council meetings', 'Vote on every item', 'Call a special meeting', 'Sit on the boards of CPS Energy and SAWS, the city’s power and water utilities', DISASTER], cant: ['Veto what council passes', 'Pass anything without five more votes', 'Hire or fire the people who run departments', 'Give orders to city staff'], more: 'differ' },
+  Austin: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Run council meetings', 'Vote on every item', 'Call a special meeting', DISASTER], cant: ['Veto what council passes', 'Pass anything without five more votes', 'Hire or fire the people who run departments', 'Give orders to city staff'], more: 'differ' },
+  Houston: { votes: 'Yes', veto: 'No', runs: 'The mayor', can: ['Run the city day to day', 'Run council meetings', 'Vote on every item', 'Pick the people who run departments, if council approves', 'Fire them without asking council', 'Write the first draft of the budget', DISASTER], cant: ['Veto what council passes', 'Pass the budget without council', 'Keep an item off the agenda if three members ask for it in writing'], more: 'houston' },
+  Dallas: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item, except on people the mayor picked for a job', 'Pick who sits on council’s committees and who leads them', 'Call a special meeting', DISASTER], cant: ['Veto what council passes', 'Pick the people who run departments', 'Keep an item off the agenda if five members sign a form'], more: 'dallas' },
+  'Fort Worth': { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item', 'Call a special meeting', DISASTER], cant: ['Veto what council passes', 'Pick the people who run departments', 'Keep an item off the agenda if a third of council signs a proposal'], more: 'fort-worth' },
+  'El Paso': { votes: 'Only to break a tie', veto: 'Yes', runs: 'City manager', can: ['Run council meetings', 'Break a tie', 'Veto what council passes. It takes six of the eight members to undo a veto', 'Propose laws, and pick people for city boards if council agrees', 'Call a special meeting', DISASTER], cant: ['Vote when there is no tie', 'Veto a vote to fire the city manager or city attorney', 'Run the city day to day'], more: 'el-paso' },
+  Laredo: { votes: 'Yes', veto: 'Yes', runs: 'City manager', can: ['Run council meetings', 'Vote on every item', 'Veto what council passes. Five council members can undo a veto', 'Make motions and add items to the agenda', DISASTER], cant: ['Pass anything without four more votes', 'Veto a vote to fire the city manager', 'Run city departments'], more: 'laredo' },
+  McAllen: { votes: 'Yes', veto: 'Yes', runs: 'City manager', can: ['Vote on every item', 'Veto what the commission passes. Three-fourths of the commissioners can undo a veto', DISASTER], cant: ['Hire the city manager, city attorney or police and fire chiefs alone. The commission does that'], more: 'valley' },
+  Brownsville: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item', 'Call a special meeting', DISASTER], cant: ['Veto what the commission passes', 'Hire the city manager or city attorney alone. The commission does that'], more: 'valley' },
+  Midland: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item', DISASTER], cant: ['Veto what council passes', 'Hire or fire the city manager alone. Council does that'], more: 'west' },
+  Odessa: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item', DISASTER], cant: ['Veto what council passes', 'Hire or fire the city manager alone. Council does that'], more: 'west' },
+}

@@ -23,8 +23,7 @@ export function PickCity() {
         <ul className={CITIES.length > 6 ? 'city-list many' : 'city-list'}>
           {CITIES.map((c) => <li key={c} className={cityClass(c)}><Link href={cityPath(c)}><b>{c}</b><span>{membersOf(c).length} council members, {byCity(c).length} votes</span></Link></li>)}
         </ul>
-        <h2>Coming next</h2>
-        <ul className="soon-list">{COMING.map((c) => <li key={c.name}>{c.name}</li>)}</ul>
+        {COMING.length > 0 && <><h2>Coming next</h2><ul className="soon-list">{COMING.map((c) => <li key={c.name}>{c.name}</li>)}</ul></>}
       </div>
     </div>
   )

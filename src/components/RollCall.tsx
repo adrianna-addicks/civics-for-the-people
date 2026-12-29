@@ -22,7 +22,7 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
 
   return (
     <section aria-labelledby="roll">
-      <h2 id="roll">The roll call</h2>
+      <h2 id="roll">How everyone voted</h2>
       <p className="lede" aria-live="polite">
         {person
           ? <>Compared with {fullName(person)}. The number under each name is how often they voted the same way. Faded votes differ from {called(person.id)}’s. <button className="text" onClick={() => onSelect(null)}>Clear</button></>

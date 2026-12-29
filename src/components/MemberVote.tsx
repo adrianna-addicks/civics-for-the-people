@@ -3,14 +3,14 @@ import { describe, formatDate, kindOf, result, standIn, type Position, type Vote
 import { Paddle, WORD } from './Paddles'
 
 /** One member on one decision. A vote with a reason on file gets a paddle and the reason; one without gets a single slim row.
- *  `seat` shows the seat's vote even when a temporary member cast it. These use the plain title, not the headline. */
+ *  `seat` shows the seat's vote even when a temporary member cast it. */
 export function MemberVote({ vote, id, seat }: { vote: Vote; id: string; seat?: Position }) {
   const Title = seat ? 'h3' : 'h4'
   const temp = standIn(vote, id)
   const said = temp ? [] : vote.said.filter((s) => s.who === id)
   const position = seat ?? vote.votes[id]
   const away = temp && !seat
-  const word = away ? 'Not seated' : WORD[position]
+  const word = away ? 'Not in seat' : WORD[position]
   const outcome = `It ${result(vote).toLowerCase()}`
   const title = <Title><Link href={`/decisions/${vote.id}`}>{vote.title}</Link></Title>
   const spoken = <span className="sr">{away ? 'Not in the seat' : describe(position)}</span>

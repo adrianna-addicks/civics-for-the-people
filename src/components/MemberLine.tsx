@@ -4,7 +4,7 @@ import { useShorter } from './Shorter'
 import { Takeaways } from './Takeaways'
 
 export type Part = 'know' | 'order' | 'said'
-const PARTS: [Part, string][] = [['know', 'What to know'], ['order', 'Vote by vote'], ['said', 'What they said']]
+const PARTS: [Part, string][] = [['know', 'Summary'], ['order', 'Vote by vote'], ['said', 'What they said']]
 
 interface Props {
   members: Official[]; votes: Vote[]; selected: string | null
@@ -36,7 +36,7 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen, part, o
 
   return (
     <section aria-labelledby="follow">
-      <h2 id="follow">Follow one member</h2>
+      <h2 id="follow">One member’s votes</h2>
       <p className="lede">Pick someone, then pick what you want to see.</p>
       <div className="topics people" role="group" aria-label="Member">
         {members.map((m) => <button key={m.id} aria-pressed={m.id === person.id} onClick={() => onSelect(m.id)}>{called(m.id)}</button>)}

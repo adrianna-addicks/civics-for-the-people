@@ -113,11 +113,8 @@
    "name": "Vanessa Fuentes",
    "city": "Austin",
    "seat": "District 2",
-   "status": "On parental leave from May 4 to late July 2026, which covers every vote she missed here.",
-   "statusSource": {
-    "label": "KUT",
-    "url": "https://www.kut.org/austin/2026-07-21/austin-tx-city-council-vanessa-fuentes-cancer-diagnosis"
-   }
+   "status": null,
+   "statusSource": null
   },
   {
    "id": "Velásquez",
@@ -837,6 +834,81 @@
    "seat": "District 8",
    "status": null,
    "statusSource": null
+  },
+  {
+   "id": "Treviño",
+   "name": "Victor Treviño",
+   "city": "Laredo",
+   "seat": "Mayor",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Gonzalez",
+   "name": "Gilbert Gonzalez",
+   "city": "Laredo",
+   "seat": "District 1",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Rangel",
+   "name": "Ricardo “Richie” Rangel Jr.",
+   "city": "Laredo",
+   "seat": "District 2",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Melissa Cigarroa",
+   "name": "Melissa R. Cigarroa",
+   "city": "Laredo",
+   "seat": "District 3",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Garza",
+   "name": "Ricardo “Rick” Garza",
+   "city": "Laredo",
+   "seat": "District 4",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Gutierrez",
+   "name": "Ruben Gutierrez Jr.",
+   "city": "Laredo",
+   "seat": "District 5",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "King",
+   "name": "Tyler King",
+   "city": "Laredo",
+   "seat": "District 6",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Perez",
+   "name": "Vanessa Perez",
+   "city": "Laredo",
+   "seat": "District 7",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Alyssa Cigarroa",
+   "name": "Alyssa Cigarroa",
+   "city": "Laredo",
+   "seat": "District 8",
+   "status": "Ran for mayor in 2026, which opened this seat. Irma Morales Lopez won it in a December 5, 2026 special election and is set to take the oath on January 5, 2027. The votes here are Cigarroa’s.",
+   "statusSource": {
+    "label": "El Mañana, Dec. 2026 (Spanish)",
+    "url": "https://elmanana.com.mx/laredo-texas/2026/12/27/irma-morales-lopez-tomara-juramento-oficial-el-5-de-enero-186813.html"
+   }
   }
  ],
  "votes": [
@@ -882,7 +954,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-01-30-appeal",
@@ -926,7 +998,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-02-27-strdate",
@@ -970,7 +1042,7 @@
    "didNot": null,
    "next": "The rules themselves passed 11–0 the same day.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-02-27-spence",
@@ -1018,7 +1090,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "needed": 9
   },
   {
@@ -1063,7 +1135,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-03-06-knox",
@@ -1107,7 +1179,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-03-27-ccdesign",
@@ -1151,7 +1223,7 @@
    "didNot": "It set a limit. It does not show how much has been spent.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-03-27-plates",
@@ -1195,7 +1267,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-04-10-codes",
@@ -1239,7 +1311,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-04-10-hartwait",
@@ -1283,7 +1355,7 @@
    "didNot": null,
    "next": "On May 22, council put it off again.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-04-24-tech",
@@ -1327,7 +1399,7 @@
    "didNot": "These are limits. They do not show how much has been spent.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-05-22-schedule",
@@ -1371,7 +1443,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-05-22-capssmall",
@@ -1415,7 +1487,7 @@
    "didNot": null,
    "next": "Council passed a $104 million version the same day.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-05-22-capsbig",
@@ -1459,7 +1531,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-05-22-caps",
@@ -1503,7 +1575,7 @@
    "didNot": "It did not pay for parks or buildings on top of the decks.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-05-22-capsbudget",
@@ -1547,7 +1619,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-05-22-plancap",
@@ -1591,7 +1663,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-05-22-planbond",
@@ -1635,7 +1707,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-05-22-plan",
@@ -1679,7 +1751,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-05-22-hartwait",
@@ -1723,7 +1795,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-06-05-fm620",
@@ -1767,7 +1839,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-06-05-cczoning",
@@ -1811,7 +1883,7 @@
    "didNot": "It started the process. It did not rezone the land.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-06-05-capsborrow",
@@ -1855,7 +1927,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-06-05-eastave",
@@ -1899,7 +1971,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-07-24-robot",
@@ -1943,7 +2015,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-07-24-cyber",
@@ -1987,7 +2059,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-07-24-nelray",
@@ -2031,7 +2103,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-07-24-lakeshore",
@@ -2075,7 +2147,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-moves",
@@ -2119,7 +2191,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-additions",
@@ -2163,7 +2235,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-services",
@@ -2207,7 +2279,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-advocacy",
@@ -2251,7 +2323,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-prek",
@@ -2295,7 +2367,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-lights",
@@ -2339,7 +2411,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-energy",
@@ -2383,7 +2455,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-budget",
@@ -2427,7 +2499,7 @@
    "didNot": "It does not show what was actually spent.",
    "next": "Part of this budget depended on a property tax election in November 2025.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-fees",
@@ -2471,7 +2543,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-parkfee",
@@ -2515,13 +2587,13 @@
    "didNot": "It did not create a fee.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-spay",
    "city": "Austin",
    "date": "2025-08-13",
-   "title": "Let shelter vets decide when to spay",
+   "title": "Let shelter vets choose when to spay or neuter",
    "description": "Starts a change so city vets can spay and neuter animals the city owns without waiting or giving notice first.",
    "outcome": "Passed.",
    "note": null,
@@ -2559,7 +2631,7 @@
    "didNot": null,
    "next": "The rule change came to council on September 25, 2025.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-13-backup",
@@ -2603,7 +2675,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-28-logix",
@@ -2647,7 +2719,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-28-guidance",
@@ -2691,7 +2763,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-08-28-lamar",
@@ -2735,7 +2807,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-09-11-strduchen",
@@ -2779,7 +2851,7 @@
    "didNot": null,
    "next": "The rules passed 10–0 the same day, with Duchen abstaining.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-09-11-strdistance",
@@ -2823,7 +2895,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-09-11-strapts",
@@ -2867,7 +2939,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-09-25-apa",
@@ -2911,7 +2983,7 @@
    "didNot": null,
    "next": "The full rules passed 11–0 the same day.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-10-09-building",
@@ -3003,7 +3075,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-10-23-rosewood",
@@ -3047,7 +3119,7 @@
    "didNot": "It was the first of the votes the city takes on a rezoning.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-11-06-concessions",
@@ -3091,7 +3163,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-11-20-westcampus",
@@ -3135,7 +3207,7 @@
    "didNot": null,
    "next": "On December 11, 2025, council corrected the description of its borders. That vote also had one no, from Duchen.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2025-12-11-doj",
@@ -3179,7 +3251,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-01-22-transfers",
@@ -3404,7 +3476,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-02-26-shield",
@@ -3448,13 +3520,13 @@
    "didNot": null,
    "next": null,
    "conflict": "The minutes give the count as 9 to 2 but name only eight yes votes. Velásquez is not named on either side. This site counts him as a yes because the totals call for it.",
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-02-26-noise",
    "city": "Austin",
    "date": "2026-02-26",
-   "title": "Engine noise: only ticket drivers who mean it",
+   "title": "Engine noise: ticket only drivers who do it on purpose",
    "description": "Siegel’s change to a new rule against loud vehicle engines. It would have applied only when someone did it knowingly or on purpose, not through carelessness.",
    "outcome": "Failed.",
    "note": null,
@@ -3492,7 +3564,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-02-26-montopolis",
@@ -3536,7 +3608,7 @@
    "didNot": "It was the first of the votes the city takes on a rezoning.",
    "next": "On March 12, 2026, council turned the plan change down.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-03-12-lobby",
@@ -3624,7 +3696,7 @@
    "didNot": null,
    "next": "Council had approved it on a first vote two weeks earlier, 7 to 3.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-03-12-e22nd",
@@ -3668,7 +3740,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-03-26-middle",
@@ -3800,7 +3872,7 @@
    "didNot": "They did not change any rules yet.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-03-26-signsnotice",
@@ -3844,7 +3916,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-03-26-downtown",
@@ -3888,7 +3960,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-03-26-mlkwait",
@@ -3932,7 +4004,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-03-26-mlk",
@@ -3976,7 +4048,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-03-26-signslimit",
@@ -4020,7 +4092,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-03-26-signs",
@@ -4064,7 +4136,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-05-07-homes",
@@ -4574,7 +4646,7 @@
    "votes": {
     "Watson": "yes",
     "Harper-Madison": "yes",
-    "Fuentes": "absent",
+    "Fuentes": "on leave",
     "Velásquez": "yes",
     "Vela": "yes",
     "Alter": "yes",
@@ -4598,7 +4670,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-07-23-guadalupe",
@@ -4618,7 +4690,7 @@
    "votes": {
     "Watson": "yes",
     "Harper-Madison": "yes",
-    "Fuentes": "absent",
+    "Fuentes": "on leave",
     "Velásquez": "yes",
     "Vela": "yes",
     "Alter": "yes",
@@ -4642,7 +4714,7 @@
    "didNot": "It was the first of the votes the city takes on a rezoning.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-07-30-weekly",
@@ -4651,7 +4723,7 @@
    "title": "Charter: drop the weekly meeting rule",
    "description": "Would remove the requirement that council meet at least once a week.",
    "outcome": "Passed. It moved forward as a proposed charter change.",
-   "note": "Fuentes was on parental leave. The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "note": "The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
    "passed": true,
    "tally": {
     "yes": 6,
@@ -4662,7 +4734,7 @@
    "votes": {
     "Watson": "yes",
     "Harper-Madison": "yes",
-    "Fuentes": "on leave",
+    "Fuentes": "absent",
     "Velásquez": "yes",
     "Vela": "yes",
     "Alter": "no",
@@ -4695,7 +4767,7 @@
    "title": "Charter: how council sets its own rules",
    "description": "Would remove the requirement that council set its meeting rules by ordinance.",
    "outcome": "Passed. It moved forward as a proposed charter change.",
-   "note": "Fuentes was on parental leave. The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "note": "The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
    "passed": true,
    "tally": {
     "yes": 7,
@@ -4706,7 +4778,7 @@
    "votes": {
     "Watson": "yes",
     "Harper-Madison": "yes",
-    "Fuentes": "on leave",
+    "Fuentes": "absent",
     "Velásquez": "yes",
     "Vela": "yes",
     "Alter": "no",
@@ -4739,7 +4811,7 @@
    "title": "Charter: campaign limit dates",
    "description": "Would clarify what counts as an election, and move the yearly update of campaign donation limits to January 1.",
    "outcome": "Passed. It moved forward as a proposed charter change.",
-   "note": "Fuentes was on parental leave. The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
+   "note": "The charter is the city’s constitution. Only voters can change it, so this vote was about what to send to the ballot.",
    "passed": true,
    "tally": {
     "yes": 7,
@@ -4750,7 +4822,7 @@
    "votes": {
     "Watson": "yes",
     "Harper-Madison": "yes",
-    "Fuentes": "on leave",
+    "Fuentes": "absent",
     "Velásquez": "yes",
     "Vela": "yes",
     "Alter": "no",
@@ -5145,7 +5217,7 @@
    "instrument": "Resolution",
    "number": "20260804-002",
    "didNot": "It did not call the election. It told the city manager to prepare the ordinance.",
-   "next": "On August 6, council voted 11–0 to call the election. Voters approved both measures on November 3, 2026, by about 60% each: $260 million for parks and $35 million for libraries. Those results are unofficial.",
+   "next": "On August 6, council voted 11–0 to call the election. Voters approved both measures on November 3, 2026, by about 60% each: $260 million for parks and $35 million for libraries. The percentages come from early results.",
    "conflict": null,
    "checked": "2026-12-25"
   },
@@ -5197,8 +5269,8 @@
    "id": "au-2026-08-12-reserves",
    "city": "Austin",
    "date": "2026-08-12",
-   "title": "Use reserves for library money",
-   "description": "Siegel amendment replacing Duchen's $326,321 library contract cut with reserve money.",
+   "title": "Use savings to avoid a library contract cut",
+   "description": "Siegel’s change to the budget. Duchen had proposed cutting library contracts by $326,321. This paid for them with reserves, the city’s savings, instead.",
    "outcome": "Passed.",
    "note": null,
    "passed": true,
@@ -5370,7 +5442,7 @@
    "title": "2026-27 budget",
    "description": "$6.6 billion budget.",
    "outcome": "Adopted. About $286 more a year for the typical homeowner: about $114 in property tax and $172 in fees and rates.",
-   "note": "Members voted the same way on adding $32 million for street safety and $500,000 for a storage program, so those appear once.",
+   "note": "Members voted the same way that day on adding $32 million for street safety and $500,000 for a storage program. Each has its own page.",
    "passed": true,
    "tally": {
     "yes": 9,
@@ -5810,7 +5882,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-08-12-storage",
@@ -5854,7 +5926,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-08-27-mural",
@@ -5898,7 +5970,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-08-27-visit",
@@ -5942,7 +6014,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-08-27-software",
@@ -5986,7 +6058,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-08-27-airport",
@@ -6030,7 +6102,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-08-27-liquor",
@@ -6074,7 +6146,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-08-27-transit",
@@ -6118,7 +6190,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-09-24-health",
@@ -6162,7 +6234,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-09-24-sickle",
@@ -6206,7 +6278,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-09-24-condemn",
@@ -6250,7 +6322,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-09-24-rosedale",
@@ -6294,7 +6366,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-10-08-rally",
@@ -6338,7 +6410,7 @@
    "didNot": null,
    "next": null,
    "conflict": "The minutes list Duchen as making the motion to approve and also as the one no vote.",
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-10-08-loop360",
@@ -6382,7 +6454,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-10-08-rosewood",
@@ -6426,7 +6498,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-11-05-dogsmoney",
@@ -6558,7 +6630,7 @@
    "didNot": null,
    "next": null,
    "conflict": "The minutes give the count as 9 to 0 but also say Duchen voted no. This site counts his no.",
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-11-19-boardwalk",
@@ -6602,7 +6674,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-11-19-power",
@@ -6646,7 +6718,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-11-19-hearing",
@@ -6690,7 +6762,7 @@
    "didNot": "It did not adopt the rules.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-11-19-condemn",
@@ -6734,7 +6806,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "au-2026-11-19-davis",
@@ -6778,7 +6850,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-02-11-bakery",
@@ -6851,7 +6923,7 @@
    "didNot": null,
    "next": "In May 2025, council approved a revised agreement.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-03-18-parking",
@@ -6891,7 +6963,7 @@
    "didNot": null,
    "next": "In January 2026, council passed the rules for metered and timed parking.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-04-22-cinergy",
@@ -6931,7 +7003,7 @@
    "didNot": "It did not pay anything up front. Staff said the company has to meet its goals first.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-04-22-ports",
@@ -6971,7 +7043,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-04-22-holdridge",
@@ -7011,7 +7083,7 @@
    "didNot": "It was the first of two votes the city takes on most ordinances.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-05-27-bigspring",
@@ -7051,7 +7123,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-05-27-bakery",
@@ -7091,7 +7163,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-07-22-mdcwait",
@@ -7140,7 +7212,7 @@
    "didNot": null,
    "next": "Council approved the budget on August 12, 2025.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-08-12-mdc",
@@ -7197,7 +7269,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-08-12-drilling",
@@ -7237,7 +7309,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-08-26-fairgrounds",
@@ -7302,7 +7374,7 @@
    "didNot": "It was the first of two votes the city takes on most ordinances.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-08-26-misd",
@@ -7367,7 +7439,7 @@
    "didNot": "It approved a limit. It does not show how much has been spent.",
    "next": "In January 2026, council raised drainage fees. City staff said $13.5 million of this project would be paid from fees over three years.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-09-23-drilling",
@@ -7424,7 +7496,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-09-23-crestgate",
@@ -7473,7 +7545,7 @@
    "didNot": "It was the first of two votes the city takes on most ordinances.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2025-10-28-gladiola",
@@ -7530,7 +7602,7 @@
    "didNot": "It did not change the zoning. It was the first of two votes the city takes on most ordinances.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-01-13-meters",
@@ -7570,7 +7642,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-01-13-offenders",
@@ -7635,7 +7707,7 @@
    "didNot": "It did not reject the rules. It delayed the final vote.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-01-13-drilling",
@@ -7675,7 +7747,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-01-27-drilling",
@@ -7715,7 +7787,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-01-27-drainage",
@@ -7772,7 +7844,7 @@
    "didNot": null,
    "next": "Council said the fee would come back for review in 12 to 18 months.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-03-24-atlanta",
@@ -7781,7 +7853,7 @@
    "title": "Give up parts of South Atlanta Street",
    "description": "Ends the city’s use of about six-tenths of an acre of South Atlanta Street, so the land goes to the owners next to it.",
    "outcome": "Passed both ordinances on their final votes.",
-   "note": "Both passed with the same votes, so they appear once. Residents objected because a member of the development corporation’s board was tied to the land. Mayor Blong said the owner is a church, not its pastor.",
+   "note": "Both passed with the same votes, so they appear once. The minutes say residents objected because they saw a tie between the land and a member of the development corporation’s board. Mayor Blong said the owner is a church, not its pastor.",
    "passed": true,
    "tally": {
     "yes": 5,
@@ -7829,7 +7901,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-05-12-marienfeld",
@@ -7869,7 +7941,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-05-12-solomon",
@@ -7909,7 +7981,7 @@
    "didNot": "It was the first of two votes the city takes on most ordinances.",
    "next": null,
    "conflict": "The minutes record one vote, on a motion to add the conditions. They do not list a separate vote on the rezoning itself. This site counts that one vote.",
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-07-21-restroom",
@@ -7949,7 +8021,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-08-11-drilling",
@@ -7998,7 +8070,7 @@
    "didNot": null,
    "next": "In October 2026, council approved nine more wells for the same company nearby.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-10-13-drilling",
@@ -8038,7 +8110,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "mi-2026-10-13-occidental",
@@ -8078,7 +8150,7 @@
    "didNot": "It was the first of two votes the city takes on most ordinances.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "od-2024-11-26-severance",
@@ -8118,7 +8190,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8172,7 +8244,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8243,7 +8315,7 @@
    "didNot": "It did not approve a lease or a well.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8314,7 +8386,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8385,7 +8457,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8472,7 +8544,7 @@
    "didNot": "It still needed a second vote.",
    "next": "Two weeks later it failed.",
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8543,7 +8615,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8639,7 +8711,7 @@
    "didNot": null,
    "next": "In September 2026, council set the 2026-27 rate at 47.16 cents. Everyone present voted yes.",
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8693,7 +8765,7 @@
    "didNot": "It still needed a second vote.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8747,7 +8819,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8810,7 +8882,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8864,7 +8936,7 @@
    "didNot": "It approved the funding. It does not show how much has been spent.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Gilbert Vasquez",
@@ -8927,7 +8999,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "former": [
     {
      "name": "Greg Connell",
@@ -8975,7 +9047,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2025-08-07-tezel",
@@ -9044,7 +9116,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "temporary": {
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
@@ -9317,7 +9389,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28",
+   "checked": null,
    "temporary": {
     "name": "Leo Castillo-Anguiano",
     "seat": "District 2",
@@ -9564,7 +9636,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2025-10-02-bcadwait",
@@ -9608,7 +9680,7 @@
    "didNot": null,
    "next": "Council picked a nominee the same day.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2025-10-02-bcad",
@@ -9652,7 +9724,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2025-11-06-taxcredits",
@@ -9766,7 +9838,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2025-11-06-sunshine",
@@ -9775,7 +9847,7 @@
    "title": "Wait on a rezoning at 302 East Sunshine Drive",
    "description": "Puts off a request to change two residential lots at 302 East Sunshine Drive to neighborhood commercial, until December 4.",
    "outcome": "Passed. The decision was put off.",
-   "note": "Members voted the same way on the neighborhood plan and the zoning, so they appear once.",
+   "note": "Members voted the same way on the neighborhood plan and the zoning, so they appear once. Most votes in San Antonio need six yes votes. The minutes list this delay as passed with five.",
    "passed": true,
    "tally": {
     "yes": 5,
@@ -9810,7 +9882,8 @@
    "didNot": null,
    "next": "On December 4, 2025, council put it off again, to January 15, 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null,
+   "needed": 5
   },
   {
    "id": "sa-2025-12-18-elections",
@@ -9881,8 +9954,8 @@
    "id": "sa-2026-02-12-ice",
    "city": "San Antonio",
    "date": "2026-02-12",
-   "title": "Study ways to protect residents amid immigration enforcement",
-   "description": "Backs a review of what the city can do to protect residents while federal immigration agents are active in San Antonio. Four council members asked for it.",
+   "title": "Study the city’s options during immigration enforcement",
+   "description": "Backs a review of what the city can do while federal immigration agents are active in San Antonio. Four council members asked for it.",
    "outcome": "Passed. Staff were to report back.",
    "note": null,
    "passed": true,
@@ -10272,7 +10345,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2026-04-16-detention",
@@ -10729,7 +10802,7 @@
    "didNot": null,
    "next": "Council approved higher rates on October 8, 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2026-08-06-wait",
@@ -10939,7 +11012,7 @@
    "didNot": "It does not promise work to any firm or set money aside.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2026-08-13-taxrate",
@@ -11089,7 +11162,7 @@
    "didNot": "It did not adopt the budget or the tax rate.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2026-08-17-ballot",
@@ -11543,7 +11616,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2026-09-17-delay",
@@ -11629,7 +11702,7 @@
    "title": "Add 10 police officers",
    "description": "Two budget amendments. Whyte’s would have spent $1.6 million on 10 neighborhood officers. Spears’s would have spent about $1.16 million on 10 patrol officers.",
    "outcome": "Failed.",
-   "note": "Both amendments failed 2 to 9 with the same votes, so they appear once.",
+   "note": "Both amendments failed 2 to 9 with the same votes, so they appear once. Both would have paid for the officers by cutting other programs and raising some fees.",
    "passed": false,
    "tally": {
     "yes": 2,
@@ -12012,8 +12085,8 @@
    "id": "sa-2026-10-08-waterlower",
    "city": "San Antonio",
    "date": "2026-10-08",
-   "title": "Trim the later years of the water rate increase",
-   "description": "Alderete Gavito’s change. It lowers the limit on home water rates by 0.2% in 2029 and 0.4% in 2030.",
+   "title": "Make the later water rate increases slightly smaller",
+   "description": "Alderete Gavito’s change. Rates still go up. It lowers the limit on home water rates by 0.2% in 2029 and 0.4% in 2030.",
    "outcome": "The change passed.",
    "note": null,
    "passed": true,
@@ -12067,7 +12140,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2026-10-08-water",
@@ -12152,7 +12225,7 @@
    "didNot": null,
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2026-10-15-brooks",
@@ -12343,7 +12416,7 @@
    "didNot": "Later years depend on each year’s budget.",
    "next": null,
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": null
   },
   {
    "id": "sa-2026-10-21-tri",
@@ -18178,6 +18251,14 @@
       "label": "Axios Houston, April 8, 2026",
       "url": "https://www.axios.com/local/houston/2026/04/08/houston-ice-police-cooperation"
      }
+    },
+    {
+     "who": "Flickinger",
+     "text": "In a joint statement with the four other members who voted no, said the rules could do harm, draw national attention that makes the city less safe, and put a heavy reporting burden on officers.",
+     "source": {
+      "label": "Axios Houston, April 8, 2026",
+      "url": "https://www.axios.com/local/houston/2026/04/08/houston-ice-police-cooperation"
+     }
     }
    ],
    "short": "Police and ICE",
@@ -18262,7 +18343,7 @@
    "id": "hou-2026-04-22-icechange",
    "city": "Houston",
    "date": "2026-04-22",
-   "title": "Change the ICE ordinance after a state threat",
+   "title": "Change the ICE ordinance",
    "description": "Removes language saying a civil immigration warrant alone is not enough for police to hold someone. The governor had threatened to pull about $114 million in public safety money.",
    "outcome": "Passed the change.",
    "note": "Kamin, who has since left council, voted no. She asked what the state would want next if council gave in.",
@@ -18632,8 +18713,8 @@
    "id": "hou-2026-10-28-wagetheft",
    "city": "Houston",
    "date": "2026-10-28",
-   "title": "Loosen a wage theft rule for tax breaks",
-   "description": "Companies that want a tax break must swear not to use contractors caught cheating workers or breaking safety rules. Flickinger’s change would have looked back two years, not three.",
+   "title": "Shorten a contractor look-back for tax breaks",
+   "description": "Companies that want a tax break must swear not to use contractors found to have broken wage or safety rules. Flickinger’s change would have looked back two years, not three.",
    "outcome": "Failed on a tie, so it stayed at three years.",
    "note": "It passed the first time, with Panzarella, Mario Castillo and Salinas voting no. Mayor Whitmire then called for a second vote by name, and that one counted.",
    "passed": false,
@@ -19318,7 +19399,7 @@
    "id": "mc-2024-08-12-bicentennial2",
    "city": "McAllen",
    "date": "2024-08-12",
-   "title": "Hold the line on Bicentennial Boulevard",
+   "title": "Keep 60 feet for Bicentennial Boulevard",
    "description": "The same developer asked to set aside 50 feet instead of the 60 required in June. This vote kept it at 60.",
    "outcome": "Said no to the smaller width.",
    "note": null,
@@ -21575,7 +21656,7 @@
    "id": "bv-2026-05-05-trees",
    "city": "Brownsville",
    "date": "2026-05-05",
-   "title": "Cut down two old trees for a Stripes",
+   "title": "Remove two trees at a planned gas station",
    "description": "A permit to remove two trees, about 50 to 75 years old, at 4635 Boca Chica Boulevard. A Stripes store and gas station is planned there. The builder will plant new trees.",
    "outcome": "Approved the permit. City staff had recommended it.",
    "note": null,
@@ -36409,7 +36490,7 @@
    "title": "Try to end the Meta data center deal",
    "description": "Would have started talks to end the city’s tax incentive deal with Meta for its data center in Northeast El Paso.",
    "outcome": "Turned it down.",
-   "note": null,
+   "note": "The city’s outside lawyer warned that ending the deal could cost up to $800 million.",
    "passed": false,
    "tally": {
     "yes": 3,
@@ -36477,7 +36558,7 @@
    "instrument": "Motion",
    "number": "Item 37",
    "didNot": "It did not change the deal, which stays in place.",
-   "next": "Organizers petitioned to recall Boyar Trejo over this vote. The city clerk said they did not have enough signatures, and the organizers sued. How that ended is unclear.",
+   "next": "Organizers petitioned to recall Boyar Trejo over this vote. The city clerk said they did not have enough signatures, and the organizers sued. No result is on file.",
    "conflict": null,
    "checked": "2026-12-28"
   },
@@ -38119,6 +38200,1938 @@
    "next": null,
    "conflict": null,
    "checked": "2026-12-28"
+  },
+  {
+   "id": "lar-2025-02-11-bond",
+   "city": "Laredo",
+   "date": "2025-02-11",
+   "title": "Put a $417 million bond package on the ballot",
+   "description": "Asked voters to let the city borrow for police, fire, health, streets and senior housing, all paid back with property taxes. Council also set the amount for each part.",
+   "outcome": "Approved, and called an election for May 3, 2025.",
+   "note": "This covers eight votes that night with the same yes and no votes. The amounts were about $181.8 million for police, $85.4 million for fire, $70.9 million for health, $65 million for paving and $10 million for the Hamilton Hotel, which houses seniors. Those add up to about $413 million. The rest is in the police and fire question, which Ballotpedia lists at $271.16 million.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Feb. 11, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1194&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    },
+    {
+     "label": "KGNS, May 2025",
+     "url": "https://www.kgns.tv/2025/05/14/laredo-city-council-certifies-2025-bond-election-results/"
+    },
+    {
+     "label": "Ballotpedia, Webb County ballot measures",
+     "url": "https://ballotpedia.org/Webb_County,_Texas_ballot_measures"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2025 bond package",
+   "instrument": "Ordinance",
+   "number": "Item 2",
+   "didNot": null,
+   "next": "Voters turned down all four questions in May 2025, each by more than 80%.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-02-11-bondparks",
+   "city": "Laredo",
+   "date": "2025-02-11",
+   "title": "Cut most parks projects out of the bond",
+   "description": "Kept only lighting and surveillance from the parks list in the bond package. A second vote put police and fire into one ballot question.",
+   "outcome": "Approved both changes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Feb. 11, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1194&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    },
+    {
+     "label": "KGNS, May 2025",
+     "url": "https://www.kgns.tv/2025/05/14/laredo-city-council-certifies-2025-bond-election-results/"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Parks in the 2025 bond",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": "Voters turned down the whole bond package in May 2025.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-02-18-jacaman",
+   "city": "Laredo",
+   "date": "2025-02-18",
+   "title": "Allow heavier business on Jacaman Road",
+   "description": "Changes 1414 Jacaman Road from community business to highway commercial zoning. The planning commission had recommended denying it, and city staff did not support it.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Feb. 18, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1152&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "1414 Jacaman Road",
+   "instrument": "Rezoning",
+   "number": "Item 22",
+   "didNot": "This was the first of two steps. It did not make the change final.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-03-03-judgewait",
+   "city": "Laredo",
+   "date": "2025-03-03",
+   "title": "Wait to decide how to pick a second city judge",
+   "description": "Voters had just approved a second full-time judge for the city court. Council was deciding how to fill the job.",
+   "outcome": "Put it off to the next meeting.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, March 3, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1148&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Second city judge, delay",
+   "instrument": "Motion to postpone",
+   "number": "Item 30",
+   "didNot": null,
+   "next": "In April 2025, council opened the job to applicants.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-04-07-judge",
+   "city": "Laredo",
+   "date": "2025-04-07",
+   "title": "Take applications for a second city judge",
+   "description": "Opens a 30-day window for people to apply for the new full-time judge job that voters approved in 2024.",
+   "outcome": "Opened the applications.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "unrecorded",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, April 7, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1154&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Second city judge",
+   "instrument": "Motion",
+   "number": "Item 53",
+   "didNot": null,
+   "next": "On June 13, 2025, council picked Eduardo Davila.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-04-07-easements",
+   "city": "Laredo",
+   "date": "2025-04-07",
+   "title": "Talk with Texas about land near the Colombia bridge",
+   "description": "Council met in private about giving the state access to city land near the Laredo-Colombia Solidarity bridge, for border barrier work. This told staff to continue as directed.",
+   "outcome": "Told staff to continue.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "unrecorded",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, April 7, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1154&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Bridges and border",
+   "said": [],
+   "short": "Land near the Colombia bridge",
+   "instrument": "Motion",
+   "number": "Item 55",
+   "didNot": "The record does not say what staff were told to do.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-04-07-minesroad",
+   "city": "Laredo",
+   "date": "2025-04-07",
+   "title": "Back a state plan to rebuild part of Mines Road",
+   "description": "Supports the state’s “alternative 3” for Mines Road, from I-69W to two miles north of FM 3338.",
+   "outcome": "Approved the letter of support.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "unrecorded",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, April 7, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1154&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Mines Road plan",
+   "instrument": "Resolution",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-08-14-parks26",
+   "city": "Laredo",
+   "date": "2025-08-14",
+   "title": "Approve the 2026 parks budget",
+   "description": "Approves the parks and recreation part of the 2025-26 budget as staff presented it.",
+   "outcome": "Approved that part.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Aug. 14, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1237&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Parks budget, 2026",
+   "instrument": "Motion",
+   "number": "Item 2",
+   "didNot": null,
+   "next": "The full proposed budget moved ahead the same day, 9–0.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-08-18-tobacco1",
+   "city": "Laredo",
+   "date": "2025-08-18",
+   "title": "Allow a tobacco shop on Highway 83",
+   "description": "Would let a 1,000-square-foot tobacco shop open at 5618 US Highway 83 South. City staff did not support it.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "unrecorded",
+    "Gutierrez": "yes",
+    "King": "unrecorded",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Aug. 18, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1162&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Tobacco shop, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 5",
+   "didNot": "This was the first of two steps. It did not approve the shop.",
+   "next": "It passed on September 2, 2025.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-08-18-fluoride",
+   "city": "Laredo",
+   "date": "2025-08-18",
+   "title": "Wait on looking into fluoride in the water",
+   "description": "The request was to have the utilities department look into adding fluoride to city drinking water, to help prevent tooth decay.",
+   "outcome": "Put it off to the next meeting.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "unrecorded",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "unrecorded",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Aug. 18, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1162&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Fluoride in the water",
+   "instrument": "Motion to postpone",
+   "number": "Item 36",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-09-02-tobacco2",
+   "city": "Laredo",
+   "date": "2025-09-02",
+   "title": "Approve the tobacco shop on Highway 83",
+   "description": "Lets a 1,000-square-foot tobacco shop open at 5618 US Highway 83 South.",
+   "outcome": "Approved the shop.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "unrecorded",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Sept. 2, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1163&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Tobacco shop",
+   "instrument": "Ordinance",
+   "number": "Item 21",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-09-15-flag",
+   "city": "Laredo",
+   "date": "2025-09-15",
+   "title": "Add a flag and the Texas pledge to council meetings",
+   "description": "Puts a flag in the council chambers and adds the pledge to the Texas flag to every meeting. The request also named the flag of the Republic of the Rio Grande.",
+   "outcome": "Approved both.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Sept. 15, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1164&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Texas pledge",
+   "instrument": "Motion",
+   "number": "Item 53",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-10-06-buenavista",
+   "city": "Laredo",
+   "date": "2025-10-06",
+   "title": "Design the next part of the Buena Vista Sports Complex",
+   "description": "Starts design on the second phase of the sports complex and moves $4.5 million there from Slaughter Park.",
+   "outcome": "Approved the design and the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Oct. 6, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1165&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Buena Vista Sports Complex",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-10-27-mural",
+   "city": "Laredo",
+   "date": "2025-10-27",
+   "title": "Follow the state’s order to remove a street mural",
+   "description": "The “Defund the Wall” mural was painted on the street outside the federal courthouse. The state had ordered cities to take political messages off roads, and warned that Laredo could lose up to $1.6 billion in road money.",
+   "outcome": "Agreed to follow the order.",
+   "note": "Melissa Cigarroa proposed putting the mural somewhere else, and that did not get enough support. Some residents asked the city to keep it.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Oct. 27, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1294&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    },
+    {
+     "label": "ABC News, Oct. 2025",
+     "url": "https://abcnews.go.com/Politics/wireStory/texas-city-removes-anti-border-wall-mural-after-127000231"
+    },
+    {
+     "label": "KGNS, Oct. 2025",
+     "url": "https://www.kgns.tv/2025/10/27/laredo-city-council-votes-relocate-defund-wall-mural/"
+    }
+   ],
+   "topic": "Bridges and border",
+   "said": [
+    {
+     "who": "Treviño",
+     "text": "Asked for the vote after the state’s letter, and said the city could not risk the road money.",
+     "source": {
+      "label": "ABC News, Oct. 2025",
+      "url": "https://abcnews.go.com/Politics/wireStory/texas-city-removes-anti-border-wall-mural-after-127000231"
+     }
+    }
+   ],
+   "short": "“Defund the Wall” mural",
+   "instrument": "Motion",
+   "number": "Item 1",
+   "didNot": null,
+   "next": "The mural was removed the next day.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-11-03-golf",
+   "city": "Laredo",
+   "date": "2025-11-03",
+   "title": "Invite President Trump to play golf in Laredo",
+   "description": "Invites the president, through the governor’s office, to the city’s Max A. Mandel golf course. The plan was to talk about the World Trade Bridge and what a border barrier could do to the riverfront.",
+   "outcome": "Approved the invitation.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Nov. 3, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1274&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    },
+    {
+     "label": "KGNS, Oct. 2025",
+     "url": "https://www.kgns.tv/2025/10/31/golf-diplomacy-laredo-city-council-vote-trump-invitation/"
+    },
+    {
+     "label": "KSAT, Nov. 2025",
+     "url": "https://www.ksat.com/news/texas/2025/11/04/trump-administration-plans-to-build-border-wall-in-laredo-mayor-says/"
+    }
+   ],
+   "topic": "Bridges and border",
+   "said": [
+    {
+     "who": "King",
+     "text": "Proposed it, and said he wanted the president to see that the border can be peaceful.",
+     "source": {
+      "label": "KGNS, Oct. 2025",
+      "url": "https://www.kgns.tv/2025/10/31/golf-diplomacy-laredo-city-council-vote-trump-invitation/"
+     }
+    }
+   ],
+   "short": "Golf invitation to the president",
+   "instrument": "Motion",
+   "number": "Item 60",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2025-11-17-watertower",
+   "city": "Laredo",
+   "date": "2025-11-17",
+   "title": "Wait on paying for art on two water towers",
+   "description": "The request was for up to $249,980 to paint water towers on McPherson Road and FM 1472.",
+   "outcome": "Put it off to the next meeting.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "no",
+    "King": "yes",
+    "Perez": "no",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Nov. 17, 2025",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1275&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Water tower art",
+   "instrument": "Motion to postpone",
+   "number": "Item 29",
+   "didNot": null,
+   "next": "Council put it off again on December 1, 2025.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-01-20-winterroth",
+   "city": "Laredo",
+   "date": "2026-01-20",
+   "title": "Appoint Michelle Winterroth to a riverfront committee",
+   "description": "Adds Michelle Winterroth to Mayor Treviño’s advisory committee on the Rio Grande riverfront. Perez recommended her.",
+   "outcome": "Approved the appointment.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Jan. 20, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1319&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Riverfront committee",
+   "instrument": "Motion",
+   "number": "Item 21",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-01-20-bar1",
+   "city": "Laredo",
+   "date": "2026-01-20",
+   "title": "Change what counts as a bar",
+   "description": "Would rewrite the city’s definition of a bar, so a cigar lounge could serve alcohol without breaking smoking rules.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "unrecorded",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Jan. 20, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1319&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    },
+    {
+     "label": "Laredo Morning Times, Jan. 2026",
+     "url": "https://www.lmtonline.com/local/article/laredo-cigar-lounges-alcohol-health-code-ordinance-21273775.php"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Bar definition, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 37",
+   "didNot": "This was the first of two steps. It did not change the law.",
+   "next": "It passed in a narrower form on February 2, 2026.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-01-20-eightacres",
+   "city": "Laredo",
+   "date": "2026-01-20",
+   "title": "Set aside eight acres for a police station",
+   "description": "Sets aside part of the city’s new land on Muller Memorial Boulevard for a police port of entry station, and has staff look for money to build it.",
+   "outcome": "Set aside the land.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Jan. 20, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1319&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Police land on Muller Memorial",
+   "instrument": "Motion",
+   "number": "Item 123",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-02-02-assocjudge",
+   "city": "Laredo",
+   "date": "2026-02-02",
+   "title": "Confirm an associate city judge",
+   "description": "Confirms F. Javier Montemayor Jr. as an associate judge of the city court. Judge Jesus Dominguez recommended him.",
+   "outcome": "Confirmed him.",
+   "note": "The city charter requires six yes votes to confirm an associate judge.",
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "abstain",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "no",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Feb. 2, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1320&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Associate judge",
+   "instrument": "Motion",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-02-02-bar2",
+   "city": "Laredo",
+   "date": "2026-02-02",
+   "title": "Let cigar lounges serve alcohol",
+   "description": "Changes the city’s definition of a bar. As amended, it covers only places that sell cigars.",
+   "outcome": "Passed the change.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "no",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Feb. 2, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1320&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Cigar lounge alcohol",
+   "instrument": "Ordinance",
+   "number": "Item 19",
+   "didNot": null,
+   "next": "In May 2026, council used it to allow alcohol at a cigar lounge on Jacaman Road.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-02-02-carollo",
+   "city": "Laredo",
+   "date": "2026-02-02",
+   "title": "Hire a firm to study the water plants",
+   "description": "Starts talks with Carollo Engineers, the top-scoring firm, on a study of how well the city’s two water treatment plants work.",
+   "outcome": "Chose the firm.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "no",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Feb. 2, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1320&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Water plant study",
+   "instrument": "Motion",
+   "number": "Item 45",
+   "didNot": "It set no price. That was left to later talks.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-02-11-manager",
+   "city": "Laredo",
+   "date": "2026-02-11",
+   "title": "Keep the city manager for another year",
+   "description": "Extends City Manager Joseph Neeb’s contract by one year, with a 4% raise.",
+   "outcome": "Approved the year.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Feb. 11, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1385&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    },
+    {
+     "label": "KGNS, Feb. 2026",
+     "url": "https://www.kgns.tv/2026/02/12/laredo-city-council-renews-city-managers-contract-with-4-raise/"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "City manager’s contract",
+   "instrument": "Agreement",
+   "number": "Item 4",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-02-17-annex",
+   "city": "Laredo",
+   "date": "2026-02-17",
+   "title": "Add 563 acres to the city for industry",
+   "description": "Would bring about 563 acres northwest of FM 1472 and FM 3338 into the city, zoned for light manufacturing. The owner asked for it. City staff backed adding the land, but did not support that zoning for all of it.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "unrecorded",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "unrecorded",
+    "Gutierrez": "yes",
+    "King": "unrecorded",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Feb. 17, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1321&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "563-acre annexation",
+   "instrument": "Ordinance",
+   "number": "Item 12",
+   "didNot": "This was the first of two steps. It did not add the land.",
+   "next": "On April 7, 2026, council approved it 9–0.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-03-16-design",
+   "city": "Laredo",
+   "date": "2026-03-16",
+   "title": "Adopt a new official city design",
+   "description": "Approves a proposed design as one of the city’s official designs, for city and community uses.",
+   "outcome": "Approved the design.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "unrecorded",
+    "Gonzalez": "yes",
+    "Rangel": "unrecorded",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, March 16, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1323&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Official city design",
+   "instrument": "Motion",
+   "number": "Item 48",
+   "didNot": "The record does not say what the design shows.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-04-20-lounge1",
+   "city": "Laredo",
+   "date": "2026-04-20",
+   "title": "Allow alcohol at a cigar lounge on Jacaman Road",
+   "description": "Would change the permit for a cigar lounge at 2411 Jacaman Road so it could serve alcohol. City staff supported it.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "unrecorded"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, April 20, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1325&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Cigar lounge permit, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 13",
+   "didNot": "This was the first of two steps. It did not change the permit.",
+   "next": "It passed on May 4, 2026.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-04-20-muller",
+   "city": "Laredo",
+   "date": "2026-04-20",
+   "title": "Plan a park and police station on the Muller land",
+   "description": "Starts a master plan for city land with a police station, trails, food trucks and a regional park.",
+   "outcome": "Started the plan.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "unrecorded",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "abstain"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, April 20, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1325&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Muller land master plan",
+   "instrument": "Motion",
+   "number": "Item 69",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-05-04-chihuahua",
+   "city": "Laredo",
+   "date": "2026-05-04",
+   "title": "Turn down business zoning on Chihuahua Street",
+   "description": "The owner wanted limited business zoning at 1901 Chihuahua Street. The planning commission recommended denying it, and staff did not support it.",
+   "outcome": "Turned down the zoning.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "no",
+    "Rangel": "no",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "no",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, May 4, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1326&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "1901 Chihuahua Street",
+   "instrument": "Motion to deny",
+   "number": "Item 17",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-05-04-lounge2",
+   "city": "Laredo",
+   "date": "2026-05-04",
+   "title": "Approve alcohol at a cigar lounge on Jacaman Road",
+   "description": "Changes the permit for a cigar lounge at 2411 Jacaman Road so it can serve alcohol.",
+   "outcome": "Approved the change.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "no",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, May 4, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1326&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Cigar lounge permit",
+   "instrument": "Ordinance",
+   "number": "Item 32",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-05-18-toll1",
+   "city": "Laredo",
+   "date": "2026-05-18",
+   "title": "Start raising bridge tolls",
+   "description": "Would raise tolls at the city’s international bridges over several years, for trucks, cars and people on foot. Council also asked for a workshop first.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, May 18, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1327&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Bridges and border",
+   "said": [],
+   "short": "Bridge tolls, first vote",
+   "instrument": "Ordinance",
+   "number": "Item 4",
+   "didNot": "This was the first of two steps. It did not raise the tolls.",
+   "next": "It passed on June 15, 2026.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-06-15-toll2",
+   "city": "Laredo",
+   "date": "2026-06-15",
+   "title": "Raise bridge tolls for three years in a row",
+   "description": "Raises southbound tolls each January from 2027 to 2029. Cars go from $1.75 to $2.75 per axle, trucks from $4.75 to $6.25 per axle, and walkers from $1 to $1.75. After that, tolls rise at least 4% a year.",
+   "outcome": "Passed the new tolls.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "no",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, June 15, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1329&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    },
+    {
+     "label": "City of Laredo, new toll rates",
+     "url": "https://www.cityoflaredo.com/Home/Components/News/News/594/15"
+    },
+    {
+     "label": "KGNS, June 2026",
+     "url": "https://www.kgns.tv/2026/06/17/laredo-city-council-approves-bridge-toll-increase-fund-upgrades/"
+    }
+   ],
+   "topic": "Bridges and border",
+   "said": [
+    {
+     "who": "Treviño",
+     "text": "Voted no, citing uncertainty while the trade deal with Mexico and Canada is under review.",
+     "source": {
+      "label": "KGNS, June 2026",
+      "url": "https://www.kgns.tv/2026/06/17/laredo-city-council-approves-bridge-toll-increase-fund-upgrades/"
+     }
+    }
+   ],
+   "short": "Bridge tolls",
+   "instrument": "Ordinance",
+   "number": "Item 33",
+   "didNot": null,
+   "next": "The first increase starts January 1, 2027.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-06-26-electionrules",
+   "city": "Laredo",
+   "date": "2026-06-26",
+   "title": "Look at changing city election rules",
+   "description": "Would have started a look at how the city runs elections, including what candidates have to file.",
+   "outcome": "Failed, one yes vote short.",
+   "note": "It got four yes votes and two no votes. Laredo’s charter takes five yes votes to act, no matter how many people are there.",
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 2,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "abstain",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "unrecorded",
+    "Garza": "yes",
+    "Gutierrez": "unrecorded",
+    "King": "no",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, June 26, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1555&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "City election rules",
+   "instrument": "Motion",
+   "number": "Item 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-08-03-nursery",
+   "city": "Laredo",
+   "date": "2026-08-03",
+   "title": "Allow a plant nursery on Baltimore Street",
+   "description": "Lets a plant nursery open at 2001 Baltimore Street, with conditions.",
+   "outcome": "Approved the nursery.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "unrecorded",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "no",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Aug. 3, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1331&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Baltimore Street nursery",
+   "instrument": "Conditional use permit",
+   "number": "Item 16",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-08-17-d8wait",
+   "city": "Laredo",
+   "date": "2026-08-17",
+   "title": "Wait to call an election for the District 8 seat",
+   "description": "Alyssa Cigarroa was running for mayor, which opened the District 8 seat. The plan was to hold the election on November 3, 2026.",
+   "outcome": "Put it off.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "unrecorded",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Aug. 17, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1332&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "District 8 election",
+   "instrument": "Motion to postpone",
+   "number": "Item 23",
+   "didNot": null,
+   "next": "Four days later, council set the election for December 5, 2026.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-08-17-pediatric",
+   "city": "Laredo",
+   "date": "2026-08-17",
+   "title": "Ask voters about pediatric hospital care",
+   "description": "Puts a question on the November 2026 ballot about whether the city should support more hospital care for children.",
+   "outcome": "Put the question on the ballot.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "no",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "unrecorded",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Aug. 17, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1332&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    },
+    {
+     "label": "KGNS, Nov. 2026",
+     "url": "https://www.kgns.tv/2026/11/11/pediatric-care-discussion-moves-forward-after-laredo-vote/"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [
+    {
+     "who": "Treviño",
+     "text": "Proposed it, and said Laredo needs a pediatric hospital.",
+     "source": {
+      "label": "KGNS, Nov. 2026",
+      "url": "https://www.kgns.tv/2026/11/11/pediatric-care-discussion-moves-forward-after-laredo-vote/"
+     }
+    }
+   ],
+   "short": "Pediatric care question",
+   "instrument": "Motion",
+   "number": "Item 47",
+   "didNot": "The vote was advisory. It did not build a hospital or spend money.",
+   "next": "More than 90% of voters said yes.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-08-20-fire27",
+   "city": "Laredo",
+   "date": "2026-08-20",
+   "title": "Approve the 2027 fire department budget",
+   "description": "Approves the fire department’s part of the proposed 2026-27 budget.",
+   "outcome": "Approved that part.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "unrecorded",
+    "Gutierrez": "yes",
+    "King": "unrecorded",
+    "Perez": "no",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Aug. 20, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1596&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Fire budget, 2027",
+   "instrument": "Motion",
+   "number": null,
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-09-08-rightofway",
+   "city": "Laredo",
+   "date": "2026-09-08",
+   "title": "Tighten rules for digging in city streets",
+   "description": "Would add safety, insurance and cost rules for companies that dig or build along city streets.",
+   "outcome": "Moved it ahead to a final vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Sept. 8, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1333&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Rules for street digging",
+   "instrument": "Ordinance",
+   "number": "Item 17",
+   "didNot": "This was the first of two steps. It did not change the rules.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-09-21-taylor",
+   "city": "Laredo",
+   "date": "2026-09-21",
+   "title": "Wait on business zoning on East Taylor Street",
+   "description": "The owner wanted community business zoning at 219 East Taylor Street, which is zoned for homes. The planning commission recommended it. City staff did not support it.",
+   "outcome": "Put it off to the next meeting.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "no",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Sept. 21, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1334&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "219 East Taylor Street",
+   "instrument": "Motion to postpone",
+   "number": "Item 6",
+   "didNot": null,
+   "next": "The owner came back asking for lighter business zoning, and council moved that ahead on November 2, 2026.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-09-21-htg",
+   "city": "Laredo",
+   "date": "2026-09-21",
+   "title": "Wait on more money for the bus system’s lawyers",
+   "description": "The request was for $100,000 more for legal work through Hendrickson Transportation Group, which would bring the total to $185,000.",
+   "outcome": "Put it off to the next meeting.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Sept. 21, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1334&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "El Metro legal work",
+   "instrument": "Motion to postpone",
+   "number": "Item 69",
+   "didNot": null,
+   "next": "Council put it off again on October 5, 2026.",
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-09-28-attorney",
+   "city": "Laredo",
+   "date": "2026-09-28",
+   "title": "Give the city attorney a 4% raise",
+   "description": "Raises the city attorney’s base pay by 4%, starting June 27, 2026.",
+   "outcome": "Approved the raise.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "no",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "unrecorded"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Sept. 28, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1625&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "City attorney’s raise",
+   "instrument": "Motion",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-10-05-modelcities",
+   "city": "Laredo",
+   "date": "2026-10-05",
+   "title": "Apply for an $11.1 million policing grant",
+   "description": "Backs the city’s application to the Justice Department’s Model Cities program. It would pay for salaries, benefits, supplies, equipment and technology over three years.",
+   "outcome": "Approved the application.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Oct. 5, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1335&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Model Cities grant",
+   "instrument": "Resolution",
+   "number": "Item 40",
+   "didNot": "It was an application. The money had not been awarded.",
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-10-05-legacy",
+   "city": "Laredo",
+   "date": "2026-10-05",
+   "title": "Open the new water supply project to more landowners",
+   "description": "Laredo wants a second water source besides the Rio Grande. This has the city manager ask Legacy Water Corporation to let any qualified landowner with groundwater take part, to get a better price.",
+   "outcome": "Approved the request.",
+   "note": "Council first voted to require it. The motion was changed so the city manager would ask Legacy’s board to discuss it.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "unrecorded",
+    "Melissa Cigarroa": "no",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Oct. 5, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1335&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Water supply",
+   "said": [],
+   "short": "Legacy Water landowners",
+   "instrument": "Motion",
+   "number": "Item 52",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-11-02-iturbide",
+   "city": "Laredo",
+   "date": "2026-11-02",
+   "title": "Approve a new balcony on a historic building",
+   "description": "Approves work already done on the front of 1108 Iturbide Street, in the Old Mercado Historic District. It added a balcony, windows and doors.",
+   "outcome": "Approved the work.",
+   "note": "The city’s historic board could not get enough members together to hear it, so it went to council.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "yes",
+    "Rangel": "yes",
+    "Melissa Cigarroa": "yes",
+    "Garza": "unrecorded",
+    "Gutierrez": "yes",
+    "King": "unrecorded",
+    "Perez": "yes",
+    "Alyssa Cigarroa": "no"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Nov. 2, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1337&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "1108 Iturbide Street",
+   "instrument": "Motion",
+   "number": "Item 17",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
+  },
+  {
+   "id": "lar-2026-11-02-usedcars",
+   "city": "Laredo",
+   "date": "2026-11-02",
+   "title": "Stop giving permits to new used car lots",
+   "description": "Pauses permits for new used car lots while the city writes rules on where they can go and how police and planners check them.",
+   "outcome": "Paused the permits.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Treviño": "yes",
+    "Gonzalez": "unrecorded",
+    "Rangel": "unrecorded",
+    "Melissa Cigarroa": "yes",
+    "Garza": "yes",
+    "Gutierrez": "yes",
+    "King": "yes",
+    "Perez": "no",
+    "Alyssa Cigarroa": "yes"
+   },
+   "sources": [
+    {
+     "label": "Laredo council voting record, Nov. 2, 2026",
+     "url": "https://cityoflaredo.legistar.com/MeetingDetail.aspx?LEGID=1337&GID=929&G=B965C976-B177-41E4-B9AA-4EB73F5544CA"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Used car lots",
+   "instrument": "Motion",
+   "number": "Item 70",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": null
   }
  ]
 }

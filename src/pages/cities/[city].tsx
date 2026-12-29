@@ -32,39 +32,39 @@ export default function CityHome({ city }: { city: City }) {
       </div>
 
       <section aria-labelledby="start" className="starts">
-        <h2 id="start">What do you want to know?</h2>
+        <h2 id="start">Look something up</h2>
         <Doors city={city} />
       </section>
 
       <section aria-labelledby="recent">
-        <h2 id="recent">They didn’t all agree</h2>
+        <h2 id="recent">Recent votes</h2>
         <ul className="entries">{votes.slice(0, 4).map((v) => <DecisionRow key={v.id} vote={v} level="h3" />)}</ul>
         <p><Link href="/decisions">See all {votes.length} {city} votes</Link></p>
       </section>
 
       <section aria-labelledby="maps" className="band mapped">
-        <h2 id="maps">Get on the map</h2>
+        <h2 id="maps">District map</h2>
         <Maps key={city} city={city} />
       </section>
 
       <section aria-labelledby="mayor" className="pull">
-        <h2 id="mayor">{tiesOnly(mayor) ? 'How often does the mayor break a tie?' : 'How often does the mayor get outvoted?'}</h2>
+        <h2 id="mayor">{tiesOnly(mayor) ? 'Ties the mayor has broken' : 'Times the mayor was on the losing side'}</h2>
         <dl><div><dt><Link href={`/members/${slug(mayor.id)}`}>{called(mayor.id)}</Link></dt><dd>{tiesOnly(mayor) ? `${lost.of} of ${votes.length}` : `${lost.lost} of ${lost.of}`}</dd></div></dl>
-        <p className="note">Counts only the votes on this site, where members disagreed. Most of the time, everyone votes the same way.</p>
-        <p><Link href={`/power${tiesOnly(mayor) ? `#${slug(city)}` : ''}`}>{tiesOnly(mayor) ? 'When the mayor gets a vote' : 'Why a mayor can be outvoted'}</Link></p>
+        <p className="note">Counts only votes on this site where members disagreed. Most council votes are unanimous.</p>
+        <p><Link href={'/power#mayor'}>{tiesOnly(mayor) ? 'What the mayor can and can’t do' : 'What the mayor can and can’t do'}</Link></p>
       </section>
 
       <section aria-labelledby="seats" className="band lineup">
-        <h2 id="seats">Meet your council</h2>
+        <h2 id="seats">Council members</h2>
         <Deck city={city} />
       </section>
 
       {pairs.length > 0 && (
         <section aria-labelledby="pairs">
-          <h2 id="pairs">Do these votes go together?</h2>
-          <p className="lede">Each box compares two votes by this council. Some back each other up. Some don’t.</p>
+          <h2 id="pairs">Related votes</h2>
+          <p className="lede">Each box shows two votes by this council on the same subject, and how the second one relates to the first.</p>
           <ul className="pairs">{pairs.slice(0, 2).map((p) => <PairCard key={p.a + p.b} pair={p} level="h3" />)}</ul>
-          <p><Link href="/patterns">See every pair, and what each city did next</Link></p>
+          <p><Link href="/patterns">See all related votes</Link></p>
         </section>
       )}
     </Layout>

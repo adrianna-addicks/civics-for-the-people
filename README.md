@@ -1,6 +1,6 @@
 # Civics for the People
 
-How city councils in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, McAllen, Brownsville, Midland and Odessa vote, who votes together, and whether one decision backs up, clashes with or was chosen instead of another.
+How city councils in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo, McAllen, Brownsville, Midland and Odessa vote, who votes together, and how one decision follows, conflicts with or was chosen over another.
 
 Live site: https://www.civicsforthepeople.org
 
@@ -13,11 +13,11 @@ Live site: https://www.civicsforthepeople.org
 | `/districts`, `/districts/7` | Find a district, and see how its seat voted |
 | `/members/kaur` | One person's record: taking part, votes by subject, who voted the same way |
 | `/decisions`, `/decisions/<id>` | What a vote did, what it did not do, who voted for it and why, what happened next |
-| `/patterns` | How each council votes, which decisions back up, clash with or were chosen instead of each other, what the city did next, and the two cities side by side |
+| `/patterns` | How each council votes, related votes, what happened after, and San Antonio and Austin compared |
 | `/votes` | Four views, one at a time: the district map, one member, who votes alike, every vote |
-| `/quiz` | Five real votes from either city, with both sides |
+| `/quiz` | Five real votes from each city, with both sides |
 | `/method` | How votes are chosen and checked, what words mean |
-| `/power` | Who holds power under each charter, and the history of each council (`src/lib/power.ts`) |
+| `/power` | Who holds power under each charter, what each mayor can and can't do (`MAYOR`), and the history of each council (`src/lib/power.ts`) |
 | `/together` | Compare any two members: bars, a grid of every pair, and the web. `#castillo` opens a member, `#castillo+galvan` a pair |
 | `/more` | The phone menu. Phones (760px and under) get their own view: `src/components/Phone.tsx`, `src/styles/phone.css`, `src/lib/place.tsx` |
 | `/report` | How to report an error, by email |
@@ -55,9 +55,9 @@ Pushing `main` deploys to Vercel. Pushing any other branch makes a separate prev
 
 ## Removed
 
-The Spurs arena case file (`/arena`) and the arena timeline were removed on December 26, 2026, at the owner's request, so the site could focus on voting patterns in both cities. The arena votes themselves are still on file. The old pages are in git history at commit 321c441.
-
-On December 28, 2026, the front page became “Pick your city.” The district map, the member cards and the newest votes moved from there to each city’s own page. Nothing was dropped. The rows of city buttons became one menu, so the site can hold many more cities.
+- December 26, 2026: the arena case file and timeline, so the site could focus on voting patterns. The arena votes are still listed.
+- December 28, 2026: the front page became "Pick your city." The district map, member cards and newest votes moved to each city's page.
+- December 28, 2026: the short magazine headlines (`headlines.json`). Reviewers found them slower to understand than the plain titles, and some read as taking a side. Every vote now leads with its plain title.
 
 ## License
 
@@ -67,4 +67,4 @@ MIT
 
 Loud, like a basketball magazine. `Scoreboard.tsx` sums up each decision, `Paddles.tsx` shows the vote, `Card.tsx` is a trading card for each member with their district's outline, and `Cover.tsx` is the cover art. Every card is the same color so color never hints at a side. Solid black means yes and outlined white means no.
 
-Headlines are in `src/data/headlines.json`. Change one there and it changes everywhere. A vote with no headline uses its plain title.
+Every vote leads with its plain title, from `council.json`. Labels and buttons say what they do: "Look up a vote," "Compare members," "Show a random vote."

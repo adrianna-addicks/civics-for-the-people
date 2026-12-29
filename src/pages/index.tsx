@@ -13,7 +13,7 @@ import { PAIRS, type Pair } from '../lib/links-between'
 const pick = (a: string) => PAIRS.find((p) => p.a === a) as Pair
 const FEATURED = [pick('au-2026-08-12-911fund'), pick('sa-2026-06-11-bondplan'), pick('sa-2026-10-29-dc')]
 
-const MAYORS = data.officials.filter((o) => o.seat === 'Mayor' && !tiesOnly(o)).map((o) => ({ id: o.id, city: o.city, ...outvoted(o.id) }))
+const MAYORS = data.officials.filter((o) => o.seat === 'Mayor' && !tiesOnly(o)).map((o) => ({ id: o.id, city: o.city, ...outvoted(o.id) })).filter((m) => m.of >= 10)
 
 export default function Home() {
   const router = useRouter()
@@ -36,33 +36,34 @@ export default function Home() {
   }
 
   return (
-    <Layout title="Civics for the People" path="/" description="How city councils in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, McAllen, Brownsville, Midland and Odessa vote, who votes together, and whether their decisions support or contradict each other." className="home" phone={<PhoneHome surprise={(c) => draw(c ? byCity(c) : data.votes)} />}>
+    <Layout title="Civics for the People" path="/" description="How city councils in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo, McAllen, Brownsville, Midland and Odessa vote, who votes together, and how their decisions relate to each other." className="home" phone={<PhoneHome surprise={(c) => draw(c ? byCity(c) : data.votes)} />}>
       <div className="band cover">
         <p className="hey"><span>Oh, you just stumbled in?</span> <span>You’re here now.</span> <span>Might as well learn something.</span></p>
+        <p className="what-is">See how your city council votes, and how your member voted.</p>
         <h1>Pick your city</h1>
         <PickCity />
       </div>
 
       <div className="band shout">
-        <p className="yell"><Link href="/together"><span className="say yes">Yes.</span> <span className="say no">No.</span> <span className="say what">Wait,&nbsp;What?</span></Link></p>
+        <p className="yell"><Link href="/together"><span className="say yes">Voted yes.</span> <span className="say no">Voted no.</span></Link></p>
         <div className="cover-foot">
-          <p>{data.votes.length} council votes from {CITIES.length} Texas cities, right at your fingertips: who said yes, who said no, and how one decision affects the next.</p>
-          <p className="go"><Link href="/decisions" className="primary" onClick={surprise}>Surprise me</Link><Link href="/quiz">Take the quiz</Link></p>
+          <p>{data.votes.length} council votes from {CITIES.length} Texas cities. Look up who voted yes, who voted no, and what happened next.</p>
+          <p className="go"><Link href="/decisions" className="primary" onClick={surprise}>Show a random vote</Link><Link href="/quiz">Take the quiz</Link></p>
         </div>
       </div>
 
       <section aria-labelledby="mayors" className="pull">
-        <h2 id="mayors">How often does each mayor get outvoted?</h2>
+        <h2 id="mayors">Mayors on the losing side of a divided vote</h2>
         <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
-        <p className="note">Counts only the votes on this site, where members disagreed. The lists cover different months and subjects, so compare with care. El Paso’s mayor votes only to break a tie, so that city isn’t here. Most of the time, everyone votes the same way. <Link href="/patterns">See who matches and who doesn’t</Link></p>
-        <p><Link href="/power">Why a mayor can be outvoted: who runs each city</Link></p>
+        <p className="note">Counts only votes on this site where members disagreed. Most council votes are unanimous. The lists cover different months and subjects, so this is not a ranking. El Paso’s mayor votes only to break a tie, and McAllen’s record rarely says how the mayor voted, so neither is listed. <Link href="/patterns">See which members vote alike</Link></p>
+        <p><Link href="/power#mayor">What each mayor can and can’t do</Link></p>
       </section>
 
       <section aria-labelledby="pairs">
-        <h2 id="pairs">Do These Votes Go Together?</h2>
-        <p className="lede">Each box compares two votes by the same council on the same subject. Some back each other up. Some don’t.</p>
+        <h2 id="pairs">Related votes</h2>
+        <p className="lede">Each box shows two votes by the same council on the same subject, and how the second one relates to the first.</p>
         <ul className="pairs">{FEATURED.map((p) => <PairCard key={p.a} pair={p} level="h3" />)}</ul>
-        <p><Link href="/patterns">See all {PAIRS.length} pairs, and what each city did next</Link></p>
+        <p><Link href="/patterns">See all {PAIRS.length} pairs, and what happened after the vote</Link></p>
       </section>
     </Layout>
   )

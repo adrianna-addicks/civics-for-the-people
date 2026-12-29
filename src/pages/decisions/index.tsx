@@ -16,8 +16,8 @@ export default function Decisions() {
   const [every, setEvery] = useState(false)
   const shown = topic ? all.filter((v) => v.topic === topic) : all
   return (
-    <Layout title="What did they vote on?" path="/decisions" description="Every council vote on file where members disagreed: what it did, who voted for it, and what happened next." phone={<PhoneVotes />}>
-      <h1>What did they vote on?</h1>
+    <Layout title="Look up a vote" path="/decisions" description="Council votes where members disagreed: what it did, who voted for it, and what happened next." phone={<PhoneVotes />}>
+      <h1>Look up a vote</h1>
       <p className="intro">Votes where council members disagreed, newest first. Open one to see what it did, what it did not do, and what happened next.</p>
       <CitySwitch city={city} onPick={(c) => { setCity(c); setTopic(null); remember(c) }} />
       <div className="topics" role="group" aria-label="Subject">

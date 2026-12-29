@@ -1,7 +1,6 @@
 import raw from '../data/council.json'
-import headlines from '../data/headlines.json'
 
-export type City = 'San Antonio' | 'Austin' | 'Houston' | 'Dallas' | 'Fort Worth' | 'El Paso' | 'McAllen' | 'Brownsville' | 'Midland' | 'Odessa'
+export type City = 'San Antonio' | 'Austin' | 'Houston' | 'Dallas' | 'Fort Worth' | 'El Paso' | 'Laredo' | 'McAllen' | 'Brownsville' | 'Midland' | 'Odessa'
 export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave' | 'before' | 'unrecorded' | 'no tie'
 export interface Source { label: string; url: string }
 export interface Official { id: string; name: string; city: City; seat: string; status: string | null; statusSource: Source | null }
@@ -37,10 +36,10 @@ export const fullName = (o: Official) => (o.seat === 'Mayor' ? `Mayor ${o.name}`
 export const seatLabel = (o: Official) => (o.seat === 'Mayor' ? 'Elected citywide' : isAtLarge(o) ? `${o.seat.replace('At-Large', 'At-large').replace(' Position', ', position')}, elected citywide` : o.seat)
 export const isAtLarge = (o: Official) => o.seat.startsWith('At-Large')
 
-export const CITIES: City[] = ['San Antonio', 'Austin', 'Houston', 'Dallas', 'Fort Worth', 'El Paso', 'McAllen', 'Brownsville', 'Midland', 'Odessa']
+export const CITIES: City[] = ['San Antonio', 'Austin', 'Houston', 'Dallas', 'Fort Worth', 'El Paso', 'Laredo', 'McAllen', 'Brownsville', 'Midland', 'Odessa']
 
 /** Sets the city's color for everything inside. */
-export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Houston: 'city-hou', Dallas: 'city-dal', 'Fort Worth': 'city-ftw', 'El Paso': 'city-elp', McAllen: 'city-mca', Brownsville: 'city-bro', Midland: 'city-mid', Odessa: 'city-ode' })[c]
+export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Houston: 'city-hou', Dallas: 'city-dal', 'Fort Worth': 'city-ftw', 'El Paso': 'city-elp', Laredo: 'city-lar', McAllen: 'city-mca', Brownsville: 'city-bro', Midland: 'city-mid', Odessa: 'city-ode' })[c]
 
 /** A city's own front page. */
 export const cityPath = (c: City) => `/cities/${slug(c)}`
@@ -71,8 +70,8 @@ export const kindOf = (p: Position) => (took(p) ? p : 'absent') as 'yes' | 'no' 
 /** A vote can fail with more yes than no votes, so those also say how many abstained. */
 export const result = (v: Vote) => `${v.passed ? 'Passed' : 'Failed'} ${v.tally.yes}\u2060–\u2060${v.tally.no}${!v.passed && v.tally.yes > v.tally.no && v.tally.abstain ? `, ${v.tally.abstain} abstained` : ''}`
 
-/** The magazine headline. The plain title is always shown with it. */
-export const headline = (v: Vote) => (headlines as Record<string, string>)[v.id] ?? v.title
+/** For motions to wait, refuse or undo something, says what a yes vote meant. */
+export const yesMeant = (v: Vote) => (/^(Turn down|Refuse|Reject|Deny|Drop|Wait|Put off|Postpone|Delay|Stop|Hold the|Take .* (out|off)|Pause|Let old|No objection)/.test(v.title) && !v.title.startsWith('No ') ? `A yes vote was a vote to ${v.title[0].toLowerCase()}${v.title.slice(1)}.` : null)
 
 export const describe = (p: Position) =>
   ({ yes: 'Voted yes', no: 'Voted no', abstain: 'Abstained', absent: 'Did not vote', recused: 'Recused', 'on leave': 'On leave', before: 'Not on council yet', unrecorded: 'Vote not recorded', 'no tie': 'No tie to break' })[p]
@@ -88,8 +87,8 @@ export type Evidence = 'twice' | 'once' | 'provisional' | 'conflict'
 export const evidenceOf = (v: Vote): Evidence => (v.conflict ? 'conflict' : !v.official ? 'provisional' : v.checked ? 'twice' : 'once')
 
 export const EVIDENCE: Record<Evidence, { label: string; means: string }> = {
-  twice: { label: 'City record, checked twice', means: 'The roll call comes from city minutes or a vote sheet and was read again on a second pass.' },
-  once: { label: 'City record, checked once', means: 'The roll call comes from city minutes or a vote sheet. A second reading is still to do.' },
+  twice: { label: 'City record, checked twice', means: 'The roll call comes from city minutes or a vote sheet and was read a second time for this site.' },
+  once: { label: 'City record, checked once', means: 'The roll call comes from city minutes, a vote sheet or the city’s online voting record. A second check is still to do.' },
   provisional: { label: 'Provisional, from news', means: 'The city has not posted its minutes. The roll call comes from news coverage and may change.' },
   conflict: { label: 'Records disagree', means: 'Two sources say different things. Both are shown and the difference is explained.' },
 }
@@ -112,15 +111,15 @@ export const councilPath = (city: City) => (city === 'San Antonio' ? '/districts
 export const firstDistrict = (city: City) => (city === 'Fort Worth' ? 2 : 1)
 export const districtCount = (city: City) => membersOf(city).filter((o) => districtNumber(o)).length
 
-/** Yes votes it took to pass. San Antonio and Austin need six of eleven. Everywhere else it is more than half of those voting. */
-export const needed = (v: Vote) => v.needed ?? (v.city === 'San Antonio' || v.city === 'Austin' ? 6 : Math.floor((v.tally.yes + v.tally.no + v.tally.abstain) / 2) + 1)
+/** Yes votes it took to pass. San Antonio and Austin need six of eleven. Laredo needs five, however many show up. Everywhere else it is more than half of those voting. */
+export const needed = (v: Vote) => v.needed ?? (v.city === 'San Antonio' || v.city === 'Austin' ? 6 : v.city === 'Laredo' ? 5 : Math.floor((v.tally.yes + v.tally.no + v.tally.abstain) / 2) + 1)
 export const byOne = (v: Vote) => v.tally.yes === needed(v) - (v.passed ? 0 : 1)
 
 export function sharedVotes(a: string, b: string, votes: Vote[]) {
   const both = votes.filter((v) => took(v.votes[a]) && took(v.votes[b]))
   return { same: both.filter((v) => v.votes[a] === v.votes[b]).length, shared: both.length, days: meetings(both) }
 }
-export const strength = (shared: number) => (shared < 10 ? 'Thin evidence' : shared < 30 ? 'Limited evidence' : 'Stronger evidence')
+export const strength = (shared: number) => (shared < 10 ? 'Under 10' : shared < 30 ? '10 to 29' : '30 or more')
 
 /** Yes and no votes where the member ended up on the other side of the result. */
 export function outvoted(id: string) {
@@ -134,6 +133,9 @@ export const heldBy = (v: Vote) => [
   ...(v.temporary ? [`${v.temporary.seat} was held that day by a temporary member, ${v.temporary.name}.`] : []),
   ...(v.former ?? []).map((f) => `${f.seat} was held then by ${f.name}, who has since left council.`),
 ]
+
+/** Votes held before a member joined council, or while someone else held the seat. */
+export const beforeJoining = (v: Vote, id: string) => v.votes[id] === 'before' || !!standIn(v, id)
 
 /** Votes two members need in common before they are compared: five, or half of a short list. */
 export const enough = (votes: Vote[]) => Math.min(5, Math.ceil(votes.length / 2))

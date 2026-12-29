@@ -22,8 +22,8 @@ export function DistrictMap({ members, votes, selected, onSelect }: Props) {
 
   return (
     <section aria-labelledby="where">
-      <h2 id="where">Where the votes come from</h2>
-      <p className="lede">Each district takes the color of its council member’s vote. Choose a vote, then tap your district to follow your member.</p>
+      <h2 id="where">Votes by district</h2>
+      <p className="lede">Each district takes the color of its council member’s vote. Choose a vote, then tap a district to see its member’s votes.</p>
       <p className="lookup">Don’t know your district? <a href={LOOKUP[vote.city]} target="_blank" rel="noreferrer">Look it up by address on the city’s site</a></p>
       <svg className="shapes" aria-hidden="true"><defs>{districts.map((d) => <path key={d.number} id={`d${d.number}`} d={d.shape} />)}</defs></svg>
       <div className="where">

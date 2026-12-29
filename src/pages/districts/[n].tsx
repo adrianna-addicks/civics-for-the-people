@@ -8,7 +8,7 @@ import { MemberVote } from '../../components/MemberVote'
 import { Takeaways } from '../../components/Takeaways'
 import { byCity, CITIES, councilPath, districtCount, cityClass, districtName, districtNumber, firstDistrict, districtPath, fullName, meetings, membersOf, seatVote, slug, type City } from '../../lib/council'
 import { MAPS } from '../../lib/districts'
-import { LOOKUP } from '../../lib/links'
+import { LOOKUP, LOOKUP_SAYS } from '../../lib/links'
 
 export default function District({ city, n }: { city: City; n: number }) {
   const member = membersOf(city).find((m) => districtNumber(m) === n)!
@@ -22,7 +22,7 @@ export default function District({ city, n }: { city: City; n: number }) {
           <h1>District {name}</h1>
           <p className="intro">Represented by <Link href={`/members/${slug(member.id)}`}>{fullName(member)}</Link>{city === 'San Antonio' && ' on the 2025–2029 council'}.</p>
           {member.status && <p><strong>{member.status}</strong></p>}
-          <p>Not your district? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">Look up your address on the city’s site</a></p>
+          <p>Not your district? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">{LOOKUP_SAYS(city)}</a></p>
           <CopyLink path={districtPath(city, n)} label={`Copy a link to District ${name}`} />
         </div>
         <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="img" aria-label={`District ${name} on the ${city} map`}>
@@ -43,7 +43,7 @@ export default function District({ city, n }: { city: City; n: number }) {
       </section>
 
       <section aria-labelledby="missing">
-        <h2 id="missing">What this page doesn’t have yet</h2>
+        <h2 id="missing">Not on this page yet</h2>
         <ul className="plain gaps">
           <li><strong>City spending in District {name}.</strong> No district budget has been checked, so no figure is shown. Citywide spending is not the same as district spending.</li>
           <li><strong>Attendance at all meetings.</strong> Only the votes above are on file.</li>

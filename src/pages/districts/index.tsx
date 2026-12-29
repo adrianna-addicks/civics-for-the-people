@@ -7,7 +7,7 @@ import { CITIES, cityClass, councilPath, isAtLarge, districtName, districtNumber
 import { CitySwitch } from '../../components/PickCity'
 import { MAPS } from '../../lib/districts'
 import { usePlace } from '../../lib/place'
-import { LOOKUP } from '../../lib/links'
+import { LOOKUP, LOOKUP_SAYS } from '../../lib/links'
 
 const cityAt = () => CITIES.find((c) => window.location.hash === `#${slug(c)}`)
 
@@ -25,9 +25,9 @@ export default function Districts() {
   const choose = (c: City) => { setCity(c); remember(c); window.history.replaceState(window.history.state, '', councilPath(c)) }
   const members = membersOf(city), { box, districts } = MAPS[city]
   return (
-    <Layout title="Find your district" path="/districts" description="Council districts in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, McAllen, Brownsville, Midland and Odessa: who holds each seat and how it voted." phone={<PhoneDistricts />}>
+    <Layout title="Find your district" path="/districts" description="Council districts in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo, McAllen, Brownsville, Midland and Odessa: who holds each seat and how it voted." phone={<PhoneDistricts />}>
       <h1>Find your district</h1>
-      <p className="intro">Tap the map or pick a number. Not sure? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">Look up your address on the city’s site</a>, then come back.</p>
+      <p className="intro">Tap the map or pick a number. Not sure? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">{LOOKUP_SAYS(city)}</a>, then come back.</p>
       <CitySwitch city={city} onPick={choose} />
       <div className={`pick ${cityClass(city)}`}>
         <svg className="pickmap" viewBox={`-4 -4 ${box[0] + 8} ${box[1] + 8}`} role="img" aria-label={`Map of ${city}’s council districts. The list beside it has the same links.`}>

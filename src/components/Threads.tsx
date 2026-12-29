@@ -80,7 +80,7 @@ export function groups(members: Official[], pairs: { a: string; b: string }[]) {
   return found.sort((a, b) => b.length - a.length)
 }
 
-const TOPIC: Record<string, string> = { 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', Arena: 'the arena', 'City Hall': 'the City Hall building', 'Deck plaza': 'the I-10 deck plaza', 'Gas and electric': 'gas and electric cases', 'Convention center': 'the convention center', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats', 'Business rules': 'business rules' }
+const TOPIC: Record<string, string> = { 'Bridges and border': 'bridges and the border', 'Water supply': 'the water supply', 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', Arena: 'the arena', 'City Hall': 'the City Hall building', 'Deck plaza': 'the I-10 deck plaza', 'Gas and electric': 'gas and electric cases', 'Convention center': 'the convention center', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats', 'Business rules': 'business rules' }
 
 /** Says in words what the lines show. Counts only, never why. */
 function Reading({ members, all, counted, topic, threshold }: { members: Official[]; all: Vote[]; counted: Vote[]; topic: string | null; threshold: number }) {
@@ -122,7 +122,7 @@ export function Threads({ members, votes, selected, onSelect }: Props) {
 
   return (
     <section aria-labelledby="threads">
-      <h2 id="threads">The threads between them</h2>
+      <h2 id="threads">Members who vote alike</h2>
       <p className="lede">Each line joins two people who usually vote the same way. A thicker line means they agree more often. Names sit in district order, so where someone sits means nothing. Voting alike does not show that people worked together.</p>
       <div className="topics" role="group" aria-label="Issue">
         {[null, ...topics].map((t) => (
