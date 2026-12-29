@@ -60,6 +60,11 @@ for (const vote of data.votes) {
   if (!vote.sources.length) errors.push(`${vote.id}: no source`)
 }
 
+// Each city says how far its records have been read. No vote from city records can be newer than that.
+const read = JSON.parse(readFileSync(new URL('../src/data/read-through.json', import.meta.url)))
+for (const city of Object.keys(PREFIX)) if (!realDate(read[city]?.through ?? '')) errors.push(`read-through.json: no date for ${city}`)
+for (const v of data.votes) if (v.official && read[v.city] && v.date > read[v.city].through) errors.push(`${v.id}: newer than the date in read-through.json for ${v.city}`)
+
 // Every decision named on the Patterns page has to exist, in the right city.
 const links = readFileSync(new URL('../src/lib/links-between.ts', import.meta.url), 'utf8')
 for (const [id] of links.matchAll(/\b(sa|au|hou|dal|fw|ep|cc|lar|mc|bv|mi|od)-\d{4}-\d\d-\d\d-[a-z0-9-]+/g)) if (!data.votes.some((v) => v.id === id)) errors.push(`links-between.ts: no vote ${id}`)

@@ -1,0 +1,14 @@
+{
+  "San Antonio": { "through": "2026-11-17", "also": "The December 17, 2026 votes come from news coverage. Full minutes for four earlier meetings aren’t posted." },
+  "Austin": { "through": "2026-11-19" },
+  "Houston": { "through": "2026-12-09" },
+  "Dallas": { "through": "2026-11-04" },
+  "Fort Worth": { "through": "2026-11-17" },
+  "El Paso": { "through": "2026-11-24" },
+  "Corpus Christi": { "through": "2026-12-01", "also": "One vote from December 15, 2026 comes from news coverage." },
+  "Laredo": { "through": "2026-11-13" },
+  "McAllen": { "through": "2026-11-09", "also": "Minutes for four earlier meetings aren’t posted." },
+  "Brownsville": { "through": "2026-11-17", "also": "The November 17, 2026 votes come from draft minutes." },
+  "Midland": { "through": "2026-11-17" },
+  "Odessa": { "through": "2026-11-24" }
+}

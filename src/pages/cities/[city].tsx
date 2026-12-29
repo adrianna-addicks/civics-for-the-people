@@ -9,6 +9,7 @@ import { Doors, Layout } from '../../components/Layout'
 import { Maps } from '../../components/Maps'
 import { PairCard } from '../../components/PairCard'
 import { PhoneHome } from '../../components/Phone'
+import { ReadThrough } from '../../components/ReadThrough'
 import { CitySwitch } from '../../components/PickCity'
 import { byCity, called, CITIES, cityClass, cityPath, data, formatDate, meetings, membersOf, outvoted, slug, tiesOnly, type City, howCommon } from '../../lib/council'
 import { powerPath } from '../../lib/links'
@@ -28,6 +29,7 @@ export default function CityHome({ city }: { city: City }) {
           <CitySwitch city={city} onPick={(c) => router.push(cityPath(c))} />
           <h1>{city}</h1>
           <p className="intro">{members.length} people on council. {votes.length} votes from {meetings(votes)} meetings between {formatDate(votes[votes.length - 1].date)} and {formatDate(votes[0].date)}. See who said yes, who said no and who sat it out. {howCommon(city)} It’s a sample, not the whole picture.</p>
+          <ReadThrough city={city} />
         </div>
         <Sticker city={city} />
       </div>

@@ -1395,6 +1395,8 @@ main .cities button { font-size: clamp(28px, 3.9vw, 50px); }
 .signs .say { padding: 3px 17px 8px; line-height: 1; border-width: 5px; }
 .signs .yes { transform: rotate(-3deg); } .signs .no { transform: rotate(1.5deg); }
 .signs .abstained, .signs .recused { font-size: 42px; }
+.read-through { max-width: 62ch; margin-top: 20px; padding: 10px 14px 12px; font-size: 16px; line-height: 1.4; color: var(--ink); background: #fff; border: 3px solid var(--ink); }
+.read-through b { display: block; font-size: 18px; }
 .front .aim { max-width: 74ch; margin-top: 36px; font-size: 18px; }
 .home .all-cities { margin-top: 0; padding-top: 72px; }
 .all-cities .pick-city { margin-top: 30px; }

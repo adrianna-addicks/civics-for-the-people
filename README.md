@@ -54,6 +54,8 @@ Run `npm run check` after any change. The build stops if:
 
 `scripts/share-cards.mjs` draws the picture people see when they share a link, one for each vote (`/cards/<vote id>.png`) and one for the site (`/cards/home.png`), before each build. Cards show the count and never name a member. Its fonts are in `scripts/fonts`.
 
+`src/data/read-through.json` holds the date each city's records have been read through, shown on its page. Update it whenever newer minutes are read; the build stops if a vote from city records is newer than its city's date.
+
 `scripts/export-data.mjs` writes the download files, `/data/votes.csv` and `/data/votes.json`, before each build. `SEARCHED` in `src/lib/council.ts` holds how many votes were searched in each city; keep it in step with the methods page. `cityList` is the day an Austin vote was compared with the city's voting list and matched.
 
 Rules: never invent a figure, never count an absence or abstention as a no, never add proposed and paid money together, and say "not on file" when something is missing.
