@@ -9,12 +9,15 @@ import { Paddles } from '../../components/Paddles'
 import { Reasons } from '../../components/Reasons'
 import { Scoreboard } from '../../components/Scoreboard'
 import { Sources } from '../../components/Sources'
-import { called, data, EVIDENCE, evidenceOf, formatDate, headline, heldBy, membersOf, standIn, result, slug, type Vote } from '../../lib/council'
+import { called, data, EVIDENCE, evidenceOf, formatDate, headline, heldBy, membersOf, standIn, tiesOnly, result, slug, type Vote } from '../../lib/council'
 import { pairsFor } from '../../lib/links-between'
 
 const KIND: Record<string, string> = {
   Motion: 'A motion is a request for council to act. If it fails, nothing changes.',
   'Motion to postpone': 'This asked only for more time. It did not decide the issue itself.',
+  'Motion to amend': 'This asked to change a proposal before the final vote.',
+  'Motion to delete': 'This asked to take an item off the agenda. A yes vote here is a vote to drop it.',
+  'Motion to deny': 'This asked council to say no. A yes vote here is a vote against the item.',
   Amendment: 'An amendment changes a proposal before the final vote. It is not the final vote.',
   Resolution: 'A resolution states a position or directs staff. It does not write a law.',
   Ordinance: 'An ordinance is a local law or a formal approval, such as a budget or a purchase.',
@@ -29,7 +32,7 @@ export default function Decision({ id }: { id: string }) {
   const vote = data.votes.find((v) => v.id === id) as Vote
   const members = membersOf(vote.city)
   const same = data.votes.filter((v) => v.city === vote.city && v.date === vote.date && v.topic === vote.topic && v.id !== id)
-  const away = members.filter((m) => !['yes', 'no', 'abstain'].includes(vote.votes[m.id]) && !standIn(vote, m.id) && vote.votes[m.id] !== 'before' && vote.votes[m.id] !== 'unrecorded')
+  const away = members.filter((m) => !['yes', 'no', 'abstain'].includes(vote.votes[m.id]) && !standIn(vote, m.id) && vote.votes[m.id] !== 'before' && vote.votes[m.id] !== 'unrecorded' && vote.votes[m.id] !== 'no tie')
   const blank = members.filter((m) => vote.votes[m.id] === 'unrecorded')
   const e = evidenceOf(vote)
   return (
@@ -40,7 +43,7 @@ export default function Decision({ id }: { id: string }) {
           <h1><span className="slab">{headline(vote)}</span></h1>
           <p className="plainly">{vote.title}</p>
           <p className="intro">{vote.description}</p>
-          {vote.instrument && <p className="note">{KIND[vote.instrument]}{vote.number && (vote.number.startsWith('Item ') ? ` Agenda item ${vote.number.slice(5)}.` : ` City number ${vote.number}.`)}</p>}
+          {vote.instrument && <p className="note">{KIND[vote.instrument]}{vote.number && (vote.number.startsWith('Item ') ? ` Agenda item${/ (to|and) /.test(vote.number) ? 's' : ''} ${vote.number.slice(5)}.` : ` City number ${vote.number}.`)}</p>}
         </div>
         <Scoreboard vote={vote} />
       </div>
@@ -50,6 +53,8 @@ export default function Decision({ id }: { id: string }) {
         <div className="stage"><Paddles vote={vote} members={members} /></div>
         {heldBy(vote).map((s) => <p key={s}>{s}</p>)}
         {away.length > 0 && <p>Did not vote: {away.map((m) => `${called(m.id)} (${vote.votes[m.id]})`).join(', ')}. That is not a no vote.{away.some((m) => vote.votes[m.id] === 'recused') && ' Recused means a member stepped aside from the vote, usually because of a conflict of interest.'}</p>}
+        {members.some((m) => vote.votes[m.id] === 'no tie') && <p>{vote.city}’s mayor votes only to break a tie, and there was no tie to break.</p>}
+        {members.some((m) => tiesOnly(m) && vote.votes[m.id] !== 'no tie') && <p>{vote.city}’s mayor votes only to break a tie. This was one of those votes.</p>}
         {blank.length > 0 && <p>Not recorded: {blank.map((m) => called(m.id)).join(', ')}. The minutes do not say whether or how {blank.length === 1 ? 'this person' : 'these people'} voted.</p>}
         {vote.note && <p>{vote.note}</p>}
         <Reasons vote={vote} members={members} />

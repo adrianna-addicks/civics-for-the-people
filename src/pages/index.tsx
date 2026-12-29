@@ -6,14 +6,14 @@ import { PhoneHome } from '../components/Phone'
 import { Layout } from '../components/Layout'
 import { PickCity } from '../components/PickCity'
 import { PairCard } from '../components/PairCard'
-import { byCity, called, CITIES, cityPath, data, outvoted, slug, type Vote } from '../lib/council'
+import { byCity, called, CITIES, cityPath, data, outvoted, slug, tiesOnly, type Vote } from '../lib/council'
 import { PAIRS, type Pair } from '../lib/links-between'
 
 /** One of each kind. */
 const pick = (a: string) => PAIRS.find((p) => p.a === a) as Pair
 const FEATURED = [pick('au-2026-08-12-911fund'), pick('sa-2026-06-11-bondplan'), pick('sa-2026-10-29-dc')]
 
-const MAYORS = data.officials.filter((o) => o.seat === 'Mayor').map((o) => ({ id: o.id, city: o.city, ...outvoted(o.id) }))
+const MAYORS = data.officials.filter((o) => o.seat === 'Mayor' && !tiesOnly(o)).map((o) => ({ id: o.id, city: o.city, ...outvoted(o.id) }))
 
 export default function Home() {
   const router = useRouter()
@@ -36,7 +36,7 @@ export default function Home() {
   }
 
   return (
-    <Layout title="Civics for the People" path="/" description="How city councils in San Antonio, Austin, Houston, Dallas, Fort Worth, McAllen, Brownsville, Midland and Odessa vote, who votes together, and whether their decisions support or contradict each other." className="home" phone={<PhoneHome surprise={(c) => draw(c ? byCity(c) : data.votes)} />}>
+    <Layout title="Civics for the People" path="/" description="How city councils in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, McAllen, Brownsville, Midland and Odessa vote, who votes together, and whether their decisions support or contradict each other." className="home" phone={<PhoneHome surprise={(c) => draw(c ? byCity(c) : data.votes)} />}>
       <div className="band cover">
         <p className="hey"><span>Oh, you just stumbled in?</span> <span>You’re here now.</span> <span>Might as well learn something.</span></p>
         <h1>Pick your city</h1>
@@ -54,7 +54,7 @@ export default function Home() {
       <section aria-labelledby="mayors" className="pull">
         <h2 id="mayors">How often does each mayor get outvoted?</h2>
         <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}</dd></div>)}</dl>
-        <p className="note">Counts only the votes on this site, where members disagreed. The lists cover different months and subjects, so compare with care. Most of the time, everyone votes the same way. <Link href="/patterns">See who matches and who doesn’t</Link></p>
+        <p className="note">Counts only the votes on this site, where members disagreed. The lists cover different months and subjects, so compare with care. El Paso’s mayor votes only to break a tie, so that city isn’t here. Most of the time, everyone votes the same way. <Link href="/patterns">See who matches and who doesn’t</Link></p>
         <p><Link href="/power">Why a mayor can be outvoted: who runs each city</Link></p>
       </section>
 

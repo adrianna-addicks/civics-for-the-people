@@ -10,7 +10,7 @@ import { Maps } from '../../components/Maps'
 import { PairCard } from '../../components/PairCard'
 import { PhoneHome } from '../../components/Phone'
 import { CitySwitch } from '../../components/PickCity'
-import { byCity, called, CITIES, cityClass, cityPath, data, formatDate, meetings, membersOf, outvoted, slug, type City } from '../../lib/council'
+import { byCity, called, CITIES, cityClass, cityPath, data, formatDate, meetings, membersOf, outvoted, slug, tiesOnly, type City } from '../../lib/council'
 import { PAIRS } from '../../lib/links-between'
 import { usePlace } from '../../lib/place'
 
@@ -48,10 +48,10 @@ export default function CityHome({ city }: { city: City }) {
       </section>
 
       <section aria-labelledby="mayor" className="pull">
-        <h2 id="mayor">How often does the mayor get outvoted?</h2>
-        <dl><div><dt><Link href={`/members/${slug(mayor.id)}`}>{called(mayor.id)}</Link></dt><dd>{lost.lost} of {lost.of}</dd></div></dl>
+        <h2 id="mayor">{tiesOnly(mayor) ? 'How often does the mayor break a tie?' : 'How often does the mayor get outvoted?'}</h2>
+        <dl><div><dt><Link href={`/members/${slug(mayor.id)}`}>{called(mayor.id)}</Link></dt><dd>{tiesOnly(mayor) ? `${lost.of} of ${votes.length}` : `${lost.lost} of ${lost.of}`}</dd></div></dl>
         <p className="note">Counts only the votes on this site, where members disagreed. Most of the time, everyone votes the same way.</p>
-        <p><Link href="/power">Why a mayor can be outvoted</Link></p>
+        <p><Link href={`/power${tiesOnly(mayor) ? `#${slug(city)}` : ''}`}>{tiesOnly(mayor) ? 'When the mayor gets a vote' : 'Why a mayor can be outvoted'}</Link></p>
       </section>
 
       <section aria-labelledby="seats" className="band lineup">

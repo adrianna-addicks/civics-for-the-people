@@ -1,8 +1,8 @@
 import raw from '../data/council.json'
 import headlines from '../data/headlines.json'
 
-export type City = 'San Antonio' | 'Austin' | 'Houston' | 'Dallas' | 'Fort Worth' | 'McAllen' | 'Brownsville' | 'Midland' | 'Odessa'
-export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave' | 'before' | 'unrecorded'
+export type City = 'San Antonio' | 'Austin' | 'Houston' | 'Dallas' | 'Fort Worth' | 'El Paso' | 'McAllen' | 'Brownsville' | 'Midland' | 'Odessa'
+export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave' | 'before' | 'unrecorded' | 'no tie'
 export interface Source { label: string; url: string }
 export interface Official { id: string; name: string; city: City; seat: string; status: string | null; statusSource: Source | null }
 export interface Statement { who: string; text: string; source: Source }
@@ -25,6 +25,10 @@ export interface Vote {
 /** Officials are listed mayor first, then by district. That order is used everywhere. */
 export const data = raw as unknown as { asOf: string; officials: Official[]; votes: Vote[] }
 
+/** El Paso’s mayor votes only when council ties. */
+export const TIES_ONLY: City[] = ['El Paso']
+export const tiesOnly = (o: Official) => o.seat === 'Mayor' && TIES_ONLY.includes(o.city)
+
 const isMayor = (id: string) => data.officials.find((o) => o.id === id)?.seat === 'Mayor'
 
 /** Names as shown on the page. A mayor always carries the title. */
@@ -33,10 +37,10 @@ export const fullName = (o: Official) => (o.seat === 'Mayor' ? `Mayor ${o.name}`
 export const seatLabel = (o: Official) => (o.seat === 'Mayor' ? 'Elected citywide' : isAtLarge(o) ? `${o.seat.replace('At-Large', 'At-large').replace(' Position', ', position')}, elected citywide` : o.seat)
 export const isAtLarge = (o: Official) => o.seat.startsWith('At-Large')
 
-export const CITIES: City[] = ['San Antonio', 'Austin', 'Houston', 'Dallas', 'Fort Worth', 'McAllen', 'Brownsville', 'Midland', 'Odessa']
+export const CITIES: City[] = ['San Antonio', 'Austin', 'Houston', 'Dallas', 'Fort Worth', 'El Paso', 'McAllen', 'Brownsville', 'Midland', 'Odessa']
 
 /** Sets the city's color for everything inside. */
-export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Houston: 'city-hou', Dallas: 'city-dal', 'Fort Worth': 'city-ftw', McAllen: 'city-mca', Brownsville: 'city-bro', Midland: 'city-mid', Odessa: 'city-ode' })[c]
+export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Houston: 'city-hou', Dallas: 'city-dal', 'Fort Worth': 'city-ftw', 'El Paso': 'city-elp', McAllen: 'city-mca', Brownsville: 'city-bro', Midland: 'city-mid', Odessa: 'city-ode' })[c]
 
 /** A city's own front page. */
 export const cityPath = (c: City) => `/cities/${slug(c)}`
@@ -71,7 +75,7 @@ export const result = (v: Vote) => `${v.passed ? 'Passed' : 'Failed'} ${v.tally.
 export const headline = (v: Vote) => (headlines as Record<string, string>)[v.id] ?? v.title
 
 export const describe = (p: Position) =>
-  ({ yes: 'Voted yes', no: 'Voted no', abstain: 'Abstained', absent: 'Did not vote', recused: 'Recused', 'on leave': 'On leave', before: 'Not on council yet', unrecorded: 'Vote not recorded' })[p]
+  ({ yes: 'Voted yes', no: 'Voted no', abstain: 'Abstained', absent: 'Did not vote', recused: 'Recused', 'on leave': 'On leave', before: 'Not on council yet', unrecorded: 'Vote not recorded', 'no tie': 'No tie to break' })[p]
 
 export function formatDate(iso: string) {
   const [y, m, d] = iso.split('-').map(Number)

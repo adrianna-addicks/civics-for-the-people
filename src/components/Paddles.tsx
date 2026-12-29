@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { called, describe, kindOf, seatVote, slug, standIn, type Official, type Position, type Vote } from '../lib/council'
 
-export const WORD: Record<Position, string> = { yes: 'Yes', no: 'No', abstain: 'Abstained', absent: 'Absent', recused: 'Recused', 'on leave': 'On leave', before: 'Not yet', unrecorded: 'Not recorded' }
+export const WORD: Record<Position, string> = { yes: 'Yes', no: 'No', abstain: 'Abstained', absent: 'Absent', recused: 'Recused', 'on leave': 'On leave', before: 'Not yet', unrecorded: 'Not recorded', 'no tie': 'No tie' }
 
 export function Paddle({ position, word = WORD[position] }: { position: Position; word?: string }) {
   return <span className={`paddle ${word === WORD[position] ? kindOf(position) : 'absent'}`} aria-hidden="true"><span className="disc">{word}</span></span>

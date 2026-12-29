@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { Fragment } from 'react'
-import { agreement, called, formatDate, describe, fullName, result, standIn, type Official, type Vote } from '../lib/council'
+import { agreement, called, formatDate, describe, fullName, result, standIn, tiesOnly, type Official, type Vote } from '../lib/council'
 import { CopyLink } from './CopyLink'
 import { Reasons } from './Reasons'
 import { SixLine } from './SixLine'
@@ -32,7 +32,7 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
         <li><i className="mark yes" />Yes</li>
         <li><i className="mark no" />No</li>
         <li><i className="mark abstain" />Abstained</li>
-        <li><i className="mark absent" />No vote on file: away, on leave, recused, not recorded or not on council yet</li>
+        <li><i className="mark absent" />No vote on file: away, on leave, recused, not recorded, not on council yet{members.some(tiesOnly) ? ' or no tie for the mayor to break' : ''}</li>
         {votes.some((v) => v.temporary || v.former) && <li><i className="temp">T</i>Someone else held the seat then</li>}
       </ul>
 

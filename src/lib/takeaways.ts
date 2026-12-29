@@ -1,4 +1,4 @@
-import { byCity, byOne, called, data, describe, membersOf, seatVote, sharedVotes, type City, type Vote } from './council'
+import { byCity, byOne, called, data, describe, membersOf, seatVote, sharedVotes, tiesOnly, type City, type Vote } from './council'
 
 /** The same five votes for every member of a council, and the same five as the quiz, so nobody's list is hand-picked. */
 export const BIG: Record<City, [id: string, name: string, about: string][]> = {
@@ -15,6 +15,13 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
     ['hou-2025-08-13-stormhousing', 'Storm money for housing', 'putting more storm recovery money into housing'],
     ['hou-2026-04-08-ice', 'Limits on police and ICE', 'limiting how long police hold people for ICE'],
     ['hou-2026-06-10-budget', '2027 budget and trash fee', 'the 2027 budget and trash fee'],
+  ],
+  'El Paso': [
+    ['ep-2025-08-19-casitas', 'Backyard casitas', 'dropping new rules for backyard casitas'],
+    ['ep-2025-12-01-gas', 'Texas Gas rate settlement', 'settling the gas rate case'],
+    ['ep-2026-04-28-flock', 'License plate camera grants', 'applying for license plate camera grants'],
+    ['ep-2026-06-09-meta', 'Meta data center deal', 'trying to end the Meta data center deal'],
+    ['ep-2026-08-18-budget27', '2027 budget', 'the 2027 budget'],
   ],
   Dallas: [
     ['dal-2025-10-08-28', 'Staff contract limits', 'letting staff approve bigger contracts'],
@@ -67,7 +74,7 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
   ],
 }
 
-const ABOUT: Record<string, string> = { Arena: 'the arena', 'City Hall': 'the City Hall building', 'Convention center': 'the convention center', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats', 'Business rules': 'business rules' }
+const ABOUT: Record<string, string> = { Arena: 'the arena', 'City Hall': 'the City Hall building', 'Convention center': 'the convention center', 'Deck plaza': 'the I-10 deck plaza', 'Gas and electric': 'gas and electric cases', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats', 'Business rules': 'business rules' }
 const list = (n: string[]) => (n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} and ${n[n.length - 1]}`)
 const times = (n: number) => (n === 1 ? 'once' : n === 2 ? 'twice' : `${n} times`)
 
@@ -84,7 +91,7 @@ export function takeaways(id: string): { points: Point[]; stands: Stand[]; facts
   const points: Point[] = []
 
   const w = sided.filter(won).length
-  points.push({ lead: `On the winning side ${w} of ${sided.length} times.`, rest: `That is how often the result matched ${name}’s vote.` })
+  points.push({ lead: `On the winning side ${w} of ${sided.length} times.`, rest: tiesOnly(me) ? 'The mayor votes only to break a tie, so the mayor’s side always wins.' : `That is how often the result matched ${name}’s vote.` })
 
   const pairs = others.map((o) => ({ id: o.id, ...sharedVotes(id, o.id, votes) })).filter((p) => p.shared >= 10)
   const rate = (p: { same: number; shared: number }) => p.same / p.shared
@@ -102,14 +109,14 @@ export function takeaways(id: string): { points: Point[]; stands: Stand[]; facts
   }
 
   const close = sided.filter((v) => byOne(v))
-  if (close.length) points.push({ lead: `When one vote decided it, won ${close.filter(won).length} of ${close.length}.`, rest: others.length === 10 ? 'It takes six yes votes to pass. These got exactly six, or stopped at five.' : 'One vote the other way would have changed the result.' })
+  if (close.length && !tiesOnly(me)) points.push({ lead: `When one vote decided it, won ${close.filter(won).length} of ${close.length}.`, rest: others.length === 10 ? 'It takes six yes votes to pass. These got exactly six, or stopped at five.' : 'One vote the other way would have changed the result.' })
 
   const alone = sided.filter((v) => !others.some((o) => seatVote(v, o.id) === v.votes[id]))
   points.push(alone.length
     ? { lead: `Stood alone ${times(alone.length)}.`, rest: 'No one else voted the same way on:', votes: alone }
     : { lead: 'Never stood alone.', rest: `Someone else always voted the same way as ${name}.` })
 
-  const stands = BIG[me.city].map(([v, title, about]) => { const vote = votes.find((x) => x.id === v)!; const p = vote.votes[id]; return { word: p === 'yes' ? 'Yes' : p === 'no' ? 'No' : describe(p), link: p === 'recused' ? 'from' : p === 'on leave' || p === 'absent' || p === 'before' || p === 'unrecorded' ? 'for' : 'on', title, about, why: vote.said.find((s) => s.who === id)?.text ?? null, vote } })
+  const stands = BIG[me.city].map(([v, title, about]) => { const vote = votes.find((x) => x.id === v)!; const p = vote.votes[id]; return { word: p === 'yes' ? 'Yes' : p === 'no' ? 'No' : describe(p), link: p === 'recused' ? 'from' : p === 'on leave' || p === 'absent' || p === 'before' || p === 'unrecorded' || p === 'no tie' ? 'for' : 'on', title, about, why: vote.said.find((s) => s.who === id)?.text ?? null, vote } })
   const few = 'Too few votes so far to compare'
   const most = pairs.length ? say(at(Math.max(...pairs.map(rate)))) : few, least = pairs.length ? say(at(Math.min(...pairs.map(rate)))) : few
   const first = (s: string) => s[0].toUpperCase() + s.slice(1)

@@ -94,7 +94,7 @@ export const EVERYONE: Record<Timed, Source[]> = {
 const CANVASS = s('Austin council transcript, official 2026 vote count', 'https://services.austintexas.gov/edims/document.cfm?id=485664')
 export const DIFFER_SOURCES = [CODE, STAFF, ATX2, ATX5, ATX, AUG26, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
 export const SHELVED = s('Community Impact, Oct. 2026', 'https://communityimpact.com/east-austin/election/what-austin-voters-need-to-know-about-10-ballot-propositions-from-bonds-to-charter-changes/')
-export const CHARTERS: Record<City, string> = { Houston: 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH', Dallas: 'https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-49893', 'Fort Worth': 'https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-8', McAllen: 'https://ecode360.com/43386347', Brownsville: 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH', Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
+export const CHARTERS: Record<City, string> = { Houston: 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH', Dallas: 'https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-49893', 'Fort Worth': 'https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-8', 'El Paso': 'https://library.municode.com/tx/el_paso/codes/code_of_ordinances?nodeId=CH', McAllen: 'https://ecode360.com/43386347', Brownsville: 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH', Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
 
 /** Timelines are grouped so nobody faces one long scroll. Each era starts at the year given. */
 export const ERAS: Record<Timed, { from: string; start?: string; to: string; name: string }[]> = {
@@ -177,6 +177,31 @@ export const DALLAS: { group: string; rows: [question: string, answer: string][]
     ['Who decides what council votes on?', 'If five members sign a form, the mayor has to put it on the agenda. A committee can ask too.'],
     ['When does it take more than half?', 'It takes 12 votes to change a city department, or to approve zoning that the planning commission or enough neighbors oppose.'],
     ['Who can call a special meeting?', 'The mayor, the city manager or any three council members.'],
+  ] },
+]
+const epc = (label: string, node: string) => s(label, `https://library.municode.com/tx/el_paso/codes/code_of_ordinances?nodeId=${node}`)
+export const EL_PASO_SOURCES = [epc('El Paso charter, Article II, elections', 'CH_ARTIINOEL'), epc('Article III, City Council', 'CH_ARTIIITHCO'), epc('Article IV, the mayor', 'CH_ARTIVTHMA'), epc('Article V, the city manager', 'CH_ARTVCIMA'), s('KVIA, Dec. 2026 runoff results', 'https://kvia.com/your-voice-your-vote/2026/12/12/el-paso-city-council-runoff-results/')]
+export const EL_PASO: { group: string; rows: [question: string, answer: string][] }[] = [
+  { group: 'Your vote', rows: [
+    ['Who sits on council?', 'Eight members, one per district, and a mayor elected by the whole city.'],
+    ['How does someone win?', 'It takes more than half the votes. If no one gets that, there is a runoff. Three districts had one in December 2026.'],
+    ['How long can someone serve?', 'Ten years in the same office, over a whole lifetime. Terms are four years.'],
+    ['Can voters remove someone early?', 'Yes. It takes signatures equal to 20% of the votes cast in that person’s election, collected in 60 days. It can’t happen in the first six months or the last year of a term.'],
+    ['Can voters write a law?', 'Yes. Signatures equal to 5% of the last city vote put an idea in front of council. If council says no, a second round of signatures puts it on the ballot.'],
+  ] },
+  { group: 'The mayor', rows: [
+    ['Does the mayor vote?', 'Only to break a tie.'],
+    ['Can the mayor veto?', 'Yes. It takes six of the eight members to undo one. The mayor can’t veto a vote to fire the city manager or city attorney.'],
+    ['What else can the mayor do?', 'Run the meetings, propose laws and pick people for city boards, if council agrees.'],
+    ['What does the job pay?', 'One and a half times what a council member makes. A member makes the county’s median household income, and it changes every year.'],
+  ] },
+  { group: 'Running the city', rows: [
+    ['Who runs the city day to day?', 'A city manager. It takes a majority of the whole council to hire or fire one.'],
+    ['Who writes the budget?', 'The city manager writes the first draft. Council has to pass it.'],
+    ['How many members have to show up?', 'More than half of council, counting the mayor. That is five.'],
+    ['Who decides what council votes on?', 'Any council member can introduce an ordinance, if the city clerk gets it in time.'],
+    ['When does it take more?', 'Taxes, leases and land sales need a majority of the whole council, not only of those who show up. An emergency law needs everyone there to agree.'],
+    ['Who can call a special meeting?', 'The mayor, or a majority of council.'],
   ] },
 ]
 const fwc = (label: string, page: string) => s(label, `https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/${page}`)

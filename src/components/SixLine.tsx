@@ -8,6 +8,7 @@ const WORDS = ['none', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'e
 /** Every seat with yes votes first, and a line after the last yes it needed. */
 export function SixLine({ vote, members }: { vote: Vote; members: Official[] }) {
   const seats = members
+    .filter((m) => vote.votes[m.id] !== 'no tie')
     .map((m) => ({ name: standIn(vote, m.id)?.name.match(/(De los )?\S+$/)?.[0] ?? called(m.id), kind: kindOf(seatVote(vote, m.id)), blank: seatVote(vote, m.id) === 'unrecorded' }))
     .sort((a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind))
   const { yes } = vote.tally, need = needed(vote)
