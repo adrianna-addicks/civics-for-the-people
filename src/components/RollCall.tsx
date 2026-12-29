@@ -32,7 +32,8 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
         <li><i className="mark yes" />Yes</li>
         <li><i className="mark no" />No</li>
         <li><i className="mark abstain" />Abstained</li>
-        <li><i className="mark absent" />No vote on file: away, on leave, recused, not recorded, not on council yet{members.some(tiesOnly) ? ' or no tie for the mayor to break' : ''}</li>
+        <li><i className="temp out">R</i>Recused</li>
+        <li><i className="mark absent" />No vote on file: away, on leave, not recorded, not on council yet{members.some(tiesOnly) ? ' or no tie for the mayor to break' : ''}</li>
         {votes.some((v) => v.temporary || v.former) && <li><i className="temp">T</i>Someone else held the seat then</li>}
       </ul>
 
@@ -74,7 +75,7 @@ export function RollCall({ members, votes, selected, onSelect, open, onOpen }: P
                     const faded = selected && kind !== 'absent' && p !== v.votes[selected]
                     return (
                       <td key={m.id} className={faded ? 'cell faded' : 'cell'} title={temp ? `Seat held that day by ${temp.name}${temp.as}, who voted ${temp.vote}` : `${called(m.id)}: ${describe(p)}`}>
-                        {temp ? <i className="temp" aria-hidden="true">T</i> : <i className={`mark ${kind}`} aria-hidden="true" />}<span className="sr">{temp ? `Seat held by ${temp.name}, who voted ${temp.vote}` : describe(p)}</span>
+                        {temp ? <i className="temp" aria-hidden="true">T</i> : p === 'recused' ? <i className="temp out" aria-hidden="true">R</i> : <i className={`mark ${kind}`} aria-hidden="true" />}<span className="sr">{temp ? `Seat held by ${temp.name}, who voted ${temp.vote}` : describe(p)}</span>
                       </td>
                     )
                   })}

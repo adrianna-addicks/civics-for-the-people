@@ -120,7 +120,7 @@ export function PhoneVotes() {
           <ul className="doors"><li className="own"><Link href={`/decisions/${all[0].id}`}><span>Newest vote<small>Then tap Next vote</small></span></Link></li><li><a href="#followed"><span>What happened next<small>Found for {c.found} of {c.passed} votes that passed</small></span></a></li></ul>
           <h2>Pick a subject</h2>
           <ul className="doors">{topics.map((t) => <li key={t}><a href={`#subject-${slug(t)}`}><span>{t}<small>{all.filter((v) => v.topic === t).length} {all.filter((v) => v.topic === t).length === 1 ? 'vote' : 'votes'}</small></span></a></li>)}</ul>
-          <p className="tell">{all.length} {city} votes, and who said yes and who said no. If nobody said no, it’s not here. {howCommon(city)} <a href="#full">See them in one list</a></p>
+          <p className="tell">{all.length} {city} votes, and who said yes, who said no and who sat it out. If nobody said no, it’s not here. {howCommon(city)} <a href="#full">See them in one list</a></p>
         </>
       )}
       {known && (
@@ -208,12 +208,13 @@ export function PhoneMember({ id }: { id: string }) {
       <details><summary>Voting summary</summary>
         <dl className="usual">
           <div><dt>Went their way</dt><dd>{facts.won}</dd></div>
+          {(['abstain', 'recused'] as const).map((p) => { const n = votes.filter((v) => v.votes[id] === p && !standIn(v, id)).length; return n > 0 && <div key={p}><dt>{p === 'abstain' ? 'Abstained' : 'Recused'}</dt><dd>{n} {n === 1 ? 'time' : 'times'}</dd></div> })}
           <div><dt>Votes most like</dt><dd>{facts.most}</dd></div>
           <div><dt>Votes least like</dt><dd>{facts.least}</dd></div>
           {facts.best && <div><dt>Went their way most on</dt><dd>{facts.best}</dd></div>}
           {facts.worst && <div><dt>Went their way least on</dt><dd>{facts.worst}</dd></div>}
         </dl>
-        <p className="tell">This is a count of who said yes and who said no. If nobody said no, it’s not here. {ONLY_CAST}</p>
+        <p className="tell">This is a count of who said yes, who said no and who sat it out. If nobody said no, it’s not here. {ONLY_CAST}</p>
       </details>
       <details><summary>Term limits</summary><p className="tell">{t.note}{t.unsure && <> Know for sure? <Link href="/report">Send a correction</Link>.</>}</p></details>
       <h2>Every vote on file</h2>

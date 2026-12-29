@@ -145,6 +145,7 @@ export default function Quiz() {
                 <h2>Voted yes</h2><p>{names('yes')}</p>
                 <h2>Voted no</h2><p>{names('no')}</p>
                 {q.vote.tally.abstain > 0 && <><h2>Abstained</h2><p>{names('abstain')}</p></>}
+                {members.some((m) => q.vote.votes[m.id] === 'recused') && <><h2>Recused</h2><p>{members.filter((m) => q.vote.votes[m.id] === 'recused').map((m) => called(m.id)).join(', ')}</p></>}
                 {(['yes', 'no'] as const).some((s) => members.filter((m) => seatVote(q.vote, m.id) === s).length < q.vote.tally[s]) && <p className="note">The record does not name everyone in the count.</p>}
                 <p><Link href={`/decisions/${q.id}`}>See this vote</Link></p>
                 <Sources items={q.vote.sources} />
@@ -158,7 +159,7 @@ export default function Quiz() {
           <h1 ref={heading} tabIndex={-1}>How your answers compare</h1>
           {answered.length > 0 ? (
             <>
-              <p>You took a side on {answered.length} of {questions.length}. Members are in district order. Votes a member missed or abstained on are left out.</p>
+              <p>You took a side on {answered.length} of {questions.length}. Members are in district order. Votes a member missed, abstained on or was recused from are left out.</p>
               <ul className="tally">
                 {members.map((m) => <li key={m.id}><span>{fullName(m)}</span><span>same on {answered.filter((a) => a.x.vote.votes[m.id] === a.pick).length} of {answered.filter((a) => ['yes', 'no'].includes(a.x.vote.votes[m.id])).length}</span></li>)}
               </ul>

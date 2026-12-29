@@ -32,7 +32,8 @@ export default function Decision({ id }: { id: string }) {
   const vote = data.votes.find((v) => v.id === id) as Vote
   const members = membersOf(vote.city)
   const same = data.votes.filter((v) => v.city === vote.city && v.date === vote.date && v.topic === vote.topic && v.id !== id)
-  const away = members.filter((m) => !['yes', 'no', 'abstain'].includes(vote.votes[m.id]) && !standIn(vote, m.id) && vote.votes[m.id] !== 'before' && vote.votes[m.id] !== 'unrecorded' && vote.votes[m.id] !== 'no tie')
+  const away = members.filter((m) => !['yes', 'no', 'abstain'].includes(vote.votes[m.id]) && !standIn(vote, m.id) && vote.votes[m.id] !== 'before' && vote.votes[m.id] !== 'unrecorded' && vote.votes[m.id] !== 'no tie' && vote.votes[m.id] !== 'recused')
+  const out = members.filter((m) => vote.votes[m.id] === 'recused')
   const blank = members.filter((m) => vote.votes[m.id] === 'unrecorded')
   const e = evidenceOf(vote)
   return (
@@ -51,7 +52,8 @@ export default function Decision({ id }: { id: string }) {
         <h2 id="who">How members voted, and why</h2>
         <div className="stage"><Paddles vote={vote} members={members} /></div>
         {heldBy(vote).map((s) => <p key={s}>{s}</p>)}
-        {away.length > 0 && <p>Did not vote: {away.map((m) => `${called(m.id)} (${vote.votes[m.id]})`).join(', ')}.{!neither(vote).recused && ' That’s not a no.'}</p>}
+        {out.length > 0 && <p>Recused: {out.map((m) => called(m.id)).join(', ')}.</p>}
+        {away.length > 0 && <p>Did not vote: {away.map((m) => `${called(m.id)} (${vote.votes[m.id]})`).join(', ')}. That’s not a no.</p>}
         {neither(vote).says && <p>{neither(vote).says}</p>}
         {members.some((m) => vote.votes[m.id] === 'no tie') && <p>{vote.city}’s mayor votes only to break a tie, and there was no tie to break.</p>}
         {members.some((m) => tiesOnly(m) && vote.votes[m.id] !== 'no tie') && <p>{vote.city}’s mayor votes only to break a tie. This was one of those votes.</p>}

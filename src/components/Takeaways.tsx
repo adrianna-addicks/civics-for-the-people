@@ -19,7 +19,7 @@ export function Takeaways({ id, level: H = 'h3' }: { id: string; level?: 'h2' | 
     `• ${mayor ? 'Before this job' : 'Before council'}: ${t.before}`, `• ${mayor ? 'Mayor' : 'On council'} since ${t.since}. Term: ${t.term.toLowerCase()}. Ends: ${t.ends}. Terms left after this one: ${t.left}.`, `• ${t.note}`, '',
     `${listName}:`, ...stands.map((s) => `• ${s.word} ${s.link} ${s.about}. It ${s.vote.passed ? 'passed' : 'failed'}.${s.why ? ` Reason given: ${s.why}` : ''}`), '',
     'Voting summary:', ...points.map((p) => `• ${p.lead} ${p.rest}${p.votes ? ` ${p.votes.map((v) => v.title).join('; ')}.` : ''}`), '',
-    `A count of who said yes and who said no on ${total} votes. ${window.location.origin}/members/${slug(id)}`,
+    `A count of who said yes, who said no and who sat it out on ${total} votes. ${window.location.origin}/members/${slug(id)}`,
   ].join('\n')
   const copy = async () => { try { await navigator.clipboard.writeText(text()); setState('copied') } catch { setState('failed') } }
   return (
@@ -65,7 +65,7 @@ export function Takeaways({ id, level: H = 'h3' }: { id: string; level?: 'h2' | 
         <button onClick={copy}>{state === 'copied' ? 'Copied' : 'Copy this summary'}</button>
         <span aria-live="polite">{state === 'copied' ? <span className="sr">Copied</span> : state === 'failed' ? 'Copying is blocked in this browser. Select the text instead.' : ''}</span>
       </p>
-      <p className="note">{joined ? `Most of this council’s five key votes came before ${called(id)} joined, so this shows votes since then.` : 'Everyone on this council gets the same five votes. This site picked them because they involve big money, taxes or subjects that reach many residents. They are not a ranking.'} This is a count of who said yes and who said no. If nobody said no, it’s not here. {ONLY_CAST} Reasons are paraphrased, and some votes have none on file.</p>
+      <p className="note">{joined ? `Most of this council’s five key votes came before ${called(id)} joined, so this shows votes since then.` : 'Everyone on this council gets the same five votes. This site picked them because they involve big money, taxes or subjects that reach many residents. They are not a ranking.'} This is a count of who said yes, who said no and who sat it out. If nobody said no, it’s not here. {ONLY_CAST} Reasons are paraphrased, and some votes have none on file.</p>
     </div>
   )
 }

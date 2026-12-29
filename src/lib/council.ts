@@ -86,8 +86,9 @@ export const followUp = (v: Vote): FollowUp | null => (!v.passed ? null : !v.nex
 /** How many of a list's passed votes have a follow-up. */
 export const followCount = (votes: Vote[]) => ({ found: votes.filter((v) => followUp(v) === 'found').length, none: votes.filter((v) => followUp(v) === 'none').length, open: votes.filter((v) => followUp(v) === 'open').length, passed: votes.filter((v) => v.passed).length })
 
-/** A vote can fail with more yes than no votes, so those also say how many abstained. */
-export const result = (v: Vote) => `${v.passed ? (stageOf(v) ? `Passed a ${stageOf(v)} vote` : 'Passed') : 'Failed'} ${v.tally.yes}\u2060–\u2060${v.tally.no}${!v.passed && v.tally.yes > v.tally.no && v.tally.abstain ? `, ${v.tally.abstain} abstained` : ''}`
+/** The result with everyone counted: yes, no, and anyone who abstained or was recused. */
+export const sat = (v: Vote) => { const n = neither(v); return [n.abstained && `${n.abstained} abstained`, n.recused && `${n.recused} recused`].filter(Boolean).join(', ') }
+export const result = (v: Vote) => `${v.passed ? (stageOf(v) ? `Passed a ${stageOf(v)} vote` : 'Passed') : 'Failed'} ${v.tally.yes}\u2060–\u2060${v.tally.no}${sat(v) && `, ${sat(v)}`}`
 
 /** For motions to wait, refuse or undo something, says what a yes vote meant. */
 export const yesMeant = (v: Vote) => (/^(Turn down|Keep the airport|Keep WestStar|Keep parking|Refuse|Reject|Deny|Drop|Wait|Put off|Postpone|Delay|Stop|Hold the|Take .* (out|off)|Pause|Let old|No objection)/.test(v.title) && !v.title.startsWith('No ') ? `A yes vote was a vote to ${v.title[0].toLowerCase()}${v.title.slice(1)}.` : null)

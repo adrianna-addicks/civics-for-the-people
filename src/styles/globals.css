@@ -1359,3 +1359,8 @@ main .cities button { font-size: clamp(28px, 3.9vw, 50px); }
 .shout .yell.sat a { gap: 14px 26px; transform: rotate(-1deg); }
 .say.abstained { color: var(--ink); background: var(--yellow); transform: rotate(-1.5deg); }
 .say.recused { color: var(--ink); background: var(--pink); transform: rotate(2deg); }
+
+/* Abstained and recused under the count on a result tag, and R for recused in the table of every vote. */
+.chit small { display: block; margin-top: 2px; font: 800 14px/1.15 Barlow, sans-serif; }
+.temp.out { color: var(--ink); border: 2px solid var(--ink); }
+@media (max-width: 760px) { .chit small { font-size: 12px; } }

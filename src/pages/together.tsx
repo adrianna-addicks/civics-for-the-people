@@ -90,7 +90,7 @@ export default function Together() {
           </div>
         ) })}
         {few.length > 0 && !all1 && <p className="note">Not enough votes together yet to compare with {names(few.map((r) => r.id))}.</p>}
-        <p className="note">This is a count of who said yes and who said no{topic ? ` on ${about}` : ""}. If nobody said no, it’s not here. Votes either one missed are left out. An abstention matches only another abstention. Voting alike does not show that people worked together.</p>
+        <p className="note">This is a count of who said yes, who said no and who sat it out{topic ? ` on ${about}` : ""}. If nobody said no, it’s not here. Votes either one missed are left out. An abstention matches only another abstention. Voting alike does not show that people worked together.</p>
       </section>
 
       <section aria-labelledby="whole" className="whole">

@@ -23,9 +23,9 @@ export default function Decisions() {
   const inYear = year && years.includes(year) ? all.filter((v) => v.date.startsWith(year)) : all
   const found = search(topic ? inYear.filter((v) => v.topic === topic) : inYear, typed), shown = known ? found.filter((v) => followUp(v) === 'found') : found
   return (
-    <Layout title="Look up a vote" path="/decisions" description="City council votes: what each one did, who said yes, who said no, and what happened next." phone={<PhoneVotes />}>
+    <Layout title="Look up a vote" path="/decisions" description="City council votes: what each one did, who said yes, who said no, who sat it out, and what happened next." phone={<PhoneVotes />}>
       <h1>Look up a vote</h1>
-      <p className="intro">Who said yes and who said no, newest first. Open one to see what it did and what happened next.</p>
+      <p className="intro">Who said yes, who said no and who sat it out, newest first. Open one to see what it did and what happened next.</p>
       <CitySwitch city={city} onPick={(c) => { setCity(c); setTopic(null); setTyped(''); remember(c) }} />
       <SearchBox city={city} typed={typed} onType={(s) => { setTyped(s); setTopic(null) }} found={typed.trim() ? shown.length : null} />
       <div className="topics" role="group" aria-label="Subject">

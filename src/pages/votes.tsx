@@ -88,7 +88,7 @@ export default function Votes() {
           <h1 className="sr">How city council votes in {city}</h1>
           <CitySwitch className="cities" city={city} onPick={choose} />
           <p className="intro">
-            {votes.length} {city} council votes, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}. See who said yes and who said no.
+            {votes.length} {city} council votes, from {formatDate(votes[votes.length - 1].date)} to {formatDate(votes[0].date)}. See who said yes, who said no and who sat it out.
           </p>
         </header>
 
@@ -108,7 +108,7 @@ export default function Votes() {
           <div className="about">
             <p>{PICKED[city]} Votes at one meeting on the same subject with the same yes and no votes are often listed once.</p>
             <p>
-              This is a count of who said yes and who said no. If nobody said no, it’s not here. {ABSTAINED} {RECUSED} Neither one counts as a yes or a no. Most votes don’t get a single no, so don’t read this as how often they vote alike overall. It doesn’t tell you who has the power, either.
+              This is a count of who said yes, who said no and who sat it out. If nobody said no, it’s not here. {ABSTAINED} {RECUSED} Neither one counts as a yes or a no. Most votes don’t get a single no, so don’t read this as how often they vote alike overall. It doesn’t tell you who has the power, either.
               {city === 'Austin' && <> In 2026, everyone on Austin’s council voted the same way on all but 99 of 1,372 votes, according to <a href="https://austincurrent.org/2026/12/17/austin-council-meeting-consensus-2026-watson-adler/" target="_blank" rel="noreferrer">Austin Current</a>.</>}
             </p>
             <p>Two members match when both vote yes, both vote no or both abstain. Absences do not count. Voting alike does not show that members worked together.</p>

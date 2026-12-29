@@ -34,7 +34,7 @@ export default function Patterns() {
 
       <section aria-labelledby="pattern">
         <h2 id="pattern">Members who vote alike</h2>
-        <p className="lede">This is a count of who said yes and who said no. If nobody said no, it’s not here.</p>
+        <p className="lede">This is a count of who said yes, who said no and who sat it out. If nobody said no, it’s not here.</p>
         <div className="two">{cities.map((c) => <Pattern key={c} city={c} />)}</div>
         <p><Link href="/together">Compare any two members</Link></p>
       </section>

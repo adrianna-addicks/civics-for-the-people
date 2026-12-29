@@ -36,7 +36,7 @@ export default function District({ city, n }: { city: City; n: number }) {
 
       <section aria-labelledby="seat">
         <h2 id="seat">How this seat voted</h2>
-        <p className="lede">{votes.length} votes from {meetings(votes)} meetings. This is a count of who said yes and who said no. If nobody said no, it’s not here.</p>
+        <p className="lede">{votes.length} votes from {meetings(votes)} meetings. This is a count of who said yes, who said no and who sat it out. If nobody said no, it’s not here.</p>
         <ul className="entries">
           {votes.map((v) => <MemberVote key={v.id} vote={v} id={member.id} seat={seatVote(v, member.id)} />)}
         </ul>

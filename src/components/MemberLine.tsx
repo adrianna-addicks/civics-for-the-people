@@ -47,7 +47,7 @@ export function MemberLine({ members, votes, selected, onSelect, onOpen, part, o
       {part === 'know' && <Takeaways id={person.id} />}
       {part === 'said' && <Said key={person.id} id={person.id} votes={votes} />}
       {part === 'order' && <>
-      <p className="lede">Newest first. Left means it went {called(person.id)}’s way. Right means it didn’t. The middle means they didn’t say yes or no.</p>
+      <p className="lede">Newest first. Left means it went {called(person.id)}’s way. Right means it didn’t. The middle means they abstained, were recused or weren’t there.</p>
       {pick}
       <div className="path-head" aria-hidden="true"><span>Went their way</span><span>Didn’t go their way</span></div>
       <ol className="path">

@@ -25,7 +25,7 @@ export function Pattern({ city }: { city: City }) {
         <div><dt>The mayor</dt><dd>{tiesOnly(mayor) ? <><Name id={mayor.id} /> votes only to break ties, <b>{boss.of}</b> so far.</> : <>It didn’t go <Name id={mayor.id} />’s way on <b>{boss.n} of {boss.of}</b>.</>}</dd></div>
         <div><dt>Decided by one vote</dt><dd><b>{one} of {votes.length}</b>. {city === 'San Antonio' || city === 'Austin' ? 'It takes six yes votes to pass. These got just enough, or fell short with five, sometimes because others abstained.' : 'One vote the other way would have changed the result.'}{tiesOnly(mayor) && ' Votes where a switch would only have made a tie are not counted, because the mayor breaks ties.'}</dd></div>
       </dl>
-      <p className="note">A count of who said yes and who said no on {votes.length} votes at {meetings(votes)} meetings. Members and pairs with fewer than 10 votes are left out. {ONLY_CAST}</p>
+      <p className="note">A count of who said yes, who said no and who sat it out on {votes.length} votes at {meetings(votes)} meetings. Members and pairs with fewer than 10 votes are left out. {ONLY_CAST}</p>
     </div>
   )
 }
