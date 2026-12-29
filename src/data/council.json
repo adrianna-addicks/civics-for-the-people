@@ -1221,9 +1221,20 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It set a limit. It does not show how much has been spent.",
-   "next": null,
+   "next": "The old building is gone and the new one is going up. As of October 2026, the project’s own site said it was on track to open in early 2029.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "Unconventional ATX, site progress",
+     "url": "https://unconventionalatx.com/site-progress/"
+    },
+    {
+     "label": "Community Impact, Feb. 16, 2026",
+     "url": "https://communityimpact.com/austin/south-central-austin/government/2026/02/16/court-sides-with-austin-in-convention-center-petition-dispute-pac-to-push-for-november-election"
+    }
+   ]
   },
   {
    "id": "au-2025-03-27-plates",
@@ -1265,9 +1276,20 @@
    "instrument": "Resolution",
    "number": "20250327-103",
    "didNot": null,
-   "next": null,
+   "next": "The trial ended on June 30, 2025. The city manager took a vote on keeping it off the agenda after people raised privacy concerns. In February 2026, KUT reported that Austin police had still been using data from other agencies’ cameras.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Ended",
+   "nextSources": [
+    {
+     "label": "Community Impact, June 4, 2025",
+     "url": "https://communityimpact.com/austin/south-central-austin/government/2025/06/04/austin-to-halt-police-license-plate-reader-program-after-public-pushback"
+    },
+    {
+     "label": "KUT, Feb. 12, 2026",
+     "url": "https://www.kut.org/text/crime-justice/2026-02-12/austin-tx-apd-flock-cameras-license-plate-readers"
+    }
+   ]
   },
   {
    "id": "au-2025-04-10-codes",
@@ -1837,9 +1859,15 @@
    "instrument": "Motion to postpone",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Council approved the rezoning on June 5, 2025, 11–0.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "June 5, 2025 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=456264"
+    }
+   ]
   },
   {
    "id": "au-2025-06-05-fm620",
@@ -2706,9 +2734,20 @@
    "instrument": "Resolution",
    "number": "20250813-016",
    "didNot": "It did not create a fee.",
-   "next": null,
+   "next": "In November 2026, the parks director said the city would not go ahead with the fee. A parks district paid for by property tax is still possible. It would need approval from state lawmakers and voters.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Fee dropped",
+   "nextSources": [
+    {
+     "label": "Community Impact, late 2026",
+     "url": "https://communityimpact.com/central-austin/government/austin-considers-tax-backed-park-district-for-long-term-funding-drops-utility-fee-proposal/"
+    },
+    {
+     "label": "City memo, Nov. 25, 2026",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=486425"
+    }
+   ]
   },
   {
    "id": "au-2025-08-13-spay",
@@ -3025,7 +3064,7 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "The rules passed 10–0 the same day, with Duchen abstaining.",
    "conflict": null,
    "checked": "2026-12-28"
   },
@@ -3069,7 +3108,7 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "The rules passed 10–0 the same day, with Duchen abstaining.",
    "conflict": null,
    "checked": "2026-12-28"
   },
@@ -3250,9 +3289,15 @@
    "instrument": "Ordinance",
    "number": null,
    "didNot": "It was the first of the votes the city takes on a rezoning.",
-   "next": null,
+   "next": "Council gave final approval on November 20, 2025. No one voted against it.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "November 20, 2025 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=466438"
+    }
+   ]
   },
   {
    "id": "au-2025-11-06-concessions",
@@ -3651,9 +3696,16 @@
    "instrument": "Motion",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "On May 7, 2026, council approved offering $350,000 to end the case. Whether the Shields accepted is not on file.",
    "conflict": "The minutes give the count as 9 to 2 but name only eight yes votes. Velásquez is not named on either side. This site counts him as a yes because the totals call for it.",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Offer approved",
+   "nextSources": [
+    {
+     "label": "May 7, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=477773"
+    }
+   ]
   },
   {
    "id": "au-2026-02-26-noise",
@@ -4268,9 +4320,20 @@
    "instrument": "Ordinance",
    "number": "20260326-066",
    "didNot": null,
-   "next": null,
+   "next": "The city’s deal allows up to 100 kiosks. In fall 2026, FOX 7 reported that more would go up downtown by the end of the year.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "FOX 7 Austin, fall 2026",
+     "url": "https://www.fox7austin.com/news/city-austin-installing-more-digital-kiosks-downtown"
+    },
+    {
+     "label": "Community Impact, April 1, 2026",
+     "url": "https://communityimpact.com/austin/central-austin/government/2026/04/01/council-clears-way-for-scores-of-digital-ad-kiosks-across-austin"
+    }
+   ]
   },
   {
    "id": "au-2026-05-07-homes",
@@ -4846,9 +4909,15 @@
    "instrument": "Ordinance",
    "number": null,
    "didNot": "It was the first of the votes the city takes on a rezoning.",
-   "next": null,
+   "next": "Council gave final approval on September 10, 2026, 10–0.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "September 10, 2026 minutes",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=482888"
+    }
+   ]
   },
   {
    "id": "au-2026-07-30-weekly",
@@ -6498,9 +6567,16 @@
    "instrument": "Ordinance",
    "number": "20260924-093",
    "didNot": null,
-   "next": null,
+   "next": "The school district can’t finish the sale until a judge rules on a 1938 limit on how the land can be used. As of September 25, 2026, there was no trial date.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Waiting on a court",
+   "nextSources": [
+    {
+     "label": "Community Impact, Sept. 25, 2026",
+     "url": "https://communityimpact.com/central-austin/development/austin-council-gives-final-ok-to-rosedale-school-rezoning/"
+    }
+   ]
   },
   {
    "id": "au-2026-10-08-rally",
@@ -6894,9 +6970,16 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not adopt the rules.",
-   "next": null,
+   "next": "The city’s schedule puts the council vote on the rules at the end of January 2027.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Vote ahead",
+   "nextSources": [
+    {
+     "label": "City of Austin, Dec. 3, 2026 meeting papers",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=486309"
+    }
+   ]
   },
   {
    "id": "au-2026-11-19-condemn",
@@ -13720,7 +13803,7 @@
    "instrument": "Motion to refer",
    "number": "2024-0266",
    "didNot": "It did not decide whether the rules should change.",
-   "next": null,
+   "next": "No later council vote on longer meter hours turned up in the minutes checked, which run through December 2, 2026.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -13735,6 +13818,12 @@
      "seat": "At-Large Position 4",
      "holds": "Salinas",
      "vote": "yes"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "Houston council minutes, Dec. 2, 2026",
+     "url": "https://www.houstontx.gov/citysec/2026/20261201.pdf"
     }
    ]
   },
@@ -14205,7 +14294,7 @@
    "instrument": "Motion",
    "number": "2024-0636",
    "didNot": null,
-   "next": null,
+   "next": "Council renewed it for the same price in August 2025.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -14220,6 +14309,12 @@
      "seat": "At-Large Position 4",
      "holds": "Salinas",
      "vote": "yes"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "Houston council minutes, August 2025",
+     "url": "https://www.houstontx.gov/citysec/agenda/2025/20250812.pdf"
     }
    ]
   },
@@ -15613,7 +15708,7 @@
    "instrument": "Ordinance",
    "number": "2024-0904",
    "didNot": null,
-   "next": null,
+   "next": "Two pieces of the downtown rebuild were under construction as of December 2026. The timing for this land is not on file.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -15628,6 +15723,13 @@
      "seat": "At-Large Position 4",
      "holds": "Salinas",
      "vote": "no"
+    }
+   ],
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "Texas Department of Transportation, Dec. 2026",
+     "url": "https://www.txdot.gov/projects/hearings-meetings/houston/2026/i45-nhhip-121026.html"
     }
    ]
   },
@@ -15933,7 +16035,7 @@
    "instrument": "Ordinance",
    "number": "2024-0980",
    "didNot": null,
-   "next": null,
+   "next": "Council approved the next budget in February 2026.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -15948,6 +16050,12 @@
      "seat": "At-Large Position 4",
      "holds": "Salinas",
      "vote": "absent"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "Houston council minutes, February 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260224.pdf"
     }
    ]
   },
@@ -16189,7 +16297,7 @@
    "instrument": "Motion",
    "number": "2025-0058",
    "didNot": null,
-   "next": null,
+   "next": "The city stopped taking new applications for a time starting in September 2025. In July 2026, a federal judge ruled that Houston can’t consider race when it awards contracts under this program. The rest of the program was left in place.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -16204,6 +16312,17 @@
      "seat": "At-Large Position 4",
      "holds": "Salinas",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "Limited by a court",
+   "nextSources": [
+    {
+     "label": "City of Houston, certification notice",
+     "url": "https://311.houstontx.gov/obo/dbecertification.html"
+    },
+    {
+     "label": "KPRC, July 31, 2026",
+     "url": "https://www.click2houston.com/news/local/2026/07/31/judge-strikes-down-houston-minority-contracting-rule-leaving-business-owners-uncertain/"
     }
    ]
   },
@@ -16701,7 +16820,7 @@
    "instrument": "Ordinance",
    "number": "2025-0244",
    "didNot": null,
-   "next": null,
+   "next": "Council added another $300,000 in April 2026.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -16716,6 +16835,12 @@
      "seat": "At-Large Position 4",
      "holds": "Salinas",
      "vote": "yes"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "Houston council minutes, April 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260407.pdf"
     }
    ]
   },
@@ -16965,7 +17090,7 @@
    "instrument": "Ordinance",
    "number": "2025-0478",
    "didNot": "It planned spending. It does not show what was spent.",
-   "next": null,
+   "next": "Council passed the next budget in June 2026, with a new trash fee.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -16981,7 +17106,8 @@
      "holds": "Salinas",
      "vote": "yes"
     }
-   ]
+   ],
+   "nextVote": "hou-2026-06-10-budget"
   },
   {
    "id": "hou-2025-06-25-software",
@@ -17404,7 +17530,7 @@
    "instrument": "Motion to amend and ordinance",
    "number": "Motion 2025-0569 and Ordinance 2025-0569",
    "didNot": "It sent the plan to Washington. It does not show what was spent.",
-   "next": null,
+   "next": "The federal government approved the plan in November 2025. In 2026, council set the rules for the apartment money in April and for home repairs in July.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -17419,6 +17545,21 @@
      "seat": "At-Large Position 4",
      "holds": "Salinas",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "City of Houston, storm recovery",
+     "url": "https://houstontx.gov/hcdrecovery/public-hearing/"
+    },
+    {
+     "label": "Houston council minutes, April 22, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260421.pdf"
+    },
+    {
+     "label": "Houston council minutes, July 8, 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20260707.pdf"
     }
    ]
   },
@@ -17728,7 +17869,7 @@
    "instrument": "Motion",
    "number": "2025-0700",
    "didNot": null,
-   "next": null,
+   "next": "Polk Street closed on November 5, 2025. By May 2026, crews were tearing down a garage with more than 1,400 parking spaces to make room.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -17743,6 +17884,17 @@
      "seat": "At-Large Position 4",
      "holds": "Salinas",
      "vote": "absent"
+    }
+   ],
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "ABC13, Nov. 5, 2025",
+     "url": "https://abc13.com/amp/post/polk-street-downtown-houston-closes-make-george-brown-convention-center-project/18116206/"
+    },
+    {
+     "label": "KPRC, May 4, 2026",
+     "url": "https://www.click2houston.com/news/local/2026/05/04/downtown-houston-loses-over-1400-parking-spaces-as-convention-center-expansion-gets-underway/"
     }
    ]
   },
@@ -17792,7 +17944,7 @@
    "instrument": "Ordinance",
    "number": "2025-0859",
    "didNot": "The same rate can still mean a bigger bill if a home’s value goes up.",
-   "next": null,
+   "next": "Council set the 2026 rate in October 2026.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -17807,6 +17959,12 @@
      "seat": "At-Large Position 4",
      "holds": "Salinas",
      "vote": "absent"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "Houston council minutes, October 2026",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20261013.pdf"
     }
    ]
   },
