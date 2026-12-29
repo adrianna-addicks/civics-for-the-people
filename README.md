@@ -52,6 +52,8 @@ Run `npm run check` after any change. The build stops if:
 
 `npm run check:austin` is optional and needs the internet. It compares Austin votes with the city's own voting list, member by member, and shows any divided vote in the city's list that is missing here. `scripts/austin-items.json` ties our votes to the city's item numbers. Match new ones by reading the city's description, never by the votes alone. The approved minutes are the official record, so read them before changing anything.
 
+`scripts/share-cards.mjs` draws the picture people see when they share a link, one for each vote (`/cards/<vote id>.png`) and one for the site (`/cards/home.png`), before each build. Cards show the count and never name a member. Its fonts are in `scripts/fonts`.
+
 `scripts/export-data.mjs` writes the download files, `/data/votes.csv` and `/data/votes.json`, before each build. `SEARCHED` in `src/lib/council.ts` holds how many votes were searched in each city; keep it in step with the methods page. `cityList` is the day an Austin vote was compared with the city's voting list and matched.
 
 Rules: never invent a figure, never count an absence or abstention as a no, never add proposed and paid money together, and say "not on file" when something is missing.

@@ -7,7 +7,7 @@
     "dev": "next dev",
     "check": "node scripts/check-data.mjs",
     "check:austin": "node scripts/check-austin.mjs",
-    "build": "node scripts/check-data.mjs && node scripts/export-data.mjs && next build && node scripts/sitemap.mjs"
+    "build": "node scripts/check-data.mjs && node scripts/export-data.mjs && node scripts/share-cards.mjs && next build && node scripts/sitemap.mjs"
   },
   "dependencies": {
     "@fontsource/barlow": "^6.0.0",

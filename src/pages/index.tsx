@@ -3,6 +3,7 @@ import { useRouter } from 'next/router'
 import { useEffect, type MouseEvent } from 'react'
 import { CityName } from '../components/CityName'
 import { PhoneHome } from '../components/Phone'
+import { FindMember, Signs } from '../components/FrontDoor'
 import { Layout } from '../components/Layout'
 import { PickCity } from '../components/PickCity'
 import { PairCard } from '../components/PairCard'
@@ -37,22 +38,21 @@ export default function Home() {
 
   return (
     <Layout title="Civics for the People" path="/" description="How city councils in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo, McAllen, Brownsville, Midland and Odessa vote, who votes together, and how their decisions relate to each other." className="home" phone={<PhoneHome surprise={(c) => draw(c ? byCity(c) : data.votes)} />}>
-      <div className="band cover">
-        <p className="hey"><span>Oh, you just stumbled in?</span> <span>You’re here now.</span> <span>Might as well learn something.</span></p>
-        <p className="what-is">See how your city council votes, and how your member voted.</p>
-        <h1>Pick your city</h1>
-        <PickCity />
+      <div className="band cover front">
+        <p className="hey">Oh, you just stumbled in?</p>
+        <h1>Your city council voted. <span>You should be informed.</span></h1>
+        <div className="front-in">
+          <FindMember><Link href="/decisions" onClick={surprise}>Just show me a random vote</Link></FindMember>
+          <Signs />
+        </div>
+        <p className="aim"><b>{data.votes.length} council votes from {CITIES.length} Texas cities.</b> This is a sample, not the whole picture. The goal is to keep going back for past votes and show them in maps and charts, so you have another way to get informed.</p>
       </div>
 
-      <div className="band shout">
-        <p className="yell"><Link href="/together"><span className="say yes">Voted yes.</span> <span className="say no">Voted no.</span></Link></p>
-        <p className="yell sat"><Link href="/method#words"><span className="say abstained">Abstained.</span> <span className="say recused">Recused.</span></Link></p>
-        <div className="cover-foot">
-          <p>{data.votes.length} council votes from {CITIES.length} Texas cities. Look up who voted yes, who voted no, who sat it out, and what happened next.</p>
-          <p className="aim">This is a sample, not the whole picture. The goal is to keep going back for past votes and show them in maps and charts, so you have another way to get informed.</p>
-          <p className="go"><Link href="/decisions" className="primary" onClick={surprise}>Show a random vote</Link><Link href="/quiz">Take the quiz</Link></p>
-        </div>
-      </div>
+      <section aria-labelledby="cities" className="all-cities">
+        <h2 id="cities">Pick a city to see everything</h2>
+        <p className="lede">Who’s on council, how each person voted, and what happened next. Or <Link href="/quiz">take the quiz</Link> and vote on five real items yourself.</p>
+        <PickCity />
+      </section>
 
       <section aria-labelledby="mayors" className="went">
         <h2 id="mayors">When it didn’t go the mayor’s way</h2>

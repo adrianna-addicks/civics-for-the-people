@@ -3,7 +3,7 @@ import { useRouter } from 'next/router'
 import { byCity, CITIES, cityClass, cityPath, membersOf, type City } from '../lib/council'
 import { COMING, PINS, TEXAS } from '../lib/texas'
 
-/** The front door: Texas with a pin for every city, and the same choices as buttons. */
+/** Texas with a pin for every city, and the same choices as buttons. */
 export function PickCity() {
   const router = useRouter()
   return (

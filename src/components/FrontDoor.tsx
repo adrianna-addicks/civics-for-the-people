@@ -1,0 +1,33 @@
+import Link from 'next/link'
+import { useRouter } from 'next/router'
+import { useState } from 'react'
+import { CITIES, cityClass, type City } from '../lib/council'
+import { usePlace } from '../lib/place'
+
+/** The four things a member can do on a vote. The first two open the comparison, the others open what the words mean. */
+export function Signs() {
+  return (
+    <p className="signs">
+      <Link href="/together"><span className="say yes">Voted yes.</span></Link> <Link href="/together"><span className="say no">Voted no.</span></Link>{' '}
+      <Link href="/method#words"><span className="say abstained">Abstained.</span></Link> <Link href="/method#words"><span className="say recused">Recused.</span></Link>
+    </p>
+  )
+}
+
+/** Pick a city, then find your council member. On a computer the cities are buttons, on a phone they are a list. */
+export function FindMember({ phone, children }: { phone?: boolean; children?: React.ReactNode }) {
+  const router = useRouter(), { city, setCity } = usePlace()
+  const [picked, setPicked] = useState<City | null>(null)
+  const now = picked ?? city ?? CITIES[0]
+  const go = () => { setCity(now); router.push('/districts') }
+  return (
+    <section className="finder" aria-labelledby={phone ? 'find-phone' : 'find'}>
+      <h2 id={phone ? 'find-phone' : 'find'}>Find your council member</h2>
+      <p>Your council member works for you. Start with where you live.</p>
+      {phone
+        ? <label className={cityClass(now)}><span>Your city</span><select value={now} onChange={(e) => setPicked(e.target.value as City)}>{CITIES.map((c) => <option key={c}>{c}</option>)}</select></label>
+        : <div className="chips" role="group" aria-label="Your city">{CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === now} onClick={() => setPicked(c)}>{c}</button>)}</div>}
+      <div className="finder-go"><button className="find" onClick={go}>Find my {now} member</button>{children}</div>
+    </section>
+  )
+}

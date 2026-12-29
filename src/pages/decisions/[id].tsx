@@ -37,7 +37,7 @@ export default function Decision({ id }: { id: string }) {
   const blank = members.filter((m) => vote.votes[m.id] === 'unrecorded')
   const e = evidenceOf(vote)
   return (
-    <Layout title={vote.title} path={`/decisions/${id}`} description={`${vote.description} ${result(vote)}, ${formatDate(vote.date)}. How members voted, why, and what happened next.`} phone={<PhoneVote vote={vote} />}>
+    <Layout title={vote.title} path={`/decisions/${id}`} image={`/cards/${id}.png`} description={`${vote.description} ${result(vote)}, ${formatDate(vote.date)}. How members voted, why, and what happened next.`} phone={<PhoneVote vote={vote} />}>
       <div className="band story-top">
         <div>
           <p className="crumb"><Link href="/decisions">All votes</Link> <CityName city={vote.city} /> <span>{formatDate(vote.date)}</span></p>

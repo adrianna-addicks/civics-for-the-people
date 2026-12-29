@@ -6,6 +6,7 @@ import { followCount, followUp, beforeJoining, search, shortOf, stageOf, cityPat
 import { LOOKUP, LOOKUP_SAYS, powerPath } from '../lib/links'
 import { COMING } from '../lib/texas'
 import { usePlace } from '../lib/place'
+import { FindMember, Signs } from './FrontDoor'
 import { takeaways } from '../lib/takeaways'
 import { TERMS } from '../lib/terms'
 import { CityName } from './CityName'
@@ -54,11 +55,10 @@ export function PhoneHome({ surprise }: { surprise: (city: City | null) => void 
     <>
       <div className="ask">
         <p className="wordmark"><span>Civics</span> <span className="scrawl">for the People</span></p>
-        <p className="line">Oh, you just stumbled in? You’re here now. Might as well learn something.</p>
-        <p className="tell what-is">See how your city council votes, and how your member voted.</p>
-        <h1>Pick your city</h1>
-        <div className="big-two">{CITIES.map((c) => <button key={c} className={cityClass(c)} onClick={() => choose(c)}>{c}</button>)}</div>
-        {COMING.length > 0 && <p className="soon-line"><b>Coming next:</b> {COMING.map((c) => c.name).join(', ')}</p>}
+        <p className="line">Oh, you just stumbled in?</p>
+        <h1>Your city council voted. You should be informed.</h1>
+        <FindMember phone />
+        <Signs />
       </div>
       <div className={`known ${city ? cityClass(city) : ''}`}>
         <h1>Look something up</h1>

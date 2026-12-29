@@ -32,7 +32,7 @@ interface Props { title: string; description: string; path: string; image?: stri
 
 export interface Door { id: string; name: string; says?: string }
 
-export function Layout({ title, description, path, image = '/share.png', children, className, phone, doors, lead }: Props) {
+export function Layout({ title, description, path, image = '/cards/home.png', children, className, phone, doors, lead }: Props) {
   const { pathname: at, events } = useRouter()
   const main = useRef<HTMLElement>(null)
   const short = !!(phone || doors)
@@ -76,6 +76,9 @@ export function Layout({ title, description, path, image = '/share.png', childre
         <meta property="og:type" content="website" />
         <meta property="og:url" content={SITE + path} />
         <meta property="og:image" content={SITE + image} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={image === '/cards/home.png' ? 'Your city council voted. You should be informed.' : title} />
         <meta name="twitter:card" content="summary_large_image" />
       </Head>
       <PhoneBar home={path === '/'} />
