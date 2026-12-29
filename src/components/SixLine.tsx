@@ -3,7 +3,7 @@ import { called, kindOf, needed, seatVote, standIn, type Official, type Vote } f
 
 const ORDER = ['yes', 'abstain', 'no', 'absent']
 
-const WORDS = ['none', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']
+const WORDS = ['none', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
 
 /** Every seat with yes votes first, and a line after the last yes it needed. */
 export function SixLine({ vote, members }: { vote: Vote; members: Official[] }) {

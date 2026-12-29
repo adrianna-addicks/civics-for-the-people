@@ -642,6 +642,126 @@
    "seat": "District 11",
    "status": null,
    "statusSource": null
+  },
+  {
+   "id": "Johnson",
+   "name": "Eric Johnson",
+   "city": "Dallas",
+   "seat": "Mayor",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "West",
+   "name": "Chad West",
+   "city": "Dallas",
+   "seat": "District 1",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Moreno",
+   "name": "Jesse Moreno",
+   "city": "Dallas",
+   "seat": "District 2",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Gracey",
+   "name": "Zarin Gracey",
+   "city": "Dallas",
+   "seat": "District 3",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Maxie Johnson",
+   "name": "Maxie Johnson",
+   "city": "Dallas",
+   "seat": "District 4",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Resendez",
+   "name": "Jaime Resendez",
+   "city": "Dallas",
+   "seat": "District 5",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Cadena",
+   "name": "Laura Cadena",
+   "city": "Dallas",
+   "seat": "District 6",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Bazaldua",
+   "name": "Adam Bazaldua",
+   "city": "Dallas",
+   "seat": "District 7",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Blair",
+   "name": "Lorie Blair",
+   "city": "Dallas",
+   "seat": "District 8",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Blackmon",
+   "name": "Paula Blackmon",
+   "city": "Dallas",
+   "seat": "District 9",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Stewart",
+   "name": "Kathy Stewart",
+   "city": "Dallas",
+   "seat": "District 10",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Roth",
+   "name": "William Roth",
+   "city": "Dallas",
+   "seat": "District 11",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Mendelsohn",
+   "name": "Cara Mendelsohn",
+   "city": "Dallas",
+   "seat": "District 12",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Willis",
+   "name": "Gay Donnell Willis",
+   "city": "Dallas",
+   "seat": "District 13",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Ridley",
+   "name": "Paul Ridley",
+   "city": "Dallas",
+   "seat": "District 14",
+   "status": null,
+   "statusSource": null
   }
  ],
  "votes": [
@@ -24186,6 +24306,6860 @@
    "short": "National League of Cities seat",
    "instrument": "Resolution",
    "number": "26-6101",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-06-25-20",
+   "city": "Dallas",
+   "date": "2025-06-25",
+   "title": "Hire a builder for the Black Academy of Arts",
+   "description": "Hires a joint venture led by HJ Russell and Phillips May to renovate and rebuild the Black Academy of Arts and Letters. The work is part of the convention center project.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "absent",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 25, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/062525MIN.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Black Academy builder",
+   "instrument": "Agreement",
+   "number": "Item 20",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-06-25-68",
+   "city": "Dallas",
+   "date": "2025-06-25",
+   "title": "Take land for the Wheatland Road extension",
+   "description": "Lets the city use eminent domain to get about two acres near University Hills Boulevard and Wheatland Road. The limit is $209,600.",
+   "outcome": "Approved going ahead.",
+   "note": "The minutes list Moreno twice and a former member once among the yes votes. The city’s voting record names all 12.",
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "absent",
+    "Moreno": "yes",
+    "Gracey": "absent",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 25, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/062525MIN.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Wheatland Road land",
+   "instrument": "Motion",
+   "number": "Item 68",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-08-13-z22",
+   "city": "Dallas",
+   "date": "2025-08-13",
+   "title": "Rezone Hampton Road and Clarendon Drive",
+   "description": "Changes the zoning on about 35 acres along Hampton Road and West Clarendon Drive. Buildings can be up to 45 feet tall.",
+   "outcome": "Passed it with changes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "no",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 13, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/081325MIN.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Hampton and Clarendon rezoning",
+   "instrument": "Rezoning",
+   "number": "Z189-349",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-08-13-z3",
+   "city": "Dallas",
+   "date": "2025-08-13",
+   "title": "Renew a permit for a charter school",
+   "description": "Renews and changes the permit for a charter school near Beckleymeade Avenue and South Hampton Road. The school has to turn in a traffic study every other year.",
+   "outcome": "Renewed the permit.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "no",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 13, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/081325MIN.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Beckleymeade charter school",
+   "instrument": "Conditional use permit",
+   "number": "Z234-253",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-08-27-27",
+   "city": "Dallas",
+   "date": "2025-08-27",
+   "title": "Propose a 2026 property tax rate",
+   "description": "Sets the highest property tax rate council could consider for 2026: 70.22 cents for every $100 a property is worth. That kept the part that pays for daily operations the same.",
+   "outcome": "Approved the higher limit.",
+   "note": "Two lower rates failed first. Mendelsohn’s lowest option lost 2–13. The city manager’s suggested 69.97 cents lost 6–9.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "no",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 27, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/082725Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2026 tax rate limit",
+   "instrument": "Motion",
+   "number": "Item 27",
+   "didNot": "It did not set the rate. That vote came in September.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-09-10-z1",
+   "city": "Dallas",
+   "date": "2025-09-10",
+   "title": "Keep a late-hours permit on Greenville Avenue",
+   "description": "The city’s planning commission wanted to end a permit that lets a business on Greenville Avenue stay open late. Council renewed it for two years instead and banned subwoofers.",
+   "outcome": "Kept the permit, with new limits.",
+   "note": "A stricter version with no automatic renewal failed 7–8.",
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 10, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/091025Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Greenville Avenue late hours",
+   "instrument": "Conditional use permit",
+   "number": "Z234-289",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-09-10-z2",
+   "city": "Dallas",
+   "date": "2025-09-10",
+   "title": "Allow mixed uses near Pinnacle Park",
+   "description": "Changes land between Stone Mesa Drive and Pinnacle Park Boulevard from industrial to mixed use.",
+   "outcome": "Approved the rezoning.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 10, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/091025Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Pinnacle Park rezoning",
+   "instrument": "Rezoning",
+   "number": "Z-25-000098",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-09-17-5",
+   "city": "Dallas",
+   "date": "2025-09-17",
+   "title": "Pass the 2026 budget",
+   "description": "Sets the city budget for the year starting October 2025, at about $5.5 billion.",
+   "outcome": "Passed the budget.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "absent",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 17, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/091725Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2026 budget",
+   "instrument": "Ordinance",
+   "number": "Item 5",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-09-17-6",
+   "city": "Dallas",
+   "date": "2025-09-17",
+   "title": "Set the 2026 property tax rate",
+   "description": "Sets the 2026 property tax rate at just under 70 cents for every $100 a property is worth.",
+   "outcome": "Passed the rate.",
+   "note": "A required vote on collecting more property tax money overall came out the same way, 12–2.",
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "absent",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 17, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/091725Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2026 tax rate",
+   "instrument": "Ordinance",
+   "number": "Item 6 and 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-09-17-8",
+   "city": "Dallas",
+   "date": "2025-09-17",
+   "title": "Raise and change city fees for 2026",
+   "description": "Changes dozens of city fees, including stormwater, trash, permits, ambulances and wreckers.",
+   "outcome": "Passed the changes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "absent",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 17, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/091725Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [],
+   "short": "2026 city fees",
+   "instrument": "Ordinance",
+   "number": "Item 8",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-09-24-9",
+   "city": "Dallas",
+   "date": "2025-09-24",
+   "title": "Send the county jail contract to a committee",
+   "description": "The city pays Dallas County about $8.7 million a year to hold city prisoners at the Lew Sterrett jail. This sent the contract to the public safety committee first.",
+   "outcome": "Sent it to committee.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "absent",
+    "Mendelsohn": "yes",
+    "Willis": "no",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 24, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/092425Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "County jail contract, delayed",
+   "instrument": "Motion to refer",
+   "number": "Item 9",
+   "didNot": null,
+   "next": "Council approved the payments on October 22, 2025, with no one against.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-09-24-10",
+   "city": "Dallas",
+   "date": "2025-09-24",
+   "title": "Send the county health contract to a committee",
+   "description": "The city has an agreement with Dallas County to provide public health services. This sent the renewal to a committee first.",
+   "outcome": "Sent it to committee.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "absent",
+    "Resendez": "absent",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "no",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "absent",
+    "Mendelsohn": "yes",
+    "Willis": "no",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 24, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/092425Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "County health contract, delayed",
+   "instrument": "Motion to refer",
+   "number": "Item 10",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-09-24-17",
+   "city": "Dallas",
+   "date": "2025-09-24",
+   "title": "Pay to move the Black Academy for now",
+   "description": "Adds up to $469,054 for managing a temporary move of the Black Academy of Arts and Letters to the Women’s Museum.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "absent",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 24, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/092425Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Black Academy move",
+   "instrument": "Agreement",
+   "number": "Item 17",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-09-24-18",
+   "city": "Dallas",
+   "date": "2025-09-24",
+   "title": "Add to the convention center manager’s contract",
+   "description": "Adds up to $3.3 million to McKissack & McKissack’s contract and extends it a year. The company is managing part of the convention center plan, including a second facility on Cockrell Hill Road.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "absent",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 24, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/092425Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "McKissack contract",
+   "instrument": "Agreement",
+   "number": "Item 18",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-09-24-52",
+   "city": "Dallas",
+   "date": "2025-09-24",
+   "title": "Add engineering for the Jefferson viaduct",
+   "description": "Adds up to $352,916 for engineers planning to tear down part of the convention center over Lamar Street and the Jefferson Boulevard viaduct bridge.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "absent",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "absent",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 24, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/092425Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Jefferson viaduct engineering",
+   "instrument": "Agreement",
+   "number": "Item 52",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-09-24-74",
+   "city": "Dallas",
+   "date": "2025-09-24",
+   "title": "Take land in Cadillac Heights",
+   "description": "Lets the city use eminent domain to get 11 lots near Pontiac Street and Cadillac Drive. The limit is $1.65 million.",
+   "outcome": "Approved going ahead.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "no",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "absent",
+    "Mendelsohn": "absent",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 24, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/092425Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Cadillac Heights land, 2025",
+   "instrument": "Motion",
+   "number": "Item 74",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-10-01-2",
+   "city": "Dallas",
+   "date": "2025-10-01",
+   "title": "Appoint Natalie LeVeck to the ethics commission",
+   "description": "Members filled dozens of board seats that day. This vote was on one person, for the Ethics Advisory Commission.",
+   "outcome": "Turned her down.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 6,
+    "no": 9,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "no",
+    "Moreno": "yes",
+    "Gracey": "no",
+    "Maxie Johnson": "yes",
+    "Resendez": "no",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "no",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "no",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 1, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/100125Min.pdf"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "LeVeck appointment",
+   "instrument": "Motion",
+   "number": "Item 2",
+   "didNot": "It did not affect the other appointments, which passed.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-10-08-zoning",
+   "city": "Dallas",
+   "date": "2025-10-08",
+   "title": "Pass three zoning cases in one vote",
+   "description": "Approves three zoning cases together: homes on Edd Road, a development on East Belt Line Road, and alcohol sales at a store on South Buckner Boulevard.",
+   "outcome": "Approved all three.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "no",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 8, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/100825Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Three zoning cases, October 8",
+   "instrument": "Rezoning",
+   "number": "Z-25-000037, Z-25-000067 and one more",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-10-08-27",
+   "city": "Dallas",
+   "date": "2025-10-08",
+   "title": "Fill board seats and name two chairs",
+   "description": "Appoints people to city boards. It names Mark Nunneley to lead the homelessness commission and Robert Agnich to lead the permit appeal board.",
+   "outcome": "Approved the appointments.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 2,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "abstain",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "no",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 8, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/100825Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Board appointments, October 2025",
+   "instrument": "Motion",
+   "number": "Item 27",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-10-08-28",
+   "city": "Dallas",
+   "date": "2025-10-08",
+   "title": "Let staff approve bigger contracts",
+   "description": "City staff can now sign contracts up to $300,000 on their own, and up to $500,000 for building design and construction. The old limit was $100,000. Bids are now required at $100,000, up from $50,000.",
+   "outcome": "Passed the change.",
+   "note": "A motion to vote on the parts separately failed 7–8.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 8, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/100825Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Staff contract limits",
+   "instrument": "Ordinance",
+   "number": "Item 28",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-11-12-45",
+   "city": "Dallas",
+   "date": "2025-11-12",
+   "title": "Hire a financial counseling service",
+   "description": "Hires the International Rescue Committee for a year, for up to $175,000, to give residents financial counseling.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "absent",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Nov. 12, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/111225Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Financial counseling",
+   "instrument": "Agreement",
+   "number": "Item 45",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-11-12-55",
+   "city": "Dallas",
+   "date": "2025-11-12",
+   "title": "Buy land on South Lamar for flood control",
+   "description": "Lets the city buy about 19 acres on South Lamar Street, or take it through eminent domain, for a flood control project.",
+   "outcome": "Approved it and raised the limit to about $23 million.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "absent",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "no",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "absent",
+    "Mendelsohn": "abstain",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Nov. 12, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/111225Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "South Lamar flood land",
+   "instrument": "Motion",
+   "number": "Item 55",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-11-12-62",
+   "city": "Dallas",
+   "date": "2025-11-12",
+   "title": "Pay DART to move out of the convention center",
+   "description": "Pays Dallas Area Rapid Transit up to $3 million for closing and moving out of its space at the convention center.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "absent"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Nov. 12, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/111225Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "DART and the convention center",
+   "instrument": "Agreement",
+   "number": "Item 62",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-11-12-63",
+   "city": "Dallas",
+   "date": "2025-11-12",
+   "title": "Study what to do with City Hall",
+   "description": "Directs the city manager to study repair costs at City Hall, office needs, and what else the land could be used for.",
+   "outcome": "Passed it with changes.",
+   "note": "Ridley proposed focusing on a repair plan instead. That failed 5–10. His motion for an outside task force failed 4–11.",
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Nov. 12, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/111225Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City Hall",
+   "said": [],
+   "short": "City Hall study",
+   "instrument": "Resolution",
+   "number": "Item 63",
+   "didNot": "It did not decide whether to leave the building.",
+   "next": "In March 2026, council voted to look for other locations.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-11-12-ph1",
+   "city": "Dallas",
+   "date": "2025-11-12",
+   "title": "Charge apartment builders a higher park fee",
+   "description": "Builders pay the city a fee for parks. This would have set the fee for apartments with two or more bedrooms at 2%.",
+   "outcome": "Failed on a tie.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 6,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "no",
+    "Moreno": "yes",
+    "Gracey": "no",
+    "Maxie Johnson": "no",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "no",
+    "Blackmon": "absent",
+    "Stewart": "no",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "no",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Nov. 12, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/111225Min.pdf"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Higher park fee",
+   "instrument": "Motion to amend",
+   "number": "Item PH1",
+   "didNot": null,
+   "next": "Council settled on 1.75% the same day and passed the park rules.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-12-10-z15",
+   "city": "Dallas",
+   "date": "2025-12-10",
+   "title": "Rezone Hillcrest and LBJ for retail",
+   "description": "Changes the southeast corner of Hillcrest Road and LBJ Freeway from offices to retail. H-E-B asked for the change.",
+   "outcome": "Approved the rezoning.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Dec. 10, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Hillcrest and LBJ rezoning",
+   "instrument": "Rezoning",
+   "number": "Z-25-000085",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-12-10-13",
+   "city": "Dallas",
+   "date": "2025-12-10",
+   "title": "Spend $10 million to house people living outside",
+   "description": "Pays the nonprofit Housing Forward up to $10 million for rent and utilities for people experiencing homelessness.",
+   "outcome": "Approved the contract.",
+   "note": "Mendelsohn had asked for a delay. Council voted 10–5 to take it up that day.",
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Dec. 10, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Homelessness",
+   "said": [],
+   "short": "Housing Forward, $10 million",
+   "instrument": "Agreement",
+   "number": "Item 13",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-12-10-14",
+   "city": "Dallas",
+   "date": "2025-12-10",
+   "title": "Adopt a plan for economic opportunity",
+   "description": "Adopts “Drivers of Opportunity,” a plan built around economic mobility, public safety and community programs.",
+   "outcome": "Adopted the plan.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Dec. 10, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Drivers of Opportunity plan",
+   "instrument": "Resolution",
+   "number": "Item 14",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-12-10-48",
+   "city": "Dallas",
+   "date": "2025-12-10",
+   "title": "Allow digital ad kiosks on sidewalks",
+   "description": "Lets IKE Smart City put up digital kiosks with ads and local information along city streets. The city expected to make about $29 million.",
+   "outcome": "Passed it for ten years, with changes.",
+   "note": "Council added a rule that the company pays for any city power it uses and any damage.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "no",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Dec. 10, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Digital sidewalk kiosks",
+   "instrument": "Ordinance",
+   "number": "Item 48",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-12-10-57",
+   "city": "Dallas",
+   "date": "2025-12-10",
+   "title": "Replace the city’s minority contracting policy",
+   "description": "Suspends the city’s Business Inclusion and Development policy and adopts a new one for bringing in vendors, called Dallas Regional and Inclusive Vendor Enterprises.",
+   "outcome": "Adopted the new policy.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Dec. 10, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "City contracting policy",
+   "instrument": "Resolution",
+   "number": "Item 57",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2025-12-10-86",
+   "city": "Dallas",
+   "date": "2025-12-10",
+   "title": "Settle the police and fire pension lawsuit",
+   "description": "Adopts a plan to fund the Dallas Police and Fire Pension System and settles the lawsuit the pension system filed against the city.",
+   "outcome": "Approved the settlement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "absent",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Dec. 10, 2025",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2025/121025Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Lawsuits and payouts",
+   "said": [],
+   "short": "Pension lawsuit",
+   "instrument": "Resolution",
+   "number": "Item 86",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-01-28-16",
+   "city": "Dallas",
+   "date": "2026-01-28",
+   "title": "Add to a streetscape contract",
+   "description": "Adds up to $319,746 to HQS Construction’s contract for extra work at Highland and Ferguson roads. The total is now about $3 million.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "absent",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Jan. 28, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/012826Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Highland and Ferguson work",
+   "instrument": "Agreement",
+   "number": "Item 16",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-01-28-24",
+   "city": "Dallas",
+   "date": "2026-01-28",
+   "title": "Hire trash consultants",
+   "description": "Hires six consulting companies for three years to advise the sanitation department, for about $3.6 million.",
+   "outcome": "Approved the contracts.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "absent",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Jan. 28, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/012826Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Trash consultants",
+   "instrument": "Agreement",
+   "number": "Item 24",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-01-28-30",
+   "city": "Dallas",
+   "date": "2026-01-28",
+   "title": "Send Good Homes Dallas to a committee",
+   "description": "Good Homes Dallas is a plan for mixed-income apartments on North Stemmons Freeway that would pay no property tax. This sent it to the finance committee.",
+   "outcome": "Sent it to committee.",
+   "note": "The minutes list Mendelsohn on both sides. The city’s voting record has her voting no.",
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Jan. 28, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/012826Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Good Homes Dallas, delayed",
+   "instrument": "Motion to refer",
+   "number": "Item 30",
+   "didNot": null,
+   "next": "Council approved a changed version on April 8.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-01-28-32",
+   "city": "Dallas",
+   "date": "2026-01-28",
+   "title": "Borrow more for convention center roads",
+   "description": "Raises a state loan request from $90 million to $116 million. The money is for roads and demolition around the convention center.",
+   "outcome": "Approved the larger loan.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Jan. 28, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/012826Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Convention center road loan",
+   "instrument": "Resolution",
+   "number": "Item 32",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-02-11-12",
+   "city": "Dallas",
+   "date": "2026-02-11",
+   "title": "Turn down support for The Cottages at Big Cedar",
+   "description": "A developer wanted the city’s support in applying for state tax credits to build affordable apartments on Mountain Creek Parkway. This vote was on saying no.",
+   "outcome": "Turned down the request.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "no",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Feb. 11, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/021126Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Cottages at Big Cedar",
+   "instrument": "Motion to deny",
+   "number": "Item 12",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-02-11-pfc",
+   "city": "Dallas",
+   "date": "2026-02-11",
+   "title": "Approve two tax-free apartment projects",
+   "description": "The city’s housing corporation will own the property and lease it back to the developer for 75 years, so it pays no property tax. Some apartments are held for people with lower incomes. The projects are Mockingbird Corner and Trinity Basin. The city gives up about $9.4 million in taxes over the years.",
+   "outcome": "Approved both.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Feb. 11, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/021126Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Mockingbird Corner and Trinity Basin",
+   "instrument": "Agreement",
+   "number": "Item 14 and 15",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-02-11-19",
+   "city": "Dallas",
+   "date": "2026-02-11",
+   "title": "Add to a water system repair contract",
+   "description": "Adds $899,220 to Archer Western’s contract for repairs to the water system at Lake Ray Hubbard. The total is now about $34 million.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Feb. 11, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/021126Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Lake Ray Hubbard water work",
+   "instrument": "Agreement",
+   "number": "Item 19",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-02-11-44",
+   "city": "Dallas",
+   "date": "2026-02-11",
+   "title": "Take a position on how DART is run",
+   "description": "States the city’s position on how the Dallas Area Rapid Transit board is set up.",
+   "outcome": "Adopted the statement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "no",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Feb. 11, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/021126Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Position on DART",
+   "instrument": "Resolution",
+   "number": "Item 44",
+   "didNot": "It states a position. It does not change how DART is run.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-02-25-3",
+   "city": "Dallas",
+   "date": "2026-02-25",
+   "title": "Send housing program changes to a committee",
+   "description": "Sends changes to the city’s housing programs to a committee before a final vote. They cover two housing corporations, tax credits and property titles.",
+   "outcome": "Sent them to committee.",
+   "note": "Changes to the homebuyer help program passed separately that day, with no one against.",
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Feb. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/022526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Housing program changes, delayed",
+   "instrument": "Motion to refer",
+   "number": "Item 3",
+   "didNot": null,
+   "next": "Council took them up again on April 22.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-02-25-49",
+   "city": "Dallas",
+   "date": "2026-02-25",
+   "title": "Start over on hiring pension advisers",
+   "description": "Turns down every proposal the city got for advising on pension investments and asks for new ones.",
+   "outcome": "Approved starting over.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "no",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "yes",
+    "Willis": "no",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Feb. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/022526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Pension advisers",
+   "instrument": "Motion",
+   "number": "Item 49",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-02-25-62",
+   "city": "Dallas",
+   "date": "2026-02-25",
+   "title": "Buy a video system for police",
+   "description": "Pays up to $4.6 million over five years for Verkada, an online system that stores and searches police video.",
+   "outcome": "Approved the contract.",
+   "note": "A motion to say no and ask for new bids failed first. Council added a rule to use money seized in criminal cases before city tax money.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "no",
+    "Maxie Johnson": "no",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "no",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Feb. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/022526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Verkada police video",
+   "instrument": "Agreement",
+   "number": "Item 62",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-02-25-gmp",
+   "city": "Dallas",
+   "date": "2026-02-25",
+   "title": "Approve $696 million in convention center work",
+   "description": "Approves a price of up to $695.7 million for the first part of the new convention center, west of Lamar Street, plus up to $3 million more for the architects.",
+   "outcome": "Approved both contracts.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Feb. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/022526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Convention center, $696 million",
+   "instrument": "Agreement",
+   "number": "Item 72 and 73",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-03-04-1",
+   "city": "Dallas",
+   "date": "2026-03-04",
+   "title": "Look for places to move City Hall",
+   "description": "Directs the city manager to find options for moving City Hall, 911 and 311, and what to do with the building. She also has to draw up a repair plan.",
+   "outcome": "Passed after hours of changes.",
+   "note": "Two tries to focus on repairs first failed, 6–9 and 7–8. A plan to make any new development pay back the city’s costs failed 6–9.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, March 4, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/030426SMin.pdf"
+    }
+   ],
+   "topic": "City Hall",
+   "said": [],
+   "short": "City Hall relocation options",
+   "instrument": "Resolution",
+   "number": "Item 1",
+   "didNot": "It did not decide to move.",
+   "next": "In June, council turned down the repair plan and paid for a closer look at new sites.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-03-25-ph1",
+   "city": "Dallas",
+   "date": "2026-03-25",
+   "title": "Cap how many parking spaces must be ready for electric cars",
+   "description": "New buildings have to include some parking spaces wired for electric car chargers. This caps the number at ten.",
+   "outcome": "Passed the cap.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "yes",
+    "Moreno": "absent",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "no",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, March 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/032526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Electric car parking",
+   "instrument": "Ordinance",
+   "number": "Item PH1",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-03-25-9",
+   "city": "Dallas",
+   "date": "2026-03-25",
+   "title": "Turn down all bids to fix up a housing site",
+   "description": "Turns down every bid to renovate 4150 Independence Drive as permanent housing with support services.",
+   "outcome": "Rejected all the bids.",
+   "note": "A motion to wait until May failed 3–12.",
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, March 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/032526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Homelessness",
+   "said": [],
+   "short": "4150 Independence Drive bids",
+   "instrument": "Motion",
+   "number": "Item 9",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-03-25-10",
+   "city": "Dallas",
+   "date": "2026-03-25",
+   "title": "Decide on the zoo trail in two weeks, not four",
+   "description": "Council was going to put off hiring a builder for the Dallas Zoo’s Safari Trail until April 22. This moved the date up to April 8.",
+   "outcome": "Chose the earlier date.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "no",
+    "Maxie Johnson": "no",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "no",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, March 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/032526Min.pdf"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Zoo Safari Trail date",
+   "instrument": "Motion to amend",
+   "number": "Item 10",
+   "didNot": "It did not decide who gets the job.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-03-25-11",
+   "city": "Dallas",
+   "date": "2026-03-25",
+   "title": "Let VisitDallas run bookings at Fair Park",
+   "description": "Pays VisitDallas up to $2.4 million over two years to handle bookings and sales for Fair Park.",
+   "outcome": "Approved the agreement.",
+   "note": "A motion to wait two weeks failed 6–9.",
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, March 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/032526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "VisitDallas and Fair Park",
+   "instrument": "Agreement",
+   "number": "Item 11",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-03-25-52",
+   "city": "Dallas",
+   "date": "2026-03-25",
+   "title": "Buy land on East 11th Street for flood control",
+   "description": "Lets the city buy about 1.7 acres on East 11th Street, or take it through eminent domain, for a flood control project. The limit is $411,900.",
+   "outcome": "Approved the purchase.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "absent",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, March 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/032526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "East 11th Street flood land",
+   "instrument": "Motion",
+   "number": "Item 52",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-03-25-53",
+   "city": "Dallas",
+   "date": "2026-03-25",
+   "title": "Help pay for a Dallas Wings practice facility",
+   "description": "Gives the Dallas Wings up to $54.5 million to build a facility on city parkland on Cockrell Hill Road. The team has to show it can pay its share, and pay the city back if it doesn’t finish.",
+   "outcome": "Passed it with changes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, March 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/032526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Dallas Wings facility",
+   "instrument": "Agreement",
+   "number": "Item 53",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-04-08-z21",
+   "city": "Dallas",
+   "date": "2026-04-08",
+   "title": "Allow apartments at Worth and Peak",
+   "description": "Changes a lot at Worth and North Peak streets from single-family homes to a plan that allows apartments.",
+   "outcome": "Approved the rezoning.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "absent",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "no",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "yes",
+    "Willis": "absent",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, April 8, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/040826Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Worth and Peak rezoning",
+   "instrument": "Rezoning",
+   "number": "Item Z21",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-04-08-14",
+   "city": "Dallas",
+   "date": "2026-04-08",
+   "title": "Spend $90 million on a water plant",
+   "description": "Pays Archer Western up to $90 million for work on water quality at the Elm Fork Water Treatment Plant.",
+   "outcome": "Approved the money.",
+   "note": "It failed 6–8 earlier that day. Council took it up again, and Resendez, Cadena and Blair changed from no to yes.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "no",
+    "Maxie Johnson": "no",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, April 8, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/040826Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Elm Fork water plant",
+   "instrument": "Agreement",
+   "number": "Item 14",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-04-08-23",
+   "city": "Dallas",
+   "date": "2026-04-08",
+   "title": "Change the terms of convention center loans",
+   "description": "Changes the terms of short-term loans for the convention center. The cost is up to $1.9 million.",
+   "outcome": "Passed the changes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "absent",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "absent",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, April 8, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/040826Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Convention center loan terms",
+   "instrument": "Ordinance",
+   "number": "Item 23",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-04-08-39",
+   "city": "Dallas",
+   "date": "2026-04-08",
+   "title": "Approve Good Homes Dallas",
+   "description": "The city’s housing corporation will own the property and lease it back to the developer for 75 years, so it pays no property tax. Some apartments are held for people with lower incomes. This one is Good Homes Dallas, on North Stemmons Freeway. The city gives up about $16.8 million in taxes over the years.",
+   "outcome": "Approved it with new rent limits.",
+   "note": "A motion to turn it down failed first, 4–11.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "absent",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, April 8, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/040826Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Good Homes Dallas",
+   "instrument": "Agreement",
+   "number": "Item 39",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-04-22-z18",
+   "city": "Dallas",
+   "date": "2026-04-22",
+   "title": "Allow apartments near Plymouth Road",
+   "description": "Changes land between North Boulevard Terrace and Plymouth Road from single-family homes to apartments, with limits the owner agreed to.",
+   "outcome": "Approved the rezoning.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "absent"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, April 22, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/042226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Plymouth Road rezoning",
+   "instrument": "Rezoning",
+   "number": "Z-25-000069",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-04-22-12",
+   "city": "Dallas",
+   "date": "2026-04-22",
+   "title": "Send new rules on sharing food to a committee",
+   "description": "The city was looking at new rules for giving out food on public and private property. This sent them back to a committee.",
+   "outcome": "Sent the rules to committee.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "absent",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, April 22, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/042226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Rules on giving out food",
+   "instrument": "Motion to refer",
+   "number": "Item 12",
+   "didNot": "It did not pass the new rules.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-04-22-19",
+   "city": "Dallas",
+   "date": "2026-04-22",
+   "title": "Add to a convention center engineering contract",
+   "description": "Adds up to $1 million to Criado & Associates’ contract for engineering and survey work. The total is now about $3.6 million.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "absent",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, April 22, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/042226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Criado engineering contract",
+   "instrument": "Agreement",
+   "number": "Item 19",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-04-22-39",
+   "city": "Dallas",
+   "date": "2026-04-22",
+   "title": "Find out what closing two industrial sites would cost",
+   "description": "Pays up to $200,000 for a consultant. They will work out an amount under city rules on businesses that no longer fit their zoning, for sites on Singleton Boulevard and South Central Expressway.",
+   "outcome": "Approved the study.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, April 22, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/042226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Cost of closing two industrial sites",
+   "instrument": "Resolution",
+   "number": "Item 39",
+   "didNot": "It did not close either site.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-04-22-40",
+   "city": "Dallas",
+   "date": "2026-04-22",
+   "title": "Put the housing director on two housing boards",
+   "description": "Would have added the city’s housing director, without a vote, to the boards of two city housing corporations.",
+   "outcome": "Turned it down.",
+   "note": "A plan to require a two-thirds council vote on some housing deals also failed that day.",
+   "passed": false,
+   "tally": {
+    "yes": 4,
+    "no": 9,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "no",
+    "Moreno": "yes",
+    "Gracey": "no",
+    "Maxie Johnson": "no",
+    "Resendez": "absent",
+    "Cadena": "no",
+    "Bazaldua": "yes",
+    "Blair": "no",
+    "Blackmon": "no",
+    "Stewart": "no",
+    "Roth": "no",
+    "Mendelsohn": "yes",
+    "Willis": "absent",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, April 22, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/042226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Housing director on boards",
+   "instrument": "Motion to amend",
+   "number": "Item 40",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-04-22-48",
+   "city": "Dallas",
+   "date": "2026-04-22",
+   "title": "Change the terms of a land sale on Hampton Road",
+   "description": "The city is selling about 14 acres near South Hampton Road and Perryton Drive. If the city backs out, it will pay the buyer back up to $250,000 in costs.",
+   "outcome": "Approved the new terms.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "absent",
+    "Willis": "absent",
+    "Ridley": "absent"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, April 22, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/042226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Hampton and Perryton land sale",
+   "instrument": "Resolution",
+   "number": "Item 48",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-04-22-51",
+   "city": "Dallas",
+   "date": "2026-04-22",
+   "title": "Move the city’s data center",
+   "description": "Pays Terralogic Solutions up to $26.8 million over ten years to move and run the city’s computer data center.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "absent",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "absent",
+    "Willis": "absent",
+    "Ridley": "absent"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, April 22, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/042226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "City data center move",
+   "instrument": "Agreement",
+   "number": "Item 51",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-05-13-5",
+   "city": "Dallas",
+   "date": "2026-05-13",
+   "title": "Put off a grant for an archery range",
+   "description": "A $225,500 project, mostly paid for by a federal grant, to plan an archery range at Samuell Farm. This put the decision off to June 10.",
+   "outcome": "Put off the vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 7,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "absent",
+    "Moreno": "yes",
+    "Gracey": "no",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "no",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "absent",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, May 13, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/051326Min.pdf"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Samuell Farm archery range",
+   "instrument": "Motion to postpone",
+   "number": "Item 5",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-05-13-9",
+   "city": "Dallas",
+   "date": "2026-05-13",
+   "title": "Set a hearing on a bigger Maple/Mockingbird tax zone",
+   "description": "In this zone near Maple and Mockingbird, growth in property taxes goes back into projects there. This set a public hearing on adding about nine acres.",
+   "outcome": "Set the hearing.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "absent",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "absent",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "absent",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, May 13, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/051326Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Maple/Mockingbird zone, hearing",
+   "instrument": "Motion",
+   "number": "Item 9",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-05-27-ph4",
+   "city": "Dallas",
+   "date": "2026-05-27",
+   "title": "Make the Maple/Mockingbird tax zone bigger",
+   "description": "Adds about nine acres at 1545 West Mockingbird Lane to a zone where growth in property taxes goes back into projects there.",
+   "outcome": "Approved the bigger zone.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "absent",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, May 27, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/052726Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Maple/Mockingbird zone",
+   "instrument": "Ordinance",
+   "number": "Item PH4",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-05-27-10",
+   "city": "Dallas",
+   "date": "2026-05-27",
+   "title": "Pay for outreach at homeless camps",
+   "description": "Pays Housing Forward up to $676,455 for seven months of outreach to people living in camps.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "absent",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, May 27, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/052726Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Homelessness",
+   "said": [],
+   "short": "Homeless outreach",
+   "instrument": "Agreement",
+   "number": "Item 10",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-05-27-39",
+   "city": "Dallas",
+   "date": "2026-05-27",
+   "title": "Hire temporary trash workers",
+   "description": "Pays for temporary sanitation workers for three years, at about $66.3 million.",
+   "outcome": "Approved the contract.",
+   "note": "A motion to wait until June 24 failed first, 4–10.",
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "absent",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, May 27, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/052726Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Temporary trash workers",
+   "instrument": "Agreement",
+   "number": "Item 39",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-05-27-42",
+   "city": "Dallas",
+   "date": "2026-05-27",
+   "title": "Hire a pest control company",
+   "description": "Hires Pestmaster for five years of pest control at city buildings, for about $892,593.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "no",
+    "Maxie Johnson": "absent",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, May 27, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/052726Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Pest control",
+   "instrument": "Agreement",
+   "number": "Item 42",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-10-3",
+   "city": "Dallas",
+   "date": "2026-06-10",
+   "title": "Turn down a City Hall repair plan",
+   "description": "City staff had drawn up a plan to repair City Hall in phases. This turned it down and told the city manager to keep looking at options for the site.",
+   "outcome": "Turned down the repairs.",
+   "note": "A motion for a smaller plan covering only critical repairs failed 6–9.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 10, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/061026SMin.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    },
+    {
+     "label": "CandysDirt, June 2026",
+     "url": "https://candysdirt.com/2026/06/11/dallas-city-council-shelves-repair-plan-continues-relocation-search/"
+    }
+   ],
+   "topic": "City Hall",
+   "said": [
+    {
+     "who": "Ridley",
+     "text": "Said the repair estimates were too high and covered more than the critical repairs council had asked about.",
+     "source": {
+      "label": "CandysDirt, June 2026",
+      "url": "https://candysdirt.com/2026/06/11/dallas-city-council-shelves-repair-plan-continues-relocation-search/"
+     }
+    },
+    {
+     "who": "Mendelsohn",
+     "text": "Asked why members wouldn’t want more information, even if they wanted the building gone.",
+     "source": {
+      "label": "CandysDirt, June 2026",
+      "url": "https://candysdirt.com/2026/06/11/dallas-city-council-shelves-repair-plan-continues-relocation-search/"
+     }
+    }
+   ],
+   "short": "City Hall repair plan",
+   "instrument": "Motion to deny",
+   "number": "Item 3",
+   "didNot": "It did not approve a move.",
+   "next": "A week later, council paid to study other sites.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-10-repairs",
+   "city": "Dallas",
+   "date": "2026-06-10",
+   "title": "Extend repair contracts for city buildings",
+   "description": "Extends contracts with six companies for a year of repairs at the convention center, Union Station and other city buildings. It adds up to $1.75 million.",
+   "outcome": "Approved the extension.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 10, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/061026Min.pdf"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Building repair contracts",
+   "instrument": "Agreement",
+   "number": "Item 4",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-10-18",
+   "city": "Dallas",
+   "date": "2026-06-10",
+   "title": "Fill board seats and name a chair",
+   "description": "Appoints people to city boards and names Oscar Joyner to lead the board for the mall area tax zone.",
+   "outcome": "Approved the appointments.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 1
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "abstain",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 10, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/061026Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Board appointments, June 2026",
+   "instrument": "Motion",
+   "number": "Item 18",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-17-1",
+   "city": "Dallas",
+   "date": "2026-06-17",
+   "title": "Pay to study new sites for City Hall",
+   "description": "Spends up to $2 million from reserves to study up to four downtown sites where City Hall could move.",
+   "outcome": "Approved the money.",
+   "note": "Members who opposed it offered a string of limits on which sites could be picked. The ones that got a recorded vote failed, most of them 6–9.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 17, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/061726SMin.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    },
+    {
+     "label": "FOX 4, June 2026",
+     "url": "https://www.fox4news.com/news/dallas-city-council-takes-first-steps-towards-leaving-dallas-city-hall"
+    }
+   ],
+   "topic": "City Hall",
+   "said": [
+    {
+     "who": "Johnson",
+     "text": "Said moving would cost less than renovating the building.",
+     "source": {
+      "label": "FOX 4, June 2026",
+      "url": "https://www.fox4news.com/news/dallas-city-council-takes-first-steps-towards-leaving-dallas-city-hall"
+     }
+    }
+   ],
+   "short": "City Hall site search",
+   "instrument": "Resolution",
+   "number": "Item 1",
+   "didNot": "It did not commit the city to moving.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-17-2",
+   "city": "Dallas",
+   "date": "2026-06-17",
+   "title": "Pay to study new sites for 911",
+   "description": "Spends up to $1 million from reserves to study up to four places where the 911 center and emergency operations could move.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 17, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/061726SMin.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City Hall",
+   "said": [],
+   "short": "911 site search",
+   "instrument": "Resolution",
+   "number": "Item 2",
+   "didNot": "It did not commit the city to moving 911.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-z18",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Allow a charter school on Harry Hines",
+   "description": "A permit for a charter school in an industrial area near Harry Hines Boulevard and Wadley Lane.",
+   "outcome": "Approved the permit.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "no",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Harry Hines charter school",
+   "instrument": "Conditional use permit",
+   "number": "Item Z18",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-6",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Fly the Disability Pride flag at City Hall",
+   "description": "Names July Disability Pride Month. The flag flies at City Hall Plaza in the second half of July 2026, and all of July after that.",
+   "outcome": "Passed it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Disability Pride flag",
+   "instrument": "Resolution",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-7",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Accept a grant for a financial survey",
+   "description": "Accepts $20,000 from TenYour Inc. for a survey on how residents are doing with money.",
+   "outcome": "Accepted the grant.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Financial survey grant",
+   "instrument": "Agreement",
+   "number": "Item 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-13",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Approve the Apperson apartments",
+   "description": "The city’s housing corporation will own the property and lease it back to the developer for 75 years, so it pays no property tax. Some apartments are held for people with lower incomes. This one is Apperson, near Caddo and San Jacinto streets. The city gives up about $5.6 million in taxes over 60 years.",
+   "outcome": "Approved it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Apperson apartments",
+   "instrument": "Agreement",
+   "number": "Item 13",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-14",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Approve the Thirty21 apartments",
+   "description": "The city’s housing corporation will own the property and lease it back to the developer for 75 years, so it pays no property tax. Some apartments are held for people with lower incomes. This one is Thirty21, with 86 apartments on Martin Luther King Jr. Boulevard. The city gives up about $533,000 in taxes over 60 years.",
+   "outcome": "Approved it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Thirty21 apartments",
+   "instrument": "Agreement",
+   "number": "Item 14",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-15",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Give a nonprofit more time to build townhomes",
+   "description": "Gives Innercity Community Development Corporation two years to build and sell eight townhomes in South Dallas, near Fair Park.",
+   "outcome": "Approved the new deadline.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "absent",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Spring Avenue townhomes",
+   "instrument": "Agreement",
+   "number": "Item 15",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-18",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Set a hearing on using park land at Joey Georgusis Park",
+   "description": "Sets a hearing on using about 2.5 acres of the park for a sidewalk, water lines and drainage.",
+   "outcome": "Set the hearing.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "absent",
+    "Gracey": "yes",
+    "Maxie Johnson": "absent",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Joey Georgusis Park, hearing",
+   "instrument": "Motion",
+   "number": "Item 18",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-cadillac",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Buy two homes in Cadillac Heights",
+   "description": "Buys one house near McGowan and Nolen streets for up to $222,669 and raises the price on another nearby to $192,599.",
+   "outcome": "Approved both.",
+   "note": "Moreno voted yes on the first and was away for the second. Everyone else voted the same way both times.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "absent",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Cadillac Heights homes, June 2026",
+   "instrument": "Motion",
+   "number": "Item 32 and 33",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-54",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Adjust the budget midyear",
+   "description": "Moves money between departments for the rest of the 2026 budget year. It includes $27,329 for dues to the Texas Municipal League, a group that represents cities.",
+   "outcome": "Passed it with changes.",
+   "note": "A motion to take out the dues failed 3–10.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2026 budget adjustments",
+   "instrument": "Ordinance",
+   "number": "Item 54",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-57",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Pay for an online payment service",
+   "description": "Pays Govolution about $824,749 for a year of online payment services, mostly for trash bills.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "absent",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Online payment service",
+   "instrument": "Agreement",
+   "number": "Item 57",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-58",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Start over on eviction help",
+   "description": "Turns down every proposal the city got to run a program for people facing eviction and asks for new ones.",
+   "outcome": "Approved starting over.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Eviction help proposals",
+   "instrument": "Motion",
+   "number": "Item 58",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-60",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Turn down a manager for Kiest Tennis Center",
+   "description": "City staff picked Impact Activities to run Kiest Tennis Center. This turned that down and told staff to start over, with input from the community.",
+   "outcome": "Turned down the contract.",
+   "note": "The same company’s contracts for three other tennis centers passed with no one against.",
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Kiest Tennis Center",
+   "instrument": "Motion to deny",
+   "number": "Item 60",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-83",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Update the planning commission’s rules",
+   "description": "Changes how the city’s planning commission shares public comments and picks its committees. Committees should reflect “diverse representation.”",
+   "outcome": "Passed the changes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Planning commission rules",
+   "instrument": "Resolution",
+   "number": "Item 83",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-90a",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Turn down a taller design for the convention center",
+   "description": "A council committee wanted to raise the convention center back to its old height, so the Jefferson and Houston viaducts could still run into downtown. Staff put the cost at $597 million in construction.",
+   "outcome": "Turned it down.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "no",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Convention center height",
+   "instrument": "Motion to deny",
+   "number": "Item 90",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-90b",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Look for other ways to use the viaducts",
+   "description": "Directs the city manager to hire an outside traffic consultant and ask residents how the Houston and Jefferson viaducts could still get people downtown.",
+   "outcome": "Passed it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Viaduct options",
+   "instrument": "Motion",
+   "number": "Item 90",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-91",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Change the design contract for the second arena site",
+   "description": "Cuts Gensler’s contract by $538,943. The company will do less design work on the second facility, on Cockrell Hill Road.",
+   "outcome": "Approved the smaller contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Gensler contract",
+   "instrument": "Agreement",
+   "number": "Item 91",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-06-24-93",
+   "city": "Dallas",
+   "date": "2026-06-24",
+   "title": "Get ready for a November bond election",
+   "description": "Tells the city manager to prepare a November election on borrowing for public safety buildings and police and fire pensions.",
+   "outcome": "Approved getting ready.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, June 24, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/062426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Bond election, first step",
+   "instrument": "Motion",
+   "number": "Item 93",
+   "didNot": "It did not call the election.",
+   "next": "Council called the election on August 12, without the pension bonds.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-12-ph1",
+   "city": "Dallas",
+   "date": "2026-08-12",
+   "title": "Allow tattoo shops in more places",
+   "description": "Lets tattoo and piercing shops open in areas with form-based zoning, where they had been banned.",
+   "outcome": "Passed the change.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "no",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "absent"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 12, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/081226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Tattoo shops",
+   "instrument": "Ordinance",
+   "number": "Item PH1",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-12-ph3",
+   "city": "Dallas",
+   "date": "2026-08-12",
+   "title": "Use park land at Joey Georgusis Park",
+   "description": "Lets about 2.5 acres of the park be used for a sidewalk, water lines and drainage.",
+   "outcome": "Approved the use.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "absent",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "absent"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 12, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/081226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Joey Georgusis Park",
+   "instrument": "Resolution",
+   "number": "Item PH3",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-12-z1",
+   "city": "Dallas",
+   "date": "2026-08-12",
+   "title": "Send a Rylie Crest zoning case back",
+   "description": "A request to allow small neighborhood businesses on Rylie Crest Drive. This sent it back to the planning commission.",
+   "outcome": "Sent it back.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "absent",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 12, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/081226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Rylie Crest rezoning",
+   "instrument": "Motion to refer",
+   "number": "Z-25-000223",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-12-z2",
+   "city": "Dallas",
+   "date": "2026-08-12",
+   "title": "Change the plan for a site on Forest Lane",
+   "description": "Changes the development rules for a property on Forest Lane, between Quincy Lane and Nuestra Drive.",
+   "outcome": "Approved the change.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "absent",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 12, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/081226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Forest Lane plan",
+   "instrument": "Rezoning",
+   "number": "Z-26-000008",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-12-z3",
+   "city": "Dallas",
+   "date": "2026-08-12",
+   "title": "Allow a private club on West Canty Street",
+   "description": "A permit for a private recreation club at West Canty Street and North Vernon Avenue. It ends November 30, 2027.",
+   "outcome": "Approved the permit.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "absent",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "absent",
+    "Blair": "no",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 12, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/081226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "West Canty Street club",
+   "instrument": "Conditional use permit",
+   "number": "Z-26-000032",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-12-5",
+   "city": "Dallas",
+   "date": "2026-08-12",
+   "title": "Apply for a Justice Department policing grant",
+   "description": "Applies for money from the Model Cities Initiative, a U.S. Justice Department program to reduce violent crime.",
+   "outcome": "Approved applying.",
+   "note": "A motion to say no failed first, 5–10. News coverage said critics worried the grant could tie police more closely to immigration enforcement.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "absent",
+    "Maxie Johnson": "yes",
+    "Resendez": "no",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 12, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/081226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    },
+    {
+     "label": "Dallas Morning News, Aug. 2026",
+     "url": "https://www.dallasnews.com/news/public-safety/article/dallas-apply-model-cities-program-22385587.php"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Model Cities grant",
+   "instrument": "Motion",
+   "number": "Item 5",
+   "didNot": "It did not accept any money.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-12-7",
+   "city": "Dallas",
+   "date": "2026-08-12",
+   "title": "Approve the Rivulet apartments",
+   "description": "The city’s housing corporation will own the property and lease it back to the developer for 75 years, so it pays no property tax. Some apartments are held for people with lower incomes. This one is Rivulet, with 240 apartments on University Hills Boulevard. The city gives up about $1.2 million in taxes over 60 years.",
+   "outcome": "Approved it.",
+   "note": "The minutes list Mendelsohn on both sides and leave out Blackmon. The city’s voting record has Mendelsohn voting no and Blackmon voting yes.",
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 12, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/081226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Rivulet apartments",
+   "instrument": "Agreement",
+   "number": "Item 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-12-55",
+   "city": "Dallas",
+   "date": "2026-08-12",
+   "title": "Start work on the police training center",
+   "description": "Approves a first price of up to $26.4 million, plus a cushion, for the police training center at UNT Dallas.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 12, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/081226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Police training center, first part",
+   "instrument": "Agreement",
+   "number": "Item 55",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-12-73",
+   "city": "Dallas",
+   "date": "2026-08-12",
+   "title": "Call a bond election for public safety",
+   "description": "Puts a $443 million bond on the November 2026 ballot for public safety buildings.",
+   "outcome": "Called the election, with one question instead of three.",
+   "note": "Council took out two other questions. A plan to split up the public safety money failed 7–8, and so did one to ask voters about $100 million for City Hall repairs.",
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 12, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/081226Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    },
+    {
+     "label": "CBS Texas, Nov. 2026",
+     "url": "https://www.cbsnews.com/texas/news/dallas-city-prop-a-public-safety-funding-vote-11-4-2026/"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Mendelsohn",
+     "text": "Said she would push for a better bond proposal in May 2027.",
+     "source": {
+      "label": "CBS Texas, Nov. 2026",
+      "url": "https://www.cbsnews.com/texas/news/dallas-city-prop-a-public-safety-funding-vote-11-4-2026/"
+     }
+    }
+   ],
+   "short": "Public safety bond election",
+   "instrument": "Ordinance",
+   "number": "Item 73",
+   "didNot": "It did not borrow the money. That was up to voters.",
+   "next": "Voters turned the bond down on November 3, 2026. More than 56% voted no.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-25-z3",
+   "city": "Dallas",
+   "date": "2026-08-25",
+   "title": "Put off a Walnut Hill Lane housing case",
+   "description": "A plan for more homes on Walnut Hill Lane, east of Marsh Lane. This put the vote off to September 23.",
+   "outcome": "Put off the vote.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "absent",
+    "Blackmon": "yes",
+    "Stewart": "absent",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/082526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Walnut Hill homes, delayed",
+   "instrument": "Motion to postpone",
+   "number": "Z-25-000224",
+   "didNot": null,
+   "next": "Council approved it on September 23.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-25-historic",
+   "city": "Dallas",
+   "date": "2026-08-25",
+   "title": "Give three historic homes a tax break",
+   "description": "Gives ten-year tax breaks to three restored homes in the Swiss Avenue and Junius Heights historic districts. Together they are worth about $232,700.",
+   "outcome": "Approved all three.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "no",
+    "Resendez": "no",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/082526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Historic home tax breaks",
+   "instrument": "Resolution",
+   "number": "Item 14 to 16",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-25-31",
+   "city": "Dallas",
+   "date": "2026-08-25",
+   "title": "Pay for more work at The Bridge shelter",
+   "description": "Adds up to $1.4 million for improvements at The Bridge, a center for people experiencing homelessness.",
+   "outcome": "Approved the money.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/082526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Homelessness",
+   "said": [],
+   "short": "The Bridge shelter work",
+   "instrument": "Agreement",
+   "number": "Item 31",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-25-33",
+   "city": "Dallas",
+   "date": "2026-08-25",
+   "title": "Propose a 2027 property tax rate",
+   "description": "Sets the highest property tax rate council could consider for 2027: 69.78 cents for every $100 a property is worth.",
+   "outcome": "Approved the limit.",
+   "note": "Mendelsohn’s 68 cents failed 2–13. Bazaldua’s 70.6 cents failed 6–9.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "no",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "absent",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/082526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2027 tax rate limit",
+   "instrument": "Motion",
+   "number": "Item 33",
+   "didNot": "It did not set the rate. That vote came in September.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-25-35",
+   "city": "Dallas",
+   "date": "2026-08-25",
+   "title": "Put off changes to the living wage policy",
+   "description": "The city sets a minimum wage for workers on city contracts. This put off changes to that policy for another briefing.",
+   "outcome": "Put off the vote.",
+   "note": "The minutes list West on both sides and leave out Willis. The city’s voting record has West voting no and Willis voting yes.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "no",
+    "West": "no",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "absent",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/082526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Living wage changes, delayed",
+   "instrument": "Motion to postpone",
+   "number": "Item 35",
+   "didNot": null,
+   "next": "Council passed changes on September 9.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-25-46",
+   "city": "Dallas",
+   "date": "2026-08-25",
+   "title": "Approve the DNT Housing apartments",
+   "description": "The city’s housing corporation will own the property and lease it back to the developer for 75 years, so it pays no property tax. Some apartments are held for people with lower incomes. This one is DNT Housing, with 350 apartments on Dallas Parkway. The city gives up about $11 million in taxes over 60 years.",
+   "outcome": "Approved it.",
+   "note": "A motion to turn it down failed first, 3–12.",
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/082526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "DNT Housing apartments",
+   "instrument": "Agreement",
+   "number": "Item 46",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-25-49",
+   "city": "Dallas",
+   "date": "2026-08-25",
+   "title": "Pay for the bond election in Dallas County",
+   "description": "Hires Dallas County to run the November 2026 bond election and pays for notices, for up to $1.8 million.",
+   "outcome": "Approved the agreement.",
+   "note": "A motion to say no failed first, 5–8.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "absent",
+    "Blackmon": "no",
+    "Stewart": "absent",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/082526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Election costs, Dallas County",
+   "instrument": "Resolution",
+   "number": "Item 49",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-25-collin",
+   "city": "Dallas",
+   "date": "2026-08-25",
+   "title": "Pay for the bond election in Collin and Denton counties",
+   "description": "Small parts of Dallas are in Collin and Denton counties. This pays them up to $110,000 to run the bond election there.",
+   "outcome": "Approved both agreements.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "absent",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/082526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Election costs, Collin and Denton",
+   "instrument": "Resolution",
+   "number": "Item 50 and 51",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-08-25-52",
+   "city": "Dallas",
+   "date": "2026-08-25",
+   "title": "Set up a group to check the election results",
+   "description": "Lets Mayor Johnson pick a small group of council members to review the results of the November 2026 election.",
+   "outcome": "Approved it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "absent",
+    "Blackmon": "yes",
+    "Stewart": "absent",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Aug. 25, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/082526Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Election results group",
+   "instrument": "Resolution",
+   "number": "Item 52",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-09-6",
+   "city": "Dallas",
+   "date": "2026-09-09",
+   "title": "Shrink a housing project on Lake June Road",
+   "description": "Greenleaf Ventures will build 95 houses in Pleasant Grove, down from 125. More of them, 30% instead of 20%, will be for people with lower incomes.",
+   "outcome": "Approved the new deal.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 9, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/090926Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Lake June homes",
+   "instrument": "Agreement",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-09-7",
+   "city": "Dallas",
+   "date": "2026-09-09",
+   "title": "Approve two Trinity West apartment projects",
+   "description": "The city’s housing corporation will own the property and lease it back to the developer for 75 years, so it pays no property tax. Some apartments are held for people with lower incomes. These are Trinity West Villas and Trinity West Lofts, with 136 apartments on Normandy Brook Road. The city gives up about $1.5 million in taxes.",
+   "outcome": "Approved both.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 9, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/090926Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Trinity West apartments",
+   "instrument": "Agreement",
+   "number": "Item 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-09-9",
+   "city": "Dallas",
+   "date": "2026-09-09",
+   "title": "Help pay for the State Fair Classic football game",
+   "description": "Pays Grambling State and Prairie View A&M to keep playing each other at the Cotton Bowl during the State Fair, for up to $2.35 million through 2029.",
+   "outcome": "Approved the agreement.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 9, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/090926Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "State Fair Classic game",
+   "instrument": "Agreement",
+   "number": "Item 9",
+   "didNot": null,
+   "next": null,
+   "conflict": "The two city records differ. The voting record shows only Ridley voting no. The minutes say Mendelsohn and Ridley both voted no. The count here follows the voting record.",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-09-12",
+   "city": "Dallas",
+   "date": "2026-09-09",
+   "title": "Rent space for the city’s store",
+   "description": "Rents a building on Moberly Lane for five years, for up to $341,194, to use as a City Store.",
+   "outcome": "Approved the lease.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "absent",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 9, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/090926Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "City Store lease",
+   "instrument": "Agreement",
+   "number": "Item 12",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-09-21",
+   "city": "Dallas",
+   "date": "2026-09-09",
+   "title": "Buy computers and equipment",
+   "description": "Buys computer equipment and services from GTS Technology Solutions for a year, for about $9.3 million.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 9, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/090926Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "City computers",
+   "instrument": "Agreement",
+   "number": "Item 21",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-09-36",
+   "city": "Dallas",
+   "date": "2026-09-09",
+   "title": "Change the living wage policy",
+   "description": "Keeps the minimum wage for workers on some city contracts at $23.06 an hour, instead of raising it in October. The policy now covers only contracts over $300,000.",
+   "outcome": "Passed it with changes.",
+   "note": "A motion to cover only contracts over $1 million failed 1–13.",
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 9, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/090926Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Living wage policy",
+   "instrument": "Resolution",
+   "number": "Item 36",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-16-4",
+   "city": "Dallas",
+   "date": "2026-09-16",
+   "title": "Pass the 2027 budget",
+   "description": "Sets the city budget for the year starting October 2026, at about $6 billion. It adds money for police and fire and has nothing new for repairs to City Hall.",
+   "outcome": "Passed it, with some library money put back.",
+   "note": "It passed 10–5 early in the evening. Council reopened it 9–6 to fix a problem and add library money, then passed it 10–5 again.",
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 16, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/091626Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    },
+    {
+     "label": "KERA, Sept. 2026",
+     "url": "https://www.keranews.org/government/2026-09-16/dallas-city-council-approves-5-9b-budget-with-no-money-for-deferred-city-hall-maintenance-police-fire-library"
+    }
+   ],
+   "topic": "Budget",
+   "said": [
+    {
+     "who": "Stewart",
+     "text": "Said council worked hard to balance what the city needs.",
+     "source": {
+      "label": "KERA, Sept. 2026",
+      "url": "https://www.keranews.org/government/2026-09-16/dallas-city-council-approves-5-9b-budget-with-no-money-for-deferred-city-hall-maintenance-police-fire-library"
+     }
+    },
+    {
+     "who": "Bazaldua",
+     "text": "Said it shortchanged animal services, eviction help and City Hall repairs.",
+     "source": {
+      "label": "KERA, Sept. 2026",
+      "url": "https://www.keranews.org/government/2026-09-16/dallas-city-council-approves-5-9b-budget-with-no-money-for-deferred-city-hall-maintenance-police-fire-library"
+     }
+    }
+   ],
+   "short": "2027 budget",
+   "instrument": "Ordinance",
+   "number": "Item 4",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-16-taxrate",
+   "city": "Dallas",
+   "date": "2026-09-16",
+   "title": "Set the 2027 property tax rate",
+   "description": "Sets the 2027 property tax rate at 69.78 cents for every $100 a property is worth.",
+   "outcome": "Passed the rate.",
+   "note": "State law required nine yes votes. A required vote on collecting more property tax money overall came out the same way, 9–6.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 16, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/091626Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2027 tax rate",
+   "instrument": "Ordinance",
+   "number": "Item 5 and 6",
+   "didNot": "It does not mean lower bills. The rate dropped a tenth of a cent, but the city still brings in more property tax money.",
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "needed": 9
+  },
+  {
+   "id": "dal-2026-09-16-7",
+   "city": "Dallas",
+   "date": "2026-09-16",
+   "title": "Raise and change city fees for 2027",
+   "description": "Changes city fees for 2027, including stormwater, trash, ambulances, fire permits and animal adoption.",
+   "outcome": "Passed the changes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 16, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/091626Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [],
+   "short": "2027 city fees",
+   "instrument": "Ordinance",
+   "number": "Item 7",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-16-8",
+   "city": "Dallas",
+   "date": "2026-09-16",
+   "title": "Create an Office of Real Estate",
+   "description": "Would have created an Office of Real Estate and moved the housing office under the city manager.",
+   "outcome": "Failed. It needed 12 votes.",
+   "note": "The city charter requires three-fourths of council, or 12 votes, to change a department.",
+   "passed": false,
+   "tally": {
+    "yes": 10,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 16, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/091626Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Office of Real Estate",
+   "instrument": "Ordinance",
+   "number": "Item 8",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28",
+   "needed": 12
+  },
+  {
+   "id": "dal-2026-09-16-9",
+   "city": "Dallas",
+   "date": "2026-09-16",
+   "title": "Set 2027 pay for city workers",
+   "description": "Sets pay for city workers for 2027, with separate pay scales for police and firefighters.",
+   "outcome": "Passed it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 16, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/091626Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2027 city pay",
+   "instrument": "Resolution",
+   "number": "Item 9",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-16-10",
+   "city": "Dallas",
+   "date": "2026-09-16",
+   "title": "Change health plans for city workers",
+   "description": "Sets 2027 health benefits for city workers. It ends the Blue Choice Copay plan for workers and younger retirees in Texas.",
+   "outcome": "Passed it.",
+   "note": "A motion to let police and firefighters buy insurance through their own groups failed 1–14.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 16, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/091626Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2027 health plans",
+   "instrument": "Resolution",
+   "number": "Item 10",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-23-ph1",
+   "city": "Dallas",
+   "date": "2026-09-23",
+   "title": "Hold the Harwood Street name change",
+   "description": "A proposal to rename part of North Harwood Street “Exchange Place.” After it fell short, this vote kept it alive for a later meeting.",
+   "outcome": "Held it for a later vote.",
+   "note": "The name change itself got a 9–5 vote that day and failed. It needed three-fourths of council.",
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "absent",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 23, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/092326Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Harwood Street name",
+   "instrument": "Motion to postpone",
+   "number": "Item PH1",
+   "didNot": "It did not change the name.",
+   "next": "Council has put it off again since then, to December 9, 2026.",
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-23-z11",
+   "city": "Dallas",
+   "date": "2026-09-23",
+   "title": "Allow more homes on Walnut Hill Lane",
+   "description": "Lets a developer build up to 37 homes on Walnut Hill Lane, east of Marsh Lane, with at least 19 guest parking spaces.",
+   "outcome": "Approved it with changes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "no",
+    "Gracey": "yes",
+    "Maxie Johnson": "absent",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 23, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/092326Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "Walnut Hill homes",
+   "instrument": "Rezoning",
+   "number": "Z-25-000224",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-23-26",
+   "city": "Dallas",
+   "date": "2026-09-23",
+   "title": "Buy more homes and lots in Cadillac Heights",
+   "description": "Buys three houses and two empty lots near McGowan and Nolen streets for up to $800,500.",
+   "outcome": "Approved the purchase.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 10,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 23, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/092326Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Cadillac Heights homes, Sept. 2026",
+   "instrument": "Motion",
+   "number": "Item 26",
+   "didNot": null,
+   "next": null,
+   "conflict": "The two city records differ. The voting record shows Bazaldua voting yes, for 10–5. The minutes say he was away, for 9–5. The count here follows the voting record.",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-09-23-53",
+   "city": "Dallas",
+   "date": "2026-09-23",
+   "title": "Keep the convention center’s manager five more months",
+   "description": "Keeps Global Spectrum running the convention center until February 2027, for up to $2.7 million.",
+   "outcome": "Approved the extension.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 8,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "no",
+    "Resendez": "no",
+    "Cadena": "no",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Sept. 23, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/092326Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Convention center",
+   "said": [],
+   "short": "Convention center manager",
+   "instrument": "Agreement",
+   "number": "Item 53",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-10-14-5",
+   "city": "Dallas",
+   "date": "2026-10-14",
+   "title": "Approve the University Hills apartments",
+   "description": "The city’s housing corporation will own the property and lease it back to the developer for 75 years, so it pays no property tax. Some apartments are held for people with lower incomes. This one is University Hills, on East Wheatland Road. The city gives up about $3.7 million in taxes over 60 years.",
+   "outcome": "Approved it.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 14,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 14, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/101426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Housing",
+   "said": [],
+   "short": "University Hills apartments",
+   "instrument": "Agreement",
+   "number": "Item 5",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-10-14-18",
+   "city": "Dallas",
+   "date": "2026-10-14",
+   "title": "Buy furniture for city buildings",
+   "description": "A five-year deal with eight companies for furniture, flooring and shelving, for about $11.9 million.",
+   "outcome": "Approved the contracts.",
+   "note": "A motion to wait until January failed first.",
+   "passed": true,
+   "tally": {
+    "yes": 9,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "absent",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "no",
+    "Bazaldua": "no",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 14, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/101426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "City furniture",
+   "instrument": "Agreement",
+   "number": "Item 18",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-10-14-19",
+   "city": "Dallas",
+   "date": "2026-10-14",
+   "title": "Replace the airport cleaning contract",
+   "description": "Cancels a cleaning contract at the city’s airports with Midwest Maintenance and approves a new one for up to $11.9 million over three years.",
+   "outcome": "Approved the switch.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 13,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "no",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 14, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/101426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Airport cleaning",
+   "instrument": "Agreement",
+   "number": "Item 19",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-10-14-30",
+   "city": "Dallas",
+   "date": "2026-10-14",
+   "title": "Let the city borrow short term",
+   "description": "Lets the city borrow for short periods, up to $350 million at any one time, by selling notes to investors.",
+   "outcome": "Passed it.",
+   "note": "Limits of $100 million and $250 million both failed.",
+   "passed": true,
+   "tally": {
+    "yes": 11,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "yes",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "no",
+    "Mendelsohn": "no",
+    "Willis": "yes",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 14, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/101426Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Short-term borrowing",
+   "instrument": "Ordinance",
+   "number": "Item 30",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-10-28-20",
+   "city": "Dallas",
+   "date": "2026-10-28",
+   "title": "Plan a longer Dallas Streetcar line",
+   "description": "Pays AECOM about $1.1 million to plan a link between the Dallas Streetcar and the McKinney Avenue trolley.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 28, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/102826Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Streetcar link",
+   "instrument": "Agreement",
+   "number": "Item 20",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-10-28-25",
+   "city": "Dallas",
+   "date": "2026-10-28",
+   "title": "Wait on naming rights at the police training center",
+   "description": "The city plans to sell sponsorships and naming rights at its new police training center. This would have put the vote off to November 10.",
+   "outcome": "Failed, so council moved ahead.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 5,
+    "no": 9,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "no",
+    "Moreno": "no",
+    "Gracey": "no",
+    "Maxie Johnson": "no",
+    "Resendez": "no",
+    "Cadena": "yes",
+    "Bazaldua": "yes",
+    "Blair": "no",
+    "Blackmon": "yes",
+    "Stewart": "no",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "no",
+    "Ridley": "no"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 28, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/102826Min.pdf"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Police center naming rights",
+   "instrument": "Motion to postpone",
+   "number": "Item 25",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-10-28-26",
+   "city": "Dallas",
+   "date": "2026-10-28",
+   "title": "Approve the main police training center contract",
+   "description": "Sets a price of up to $158.6 million for the police training center at UNT Dallas. The city can spend only $20 million of it for now.",
+   "outcome": "Approved the contract.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "yes",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "no",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 28, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/102826Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Public safety",
+   "said": [],
+   "short": "Police training center, main contract",
+   "instrument": "Agreement",
+   "number": "Item 26",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dal-2026-10-28-57",
+   "city": "Dallas",
+   "date": "2026-10-28",
+   "title": "Appoint an inspector general",
+   "description": "Appoints Baron Eliason as inspector general for two years, at $191,214 a year. The office looks into waste and ethics complaints.",
+   "outcome": "Appointed him.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 12,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "Johnson": "absent",
+    "West": "yes",
+    "Moreno": "yes",
+    "Gracey": "yes",
+    "Maxie Johnson": "no",
+    "Resendez": "yes",
+    "Cadena": "yes",
+    "Bazaldua": "absent",
+    "Blair": "yes",
+    "Blackmon": "yes",
+    "Stewart": "yes",
+    "Roth": "yes",
+    "Mendelsohn": "yes",
+    "Willis": "yes",
+    "Ridley": "yes"
+   },
+   "sources": [
+    {
+     "label": "Dallas council minutes, Oct. 28, 2026",
+     "url": "https://citysecretary2.dallascityhall.com/pdf/CC2026/102826Min.pdf"
+    },
+    {
+     "label": "City of Dallas, council voting record",
+     "url": "https://www.dallasopendata.com/Services/Dallas-City-Council-Voting-Record/ts5d-gdq6"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Inspector general",
+   "instrument": "Motion",
+   "number": "Item 57",
    "didNot": null,
    "next": null,
    "conflict": null,

@@ -8,6 +8,7 @@ export const PINS: { city: City; x: number; y: number; tag: [number, number]; en
   { city: 'San Antonio', x: 246.6, y: 250.6, tag: [-42, 22] },
   { city: 'Austin', x: 269, y: 220.9, tag: [10, -3] },
   { city: 'Houston', x: 339.7, y: 238.7, tag: [-9, 5], end: true },
+  { city: 'Dallas', x: 297, y: 133.3, tag: [9, 4] },
   { city: 'Fort Worth', x: 281.2, y: 134, tag: [-9, 4], end: true },
   { city: 'McAllen', x: 252.6, y: 364, tag: [-31, 9], end: true },
   { city: 'Brownsville', x: 276.8, y: 374.5, tag: [20, 6] },
@@ -17,7 +18,6 @@ export const PINS: { city: City; x: number; y: number; tag: [number, number]; en
 
 /** Not on the site yet. Move one to CITIES and PINS once its votes are read and checked. */
 export const COMING: { name: string; x: number; y: number; tag: [number, number]; end?: boolean }[] = [
-  { name: 'Dallas', x: 297, y: 133.3, tag: [8, 4] },
   { name: 'El Paso', x: 7.8, y: 168.9, tag: [9, 4] },
   { name: 'Laredo', x: 216.1, y: 317.2, tag: [8, -5] },
 ]

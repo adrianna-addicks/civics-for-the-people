@@ -1,7 +1,7 @@
 import raw from '../data/council.json'
 import headlines from '../data/headlines.json'
 
-export type City = 'San Antonio' | 'Austin' | 'Houston' | 'Fort Worth' | 'McAllen' | 'Brownsville' | 'Midland' | 'Odessa'
+export type City = 'San Antonio' | 'Austin' | 'Houston' | 'Dallas' | 'Fort Worth' | 'McAllen' | 'Brownsville' | 'Midland' | 'Odessa'
 export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave' | 'before' | 'unrecorded'
 export interface Source { label: string; url: string }
 export interface Official { id: string; name: string; city: City; seat: string; status: string | null; statusSource: Source | null }
@@ -33,10 +33,10 @@ export const fullName = (o: Official) => (o.seat === 'Mayor' ? `Mayor ${o.name}`
 export const seatLabel = (o: Official) => (o.seat === 'Mayor' ? 'Elected citywide' : isAtLarge(o) ? `${o.seat.replace('At-Large', 'At-large').replace(' Position', ', position')}, elected citywide` : o.seat)
 export const isAtLarge = (o: Official) => o.seat.startsWith('At-Large')
 
-export const CITIES: City[] = ['San Antonio', 'Austin', 'Houston', 'Fort Worth', 'McAllen', 'Brownsville', 'Midland', 'Odessa']
+export const CITIES: City[] = ['San Antonio', 'Austin', 'Houston', 'Dallas', 'Fort Worth', 'McAllen', 'Brownsville', 'Midland', 'Odessa']
 
 /** Sets the city's color for everything inside. */
-export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Houston: 'city-hou', 'Fort Worth': 'city-ftw', McAllen: 'city-mca', Brownsville: 'city-bro', Midland: 'city-mid', Odessa: 'city-ode' })[c]
+export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Houston: 'city-hou', Dallas: 'city-dal', 'Fort Worth': 'city-ftw', McAllen: 'city-mca', Brownsville: 'city-bro', Midland: 'city-mid', Odessa: 'city-ode' })[c]
 
 /** A city's own front page. */
 export const cityPath = (c: City) => `/cities/${slug(c)}`

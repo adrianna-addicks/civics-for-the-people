@@ -40,7 +40,7 @@ export default function Decision({ id }: { id: string }) {
           <h1><span className="slab">{headline(vote)}</span></h1>
           <p className="plainly">{vote.title}</p>
           <p className="intro">{vote.description}</p>
-          {vote.instrument && <p className="note">{KIND[vote.instrument]}{vote.number && ` City number ${vote.number}.`}</p>}
+          {vote.instrument && <p className="note">{KIND[vote.instrument]}{vote.number && (vote.number.startsWith('Item ') ? ` Agenda item ${vote.number.slice(5)}.` : ` City number ${vote.number}.`)}</p>}
         </div>
         <Scoreboard vote={vote} />
       </div>

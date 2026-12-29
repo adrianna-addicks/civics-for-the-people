@@ -16,6 +16,13 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
     ['hou-2026-04-08-ice', 'Limits on police and ICE', 'limiting how long police hold people for ICE'],
     ['hou-2026-06-10-budget', '2027 budget and trash fee', 'the 2027 budget and trash fee'],
   ],
+  Dallas: [
+    ['dal-2025-10-08-28', 'Staff contract limits', 'letting staff approve bigger contracts'],
+    ['dal-2026-02-25-gmp', 'Convention center, $696 million', 'the $696 million convention center contract'],
+    ['dal-2026-06-17-1', 'City Hall site search', 'paying to study new sites for City Hall'],
+    ['dal-2026-08-12-5', 'Model Cities grant', 'applying for the Justice Department policing grant'],
+    ['dal-2026-09-16-4', '2027 budget', 'the 2027 budget'],
+  ],
   'Fort Worth': [
     ['fw-2024-12-10-mercy', 'Mercy Culture shelter', 'allowing a shelter at Mercy Culture Church'],
     ['fw-2025-08-05-dei', 'Suspending diversity programs', 'suspending the city’s diversity programs'],
@@ -60,7 +67,7 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
   ],
 }
 
-const ABOUT: Record<string, string> = { Arena: 'the arena', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats', 'Business rules': 'business rules' }
+const ABOUT: Record<string, string> = { Arena: 'the arena', 'City Hall': 'the City Hall building', 'Convention center': 'the convention center', Budget: 'the budget', 'Council rules': 'council rules', 'Data centers': 'data centers', Housing: 'housing', Immigration: 'immigration', Development: 'development', '911 dispatch': '911 dispatch', 'Land use': 'land use', 'Oil and gas': 'oil and gas', 'Business deals': 'business deals', 'Streets and fees': 'streets and fees', Streets: 'streets', 'Public safety': 'public safety', 'Lawsuits and payouts': 'lawsuits and payouts', 'City contracts': 'city contracts', 'I-35 caps': 'the I-35 caps', 'Short-term rentals': 'short-term rentals', 'Parks and animals': 'parks and animals', 'Health and services': 'health and services', 'Water rates': 'water rates', Homelessness: 'homelessness', 'Board seats': 'board seats', 'Business rules': 'business rules' }
 const list = (n: string[]) => (n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} and ${n[n.length - 1]}`)
 const times = (n: number) => (n === 1 ? 'once' : n === 2 ? 'twice' : `${n} times`)
 

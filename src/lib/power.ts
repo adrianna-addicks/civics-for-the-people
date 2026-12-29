@@ -94,7 +94,7 @@ export const EVERYONE: Record<Timed, Source[]> = {
 const CANVASS = s('Austin council transcript, official 2026 vote count', 'https://services.austintexas.gov/edims/document.cfm?id=485664')
 export const DIFFER_SOURCES = [CODE, STAFF, ATX2, ATX5, ATX, AUG26, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
 export const SHELVED = s('Community Impact, Oct. 2026', 'https://communityimpact.com/east-austin/election/what-austin-voters-need-to-know-about-10-ballot-propositions-from-bonds-to-charter-changes/')
-export const CHARTERS: Record<City, string> = { Houston: 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH', 'Fort Worth': 'https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-8', McAllen: 'https://ecode360.com/43386347', Brownsville: 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH', Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
+export const CHARTERS: Record<City, string> = { Houston: 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH', Dallas: 'https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-49893', 'Fort Worth': 'https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-8', McAllen: 'https://ecode360.com/43386347', Brownsville: 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH', Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
 
 /** Timelines are grouped so nobody faces one long scroll. Each era starts at the year given. */
 export const ERAS: Record<Timed, { from: string; start?: string; to: string; name: string }[]> = {
@@ -154,6 +154,31 @@ export const HOUSTON: { group: string; rows: [question: string, answer: string][
   ] },
 ]
 
+const dalc = (label: string, page: string) => s(label, `https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/${page}`)
+export const DALLAS_SOURCES = [dalc('Dallas charter, Chapter III, City Council', '0-0-0-50032'), dalc('Chapter III, meetings and duties', '0-0-0-50063'), dalc('Chapter IV, elections', '0-0-0-50114'), dalc('Chapter V, recall', '0-0-0-50171'), dalc('Chapter VI, the city manager', '0-0-0-50182'), s('Dallas council rules, Aug. 2025', 'https://citysecretary2.dallascityhall.com/pdf/City_Council_Rules082725.pdf'), s('CultureMap Dallas, 2025 election results', 'https://dallas.culturemap.com/news/city-life/city-council-election-may-3/')]
+export const DALLAS: { group: string; rows: [question: string, answer: string][] }[] = [
+  { group: 'Your vote', rows: [
+    ['Who sits on council?', 'A mayor elected by the whole city and 14 district members. That makes 15 votes.'],
+    ['How does someone win?', 'It takes more than half the votes. If no one gets that, there is a runoff. Two districts had one in 2025.'],
+    ['How long can someone serve?', 'Four two-year terms for a district member. Two four-year terms for a mayor. After that, they can’t come back to the same job.'],
+    ['Can voters remove a member early?', 'Yes, with signatures from 15% of the voters who can vote for that seat. They have to be collected in 60 days.'],
+  ] },
+  { group: 'The mayor', rows: [
+    ['Does the mayor vote?', 'Yes, once, like everyone else. The exception is when council votes on someone the mayor picked for a job.'],
+    ['Can the mayor veto?', 'No. The charter says so.'],
+    ['What can only the mayor do?', 'Pick who sits on council’s committees and who leads them. The mayor can also take members off.'],
+    ['What does the job pay?', '$60,000 a year, the same as every council member. Missing more than 10% of meetings cuts the pay.'],
+  ] },
+  { group: 'Running the city', rows: [
+    ['Who runs the city day to day?', 'A city manager hired by council. Firing one takes two-thirds of council, or 10 votes.'],
+    ['Who picks the people who run departments?', 'The city manager.'],
+    ['Who writes the budget?', 'The city manager writes the first draft. Council has to pass it.'],
+    ['How many members have to show up?', 'Nine.'],
+    ['Who decides what council votes on?', 'If five members sign a form, the mayor has to put it on the agenda. A committee can ask too.'],
+    ['When does it take more than half?', 'It takes 12 votes to change a city department, or to approve zoning that the planning commission or enough neighbors oppose.'],
+    ['Who can call a special meeting?', 'The mayor, the city manager or any three council members.'],
+  ] },
+]
 const fwc = (label: string, page: string) => s(label, `https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/${page}`)
 export const FORT_WORTH_SOURCES = [fwc('Fort Worth charter, Chapter III, City Council', '0-0-0-78'), fwc('Chapter IV, elections', '0-0-0-112'), fwc('Chapter V, the city manager', '0-0-0-133'), fwc('Chapter XIX, recall', '0-0-0-305'), fwc('Chapter XX, the initiative', '0-0-0-323'), s('Fort Worth council rules, 2025', 'https://www.fortworthtexas.gov/files/assets/public/v/1/city-secretary/documents/council-rules-amp-speaker-instructions/cc-rules-of-procedure-2025.pdf'), s('City of Fort Worth, election results, May 2026', 'https://www.fortworthtexas.gov/departments/citysecretary/elections/election-history')]
 export const FORT_WORTH: { group: string; rows: [question: string, answer: string][] }[] = [

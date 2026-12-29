@@ -4,6 +4,7 @@ import type { City } from './council'
 export const LOOKUP: Record<City, string> = {
   'San Antonio': 'https://gis.sanantonio.gov/mycouncilmember/default.html',
   Houston: 'https://www.houstontx.gov/council/whoismycm.html',
+  Dallas: 'https://dallascityhall.com/government/Pages/city-council.aspx',
   'Fort Worth': 'https://www.fortworthtexas.gov/government/districts',
   McAllen: 'https://mcallen.net/departments/commission',
   Brownsville: 'https://www.brownsvilletx.gov/',
