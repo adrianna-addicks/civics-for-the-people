@@ -87,8 +87,8 @@ export type Evidence = 'twice' | 'once' | 'provisional' | 'conflict'
 export const evidenceOf = (v: Vote): Evidence => (v.conflict ? 'conflict' : !v.official ? 'provisional' : v.checked ? 'twice' : 'once')
 
 export const EVIDENCE: Record<Evidence, { label: string; means: string }> = {
-  twice: { label: 'City record, checked twice', means: 'The roll call comes from city minutes or a vote sheet and was read a second time for this site.' },
-  once: { label: 'City record, checked once', means: 'The roll call comes from city minutes, a vote sheet or the city’s online voting record. A second check is still to do.' },
+  twice: { label: 'City record, checked twice', means: 'The roll call comes from city minutes, a vote sheet or an online voting record and was read a second time for this site.' },
+  once: { label: 'City record, checked once', means: 'The roll call comes from city minutes, a vote sheet or an online voting record. A second check is still to do.' },
   provisional: { label: 'Provisional, from news', means: 'The city has not posted its minutes. The roll call comes from news coverage and may change.' },
   conflict: { label: 'Records disagree', means: 'Two sources say different things. Both are shown and the difference is explained.' },
 }
