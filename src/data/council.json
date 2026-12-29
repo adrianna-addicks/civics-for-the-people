@@ -7269,9 +7269,20 @@
    "instrument": "Motion",
    "number": "040-2025",
    "didNot": null,
-   "next": null,
+   "next": "On September 23, 2025, council voted 6–0 to back future interstate status for part of the Ports to Plains route. An October 2026 state report said 39% of the estimated $31.2 billion building cost was in state plans, but not all of that had funding.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Not fully funded",
+   "nextSources": [
+    {
+     "label": "Midland council minutes, Sept. 23, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=115,plainText=false)"
+    },
+    {
+     "label": "State I-27 committee summary, October 2026",
+     "url": "https://www.txdot.gov/content/dam/docs/division/tpp/i-27-advisory-committee/i-27-advisory-committee-meeting-11-summary-2026-10-07.pdf"
+    }
+   ]
   },
   {
    "id": "mi-2025-04-22-holdridge",
@@ -7502,9 +7513,15 @@
    "instrument": "Resolution",
    "number": "2025-091",
    "didNot": null,
-   "next": null,
+   "next": "On July 21, 2026, council approved the next yearly budget for the corporation, covering 2026-27. It passed 7–0 in a group of routine items.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "Midland council minutes, July 21, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5429,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mi-2025-08-12-drilling",
@@ -7542,9 +7559,20 @@
    "instrument": "Resolution",
    "number": "2025-112",
    "didNot": null,
-   "next": null,
+   "next": "State records show four of the five wells were finished between November 30 and December 21, 2025. We found no finished-well report for the fifth.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Four wells finished",
+   "nextSources": [
+    {
+     "label": "Texas Railroad Commission well records (search lease name NAIL-BURLEY, wells 718H to 722H)",
+     "url": "https://webapps2.rrc.texas.gov/EWA/drillingPermitsQueryAction.do"
+    },
+    {
+     "label": "Midland council minutes, July 8, 2025 (well names)",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=941,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mi-2025-08-26-fairgrounds",
@@ -7607,9 +7635,24 @@
    "instrument": "Ordinance",
    "number": "10661",
    "didNot": "It was the first of two votes the city takes on most ordinances.",
-   "next": null,
+   "next": "The final vote was on the September 9, 2025 agenda, but the city has not posted minutes for that meeting. On October 28, 2025, council voted 7–0 for a layout that matches the changed plan. In November 2026, the planning commission’s agenda listed another section of the neighborhood, called Mockingbird Ridge.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Moving ahead",
+   "nextSources": [
+    {
+     "label": "Midland council agenda, Sept. 9, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1015,plainText=false)"
+    },
+    {
+     "label": "Midland council minutes, Oct. 28, 2025",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2005,plainText=false)"
+    },
+    {
+     "label": "Midland planning commission agenda, Nov. 2, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6582,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mi-2025-08-26-misd",
@@ -7729,9 +7772,20 @@
    "instrument": "Resolution",
    "number": "2025-130, 2025-131 and 2025-132",
    "didNot": null,
-   "next": null,
+   "next": "State records show 11 of the 12 wells were finished between November 7, 2025 and January 15, 2026. We found no finished-well report for the last one, a Pioneer well.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Most wells finished",
+   "nextSources": [
+    {
+     "label": "Texas Railroad Commission well records (search lease names NAIL-BURLEY, NAIL-TILLMAN and MASK HZ UNIT)",
+     "url": "https://webapps2.rrc.texas.gov/EWA/drillingPermitsQueryAction.do"
+    },
+    {
+     "label": "Midland council minutes, Aug. 12, 2025 (well names)",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=990,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mi-2025-09-23-crestgate",
@@ -7889,9 +7943,16 @@
    "instrument": "Ordinance",
    "number": "10699",
    "didNot": null,
-   "next": null,
+   "next": "Free parking lasted past the February 2026 start date. The city’s parking page, last updated March 9, 2026, said all the public parking it lists was still free and gave no start date for charging.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Delayed",
+   "nextSources": [
+    {
+     "label": "City of Midland, downtown parking",
+     "url": "https://midlandtexas.gov/1503/Downtown-Parking"
+    }
+   ]
   },
   {
    "id": "mi-2026-01-13-offenders",
@@ -8001,9 +8062,20 @@
    "instrument": "Resolution",
    "number": "2026-007",
    "didNot": null,
-   "next": null,
+   "next": "The well was finished on May 22, 2026, according to state records.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Well finished",
+   "nextSources": [
+    {
+     "label": "Texas Railroad Commission well records (search lease name MULDER 2335D UNIT, well 04H)",
+     "url": "https://webapps2.rrc.texas.gov/EWA/drillingPermitsQueryAction.do"
+    },
+    {
+     "label": "Midland council packet, Jan. 13, 2026 (well name)",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3049,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mi-2026-01-27-drilling",
@@ -8041,9 +8113,20 @@
    "instrument": "Resolution",
    "number": "2026-014",
    "didNot": null,
-   "next": null,
+   "next": "On November 17, 2026, council voted 7–0 to move all of Firebird’s well permits in the city to another company, Continental Resources FBE. As of late December 2026, we found no state report showing these three wells were finished.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "New operator",
+   "nextSources": [
+    {
+     "label": "Midland council minutes, Nov. 17, 2026",
+     "url": "https://midlandtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6705,plainText=false)"
+    },
+    {
+     "label": "Texas Railroad Commission well records (search lease name MB, wells 14H, 801H and 802H)",
+     "url": "https://webapps2.rrc.texas.gov/EWA/drillingPermitsQueryAction.do"
+    }
+   ]
   },
   {
    "id": "mi-2026-01-27-drainage",
@@ -8458,7 +8541,7 @@
    "instrument": "Motion",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "He sued the city in February 2025, saying it owes him more than $683,000. In September 2026, a judge turned down the city’s request to end the case early. No final ruling is on file.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -8473,6 +8556,13 @@
      "seat": "District 4",
      "holds": "Kennedy",
      "vote": "no"
+    }
+   ],
+   "nextStatus": "In court",
+   "nextSources": [
+    {
+     "label": "Odessa American, Oct. 8, 2026",
+     "url": "https://www.oaoa.com/local-news/land-swap-beckmeyer-on-tuesday-council-agenda/"
     }
    ]
   },
@@ -8512,7 +8602,7 @@
    "instrument": "Motion",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "A judge formally dismissed the lawsuit against the city in June 2025.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -8527,6 +8617,13 @@
      "seat": "District 4",
      "holds": "Kennedy",
      "vote": "no"
+    }
+   ],
+   "nextStatus": "Case closed",
+   "nextSources": [
+    {
+     "label": "Odessa American, June 9, 2025",
+     "url": "https://www.oaoa.com/local-news/coday-city-lawsuit-dismissed-other-suits-continue/"
     }
    ]
   },
@@ -8583,7 +8680,7 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not approve a lease or a well.",
-   "next": null,
+   "next": "On September 9, 2025, council voted 7 to 0 to put out three more requests for offers on city-owned oil and gas. We did not find a vote accepting an offer from either round.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -8598,6 +8695,13 @@
      "seat": "District 4",
      "holds": "Kennedy",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "More offers sought",
+   "nextSources": [
+    {
+     "label": "City council minutes, September 9, 2025",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_09092025-887"
     }
    ]
   },
@@ -8725,7 +8829,7 @@
    "instrument": "Motion",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Final approval came on June 10, 2025, 7 to 0, in a group of routine items.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -8740,6 +8844,12 @@
      "seat": "District 4",
      "holds": "Kennedy",
      "vote": "yes"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "City council minutes, June 10, 2025",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_06102025-850"
     }
    ]
   },
@@ -9033,7 +9143,7 @@
    "instrument": "Ordinance",
    "number": null,
    "didNot": "It still needed a second vote.",
-   "next": null,
+   "next": "It passed its final vote on October 28, 2025, 6 to 0, in a group of routine items.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -9048,6 +9158,12 @@
      "seat": "District 4",
      "holds": "Kennedy",
      "vote": "yes"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "City council minutes, October 28, 2025",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Minutes/_10282025-904"
     }
    ]
   },
@@ -9204,7 +9320,7 @@
    "instrument": "Resolution",
    "number": "2026R-57",
    "didNot": "It approved the funding. It does not show how much has been spent.",
-   "next": null,
+   "next": "Budget papers for the development corporation in July 2026 said the $15 million covers two budget years, 2025-26 and 2026-27.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -9219,6 +9335,12 @@
      "seat": "District 4",
      "holds": "Kennedy",
      "vote": "yes"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "Odessa Development Corporation agenda packet, July 23, 2026",
+     "url": "https://www.odessa-tx.gov/AgendaCenter/ViewFile/Agenda/_07232026-1014"
     }
    ]
   },
@@ -19646,7 +19768,7 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not set the cost. The city had budgeted $2.05 million.",
-   "next": null,
+   "next": "In June 2024, everyone voted to give Milnet a $2.01 million contract to design a new City Hall. In August 2025, the city showed a five-story design expected to cost about $45 million. In October 2026, the commission picked three builders to move to the next round.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -19661,6 +19783,21 @@
      "seat": "District 5",
      "holds": "Fallek",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "Choosing a builder",
+   "nextSources": [
+    {
+     "label": "McAllen commission minutes, June 10, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15010,plainText=false)"
+    },
+    {
+     "label": "KRGV, Aug. 28, 2025",
+     "url": "https://www.krgv.com/news/mcallen-officials-reveal-proposed-design-for-new-city-hall"
+    },
+    {
+     "label": "McAllen commission minutes, Oct. 12, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17920,plainText=false)"
     }
    ]
   },
@@ -19916,7 +20053,7 @@
    "instrument": "Conditional use permit",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "The commission approved permits for this project, now called Taylor Villas, two more times: in January 2025 and in November 2025. The November permit covers 40 numbered lots.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -19931,6 +20068,16 @@
      "seat": "District 5",
      "holds": "Fallek",
      "vote": "yes"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "McAllen commission minutes, Jan. 13, 2025",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15873,plainText=false)"
+    },
+    {
+     "label": "McAllen commission minutes, Nov. 10, 2025",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17037,plainText=false)"
     }
    ]
   },
@@ -20024,7 +20171,7 @@
    "instrument": "Resolution",
    "number": null,
    "didNot": "It did not approve any borrowing.",
-   "next": null,
+   "next": "In October 2024, the commission awarded a contract for work on the reservoir and a flood-control pond, now about $3 million. In October 2025, the city announced a $230 million plan for homes, shops and a hotel there.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -20039,6 +20186,21 @@
      "seat": "District 5",
      "holds": "Fallek",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "Plan announced",
+   "nextSources": [
+    {
+     "label": "McAllen commission minutes, Oct. 14, 2024",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15535,plainText=false)"
+    },
+    {
+     "label": "McAllen commission minutes, May 12, 2025",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16253,plainText=false)"
+    },
+    {
+     "label": "KRGV, Oct. 15, 2025",
+     "url": "https://www.krgv.com/news/mcallen-announces-230-million-boeye-development-project"
     }
    ]
   },
@@ -20360,7 +20522,7 @@
    "instrument": "Resolution",
    "number": null,
    "didNot": "It did not give the projects city money.",
-   "next": null,
+   "next": "One McAllen project was on the state’s July 2025 award list: Villas at Primrose, at Buddy Owens Boulevard and North Ware Road, for $2 million in tax credits. It is planned as 113 affordable apartments for seniors. No other McAllen project was on that list.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -20375,6 +20537,17 @@
      "seat": "District 5",
      "holds": "Fallek",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "One won credits",
+   "nextSources": [
+    {
+     "label": "State housing tax credit award list, July 24, 2025",
+     "url": "https://gov.texas.gov/uploads/files/press/TDHCA_Final_Award_List.pdf"
+    },
+    {
+     "label": "McAllen commission packet, April 28, 2025",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16057,plainText=false)"
     }
    ]
   },
@@ -20469,7 +20642,7 @@
    "instrument": "Rezoning",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "In February 2026, the commission approved medium-density zoning at this address. A development called Verona Heights is planned there.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -20480,7 +20653,18 @@
      "vote": "yes"
     }
    ],
-   "needed": 6
+   "needed": 6,
+   "nextStatus": "Approved later",
+   "nextSources": [
+    {
+     "label": "McAllen commission minutes, Feb. 9, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17228,plainText=false)"
+    },
+    {
+     "label": "McAllen commission minutes, April 13, 2026",
+     "url": "https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=17399,plainText=false)"
+    }
+   ]
   },
   {
    "id": "mc-2025-06-23-south8th",
@@ -20987,7 +21171,7 @@
    "instrument": "Rezoning",
    "number": "235-2024-902",
    "didNot": null,
-   "next": null,
+   "next": "The zoning change passed its final vote on July 2, 2024, with no one voting against it. Commissioner Bryan Martinez said cars would not be able to enter from the lane and plants would separate the business from the homes.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -21002,6 +21186,12 @@
      "seat": "At-Large B",
      "holds": "Galonsky",
      "vote": "unrecorded"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "Brownsville commission minutes, July 2, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1543,plainText=false)"
     }
    ]
   },
@@ -21041,7 +21231,7 @@
    "instrument": "Resolution",
    "number": "2024-037",
    "didNot": "It did not make valet parking permanent.",
-   "next": null,
+   "next": "In October 2024, local news reported that the city was starting the test. No city report on how it turned out has been found.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -21056,6 +21246,13 @@
      "seat": "At-Large B",
      "holds": "Galonsky",
      "vote": "absent"
+    }
+   ],
+   "nextStatus": "Started",
+   "nextSources": [
+    {
+     "label": "KRGV, Oct. 2, 2024",
+     "url": "https://www.krgv.com/news/pilot-valet-program-launched-for-downtown-brownsville"
     }
    ]
   },
@@ -21167,7 +21364,7 @@
    "instrument": "Ordinance",
    "number": "235-2024-021-S",
    "didNot": null,
-   "next": null,
+   "next": "The permit passed its final vote on August 20, 2024, with no one voting against it. It was one of a group of routine items. In March 2025, the commission passed a citywide rule limiting where used car lots can go.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -21182,6 +21379,20 @@
      "seat": "At-Large B",
      "holds": "Galonsky",
      "vote": "yes"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "Brownsville commission minutes, Aug. 20, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1591,plainText=false)"
+    },
+    {
+     "label": "Brownsville commission minutes, March 4, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1823,plainText=false)"
+    },
+    {
+     "label": "Brownsville commission minutes, Oct. 7, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2161,plainText=false)"
     }
    ]
   },
@@ -21284,7 +21495,7 @@
    "instrument": "Ordinance",
    "number": "2024-1751",
    "didNot": null,
-   "next": null,
+   "next": "The city moved to update these rules in December 2026. A first vote was on the December 1 agenda and a final vote was on the December 8 agenda. The city has not posted the results.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -21299,6 +21510,17 @@
      "seat": "At-Large B",
      "holds": "Galonsky",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "Changes proposed",
+   "nextSources": [
+    {
+     "label": "Brownsville commission agenda, Dec. 1, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6439,plainText=false)"
+    },
+    {
+     "label": "Brownsville commission agenda, Dec. 8, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6459,plainText=false)"
     }
    ]
   },
@@ -21410,7 +21632,7 @@
    "instrument": "Resolution",
    "number": "2023-120-A",
    "didNot": "It did not approve any billboard.",
-   "next": null,
+   "next": "On January 21, 2025, the commission voted 7–0 to approve eight billboard requests, including the late ones, with limits on brightness. In May 2025, it voted 7–0 to change city rules to prohibit billboards.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -21425,6 +21647,17 @@
      "seat": "At-Large B",
      "holds": "Galonsky",
      "vote": "no"
+    }
+   ],
+   "nextStatus": "Approved, then banned",
+   "nextSources": [
+    {
+     "label": "Brownsville commission minutes, Jan. 21, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1796,plainText=false)"
+    },
+    {
+     "label": "Brownsville commission minutes, May 6, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1909,plainText=false)"
     }
    ]
   },
@@ -21473,7 +21706,7 @@
    "instrument": "Ordinance",
    "number": "235-2024-030-S",
    "didNot": null,
-   "next": null,
+   "next": "The permit passed its final vote on November 5, 2024, with no one voting against it. It was one of a group of routine items. In March 2025, the commission passed a citywide rule limiting where used car lots can go.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -21488,6 +21721,20 @@
      "seat": "At-Large B",
      "holds": "Galonsky",
      "vote": "yes"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "Brownsville commission minutes, Nov. 5, 2024",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1693,plainText=false)"
+    },
+    {
+     "label": "Brownsville commission minutes, March 4, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1823,plainText=false)"
+    },
+    {
+     "label": "Brownsville commission minutes, Oct. 7, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2161,plainText=false)"
     }
    ]
   },
@@ -21527,7 +21774,7 @@
    "instrument": "Motion",
    "number": "2024-06593 and 2024-07263",
    "didNot": null,
-   "next": null,
+   "next": "On May 6, 2025, the commission voted 7–0 to change city rules to prohibit billboards. We did not find whether these two signs have been built.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -21542,6 +21789,13 @@
      "seat": "At-Large B",
      "holds": "Galonsky",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "New billboards banned",
+   "nextSources": [
+    {
+     "label": "Brownsville commission minutes, May 6, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1909,plainText=false)"
     }
    ]
   },
@@ -21621,9 +21875,19 @@
    "instrument": "Motion to postpone",
    "number": "235-2025-008",
    "didNot": "It did not turn the duplexes down.",
-   "next": null,
+   "next": "The duplex zoning passed its final vote 7–0 on September 16, 2025. City staff said the city would put $6 million into fixing Dennett Road, with sidewalks, bike lanes and a future traffic signal. In October 2025, the city hired engineers for the road work.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "Brownsville commission minutes, Sept. 16, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2160,plainText=false)"
+    },
+    {
+     "label": "Brownsville commission minutes, Oct. 7, 2025",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2161,plainText=false)"
+    }
+   ]
   },
   {
    "id": "bv-2025-11-18-appraisal",
@@ -21921,9 +22185,16 @@
    "instrument": "Resolution",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "In a May 2026 update, the city said the role had started, under the name Nightlife Ambassador. We did not find who holds it, or whether it continued after the six-month test.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Started",
+   "nextSources": [
+    {
+     "label": "Brownsville commission minutes, May 5, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3525,plainText=false)"
+    }
+   ]
   },
   {
    "id": "bv-2026-03-03-barrules",
@@ -21970,9 +22241,20 @@
    "instrument": "Ordinance",
    "number": "2026-1795-A and 2026-1795-B",
    "didNot": null,
-   "next": null,
+   "next": "A rewrite of the bar district rules passed its first vote 6–0 on October 6, 2026. The final vote was put off on October 20 at the request of city staff. It was not on the city’s posted commission agendas from then through December 8.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Rewrite on hold",
+   "nextSources": [
+    {
+     "label": "Brownsville commission minutes, Oct. 6, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6390,plainText=false)"
+    },
+    {
+     "label": "Brownsville commission minutes, Oct. 20, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6513,plainText=false)"
+    }
+   ]
   },
   {
    "id": "bv-2026-03-17-neale2",
@@ -22227,9 +22509,20 @@
    "instrument": "Motion to postpone",
    "number": "235-2026-004",
    "didNot": "It did not decide whether the homes can be built.",
-   "next": null,
+   "next": "The commission approved a smaller plan instead. It allows a duplex plus an extra small home on the lot, not five townhomes. The first vote was 7–0 on May 5, 2026, and the final vote was 6–0 on June 2.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Smaller plan passed",
+   "nextSources": [
+    {
+     "label": "Brownsville commission minutes, May 5, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3525,plainText=false)"
+    },
+    {
+     "label": "Brownsville commission minutes, June 2, 2026",
+     "url": "https://brownsvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3579,plainText=false)"
+    }
+   ]
   },
   {
    "id": "bv-2026-05-05-trees",
@@ -23040,7 +23333,7 @@
    "instrument": "Resolution",
    "number": "M&C 24-0264",
    "didNot": "It did not settle the lawsuit.",
-   "next": null,
+   "next": "On August 13, 2024, council approved $9.6 million to settle three linked lawsuits, including this one.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -23061,6 +23354,17 @@
      "seat": "District 10",
      "holds": "Jamieson",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "Settled",
+   "nextSources": [
+    {
+     "label": "Fort Worth council minutes, Aug. 13, 2024",
+     "url": "https://fortworthgov.legistar.com/View.ashx?M=M&ID=1202839&GUID=4B0E6E49-3E46-427B-9D01-DD166357AE70"
+    },
+    {
+     "label": "NBC 5, August 2024",
+     "url": "https://www.nbcdfw.com/news/local/fort-worth-settles-whistleblower-lawsuits-for-9-6m/3620744/?amp=1"
     }
    ]
   },
@@ -23104,7 +23408,7 @@
    "instrument": "Motion",
    "number": "M&C 24-0436",
    "didNot": null,
-   "next": null,
+   "next": "Waste Management took over the routes from Knight Waste Services on December 9, 2024. In August 2025, an average of 4,741 pickups were being missed each month.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -23125,6 +23429,13 @@
      "seat": "District 10",
      "holds": "Jamieson",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "Changed over",
+   "nextSources": [
+    {
+     "label": "Community Impact, Aug. 15, 2025",
+     "url": "https://communityimpact.com/keller-roanoke-northeast-fort-worth/government/city-of-fort-worth-waste-management-look-to-improve-on-missed-trash-collections/"
     }
    ]
   },
@@ -23360,7 +23671,7 @@
    "instrument": "Resolution",
    "number": "24-4572",
    "didNot": null,
-   "next": null,
+   "next": "In September 2025, council set the schedule for 2026.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -23382,7 +23693,8 @@
      "holds": "Jamieson",
      "vote": "yes"
     }
-   ]
+   ],
+   "nextVote": "fw-2025-09-30-meetings26"
   },
   {
    "id": "fw-2024-12-10-mercy",
@@ -23724,7 +24036,7 @@
    "instrument": "Resolution",
    "number": "M&C 25-0107",
    "didNot": "It did not support Irma Park.",
-   "next": null,
+   "next": "In February 2026, council voted on which housing projects to back in the next yearly round of tax credits. It turned down the ones in Districts 4 and 7.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -23746,7 +24058,8 @@
      "holds": "Jamieson",
      "vote": "yes"
     }
-   ]
+   ],
+   "nextVote": "fw-2026-02-10-housing4and7"
   },
   {
    "id": "fw-2025-05-20-redistricting",
@@ -24100,7 +24413,7 @@
    "instrument": "Ordinance",
    "number": "25-5258",
    "didNot": null,
-   "next": null,
+   "next": "By June 30, 2026, small business participation was 43% on the bids the program covers, by the city’s count. The goal was 30%.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -24109,6 +24422,13 @@
      "seat": "District 10",
      "holds": "Jamieson",
      "vote": "yes"
+    }
+   ],
+   "nextStatus": "Goal beaten",
+   "nextSources": [
+    {
+     "label": "Fort Worth Business Press, Aug. 2026",
+     "url": "https://fortworthbusiness.com/business/small-business-development-program-exceeds-goals-builds-on-foundation/"
     }
    ]
   },
@@ -24156,7 +24476,7 @@
    "instrument": "Ordinance",
    "number": "25-5445, 25-5441 and 25-5446",
    "didNot": null,
-   "next": null,
+   "next": "In September 2026, council passed the next year’s budget and raised the tax rate.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -24166,7 +24486,8 @@
      "holds": "Jamieson",
      "vote": "no"
     }
-   ]
+   ],
+   "nextVote": "fw-2026-09-15-taxrate27"
   },
   {
    "id": "fw-2025-09-30-meetings26",
@@ -24402,7 +24723,7 @@
    "instrument": "Ordinance",
    "number": "M&C 25-0986",
    "didNot": "The rest of White Settlement Road keeps its name.",
-   "next": null,
+   "next": "Work on Westside Village had begun by February 2026. The first phase includes 308 apartments, offices, shops and restaurants, and the goal is to finish it in 2028.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -24411,6 +24732,13 @@
      "seat": "District 10",
      "holds": "Jamieson",
      "vote": "no"
+    }
+   ],
+   "nextStatus": "Under way",
+   "nextSources": [
+    {
+     "label": "CultureMap Fort Worth, Feb. 11, 2026",
+     "url": "https://fortworth.culturemap.com/news/restaurants-bars/westside-village-breaks-ground"
     }
    ]
   },
@@ -24454,7 +24782,7 @@
    "instrument": "Resolution",
    "number": "25-5518",
    "didNot": null,
-   "next": null,
+   "next": "Two new members were named to the board for 2026: Eric Crile and Keziah Farrar. The council minutes don’t say who got the city’s votes.",
    "conflict": null,
    "checked": "2026-12-28",
    "former": [
@@ -24463,6 +24791,12 @@
      "seat": "District 10",
      "holds": "Jamieson",
      "vote": "recused"
+    }
+   ],
+   "nextSources": [
+    {
+     "label": "Community Impact, Dec. 30, 2025",
+     "url": "https://communityimpact.com/keller-roanoke-northeast-fort-worth/government/farrar-appointed-to-fill-blaylocks-spot-on-tarrant-appraisal-board/"
     }
    ]
   },
@@ -24860,9 +25194,23 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not change the limit for other meetings.",
-   "next": null,
+   "next": "The limit did not carry over to the next regular meetings. The minutes for August 25, September 15 and September 29, 2026 show council took no action to shorten speaking time.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "Fort Worth council minutes, Aug. 25, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/1af598de-f9db-4c1f-b45b-88d5449eda1d"
+    },
+    {
+     "label": "Fort Worth council minutes, Sept. 15, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/991e62d5-3483-475d-a9ed-a0f6431548e0"
+    },
+    {
+     "label": "Fort Worth council minutes, Sept. 29, 2026",
+     "url": "https://docspublished.io/fortworthtexas/document/be678f2a-a752-4328-9f32-ffbafbdb6f97"
+    }
+   ]
   },
   {
    "id": "fw-2026-08-25-blackmountain",
@@ -25070,8 +25418,8 @@
    "id": "fw-2026-09-15-nlc",
    "city": "Fort Worth",
    "date": "2026-09-15",
-   "title": "Back Peoples for a national cities board",
-   "description": "Supports Deborah Peoples’s bid for a role with the National League of Cities, a group that speaks for city governments.",
+   "title": "Back Peoples for a national cities committee",
+   "description": "Supports Deborah Peoples’s bid to serve on the advocacy committee of the National League of Cities board. The League speaks for city governments. The item first said the board itself, and the motion made it the committee.",
    "outcome": "Backed her.",
    "note": null,
    "passed": true,
@@ -39473,9 +39821,20 @@
    "instrument": "Motion",
    "number": "Item 55",
    "didNot": "The record does not say what staff were told to do.",
-   "next": null,
+   "next": "News reports that week said this vote approved giving the state use of about 1,600 feet of city land near the bridge for a border barrier. The city said it did not mean it supported a border wall.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Land use approved",
+   "nextSources": [
+    {
+     "label": "Border Report, April 2025",
+     "url": "https://www.borderreport.com/immigration/the-border-wall/laredo-oks-giving-state-city-land-to-build-border-wall/"
+    },
+    {
+     "label": "City Manager’s Office, April 10, 2025",
+     "url": "https://content.govdelivery.com/accounts/TXLAREDO/bulletins/3db62dd"
+    }
+   ]
   },
   {
    "id": "lar-2025-04-07-minesroad",
@@ -39515,9 +39874,16 @@
    "instrument": "Resolution",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "The state set a second public meeting on the Mines Road study for June 17, 2025. In October 2026, its study page still gave no chosen plan or building date.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Under study",
+   "nextSources": [
+    {
+     "label": "Texas Department of Transportation, Mines Road study",
+     "url": "https://www.txdot.gov/projects/projects-studies/laredo/mines-road-fm1472-segment-1-feasibility-study-031225.html"
+    }
+   ]
   },
   {
    "id": "lar-2025-08-14-parks26",
@@ -39767,9 +40133,20 @@
    "instrument": "Motion",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "The sports complex opened in 2026. The city’s 2027 to 2031 project plan lists $15 million in borrowing for a next part, called “Phase 1B.” It is not clear whether that is the same work.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Complex open",
+   "nextSources": [
+    {
+     "label": "City Manager's Office, Nov. 20, 2026",
+     "url": "https://www.cityoflaredo.com/Home/Components/News/News/592/15"
+    },
+    {
+     "label": "City of Laredo adopted project plan, 2027-2031",
+     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25339/639326002702370000"
+    }
+   ]
   },
   {
    "id": "lar-2025-10-27-mural",
@@ -39885,9 +40262,16 @@
    "instrument": "Motion",
    "number": "Item 60",
    "didNot": null,
-   "next": null,
+   "next": "No visit is on file. By May 2026, federal border officials had dropped a plan to run the wall through the city’s golf course. Talks on the final design were still going.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "Course spared",
+   "nextSources": [
+    {
+     "label": "Texas Tribune, May 6, 2026",
+     "url": "https://www.texastribune.org/2026/05/06/laredo-rio-grande-border-wall-fencing-immigration/"
+    }
+   ]
   },
   {
    "id": "lar-2025-11-17-watertower",
@@ -40057,9 +40441,10 @@
    "instrument": "Motion",
    "number": "Item 123",
    "didNot": null,
-   "next": null,
+   "next": "In April 2026, council started a plan for the whole property, with the police station as one part.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextVote": "lar-2026-04-20-muller"
   },
   {
    "id": "lar-2026-02-02-assocjudge",
@@ -40397,9 +40782,16 @@
    "instrument": "Motion",
    "number": "Item 69",
    "didNot": null,
-   "next": null,
+   "next": "The city’s 2027-2031 project plan lists $1 million in 2027 for design of the police station and park. Another $12.4 million, mostly to build it, is listed for 2029. The plan marks the project as not funded yet.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextStatus": "In planning",
+   "nextSources": [
+    {
+     "label": "City of Laredo adopted project plan, 2027-2031",
+     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25339/639326002702370000"
+    }
+   ]
   },
   {
    "id": "lar-2026-05-04-chihuahua",
@@ -40805,9 +41197,15 @@
    "instrument": "Motion",
    "number": null,
    "didNot": null,
-   "next": null,
+   "next": "Council adopted the full 2026-27 city budget on September 21, 2026.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "City of Laredo adopted budget, 2026-27",
+     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475"
+    }
+   ]
   },
   {
    "id": "lar-2026-09-08-rightofway",
