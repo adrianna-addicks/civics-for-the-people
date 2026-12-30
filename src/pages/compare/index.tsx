@@ -8,7 +8,7 @@ import { slug, type City } from '../../lib/council'
 import { usePlace } from '../../lib/place'
 import { COLOR, gap, KINDS, money, ROWS, setAddress, show, stat, STATS, twoPath, useAddress, useNarrow, value, write, type Kind, type Stat } from '../../lib/stats'
 
-const FIRST: Record<Kind, string> = { Bills: 'rent', 'City hall': 'budget', People: 'people' }
+const FIRST: Record<Kind, string> = { Bills: 'rent', Homes: 'homevalue', 'Income and jobs': 'income', 'Getting around': 'commute', 'City hall': 'budget', People: 'people' }
 
 /** Round ends and steps for the line across the top. The property tax line stays put, so dragging the home value moves the cities. */
 function scaleOf(s: Stat, mine: number | null): [number, number, number] {
@@ -16,12 +16,12 @@ function scaleOf(s: Stat, mine: number | null): [number, number, number] {
   const v = ROWS.map((c) => s.cities[c].value).filter((x): x is number => x !== null)
   let lo = Math.min(...v), hi = Math.max(...v)
   if (mine !== null) { hi = Math.max(hi, Math.min(mine, hi * 1.6)); lo = Math.min(lo, mine) }
-  lo = s.key === 'age' ? Math.min(30, lo) : Math.min(0, lo)
+  lo = s.key === 'age' ? Math.min(30, lo) : s.format === 'year' ? 1975 : Math.min(0, lo)
   const p = 10 ** Math.floor(Math.log10((hi - lo) / 4)), step = [1, 2, 2.5, 5, 10].map((x) => x * p).find((x) => (hi - lo) / x <= 5)!
   return [Math.floor(lo / step) * step, Math.ceil(hi / step) * step, step]
 }
-const short = (s: Stat, x: number) => { const d = s.format.startsWith('usd') ? '$' : '', a = Math.abs(x); return s.format.startsWith('pct') ? `${x}%` : a >= 1e6 ? `${d}${x / 1e6}M` : a >= 1000 ? `${d}${x / 1000}K` : `${d}${Math.round(x * 100) / 100}` }
-const long = (s: Stat, x: number) => (s.format.startsWith('pct') ? `${x}%` : s.format.startsWith('dec') ? String(Math.round(x * 100) / 100) : write(s.format === 'usd2' ? { ...s, format: 'usd' } : s, x))
+const short = (s: Stat, x: number) => { if (s.format === 'year') return String(x); const d = s.format.startsWith('usd') ? '$' : '', a = Math.abs(x); return s.format.startsWith('pct') ? `${x}%` : a >= 1e6 ? `${d}${x / 1e6}M` : a >= 1000 ? `${d}${x / 1000}K` : `${d}${Math.round(x * 100) / 100}` }
+const long = (s: Stat, x: number) => (s.format.startsWith('pct') ? `${x}%` : s.format.startsWith('dec') || s.format === 'min' ? String(Math.round(x * 100) / 100) : write(s.format === 'usd2' ? { ...s, format: 'usd' } : s, x))
 
 /** One city's numbers in the top part, then the picked number for every city in a graph. */
 export default function Numbers() {
@@ -53,16 +53,16 @@ export default function Numbers() {
   }
 
   return (
-    <Layout title="City numbers" path="/compare" className="xc" description={`Rent, property tax, water bills, police money, mayor’s pay, age, income and ${STATS.length - 7} more numbers for ${ROWS.length} Texas cities, with where each one came from.`}>
+    <Layout title="City numbers" path="/compare" className="xc" description={`Rent, home values, property tax, unemployment, city debt, mayor’s pay, age, income and ${STATS.length - 8} more numbers for ${ROWS.length} Texas cities, with where each one came from.`}>
       <CityTop city={city} title={`${city} in numbers`} onPick={choose}>
         <Kinds now={s.group} onPick={(k) => pick(last.current[k])} />
-        <div className={s.group === 'City hall' ? 'facts by-four' : 'facts by-five'} role="group" aria-label={`${s.group} in ${city}`}>{near.map((x) => <button key={x.key} type="button" aria-pressed={x === s} onClick={() => pick(x.key, true)}><b className={value(x, city, home) === null ? 'no-number' : undefined}>{show(x, city, home)}</b><span>{x.name}</span></button>)}</div>
+        <div className={near.length % 5 && near.length !== 6 ? 'facts by-four' : near.length === 6 ? 'facts by-three' : 'facts by-five'} role="group" aria-label={`${s.group} in ${city}`}>{near.map((x) => <button key={x.key} type="button" aria-pressed={x === s} onClick={() => pick(x.key, true)}><b className={value(x, city, home) === null ? 'no-number' : undefined}>{show(x, city, home)}</b><span>{x.name}</span></button>)}</div>
       </CityTop>
       <section aria-labelledby="every" className="every-city" ref={graph}>
         <h2 id="every">{s.key === 'tax' ? 'City property tax' : s.name} in all {ROWS.length} cities</h2>
         <p className="xc-about">{s.about}</p>
         {key === 'tax' && <HomeValue home={home} onHome={setHome} onDrag={setDragging}><small>It’s on your appraisal notice, after exemptions.</small></HomeValue>}
-        {s.mine && <div className="yours"><label htmlFor="yours">{s.mine}{key !== 'age' && ', $'}</label><input id="yours" inputMode="decimal" autoComplete="off" value={typed[key] ?? ''} onChange={(e) => setTyped({ ...typed, [key]: e.target.value })} /><small>Type it in to see it against every city. It isn’t saved or sent anywhere.</small></div>}
+        {s.mine && <div className="yours"><label htmlFor="yours">{s.mine}{s.format.startsWith('usd') && ', $'}</label><input id="yours" inputMode="decimal" autoComplete="off" value={typed[key] ?? ''} onChange={(e) => setTyped({ ...typed, [key]: e.target.value })} /><small>Type it in to see it against every city. It isn’t saved or sent anywhere.</small></div>}
         <p className="xc-hint">{mine !== null ? <><i />{s.mine}: {write(s, mine)}</> : key === 'tax' ? 'Drag the home value and watch the cities spread out.' : 'Pick any city to switch to it.'}</p>
         <div className="axis" aria-hidden="true"><div>{ticks.map((x, i) => <span key={x} className={ticks.length > 4 && i % 2 ? 'wide' : undefined} style={{ left: `${pos(x)}%` }}><span className="wide">{long(s, x)}</span><span className="xc-slim">{short(s, x)}</span></span>)}</div></div>
         <ul className={dragging ? 'city-rows drag' : 'city-rows'}>

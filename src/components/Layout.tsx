@@ -15,7 +15,7 @@ const NAV: { href: string; label: string; ask: string; says: string; also: strin
   { href: '/districts', label: 'Council members', ask: 'Find my council member', says: 'Search by district', also: ['/members'] },
   { href: '/decisions', label: 'Votes', ask: 'Look up a vote', says: 'By subject, newest first', also: ['/votes'] },
   { href: '/who-voted', label: 'Who voted how', ask: 'Who voted how', says: 'Every person, every vote, on one page', also: ['/together'] },
-  { href: '/compare', label: 'City numbers', ask: 'City numbers', says: 'Rent, taxes, bills, pay, age and income', also: [] },
+  { href: '/compare', label: 'City numbers', ask: 'City numbers', says: 'Rent, home values, jobs, taxes, pay and more', also: [] },
   { href: '/power', label: 'Who runs the city', ask: 'Who runs the city', says: 'What the mayor, council and city manager do', also: [] },
   { href: '/more', label: 'More', ask: 'More', says: '', also: ['/patterns', '/quiz', '/method', '/report'] },
 ]

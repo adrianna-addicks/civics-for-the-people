@@ -3,7 +3,7 @@ import { Layout } from '../components/Layout'
 import { CITIES } from '../lib/council'
 
 const REST: [string, string, string][] = [
-  ['/compare', 'City numbers', `Rent, taxes, bills, pay, age and income in all ${CITIES.length} cities`],
+  ['/compare', 'City numbers', `Rent, home values, jobs, taxes, pay and more in all ${CITIES.length} cities`],
   ['/compare/two', 'Two cities side by side', 'Pick any two and see every number'],
   ['/who-voted', 'Who voted how', 'Every person and every vote on one page'],
   ['/together', 'Compare members', 'How often any two vote the same way'],

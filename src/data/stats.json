@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "topics": {
   "homes": [
    "Housing",
@@ -52,90 +52,6 @@
   ]
  },
  "stats": [
-  {
-   "key": "tax",
-   "group": "Bills",
-   "ask": "city property tax on a home",
-   "name": "Property tax",
-   "format": "usd",
-   "about": "What the city part of your tax bill comes to in a year. School and county taxes are separate and usually cost more.",
-   "mine": "",
-   "votes": "money",
-   "cities": {
-    "Austin": {
-     "value": 57.9948,
-     "note": "57.9948¢ per $100. Last year: 52.4017¢.",
-     "source": "City tax rate page",
-     "url": "https://www.austintexas.gov/budget-excellence/tax-rates"
-    },
-    "Brownsville": {
-     "value": 60.3504,
-     "note": "60.3504¢ per $100. Same rate as last year.",
-     "source": "City release, 2026",
-     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3425"
-    },
-    "Corpus Christi": {
-     "value": 59.9774,
-     "note": "59.9774¢ per $100. Same rate as last year.",
-     "source": "2026–27 adopted budget, page 3",
-     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf"
-    },
-    "Dallas": {
-     "value": 69.78,
-     "note": "69.78¢ per $100. Last year: 69.88¢.",
-     "source": "City manager’s memo, Sept. 18, 2026",
-     "url": "https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/FY%202026-27%20Adopted%20Budget.pdf"
-    },
-    "El Paso": {
-     "value": 79.8,
-     "note": "79.8¢ per $100. Last year: 75.9649¢.",
-     "source": "City release, Aug. 18, 2026",
-     "url": "https://www.elpasotexas.gov/assets/Press-Releases/2026.08.18-NEWS-RELEASE_City-Council-Adopts-FY-2027-Budget.pdf"
-    },
-    "Fort Worth": {
-     "value": 70.565,
-     "note": "70.565¢ per $100. Last year: 67¢.",
-     "source": "City tax rate page, 2026",
-     "url": "https://www.fortworthtexas.gov/fy27-budget"
-    },
-    "Houston": {
-     "value": 51.919,
-     "note": "51.919¢ per $100. Same rate as last year.",
-     "source": "Ordinance 2026-0884",
-     "url": "https://www.houstontx.gov/citysec/agenda/2026/20261013.pdf"
-    },
-    "Laredo": {
-     "value": 50.608,
-     "note": "50.608¢ per $100. Last year: 50.609¢.",
-     "source": "Notice of Adopted 2026 Tax Rate",
-     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/24575/639256763608370000"
-    },
-    "McAllen": {
-     "value": 44.8989,
-     "note": "44.8989¢ per $100.",
-     "source": "City 2026–27 approved budget",
-     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf"
-    },
-    "Midland": {
-     "value": 38.3092,
-     "note": "38.3092¢ per $100. Last year: 34.7999¢.",
-     "source": "City 2026–27 budget",
-     "url": "https://www.midlandtexas.gov/980/Budget"
-    },
-    "Odessa": {
-     "value": 47.1578,
-     "note": "47.1578¢ per $100. Last year: 47.07¢. The city’s budget book lists the rate as proposed.",
-     "source": "Odessa American on the final vote, Sept. 2026",
-     "url": "https://www.yahoo.com/news/us/articles/exempt-water-sewer-fee-hike-000100694.html"
-    },
-    "San Antonio": {
-     "value": 56.288,
-     "note": "56.288¢ per $100. Last year: 54.159¢.",
-     "source": "City budget release, Sept. 2026",
-     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget"
-    }
-   }
-  },
   {
    "key": "rent",
    "group": "Bills",
@@ -217,6 +133,90 @@
      "note": "Utilities included",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
+    }
+   }
+  },
+  {
+   "key": "tax",
+   "group": "Bills",
+   "ask": "city property tax on a home",
+   "name": "Property tax",
+   "format": "usd",
+   "about": "What the city part of your tax bill comes to in a year. School and county taxes are separate and usually cost more.",
+   "mine": "",
+   "votes": "money",
+   "cities": {
+    "Austin": {
+     "value": 57.9948,
+     "note": "57.9948¢ per $100. Last year: 52.4017¢.",
+     "source": "City tax rate page",
+     "url": "https://www.austintexas.gov/budget-excellence/tax-rates"
+    },
+    "Brownsville": {
+     "value": 60.3504,
+     "note": "60.3504¢ per $100. Same rate as last year.",
+     "source": "City release, 2026",
+     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3425"
+    },
+    "Corpus Christi": {
+     "value": 59.9774,
+     "note": "59.9774¢ per $100. Same rate as last year.",
+     "source": "2026–27 adopted budget, page 3",
+     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf"
+    },
+    "Dallas": {
+     "value": 69.78,
+     "note": "69.78¢ per $100. Last year: 69.88¢.",
+     "source": "City manager’s memo, Sept. 18, 2026",
+     "url": "https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/FY%202026-27%20Adopted%20Budget.pdf"
+    },
+    "El Paso": {
+     "value": 79.8,
+     "note": "79.8¢ per $100. Last year: 75.9649¢.",
+     "source": "City release, Aug. 18, 2026",
+     "url": "https://www.elpasotexas.gov/assets/Press-Releases/2026.08.18-NEWS-RELEASE_City-Council-Adopts-FY-2027-Budget.pdf"
+    },
+    "Fort Worth": {
+     "value": 70.565,
+     "note": "70.565¢ per $100. Last year: 67¢.",
+     "source": "City tax rate page, 2026",
+     "url": "https://www.fortworthtexas.gov/fy27-budget"
+    },
+    "Houston": {
+     "value": 51.919,
+     "note": "51.919¢ per $100. Same rate as last year.",
+     "source": "Ordinance 2026-0884",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20261013.pdf"
+    },
+    "Laredo": {
+     "value": 50.608,
+     "note": "50.608¢ per $100. Last year: 50.609¢.",
+     "source": "Notice of Adopted 2026 Tax Rate",
+     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/24575/639256763608370000"
+    },
+    "McAllen": {
+     "value": 44.8989,
+     "note": "44.8989¢ per $100.",
+     "source": "City 2026–27 approved budget",
+     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf"
+    },
+    "Midland": {
+     "value": 38.3092,
+     "note": "38.3092¢ per $100. Last year: 34.7999¢.",
+     "source": "City 2026–27 budget",
+     "url": "https://www.midlandtexas.gov/980/Budget"
+    },
+    "Odessa": {
+     "value": 47.1578,
+     "note": "47.1578¢ per $100. Last year: 47.07¢. The city’s budget book lists the rate as proposed.",
+     "source": "Odessa American on the final vote, Sept. 2026",
+     "url": "https://www.yahoo.com/news/us/articles/exempt-water-sewer-fee-hike-000100694.html"
+    },
+    "San Antonio": {
+     "value": 56.288,
+     "note": "56.288¢ per $100. Last year: 54.159¢.",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget"
     }
    }
   },
@@ -517,6 +517,2277 @@
    }
   },
   {
+   "key": "homevalue",
+   "group": "Homes",
+   "ask": "what homes are worth",
+   "name": "Home value",
+   "format": "usd",
+   "about": "Half of the homes people own and live in are worth more than this, half are worth less. It’s what owners told the Census in 2024, so prices now can be different.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 571000,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 176300,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 234000,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 340400,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 209600,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 330500,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 301200,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 210100,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 218500,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 324300,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 243600,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 260900,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "owners",
+   "group": "Homes",
+   "ask": "who owns their home",
+   "name": "Own their home",
+   "format": "pct",
+   "about": "Out of all the homes people live in, how many have the owner living there.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 40.2,
+     "note": "195,677 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Brownsville": {
+     "value": 61.9,
+     "note": "37,757 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Corpus Christi": {
+     "value": 61.8,
+     "note": "74,089 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Dallas": {
+     "value": 42.6,
+     "note": "231,691 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "El Paso": {
+     "value": 62.3,
+     "note": "158,423 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Fort Worth": {
+     "value": 55.4,
+     "note": "201,349 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Houston": {
+     "value": 42.6,
+     "note": "408,587 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Laredo": {
+     "value": 60.5,
+     "note": "50,190 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "McAllen": {
+     "value": 55.4,
+     "note": "29,024 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Midland": {
+     "value": 62.0,
+     "note": "35,220 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Odessa": {
+     "value": 63.9,
+     "note": "31,488 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "San Antonio": {
+     "value": 53.9,
+     "note": "307,679 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    }
+   }
+  },
+  {
+   "key": "burden",
+   "group": "Homes",
+   "ask": "renters who pay 30% or more of their income",
+   "name": "Rent takes 30% or more",
+   "format": "pctx1",
+   "about": "Renters who spend 30% or more of what they make on rent and utilities.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 48.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 50.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 50.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 49.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 55.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 54.6,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 57.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 59.5,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 54.5,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 61.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 52.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 55.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "built",
+   "group": "Homes",
+   "ask": "how old the homes are",
+   "name": "Typical year built",
+   "format": "year",
+   "about": "Half of the homes were built before this year, half after.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 2000,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 1997,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 1983,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 1983,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 1985,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 1998,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 1985,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 1997,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 1997,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 1992,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 1980,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 1986,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "empty",
+   "group": "Homes",
+   "ask": "empty homes",
+   "name": "Empty homes",
+   "format": "pctx1",
+   "about": "Homes nobody was living in. That includes places for rent or for sale, and second homes.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 6.6,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 5.1,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 12.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 10.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 7.9,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 8.9,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 11.9,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 7.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 12.6,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 7.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 3.1,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 9.6,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "hhsize",
+   "group": "Homes",
+   "ask": "how many people live in a home",
+   "name": "People per home",
+   "format": "dec2",
+   "about": "The average number of people living in one home.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 2.91,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 2.54,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 2.43,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 2.73,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 2.76,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 2.49,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 3.19,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 2.98,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 2.65,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 2.33,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 2.63,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "income",
+   "group": "Income and jobs",
+   "ask": "typical household income",
+   "name": "Household income",
+   "format": "usd",
+   "about": "Everyone in the house added together, for a year. Half of households make more, half make less.",
+   "mine": "Your household",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 93706,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Brownsville": {
+     "value": 59609,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Corpus Christi": {
+     "value": 74717,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Dallas": {
+     "value": 73383,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "El Paso": {
+     "value": 60520,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Fort Worth": {
+     "value": 85437,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Houston": {
+     "value": 69942,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Laredo": {
+     "value": 68610,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "McAllen": {
+     "value": 63904,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Midland": {
+     "value": 99802,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Odessa": {
+     "value": 88311,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "San Antonio": {
+     "value": 66521,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    }
+   }
+  },
+  {
+   "key": "jobless",
+   "group": "Income and jobs",
+   "ask": "unemployment",
+   "name": "Unemployment",
+   "format": "pctx1",
+   "about": "People who wanted a job, looked for one and didn’t have one in November 2026. It’s the first count, so it can change.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 3.4,
+     "note": "November 2025: 3.4%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT480500000000003"
+    },
+    "Brownsville": {
+     "value": 5.7,
+     "note": "November 2025: 7.4%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT481076800000003"
+    },
+    "Corpus Christi": {
+     "value": 4.3,
+     "note": "November 2025: 4.4%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT481700000000003"
+    },
+    "Dallas": {
+     "value": 4.1,
+     "note": "November 2025: 4.1%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT481900000000003"
+    },
+    "El Paso": {
+     "value": 4.0,
+     "note": "November 2025: 4.3%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT482400000000003"
+    },
+    "Fort Worth": {
+     "value": 4.0,
+     "note": "November 2025: 4.0%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT482700000000003"
+    },
+    "Houston": {
+     "value": 4.4,
+     "note": "November 2025: 4.5%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT483500000000003"
+    },
+    "Laredo": {
+     "value": 4.0,
+     "note": "November 2025: 4.3%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT484146400000003"
+    },
+    "McAllen": {
+     "value": 4.5,
+     "note": "November 2025: 4.7%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT484538400000003"
+    },
+    "Midland": {
+     "value": 3.0,
+     "note": "November 2025: 3.3%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT484807200000003"
+    },
+    "Odessa": {
+     "value": 3.3,
+     "note": "November 2025: 3.7%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT485338800000003"
+    },
+    "San Antonio": {
+     "value": 4.1,
+     "note": "November 2025: 4.0%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT486500000000003"
+    }
+   }
+  },
+  {
+   "key": "poverty",
+   "group": "Income and jobs",
+   "ask": "people living in poverty",
+   "name": "Live in poverty",
+   "format": "pctx1",
+   "about": "People whose household makes less than the federal poverty line. The line depends on how many people are in the home.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 11.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 20.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 15.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 13.9,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 18.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 13.1,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 21.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 19.5,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 19,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 12.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 15.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 17.1,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "college",
+   "group": "Income and jobs",
+   "ask": "people who finished college",
+   "name": "Finished college",
+   "format": "pctx1",
+   "about": "People 25 and older with a bachelor’s degree or higher.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 60.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 28.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 27.1,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 39.9,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 28.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 33.5,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 38,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 24.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 32,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 34.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 23.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 29.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "uninsured",
+   "group": "Income and jobs",
+   "ask": "people without health insurance",
+   "name": "No health insurance",
+   "format": "pctx1",
+   "about": "People of any age with no health insurance.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 12.4,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 26.2,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 17.8,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 22.8,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 20.6,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 18.6,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 23.7,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 27.3,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 24.1,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 14.4,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 18.3,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 17.6,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "nointernet",
+   "group": "Income and jobs",
+   "ask": "homes with no internet",
+   "name": "No internet at home",
+   "format": "pctx1",
+   "about": "Homes with no internet of any kind, including on a phone.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 1.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 4.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 3.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 5.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 5.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 5.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 6.1,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 4.5,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 2.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 6,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 4.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "commute",
+   "group": "Getting around",
+   "ask": "how long it takes to get to work",
+   "name": "Trip to work",
+   "format": "min",
+   "about": "The average trip one way. People who work from home aren’t counted.",
+   "mine": "Your trip to work, in minutes",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 23.7,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4805000"
+    },
+    "Brownsville": {
+     "value": 21.4,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4810768"
+    },
+    "Corpus Christi": {
+     "value": 21.3,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4817000"
+    },
+    "Dallas": {
+     "value": 25.7,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4819000"
+    },
+    "El Paso": {
+     "value": 23.4,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4824000"
+    },
+    "Fort Worth": {
+     "value": 27.1,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4827000"
+    },
+    "Houston": {
+     "value": 27.2,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4835000"
+    },
+    "Laredo": {
+     "value": 21.6,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4841464"
+    },
+    "McAllen": {
+     "value": 21.9,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4845384"
+    },
+    "Midland": {
+     "value": 20.1,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4848072"
+    },
+    "Odessa": {
+     "value": 22.4,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4853388"
+    },
+    "San Antonio": {
+     "value": 24.5,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4865000"
+    }
+   }
+  },
+  {
+   "key": "wfh",
+   "group": "Getting around",
+   "ask": "people who work from home",
+   "name": "Work from home",
+   "format": "pctx1",
+   "about": "Out of everyone with a job, how many work from home.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 30.7,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 8.4,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 5.3,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 15.8,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 8.9,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 14,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 13,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 5.9,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 12.1,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 6.2,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 3.4,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 13.5,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "transit",
+   "group": "Getting around",
+   "ask": "people who take the bus or train to work",
+   "name": "Take the bus or train",
+   "format": "pctx1",
+   "about": "Out of everyone with a job, how many get to work by public transit.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 2,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 0.7,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 1.2,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 2.1,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 0.9,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 0.5,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 3.2,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 0.7,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 0.6,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 0.3,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 0.2,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 2,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "nocar",
+   "group": "Getting around",
+   "ask": "homes with no car",
+   "name": "Homes with no car",
+   "format": "pctx1",
+   "about": "Homes where nobody has a car, truck or van to use.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 7.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 7.5,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 7.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 9.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 7.5,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 6.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 10.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 6.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 8.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 2.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 4.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 8.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "budget",
+   "group": "City hall",
+   "ask": "the city budget per person",
+   "name": "Budget per person",
+   "format": "usd",
+   "about": "The 2026–27 budget divided by the number of people. Some cities count more in their total than others.",
+   "mine": "",
+   "votes": "money",
+   "cities": {
+    "Austin": {
+     "value": 6583,
+     "note": "$6.6 billion in all. That includes the electric company the city owns.",
+     "source": "City budget release, Aug. 2026",
+     "url": "https://www.austintexas.gov/communications/news/austin-city-council-approves-66-billion-budget-fiscal-year-2026-2027",
+     "basis": "with electric"
+    },
+    "Brownsville": {
+     "value": 1276,
+     "note": "$246.3 million in all",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3424",
+     "basis": "all"
+    },
+    "Corpus Christi": {
+     "value": 3152,
+     "note": "$1 billion operating budget",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
+     "basis": "operating"
+    },
+    "Dallas": {
+     "value": 4257,
+     "note": "$5.66 billion in all",
+     "source": "City manager’s memo, Sept. 18, 2026",
+     "url": "https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/FY%202026-27%20Adopted%20Budget.pdf",
+     "basis": "all"
+    },
+    "El Paso": {
+     "value": 2064,
+     "note": "$1.41 billion in all",
+     "source": "Budget adoption slides, Aug. 2026",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Budget-Adoption-Final.pdf",
+     "basis": "all"
+    },
+    "Fort Worth": {
+     "value": 3243,
+     "note": "$3.33 billion operating budget",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
+     "basis": "operating"
+    },
+    "Houston": {
+     "value": 3129,
+     "note": "$7.5 billion in all",
+     "source": "City release, June 10, 2026",
+     "url": "https://www.houstontx.gov/moc/2026/pass-fy2027-budget.html",
+     "basis": "all"
+    },
+    "Laredo": {
+     "value": 3781,
+     "note": "$1.02 billion in all",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
+     "basis": "all"
+    },
+    "McAllen": {
+     "value": 4296,
+     "note": "$647 million in all",
+     "source": "City 2026–27 approved budget",
+     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf",
+     "basis": "all"
+    },
+    "Midland": {
+     "value": 3419,
+     "note": "$505 million in all",
+     "source": "City 2026–27 budget",
+     "url": "https://www.midlandtexas.gov/980/Budget",
+     "basis": "all"
+    },
+    "Odessa": {
+     "value": 3188,
+     "note": "$391 million in all",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.odessa-tx.gov/313/Finance",
+     "basis": "all"
+    },
+    "San Antonio": {
+     "value": 2842,
+     "note": "$4.4 billion in all",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
+     "basis": "all"
+    }
+   }
+  },
+  {
+   "key": "debt",
+   "group": "City hall",
+   "ask": "city debt per person",
+   "name": "City debt per person",
+   "format": "usd",
+   "about": "What the city owed on Aug. 31, 2025, that gets paid back with taxes, divided by the number of people. Debt paid back other ways, such as from water or airport fees, isn’t in it.",
+   "mine": "",
+   "votes": "money",
+   "cities": {
+    "Austin": {
+     "value": 1897,
+     "note": "$1.90 billion paid back with taxes. $7.66 billion counting all other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/137.html"
+    },
+    "Brownsville": {
+     "value": 1208,
+     "note": "$233.1 million paid back with taxes. $487.5 million counting all other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/405.html"
+    },
+    "Corpus Christi": {
+     "value": 1575,
+     "note": "$499.6 million paid back with taxes. $1.98 billion counting all other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/742.html"
+    },
+    "Dallas": {
+     "value": 1905,
+     "note": "$2.53 billion paid back with taxes. $5.72 billion counting all other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/833.html"
+    },
+    "El Paso": {
+     "value": 2063,
+     "note": "$1.41 billion paid back with taxes. $3.16 billion counting all other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/1020.html"
+    },
+    "Fort Worth": {
+     "value": 1090,
+     "note": "$1.12 billion paid back with taxes. $3.18 billion counting all other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/1199.html"
+    },
+    "Houston": {
+     "value": 1471,
+     "note": "$3.53 billion paid back with taxes. $15.36 billion counting all other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/1787.html"
+    },
+    "Laredo": {
+     "value": 1220,
+     "note": "$328.9 million paid back with taxes. $982.7 million counting all other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/2125.html"
+    },
+    "McAllen": {
+     "value": 536,
+     "note": "$80.8 million paid back with taxes. $271.1 million counting all other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/2365.html"
+    },
+    "Midland": {
+     "value": 3995,
+     "note": "$589.8 million paid back with taxes. The state lists no other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/2428.html"
+    },
+    "Odessa": {
+     "value": 1871,
+     "note": "$229.6 million paid back with taxes. The state lists no other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/2749.html"
+    },
+    "San Antonio": {
+     "value": 1883,
+     "note": "$2.92 billion paid back with taxes. $14.45 billion counting all other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/3226.html"
+    }
+   }
+  },
+  {
+   "key": "police",
+   "group": "City hall",
+   "ask": "police money per person",
+   "name": "Police money per person",
+   "format": "usd",
+   "about": "The 2026–27 police budget divided by the number of people. This is what was approved, not what gets spent.",
+   "mine": "",
+   "votes": "safety",
+   "cities": {
+    "Austin": {
+     "value": 548,
+     "note": "$549.6 million in the proposed budget",
+     "source": "City document 478126, proposed budget",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=478126",
+     "basis": "proposed"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "The city lists public safety as one total: $71.6 million",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3424",
+     "basis": "budget"
+    },
+    "Corpus Christi": {
+     "value": 302,
+     "note": "$95.8 million",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
+     "basis": "budget"
+    },
+    "Dallas": {
+     "value": 620,
+     "note": "$823.8 million, 40% of the General Fund",
+     "source": "2026–27 budget ordinance",
+     "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/26-2885A%20Ordinance.pdf",
+     "basis": "budget"
+    },
+    "El Paso": {
+     "value": null,
+     "note": "The city lists police and fire together: $371 million",
+     "source": "Budget adoption slides, Aug. 2026",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Budget-Adoption-Final.pdf",
+     "basis": "budget"
+    },
+    "Fort Worth": {
+     "value": 347,
+     "note": "$356.4 million, 31% of the General Fund",
+     "source": "2026–27 budget ordinance",
+     "url": "https://www.tarrantcountytx.gov/content/dam/main/county-clerk/CityofFortWorthFY27AdoptedBudgetOrdinance.pdf",
+     "basis": "budget"
+    },
+    "Houston": {
+     "value": 508,
+     "note": "$1.22 billion",
+     "source": "City 2026–27 budget, police",
+     "url": "https://www.houstontx.gov/budget/27budadopt/III_HPD.pdf",
+     "basis": "budget"
+    },
+    "Laredo": {
+     "value": null,
+     "note": "No police-only total found. Police and fire together: $190.9 million",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
+     "basis": "budget"
+    },
+    "McAllen": {
+     "value": 332,
+     "note": "$50 million, 28% of the General Fund",
+     "source": "City 2026–27 approved budget",
+     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf",
+     "basis": "budget"
+    },
+    "Midland": {
+     "value": 364,
+     "note": "$53.7 million, 27% of the General Fund",
+     "source": "City 2026–27 budget",
+     "url": "https://www.midlandtexas.gov/980/Budget",
+     "basis": "budget"
+    },
+    "Odessa": {
+     "value": 344,
+     "note": "$42.2 million, 27% of the General Fund",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.odessa-tx.gov/313/Finance",
+     "basis": "budget"
+    },
+    "San Antonio": {
+     "value": 437,
+     "note": "$676.5 million, 38% of the General Fund",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
+     "basis": "budget"
+    }
+   }
+  },
+  {
+   "key": "fire",
+   "group": "City hall",
+   "ask": "fire department money per person",
+   "name": "Fire money per person",
+   "format": "usd",
+   "about": "The 2026–27 fire budget divided by the number of people. This is what was approved, not what gets spent.",
+   "mine": "",
+   "votes": "safety",
+   "cities": {
+    "Austin": {
+     "value": null,
+     "note": "No dollar total found yet",
+     "source": "",
+     "url": "",
+     "basis": "proposed"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "The city lists public safety as one total: $71.6 million",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3424",
+     "basis": "budget"
+    },
+    "Corpus Christi": {
+     "value": 281,
+     "note": "$89.2 million",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
+     "basis": "budget"
+    },
+    "Dallas": {
+     "value": 354,
+     "note": "$471 million, 23% of the General Fund",
+     "source": "2026–27 budget ordinance",
+     "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/26-2885A%20Ordinance.pdf",
+     "basis": "budget"
+    },
+    "El Paso": {
+     "value": null,
+     "note": "The city lists police and fire together: $371 million",
+     "source": "Budget adoption slides, Aug. 2026",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Budget-Adoption-Final.pdf",
+     "basis": "budget"
+    },
+    "Fort Worth": {
+     "value": 272,
+     "note": "$279.4 million, 24% of the General Fund",
+     "source": "2026–27 budget ordinance",
+     "url": "https://www.tarrantcountytx.gov/content/dam/main/county-clerk/CityofFortWorthFY27AdoptedBudgetOrdinance.pdf",
+     "basis": "budget"
+    },
+    "Houston": {
+     "value": 300,
+     "note": "$719 million",
+     "source": "City 2026–27 budget, fire",
+     "url": "https://www.houstontx.gov/budget/27budadopt/III_HFD.pdf",
+     "basis": "budget"
+    },
+    "Laredo": {
+     "value": 312,
+     "note": "$84.2 million, 28% of the General Fund",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
+     "basis": "budget"
+    },
+    "McAllen": {
+     "value": 201,
+     "note": "$30.3 million, 17% of the General Fund",
+     "source": "City 2026–27 approved budget",
+     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf",
+     "basis": "budget"
+    },
+    "Midland": {
+     "value": 352,
+     "note": "$51.9 million, 26% of the General Fund",
+     "source": "City 2026–27 budget",
+     "url": "https://www.midlandtexas.gov/980/Budget",
+     "basis": "budget"
+    },
+    "Odessa": {
+     "value": 386,
+     "note": "$47.4 million, 30% of the General Fund",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.odessa-tx.gov/313/Finance",
+     "basis": "budget"
+    },
+    "San Antonio": {
+     "value": 291,
+     "note": "$451.2 million, 26% of the General Fund",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
+     "basis": "budget"
+    }
+   }
+  },
+  {
+   "key": "officers",
+   "group": "City hall",
+   "ask": "police officers per 1,000 people",
+   "name": "Officers per 1,000 people",
+   "format": "dec2",
+   "about": "Officer positions in the budget, except where the note says otherwise. Open jobs can be in this number.",
+   "mine": "",
+   "votes": "safety",
+   "cities": {
+    "Austin": {
+     "value": 1.81,
+     "note": "1,819 officer positions in the proposed budget",
+     "source": "City document 478126, proposed budget",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=478126",
+     "basis": "proposed"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "No officer count found yet",
+     "source": "",
+     "url": "",
+     "basis": "budget"
+    },
+    "Corpus Christi": {
+     "value": 1.58,
+     "note": "502 officer positions",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
+     "basis": "budget"
+    },
+    "Dallas": {
+     "value": 2.75,
+     "note": "3,651 officers, the city’s goal for the year",
+     "source": "2026–27 Budget in Brief",
+     "url": "https://dallascityhall.com/departments/budget/financialtransparency/AnnualBudget/zzz%20169443%20FY27%20Adopted%20Budget%20in%20Brief_17.5X9.pdf",
+     "basis": "goal"
+    },
+    "El Paso": {
+     "value": 1.7,
+     "note": "About 1,160 officers, August 2026",
+     "source": "City release, Aug. 4, 2026",
+     "url": "https://www.elpasotexas.gov/assets/Press-Releases/2026.08.04-NEWS-RELEASE_City-Presents-FY-2027-Budget-Proposal-Focused-on-Protecting-Essential-Services.pdf",
+     "basis": "about"
+    },
+    "Fort Worth": {
+     "value": null,
+     "note": "1,936 police jobs, but that counts officers and staff together",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
+     "basis": "budget"
+    },
+    "Houston": {
+     "value": 2.26,
+     "note": "5,425 officer positions",
+     "source": "City 2026–27 budget, police",
+     "url": "https://www.houstontx.gov/budget/27budadopt/III_HPD.pdf",
+     "basis": "budget"
+    },
+    "Laredo": {
+     "value": null,
+     "note": "No officer count found yet",
+     "source": "",
+     "url": "",
+     "basis": "budget"
+    },
+    "McAllen": {
+     "value": null,
+     "note": "No officer count found yet",
+     "source": "",
+     "url": "",
+     "basis": "budget"
+    },
+    "Midland": {
+     "value": null,
+     "note": "No officer count found yet",
+     "source": "",
+     "url": "",
+     "basis": "budget"
+    },
+    "Odessa": {
+     "value": 1.21,
+     "note": "148 officer jobs, chief to patrol",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.odessa-tx.gov/313/Finance",
+     "basis": "budget"
+    },
+    "San Antonio": {
+     "value": 1.91,
+     "note": "2,957 officer positions",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
+     "basis": "budget"
+    }
+   }
+  },
+  {
+   "key": "mayorpay",
+   "group": "City hall",
+   "ask": "what the mayor gets paid",
+   "name": "Mayor’s pay",
+   "format": "usd",
+   "about": "For a year of the job.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 134191,
+     "note": "Base pay set in Dec. 2022. Goes up when city staff get raises.",
+     "source": "Ordinance 20220817-014",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=390933",
+     "basis": "pay"
+    },
+    "Brownsville": {
+     "value": 40000,
+     "note": "$62,500 for newly elected mayors. Voters approved it Nov. 3, 2026.",
+     "source": "City charter, Article V",
+     "url": "https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH_ARTVADPR_S19INCO",
+     "basis": "pay"
+    },
+    "Corpus Christi": {
+     "value": 9000,
+     "note": "Set in the city charter",
+     "source": "City charter, Article II, Sec. 7",
+     "url": "https://library.municode.com/tx/corpus_christi/codes/code_of_ordinances?nodeId=PTICH_ARTIICICO_INGE_S15COBEEL",
+     "basis": "pay"
+    },
+    "Dallas": {
+     "value": 80000,
+     "note": "Set in the city charter",
+     "source": "Dallas City Charter, Chapter III, Sec. 4",
+     "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-50044",
+     "basis": "pay"
+    },
+    "El Paso": {
+     "value": null,
+     "note": "No city record found yet",
+     "source": "",
+     "url": "",
+     "basis": "pay"
+    },
+    "Fort Worth": {
+     "value": 60000,
+     "note": "Voters approved it May 2, 2026",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
+     "basis": "pay"
+    },
+    "Houston": {
+     "value": 236189,
+     "note": "As of June 30, 2026",
+     "source": "City financial report, 2026",
+     "url": "https://www.houstontx.gov/council/2026/acfr-fy2026.pdf",
+     "basis": "pay"
+    },
+    "Laredo": {
+     "value": null,
+     "note": "No city record found yet",
+     "source": "",
+     "url": "",
+     "basis": "pay"
+    },
+    "McAllen": {
+     "value": 600,
+     "note": "From the city charter",
+     "source": "City charter, Article 3",
+     "url": "https://www.mcallen.net/docs/default-source/city-info/citycharter.pdf?sfvrsn=6",
+     "basis": "pay"
+    },
+    "Midland": {
+     "value": 900,
+     "note": "$75 a month, 2024 candidate guide",
+     "source": "City candidate guide, 2024",
+     "url": "https://midlandtexas.gov/DocumentCenter/View/8571/Election-Information-and-Forms-for-City-of-Midland--Document",
+     "basis": "pay"
+    },
+    "Odessa": {
+     "value": 48000,
+     "note": "The most allowed: $4,000 a month. Voters approved it Nov. 3, 2026.",
+     "source": "City ballot propositions, 2026",
+     "url": "https://www.odessa-tx.gov/DocumentCenter/View/22044",
+     "basis": "most allowed",
+     "before": "Up to "
+    },
+    "San Antonio": {
+     "value": 87800,
+     "note": "October 2026 pay plan",
+     "source": "City pay plan, Oct. 2026",
+     "url": "https://www.sanantonio.gov/Portals/0/Files/EmployeeInformation/Compensation/PayPlan.pdf",
+     "basis": "pay"
+    }
+   }
+  },
+  {
+   "key": "councilpay",
+   "group": "City hall",
+   "ask": "what council gets paid",
+   "name": "Council pay",
+   "format": "usd",
+   "about": "One council member, for a year of the job.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 116688,
+     "note": "Base pay set in Dec. 2022. Goes up when city staff get raises.",
+     "source": "Ordinance 20220817-014",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=390933",
+     "basis": "pay"
+    },
+    "Brownsville": {
+     "value": 25000,
+     "note": "$50,000 for newly elected commissioners. Voters approved it Nov. 3, 2026.",
+     "source": "City charter, Article V",
+     "url": "https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH_ARTVADPR_S19INCO",
+     "basis": "pay"
+    },
+    "Corpus Christi": {
+     "value": 6000,
+     "note": "Set in the city charter",
+     "source": "City charter, Article II, Sec. 7",
+     "url": "https://library.municode.com/tx/corpus_christi/codes/code_of_ordinances?nodeId=PTICH_ARTIICICO_INGE_S15COBEEL",
+     "basis": "pay"
+    },
+    "Dallas": {
+     "value": 60000,
+     "note": "Set in the city charter",
+     "source": "Dallas City Charter, Chapter III, Sec. 4",
+     "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-50044",
+     "basis": "pay"
+    },
+    "El Paso": {
+     "value": null,
+     "note": "The charter ties it to local household income. No dollar amount found.",
+     "source": "El Paso City Charter",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/CityClerk/Others/City-Charter-amended.pdf",
+     "basis": "pay"
+    },
+    "Fort Worth": {
+     "value": 50000,
+     "note": "Voters approved it May 2, 2026",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
+     "basis": "pay"
+    },
+    "Houston": {
+     "value": 62983,
+     "note": "As of June 30, 2026",
+     "source": "City financial report, 2026",
+     "url": "https://www.houstontx.gov/council/2026/acfr-fy2026.pdf",
+     "basis": "pay"
+    },
+    "Laredo": {
+     "value": null,
+     "note": "No city record found yet",
+     "source": "",
+     "url": "",
+     "basis": "pay"
+    },
+    "McAllen": {
+     "value": null,
+     "note": "$5 a meeting, from the city charter. Two paid meetings a month at most.",
+     "source": "City charter, Article 3",
+     "url": "https://www.mcallen.net/docs/default-source/city-info/citycharter.pdf?sfvrsn=6",
+     "basis": "pay",
+     "instead": "$5 a meeting"
+    },
+    "Midland": {
+     "value": 300,
+     "note": "$25 a month, 2024 candidate guide",
+     "source": "City candidate guide, 2024",
+     "url": "https://midlandtexas.gov/DocumentCenter/View/8571/Election-Information-and-Forms-for-City-of-Midland--Document",
+     "basis": "pay"
+    },
+    "Odessa": {
+     "value": 24000,
+     "note": "The most allowed: $2,000 a month. Voters approved it Nov. 3, 2026.",
+     "source": "City ballot propositions, 2026",
+     "url": "https://www.odessa-tx.gov/DocumentCenter/View/22044",
+     "basis": "most allowed",
+     "before": "Up to "
+    },
+    "San Antonio": {
+     "value": 70200,
+     "note": "October 2026 pay plan",
+     "source": "City pay plan, Oct. 2026",
+     "url": "https://www.sanantonio.gov/Portals/0/Files/EmployeeInformation/Compensation/PayPlan.pdf",
+     "basis": "pay"
+    }
+   }
+  },
+  {
+   "key": "turnout",
+   "group": "City hall",
+   "ask": "how many voters showed up",
+   "name": "Voter turnout",
+   "format": "pct",
+   "about": "These are different elections, so read the note next to each one. A presidential year brings out more people.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 51.9,
+     "note": "November 2024, votes for mayor. President was on the same ballot. 350,164 of 674,966 voters.",
+     "source": "Austin City Clerk",
+     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=218",
+     "basis": "Austin"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "44,239 ballots, Nov. 2026 charter election. No turnout rate found.",
+     "source": "City release, Nov. 2026",
+     "url": "https://www.brownsvilletx.gov/m/newsflash/Home/Detail/3621",
+     "basis": "Brownsville"
+    },
+    "Corpus Christi": {
+     "value": 14.5,
+     "note": "2024 runoff. 28,245 of 194,628 voters.",
+     "source": "Official results, Dec. 2024",
+     "url": "https://www.corpuschristitx.gov/media/iukbpaqg/official-cumulative-results-with-certificate-12-20-2024.pdf",
+     "basis": "mayor runoff"
+    },
+    "Dallas": {
+     "value": 7.1,
+     "note": "May 2025 council election, Dallas County part. Mayor wasn’t on the ballot. 47,127 of 664,062 voters.",
+     "source": "Dallas County results, added up by precinct",
+     "url": "https://www.dallascountyvotes.org/election-results/historical/may-3-2025-joint-special-election/",
+     "basis": "Dallas"
+    },
+    "El Paso": {
+     "value": 8.3,
+     "note": "Dec. 2024 mayoral runoff. 35,246 ballots of 426,872 voters. The county’s count includes Socorro.",
+     "source": "Final canvass report, Dec. 20, 2024",
+     "url": "https://www2.elpasotexas.gov/municipal-clerk/CCElectionDocs/elections/2024-11-05/docs/UNO%20FIN%20CANV%20ELEC%20CityEP.pdf",
+     "basis": "mayor runoff"
+    },
+    "Fort Worth": {
+     "value": null,
+     "note": "39,886 votes for mayor, May 2025. No turnout rate found.",
+     "source": "City election history page",
+     "url": "https://www.fortworthtexas.gov/departments/citysecretary/elections/election-history",
+     "basis": "Fort Worth"
+    },
+    "Houston": {
+     "value": 17.0,
+     "note": "Dec. 2023 mayoral runoff, Harris County part of the city. 198,809 of 1,172,118 voters.",
+     "source": "Official city canvass, Dec. 2023",
+     "url": "https://www.houstontx.gov/citysec/elections/120923.pdf",
+     "basis": "mayor runoff"
+    },
+    "Laredo": {
+     "value": null,
+     "note": "20,061 votes for mayor, Dec. 2026 runoff. Webb County marked the count unofficial and lists no turnout.",
+     "source": "Webb County precinct results",
+     "url": "https://www.webbcountytx.gov/867/Official-Results-2026",
+     "basis": "Laredo"
+    },
+    "McAllen": {
+     "value": null,
+     "note": "No official count found yet",
+     "source": "",
+     "url": "",
+     "basis": "McAllen"
+    },
+    "Midland": {
+     "value": null,
+     "note": "13,414 votes for mayor, November 2025. No turnout rate found.",
+     "source": "Midland County official results",
+     "url": "https://results.enr.clarityelections.com/TX/Midland/124190/web.345435/#/summary",
+     "basis": "Midland"
+    },
+    "Odessa": {
+     "value": null,
+     "note": "28,985 votes for mayor, November 2024, Ector County. No turnout rate found.",
+     "source": "Ector County official results",
+     "url": "https://www.ectorcountytx.gov/DocumentCenter/View/1092/OFFICIAL-CUMULATIVE-RESULTS-PDF",
+     "basis": "Odessa"
+    },
+    "San Antonio": {
+     "value": 17.0,
+     "note": "June 2025 mayoral runoff. 143,164 of 841,653 voters.",
+     "source": "Bexar County results",
+     "url": "https://www.bexar.org/2186/Historical-Election-Results",
+     "basis": "mayor runoff"
+    }
+   }
+  },
+  {
+   "key": "district",
+   "group": "City hall",
+   "ask": "people per council district",
+   "name": "People per district",
+   "format": "num",
+   "about": "How many people share one district council member, on average.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 100263,
+     "note": "10 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Brownsville": {
+     "value": 48239,
+     "note": "6 commissioners: 4 by district, 2 citywide. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Corpus Christi": {
+     "value": 63449,
+     "note": "8 council members: 5 by district, 3 citywide. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Dallas": {
+     "value": 94964,
+     "note": "14 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "El Paso": {
+     "value": 85377,
+     "note": "8 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Fort Worth": {
+     "value": 102812,
+     "note": "10 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Houston": {
+     "value": 217938,
+     "note": "16 council members: 11 by district, 5 citywide. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Laredo": {
+     "value": 33689,
+     "note": "8 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "McAllen": {
+     "value": 25107,
+     "note": "6 commissioners, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Midland": {
+     "value": 36904,
+     "note": "6 council members: 4 by district, 2 citywide. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Odessa": {
+     "value": 24541,
+     "note": "6 council members: 5 by district, 1 citywide. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "San Antonio": {
+     "value": 154842,
+     "note": "10 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    }
+   }
+  },
+  {
+   "key": "area",
+   "group": "City hall",
+   "ask": "how big the city is",
+   "name": "Square miles",
+   "format": "num",
+   "about": "Land inside the city limits. Water isn’t counted.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 326,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4805000/"
+    },
+    "Brownsville": {
+     "value": 133,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4810768/"
+    },
+    "Corpus Christi": {
+     "value": 166,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4817000/"
+    },
+    "Dallas": {
+     "value": 340,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4819000/"
+    },
+    "El Paso": {
+     "value": 259,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4824000/"
+    },
+    "Fort Worth": {
+     "value": 352,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4827000/"
+    },
+    "Houston": {
+     "value": 641,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4835000/"
+    },
+    "Laredo": {
+     "value": 109,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4841464/"
+    },
+    "McAllen": {
+     "value": 62,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4845384/"
+    },
+    "Midland": {
+     "value": 76,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4848072/"
+    },
+    "Odessa": {
+     "value": 52,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4853388/"
+    },
+    "San Antonio": {
+     "value": 499,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4865000/"
+    }
+   }
+  },
+  {
    "key": "people",
    "group": "People",
    "ask": "how many people live there",
@@ -685,6 +2956,90 @@
    }
   },
   {
+   "key": "density",
+   "group": "People",
+   "ask": "how crowded it is",
+   "name": "People per square mile",
+   "format": "num",
+   "about": "The number of people divided by the land inside the city limits.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 3072,
+     "note": "1,002,632 people on 326 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4805000/"
+    },
+    "Brownsville": {
+     "value": 1447,
+     "note": "192,957 people on 133 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4810768/"
+    },
+    "Corpus Christi": {
+     "value": 1906,
+     "note": "317,247 people on 166 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4817000/"
+    },
+    "Dallas": {
+     "value": 3914,
+     "note": "1,329,491 people on 340 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4819000/"
+    },
+    "El Paso": {
+     "value": 2639,
+     "note": "683,012 people on 259 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4824000/"
+    },
+    "Fort Worth": {
+     "value": 2921,
+     "note": "1,028,117 people on 352 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4827000/"
+    },
+    "Houston": {
+     "value": 3741,
+     "note": "2,397,315 people on 641 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4835000/"
+    },
+    "Laredo": {
+     "value": 2471,
+     "note": "269,515 people on 109 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4841464/"
+    },
+    "McAllen": {
+     "value": 2415,
+     "note": "150,640 people on 62 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4845384/"
+    },
+    "Midland": {
+     "value": 1938,
+     "note": "147,615 people on 76 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4848072/"
+    },
+    "Odessa": {
+     "value": 2358,
+     "note": "122,707 people on 52 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4853388/"
+    },
+    "San Antonio": {
+     "value": 3103,
+     "note": "1,548,422 people on 499 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4865000/"
+    }
+   }
+  },
+  {
    "key": "age",
    "group": "People",
    "ask": "typical age",
@@ -781,170 +3136,254 @@
    }
   },
   {
-   "key": "income",
+   "key": "kids",
    "group": "People",
-   "ask": "typical household income",
-   "name": "Household income",
-   "format": "usd",
-   "about": "Everyone in the house added together, for a year. Half of households make more, half make less.",
-   "mine": "Your household",
-   "votes": "",
-   "cities": {
-    "Austin": {
-     "value": 93706,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    },
-    "Brownsville": {
-     "value": 59609,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    },
-    "Corpus Christi": {
-     "value": 74717,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    },
-    "Dallas": {
-     "value": 73383,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    },
-    "El Paso": {
-     "value": 60520,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    },
-    "Fort Worth": {
-     "value": 85437,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    },
-    "Houston": {
-     "value": 69942,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    },
-    "Laredo": {
-     "value": 68610,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    },
-    "McAllen": {
-     "value": 63904,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    },
-    "Midland": {
-     "value": 99802,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    },
-    "Odessa": {
-     "value": 88311,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    },
-    "San Antonio": {
-     "value": 66521,
-     "note": "",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
-    }
-   }
-  },
-  {
-   "key": "owners",
-   "group": "People",
-   "ask": "who owns their home",
-   "name": "Own their home",
-   "format": "pct",
-   "about": "Out of all the homes people live in, how many have the owner living there.",
+   "ask": "residents under 18",
+   "name": "Under 18",
+   "format": "pctx1",
+   "about": "Out of everyone who lives in the city.",
    "mine": "",
    "votes": "",
    "cities": {
     "Austin": {
-     "value": 40.2,
-     "note": "195,677 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 17.6,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
     },
     "Brownsville": {
-     "value": 61.9,
-     "note": "37,757 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 27.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
     },
     "Corpus Christi": {
-     "value": 61.8,
-     "note": "74,089 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 23.1,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
     },
     "Dallas": {
-     "value": 42.6,
-     "note": "231,691 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 23.5,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
     },
     "El Paso": {
-     "value": 62.3,
-     "note": "158,423 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 24.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
     },
     "Fort Worth": {
-     "value": 55.4,
-     "note": "201,349 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 25.9,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
     },
     "Houston": {
-     "value": 42.6,
-     "note": "408,587 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 24,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
     },
     "Laredo": {
-     "value": 60.5,
-     "note": "50,190 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 30.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
     "McAllen": {
-     "value": 55.4,
-     "note": "29,024 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 28.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
     },
     "Midland": {
-     "value": 62.0,
-     "note": "35,220 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 32,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
     },
     "Odessa": {
-     "value": 63.9,
-     "note": "31,488 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 26.9,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
     },
     "San Antonio": {
-     "value": 53.9,
-     "note": "307,679 homes lived in by their owner",
-     "source": "Census Bureau, 2025 survey",
-     "url": "https://data.census.gov"
+     "value": 23.2,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "seniors",
+   "group": "People",
+   "ask": "residents 65 and older",
+   "name": "65 and older",
+   "format": "pctx1",
+   "about": "Out of everyone who lives in the city.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 10.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 13.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 16.6,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 11.9,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 15.1,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 11.1,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 12.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 10.1,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 13.6,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 10.1,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 10.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 13.6,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "veterans",
+   "group": "People",
+   "ask": "residents who are veterans",
+   "name": "Veterans",
+   "format": "pctx1",
+   "about": "Out of everyone 18 and older who isn’t in the military now.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 3.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 2.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 8.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 3.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 8.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 5.5,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 3.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 1.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 2.9,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 4.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 5.5,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 8.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
     }
    }
   },
@@ -1425,765 +3864,6 @@
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov",
      "basis": "2025"
-    }
-   }
-  },
-  {
-   "key": "budget",
-   "group": "City hall",
-   "ask": "the city budget per person",
-   "name": "Budget per person",
-   "format": "usd",
-   "about": "The 2026–27 budget divided by the number of people. Some cities count more in their total than others.",
-   "mine": "",
-   "votes": "money",
-   "cities": {
-    "Austin": {
-     "value": 6583,
-     "note": "$6.6 billion in all. That includes the electric company the city owns.",
-     "source": "City budget release, Aug. 2026",
-     "url": "https://www.austintexas.gov/communications/news/austin-city-council-approves-66-billion-budget-fiscal-year-2026-2027",
-     "basis": "with electric"
-    },
-    "Brownsville": {
-     "value": 1276,
-     "note": "$246.3 million in all",
-     "source": "City budget release, Sept. 2026",
-     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3424",
-     "basis": "all"
-    },
-    "Corpus Christi": {
-     "value": 3152,
-     "note": "$1 billion operating budget",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
-     "basis": "operating"
-    },
-    "Dallas": {
-     "value": 4257,
-     "note": "$5.66 billion in all",
-     "source": "City manager’s memo, Sept. 18, 2026",
-     "url": "https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/FY%202026-27%20Adopted%20Budget.pdf",
-     "basis": "all"
-    },
-    "El Paso": {
-     "value": 2064,
-     "note": "$1.41 billion in all",
-     "source": "Budget adoption slides, Aug. 2026",
-     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Budget-Adoption-Final.pdf",
-     "basis": "all"
-    },
-    "Fort Worth": {
-     "value": 3243,
-     "note": "$3.33 billion operating budget",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
-     "basis": "operating"
-    },
-    "Houston": {
-     "value": 3129,
-     "note": "$7.5 billion in all",
-     "source": "City release, June 10, 2026",
-     "url": "https://www.houstontx.gov/moc/2026/pass-fy2027-budget.html",
-     "basis": "all"
-    },
-    "Laredo": {
-     "value": 3781,
-     "note": "$1.02 billion in all",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
-     "basis": "all"
-    },
-    "McAllen": {
-     "value": 4296,
-     "note": "$647 million in all",
-     "source": "City 2026–27 approved budget",
-     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf",
-     "basis": "all"
-    },
-    "Midland": {
-     "value": 3419,
-     "note": "$505 million in all",
-     "source": "City 2026–27 budget",
-     "url": "https://www.midlandtexas.gov/980/Budget",
-     "basis": "all"
-    },
-    "Odessa": {
-     "value": 3188,
-     "note": "$391 million in all",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.odessa-tx.gov/313/Finance",
-     "basis": "all"
-    },
-    "San Antonio": {
-     "value": 2842,
-     "note": "$4.4 billion in all",
-     "source": "City budget release, Sept. 2026",
-     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
-     "basis": "all"
-    }
-   }
-  },
-  {
-   "key": "police",
-   "group": "City hall",
-   "ask": "police money per person",
-   "name": "Police money per person",
-   "format": "usd",
-   "about": "The 2026–27 police budget divided by the number of people. This is what was approved, not what gets spent.",
-   "mine": "",
-   "votes": "safety",
-   "cities": {
-    "Austin": {
-     "value": 548,
-     "note": "$549.6 million in the proposed budget",
-     "source": "City document 478126, proposed budget",
-     "url": "https://services.austintexas.gov/edims/document.cfm?id=478126",
-     "basis": "proposed"
-    },
-    "Brownsville": {
-     "value": null,
-     "note": "The city lists public safety as one total: $71.6 million",
-     "source": "City budget release, Sept. 2026",
-     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3424",
-     "basis": "budget"
-    },
-    "Corpus Christi": {
-     "value": 302,
-     "note": "$95.8 million",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
-     "basis": "budget"
-    },
-    "Dallas": {
-     "value": 620,
-     "note": "$823.8 million, 40% of the General Fund",
-     "source": "2026–27 budget ordinance",
-     "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/26-2885A%20Ordinance.pdf",
-     "basis": "budget"
-    },
-    "El Paso": {
-     "value": null,
-     "note": "The city lists police and fire together: $371 million",
-     "source": "Budget adoption slides, Aug. 2026",
-     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Budget-Adoption-Final.pdf",
-     "basis": "budget"
-    },
-    "Fort Worth": {
-     "value": 347,
-     "note": "$356.4 million, 31% of the General Fund",
-     "source": "2026–27 budget ordinance",
-     "url": "https://www.tarrantcountytx.gov/content/dam/main/county-clerk/CityofFortWorthFY27AdoptedBudgetOrdinance.pdf",
-     "basis": "budget"
-    },
-    "Houston": {
-     "value": 508,
-     "note": "$1.22 billion",
-     "source": "City 2026–27 budget, police",
-     "url": "https://www.houstontx.gov/budget/27budadopt/III_HPD.pdf",
-     "basis": "budget"
-    },
-    "Laredo": {
-     "value": null,
-     "note": "No police-only total found. Police and fire together: $190.9 million",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
-     "basis": "budget"
-    },
-    "McAllen": {
-     "value": 332,
-     "note": "$50 million, 28% of the General Fund",
-     "source": "City 2026–27 approved budget",
-     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf",
-     "basis": "budget"
-    },
-    "Midland": {
-     "value": 364,
-     "note": "$53.7 million, 27% of the General Fund",
-     "source": "City 2026–27 budget",
-     "url": "https://www.midlandtexas.gov/980/Budget",
-     "basis": "budget"
-    },
-    "Odessa": {
-     "value": 344,
-     "note": "$42.2 million, 27% of the General Fund",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.odessa-tx.gov/313/Finance",
-     "basis": "budget"
-    },
-    "San Antonio": {
-     "value": 437,
-     "note": "$676.5 million, 38% of the General Fund",
-     "source": "City budget release, Sept. 2026",
-     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
-     "basis": "budget"
-    }
-   }
-  },
-  {
-   "key": "officers",
-   "group": "City hall",
-   "ask": "police officers per 1,000 people",
-   "name": "Officers per 1,000 people",
-   "format": "dec2",
-   "about": "Officer positions in the budget, except where the note says otherwise. Open jobs can be in this number.",
-   "mine": "",
-   "votes": "safety",
-   "cities": {
-    "Austin": {
-     "value": 1.81,
-     "note": "1,819 officer positions in the proposed budget",
-     "source": "City document 478126, proposed budget",
-     "url": "https://services.austintexas.gov/edims/document.cfm?id=478126",
-     "basis": "proposed"
-    },
-    "Brownsville": {
-     "value": null,
-     "note": "No officer count found yet",
-     "source": "",
-     "url": "",
-     "basis": "budget"
-    },
-    "Corpus Christi": {
-     "value": 1.58,
-     "note": "502 officer positions",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
-     "basis": "budget"
-    },
-    "Dallas": {
-     "value": 2.75,
-     "note": "3,651 officers, the city’s goal for the year",
-     "source": "2026–27 Budget in Brief",
-     "url": "https://dallascityhall.com/departments/budget/financialtransparency/AnnualBudget/zzz%20169443%20FY27%20Adopted%20Budget%20in%20Brief_17.5X9.pdf",
-     "basis": "goal"
-    },
-    "El Paso": {
-     "value": 1.7,
-     "note": "About 1,160 officers, August 2026",
-     "source": "City release, Aug. 4, 2026",
-     "url": "https://www.elpasotexas.gov/assets/Press-Releases/2026.08.04-NEWS-RELEASE_City-Presents-FY-2027-Budget-Proposal-Focused-on-Protecting-Essential-Services.pdf",
-     "basis": "about"
-    },
-    "Fort Worth": {
-     "value": null,
-     "note": "1,936 police jobs, but that counts officers and staff together",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
-     "basis": "budget"
-    },
-    "Houston": {
-     "value": 2.26,
-     "note": "5,425 officer positions",
-     "source": "City 2026–27 budget, police",
-     "url": "https://www.houstontx.gov/budget/27budadopt/III_HPD.pdf",
-     "basis": "budget"
-    },
-    "Laredo": {
-     "value": null,
-     "note": "No officer count found yet",
-     "source": "",
-     "url": "",
-     "basis": "budget"
-    },
-    "McAllen": {
-     "value": null,
-     "note": "No officer count found yet",
-     "source": "",
-     "url": "",
-     "basis": "budget"
-    },
-    "Midland": {
-     "value": null,
-     "note": "No officer count found yet",
-     "source": "",
-     "url": "",
-     "basis": "budget"
-    },
-    "Odessa": {
-     "value": 1.21,
-     "note": "148 officer jobs, chief to patrol",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.odessa-tx.gov/313/Finance",
-     "basis": "budget"
-    },
-    "San Antonio": {
-     "value": 1.91,
-     "note": "2,957 officer positions",
-     "source": "City budget release, Sept. 2026",
-     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
-     "basis": "budget"
-    }
-   }
-  },
-  {
-   "key": "fire",
-   "group": "City hall",
-   "ask": "fire department money per person",
-   "name": "Fire money per person",
-   "format": "usd",
-   "about": "The 2026–27 fire budget divided by the number of people. This is what was approved, not what gets spent.",
-   "mine": "",
-   "votes": "safety",
-   "cities": {
-    "Austin": {
-     "value": null,
-     "note": "No dollar total found yet",
-     "source": "",
-     "url": "",
-     "basis": "proposed"
-    },
-    "Brownsville": {
-     "value": null,
-     "note": "The city lists public safety as one total: $71.6 million",
-     "source": "City budget release, Sept. 2026",
-     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3424",
-     "basis": "budget"
-    },
-    "Corpus Christi": {
-     "value": 281,
-     "note": "$89.2 million",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
-     "basis": "budget"
-    },
-    "Dallas": {
-     "value": 354,
-     "note": "$471 million, 23% of the General Fund",
-     "source": "2026–27 budget ordinance",
-     "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/26-2885A%20Ordinance.pdf",
-     "basis": "budget"
-    },
-    "El Paso": {
-     "value": null,
-     "note": "The city lists police and fire together: $371 million",
-     "source": "Budget adoption slides, Aug. 2026",
-     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Budget-Adoption-Final.pdf",
-     "basis": "budget"
-    },
-    "Fort Worth": {
-     "value": 272,
-     "note": "$279.4 million, 24% of the General Fund",
-     "source": "2026–27 budget ordinance",
-     "url": "https://www.tarrantcountytx.gov/content/dam/main/county-clerk/CityofFortWorthFY27AdoptedBudgetOrdinance.pdf",
-     "basis": "budget"
-    },
-    "Houston": {
-     "value": 300,
-     "note": "$719 million",
-     "source": "City 2026–27 budget, fire",
-     "url": "https://www.houstontx.gov/budget/27budadopt/III_HFD.pdf",
-     "basis": "budget"
-    },
-    "Laredo": {
-     "value": 312,
-     "note": "$84.2 million, 28% of the General Fund",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
-     "basis": "budget"
-    },
-    "McAllen": {
-     "value": 201,
-     "note": "$30.3 million, 17% of the General Fund",
-     "source": "City 2026–27 approved budget",
-     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf",
-     "basis": "budget"
-    },
-    "Midland": {
-     "value": 352,
-     "note": "$51.9 million, 26% of the General Fund",
-     "source": "City 2026–27 budget",
-     "url": "https://www.midlandtexas.gov/980/Budget",
-     "basis": "budget"
-    },
-    "Odessa": {
-     "value": 386,
-     "note": "$47.4 million, 30% of the General Fund",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.odessa-tx.gov/313/Finance",
-     "basis": "budget"
-    },
-    "San Antonio": {
-     "value": 291,
-     "note": "$451.2 million, 26% of the General Fund",
-     "source": "City budget release, Sept. 2026",
-     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
-     "basis": "budget"
-    }
-   }
-  },
-  {
-   "key": "district",
-   "group": "City hall",
-   "ask": "people per council district",
-   "name": "People per district",
-   "format": "num",
-   "about": "How many people share one district council member, on average.",
-   "mine": "",
-   "votes": "",
-   "cities": {
-    "Austin": {
-     "value": 100263,
-     "note": "10 council members, one per district. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    },
-    "Brownsville": {
-     "value": 48239,
-     "note": "6 commissioners: 4 by district, 2 citywide. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    },
-    "Corpus Christi": {
-     "value": 63449,
-     "note": "8 council members: 5 by district, 3 citywide. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    },
-    "Dallas": {
-     "value": 94964,
-     "note": "14 council members, one per district. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    },
-    "El Paso": {
-     "value": 85377,
-     "note": "8 council members, one per district. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    },
-    "Fort Worth": {
-     "value": 102812,
-     "note": "10 council members, one per district. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    },
-    "Houston": {
-     "value": 217938,
-     "note": "16 council members: 11 by district, 5 citywide. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    },
-    "Laredo": {
-     "value": 33689,
-     "note": "8 council members, one per district. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    },
-    "McAllen": {
-     "value": 25107,
-     "note": "6 commissioners, one per district. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    },
-    "Midland": {
-     "value": 36904,
-     "note": "6 council members: 4 by district, 2 citywide. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    },
-    "Odessa": {
-     "value": 24541,
-     "note": "6 council members: 5 by district, 1 citywide. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    },
-    "San Antonio": {
-     "value": 154842,
-     "note": "10 council members, one per district. This is the average.",
-     "source": "Census Bureau, July 2025 estimate, divided by districts",
-     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
-    }
-   }
-  },
-  {
-   "key": "mayorpay",
-   "group": "City hall",
-   "ask": "what the mayor gets paid",
-   "name": "Mayor’s pay",
-   "format": "usd",
-   "about": "For a year of the job.",
-   "mine": "",
-   "votes": "",
-   "cities": {
-    "Austin": {
-     "value": 134191,
-     "note": "Base pay set in Dec. 2022. Goes up when city staff get raises.",
-     "source": "Ordinance 20220817-014",
-     "url": "https://services.austintexas.gov/edims/document.cfm?id=390933",
-     "basis": "pay"
-    },
-    "Brownsville": {
-     "value": 40000,
-     "note": "$62,500 for newly elected mayors. Voters approved it Nov. 3, 2026.",
-     "source": "City charter, Article V",
-     "url": "https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH_ARTVADPR_S19INCO",
-     "basis": "pay"
-    },
-    "Corpus Christi": {
-     "value": 9000,
-     "note": "Set in the city charter",
-     "source": "City charter, Article II, Sec. 7",
-     "url": "https://library.municode.com/tx/corpus_christi/codes/code_of_ordinances?nodeId=PTICH_ARTIICICO_INGE_S15COBEEL",
-     "basis": "pay"
-    },
-    "Dallas": {
-     "value": 80000,
-     "note": "Set in the city charter",
-     "source": "Dallas City Charter, Chapter III, Sec. 4",
-     "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-50044",
-     "basis": "pay"
-    },
-    "El Paso": {
-     "value": null,
-     "note": "No city record found yet",
-     "source": "",
-     "url": "",
-     "basis": "pay"
-    },
-    "Fort Worth": {
-     "value": 60000,
-     "note": "Voters approved it May 2, 2026",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
-     "basis": "pay"
-    },
-    "Houston": {
-     "value": 236189,
-     "note": "As of June 30, 2026",
-     "source": "City financial report, 2026",
-     "url": "https://www.houstontx.gov/council/2026/acfr-fy2026.pdf",
-     "basis": "pay"
-    },
-    "Laredo": {
-     "value": null,
-     "note": "No city record found yet",
-     "source": "",
-     "url": "",
-     "basis": "pay"
-    },
-    "McAllen": {
-     "value": 600,
-     "note": "From the city charter",
-     "source": "City charter, Article 3",
-     "url": "https://www.mcallen.net/docs/default-source/city-info/citycharter.pdf?sfvrsn=6",
-     "basis": "pay"
-    },
-    "Midland": {
-     "value": 900,
-     "note": "$75 a month, 2024 candidate guide",
-     "source": "City candidate guide, 2024",
-     "url": "https://midlandtexas.gov/DocumentCenter/View/8571/Election-Information-and-Forms-for-City-of-Midland--Document",
-     "basis": "pay"
-    },
-    "Odessa": {
-     "value": 48000,
-     "note": "The most allowed: $4,000 a month. Voters approved it Nov. 3, 2026.",
-     "source": "City ballot propositions, 2026",
-     "url": "https://www.odessa-tx.gov/DocumentCenter/View/22044",
-     "basis": "most allowed",
-     "before": "Up to "
-    },
-    "San Antonio": {
-     "value": 87800,
-     "note": "October 2026 pay plan",
-     "source": "City pay plan, Oct. 2026",
-     "url": "https://www.sanantonio.gov/Portals/0/Files/EmployeeInformation/Compensation/PayPlan.pdf",
-     "basis": "pay"
-    }
-   }
-  },
-  {
-   "key": "councilpay",
-   "group": "City hall",
-   "ask": "what council gets paid",
-   "name": "Council pay",
-   "format": "usd",
-   "about": "One council member, for a year of the job.",
-   "mine": "",
-   "votes": "",
-   "cities": {
-    "Austin": {
-     "value": 116688,
-     "note": "Base pay set in Dec. 2022. Goes up when city staff get raises.",
-     "source": "Ordinance 20220817-014",
-     "url": "https://services.austintexas.gov/edims/document.cfm?id=390933",
-     "basis": "pay"
-    },
-    "Brownsville": {
-     "value": 25000,
-     "note": "$50,000 for newly elected commissioners. Voters approved it Nov. 3, 2026.",
-     "source": "City charter, Article V",
-     "url": "https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH_ARTVADPR_S19INCO",
-     "basis": "pay"
-    },
-    "Corpus Christi": {
-     "value": 6000,
-     "note": "Set in the city charter",
-     "source": "City charter, Article II, Sec. 7",
-     "url": "https://library.municode.com/tx/corpus_christi/codes/code_of_ordinances?nodeId=PTICH_ARTIICICO_INGE_S15COBEEL",
-     "basis": "pay"
-    },
-    "Dallas": {
-     "value": 60000,
-     "note": "Set in the city charter",
-     "source": "Dallas City Charter, Chapter III, Sec. 4",
-     "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-50044",
-     "basis": "pay"
-    },
-    "El Paso": {
-     "value": null,
-     "note": "The charter ties it to local household income. No dollar amount found.",
-     "source": "El Paso City Charter",
-     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/CityClerk/Others/City-Charter-amended.pdf",
-     "basis": "pay"
-    },
-    "Fort Worth": {
-     "value": 50000,
-     "note": "Voters approved it May 2, 2026",
-     "source": "2026–27 adopted budget",
-     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
-     "basis": "pay"
-    },
-    "Houston": {
-     "value": 62983,
-     "note": "As of June 30, 2026",
-     "source": "City financial report, 2026",
-     "url": "https://www.houstontx.gov/council/2026/acfr-fy2026.pdf",
-     "basis": "pay"
-    },
-    "Laredo": {
-     "value": null,
-     "note": "No city record found yet",
-     "source": "",
-     "url": "",
-     "basis": "pay"
-    },
-    "McAllen": {
-     "value": null,
-     "note": "$5 a meeting, from the city charter. Two paid meetings a month at most.",
-     "source": "City charter, Article 3",
-     "url": "https://www.mcallen.net/docs/default-source/city-info/citycharter.pdf?sfvrsn=6",
-     "basis": "pay",
-     "instead": "$5 a meeting"
-    },
-    "Midland": {
-     "value": 300,
-     "note": "$25 a month, 2024 candidate guide",
-     "source": "City candidate guide, 2024",
-     "url": "https://midlandtexas.gov/DocumentCenter/View/8571/Election-Information-and-Forms-for-City-of-Midland--Document",
-     "basis": "pay"
-    },
-    "Odessa": {
-     "value": 24000,
-     "note": "The most allowed: $2,000 a month. Voters approved it Nov. 3, 2026.",
-     "source": "City ballot propositions, 2026",
-     "url": "https://www.odessa-tx.gov/DocumentCenter/View/22044",
-     "basis": "most allowed",
-     "before": "Up to "
-    },
-    "San Antonio": {
-     "value": 70200,
-     "note": "October 2026 pay plan",
-     "source": "City pay plan, Oct. 2026",
-     "url": "https://www.sanantonio.gov/Portals/0/Files/EmployeeInformation/Compensation/PayPlan.pdf",
-     "basis": "pay"
-    }
-   }
-  },
-  {
-   "key": "turnout",
-   "group": "City hall",
-   "ask": "how many voters showed up",
-   "name": "Voter turnout",
-   "format": "pct",
-   "about": "These are different elections, so read the note next to each one. A presidential year brings out more people.",
-   "mine": "",
-   "votes": "",
-   "cities": {
-    "Austin": {
-     "value": 51.9,
-     "note": "November 2024, votes for mayor. President was on the same ballot. 350,164 of 674,966 voters.",
-     "source": "Austin City Clerk",
-     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=218",
-     "basis": "Austin"
-    },
-    "Brownsville": {
-     "value": null,
-     "note": "44,239 ballots, Nov. 2026 charter election. No turnout rate found.",
-     "source": "City release, Nov. 2026",
-     "url": "https://www.brownsvilletx.gov/m/newsflash/Home/Detail/3621",
-     "basis": "Brownsville"
-    },
-    "Corpus Christi": {
-     "value": 14.5,
-     "note": "2024 runoff. 28,245 of 194,628 voters.",
-     "source": "Official results, Dec. 2024",
-     "url": "https://www.corpuschristitx.gov/media/iukbpaqg/official-cumulative-results-with-certificate-12-20-2024.pdf",
-     "basis": "mayor runoff"
-    },
-    "Dallas": {
-     "value": 7.1,
-     "note": "May 2025 council election, Dallas County part. Mayor wasn’t on the ballot. 47,127 of 664,062 voters.",
-     "source": "Dallas County results, added up by precinct",
-     "url": "https://www.dallascountyvotes.org/election-results/historical/may-3-2025-joint-special-election/",
-     "basis": "Dallas"
-    },
-    "El Paso": {
-     "value": 8.3,
-     "note": "Dec. 2024 mayoral runoff. 35,246 ballots of 426,872 voters. The county’s count includes Socorro.",
-     "source": "Final canvass report, Dec. 20, 2024",
-     "url": "https://www2.elpasotexas.gov/municipal-clerk/CCElectionDocs/elections/2024-11-05/docs/UNO%20FIN%20CANV%20ELEC%20CityEP.pdf",
-     "basis": "mayor runoff"
-    },
-    "Fort Worth": {
-     "value": null,
-     "note": "39,886 votes for mayor, May 2025. No turnout rate found.",
-     "source": "City election history page",
-     "url": "https://www.fortworthtexas.gov/departments/citysecretary/elections/election-history",
-     "basis": "Fort Worth"
-    },
-    "Houston": {
-     "value": 17.0,
-     "note": "Dec. 2023 mayoral runoff, Harris County part of the city. 198,809 of 1,172,118 voters.",
-     "source": "Official city canvass, Dec. 2023",
-     "url": "https://www.houstontx.gov/citysec/elections/120923.pdf",
-     "basis": "mayor runoff"
-    },
-    "Laredo": {
-     "value": null,
-     "note": "20,061 votes for mayor, Dec. 2026 runoff. Webb County marked the count unofficial and lists no turnout.",
-     "source": "Webb County precinct results",
-     "url": "https://www.webbcountytx.gov/867/Official-Results-2026",
-     "basis": "Laredo"
-    },
-    "McAllen": {
-     "value": null,
-     "note": "No official count found yet",
-     "source": "",
-     "url": "",
-     "basis": "McAllen"
-    },
-    "Midland": {
-     "value": null,
-     "note": "13,414 votes for mayor, November 2025. No turnout rate found.",
-     "source": "Midland County official results",
-     "url": "https://results.enr.clarityelections.com/TX/Midland/124190/web.345435/#/summary",
-     "basis": "Midland"
-    },
-    "Odessa": {
-     "value": null,
-     "note": "28,985 votes for mayor, November 2024, Ector County. No turnout rate found.",
-     "source": "Ector County official results",
-     "url": "https://www.ectorcountytx.gov/DocumentCenter/View/1092/OFFICIAL-CUMULATIVE-RESULTS-PDF",
-     "basis": "Odessa"
-    },
-    "San Antonio": {
-     "value": 17.0,
-     "note": "June 2025 mayoral runoff. 143,164 of 841,653 voters.",
-     "source": "Bexar County results",
-     "url": "https://www.bexar.org/2186/Historical-Election-Results",
-     "basis": "mayor runoff"
     }
    }
   }

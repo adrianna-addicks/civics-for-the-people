@@ -4,7 +4,7 @@ import shapes from '../data/shapes.json'
 import { byCity, slug, type City, type Vote } from './council'
 
 /** City numbers. Each one was read in a city, county, utility or Census record. When there is no record, `value` is null and the page says so. */
-export type Kind = 'Bills' | 'City hall' | 'People'
+export type Kind = 'Bills' | 'Homes' | 'Income and jobs' | 'Getting around' | 'City hall' | 'People'
 export interface Entry {
   value: number | null; note: string; source: string; url: string
   /** What the number was counted on. Two cities get a difference only when these match. */
@@ -18,7 +18,7 @@ export interface Stat { key: string; group: Kind; ask: string; name: string; for
 export const STATS = stats.stats as unknown as Stat[]
 /** The day the numbers were last checked. */
 export const CHECKED: string = stats.updated
-export const KINDS: Kind[] = ['Bills', 'City hall', 'People']
+export const KINDS: Kind[] = ['Bills', 'Homes', 'Income and jobs', 'Getting around', 'City hall', 'People']
 export const stat = (key: string) => STATS.find((s) => s.key === key)
 export const ROWS = Object.keys(STATS[0].cities) as City[]
 export const SHAPES = shapes as unknown as Record<City, { outer: string; lines: string; bounds: number[] }>
@@ -26,7 +26,7 @@ export const COLOR: Record<City, string> = { 'San Antonio': '#ffe600', Austin: '
 
 const n = (x: number, d = 0) => x.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d })
 const FORMAT: Record<string, (x: number) => string> = {
-  usd: (x) => `${x < 0 ? '-' : ''}$${n(Math.abs(x))}`, usd2: (x) => `$${n(x, x % 1 ? 2 : 0)}`, num: (x) => n(x), pct: (x) => `${n(x)}%`, pct1: (x) => `${x > 0 ? '+' : ''}${n(x, 1)}%`, dec1: (x) => n(x, 1), dec2: (x) => n(x, 2),
+  usd: (x) => `${x < 0 ? '-' : ''}$${n(Math.abs(x))}`, usd2: (x) => `$${n(x, x % 1 ? 2 : 0)}`, num: (x) => n(x), pct: (x) => `${n(x)}%`, pct1: (x) => `${x > 0 ? '+' : ''}${n(x, 1)}%`, pctx1: (x) => `${n(x, 1)}%`, year: String, min: (x) => `${n(x, 1)} min`, dec1: (x) => n(x, 1), dec2: (x) => n(x, 2),
 }
 export const money = FORMAT.usd
 export const write = (s: Stat, x: number) => FORMAT[s.format](x)
@@ -34,15 +34,17 @@ export const write = (s: Stat, x: number) => FORMAT[s.format](x)
 export const value = (s: Stat, c: City, home: number) => { const v = s.cities[c].value; return v === null ? null : s.key === 'tax' ? (v * home) / 10000 : v }
 export const show = (s: Stat, c: City, home: number) => { const v = value(s, c, home), e = s.cities[c]; return v === null ? e.instead ?? 'Not found' : `${e.before ?? ''}${write(s, v)}` }
 /** The size of a gap, in the stat's own units. */
-export const gap = (s: Stat, z: number) => `${s.format.startsWith('usd') ? '$' : ''}${n(Math.abs(z), s.format === 'usd2' || s.format === 'dec2' ? 2 : s.format.endsWith('1') ? 1 : 0)}`
+export const gap = (s: Stat, z: number) => `${s.format.startsWith('usd') ? '$' : ''}${n(Math.abs(z), s.format === 'usd2' || s.format === 'dec2' ? 2 : s.format.endsWith('1') || s.format === 'min' ? 1 : 0)}`
 
 /** The middle line on the two-city page. It gives a difference only when both cities counted the same thing. */
 export function between(s: Stat, a: City, b: City, home: number) {
   const x = value(s, a, home), y = value(s, b, home)
   if (x === null || y === null) return ''
-  if (s.cities[a].basis !== s.cities[b].basis) return s.group === 'People' ? 'From different survey years' : s.key === 'turnout' ? 'Different kinds of elections' : s.key === 'trash' ? 'Cart sizes differ' : 'Not counted the same way'
+  if (s.cities[a].basis !== s.cities[b].basis) return s.group === 'People' || s.group === 'Income and jobs' ? 'From different survey years' : s.key === 'turnout' ? 'Different kinds of elections' : s.key === 'trash' ? 'Cart sizes differ' : 'Not counted the same way'
   if (write(s, x) === write(s, y)) return 'About the same'
   const more = x > y ? a : b, g = gap(s, x - y)
+  if (s.format === 'year') return `${g} year${g === '1' ? '' : 's'} newer in ${more}`
+  if (s.format === 'min') return `${g} minutes longer in ${more}`
   return s.key === 'age' ? `${g} years older in ${more}` : s.format.startsWith('pct') ? `${g} point${g === '1' ? '' : 's'} higher in ${more}` : `${g} more in ${more}`
 }
 

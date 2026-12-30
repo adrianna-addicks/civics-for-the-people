@@ -16,7 +16,7 @@ export default function Two() {
   /** Picking the city that is already on the other side swaps the two. */
   const pick = (side: 0 | 1, c: City) => { const next: [City, City] = side ? [c === a ? b : a, c] : [c, c === b ? a : b]; setPair(next); setAddress(twoPath(...next).split('#')[1]) }
   /** Bars use one scale per line: the biggest number among all the cities. */
-  const width = (s: Stat, c: City) => { const v = value(s, c, home) ?? 0, top = Math.max(...ROWS.map((r) => value(s, r, s.key === 'tax' ? 500000 : home) ?? 0)); return v > 0 ? Math.max(1, (v / top) * 100) : 0 }
+  const width = (s: Stat, c: City) => { if (s.format === 'year') return 0; const v = value(s, c, home) ?? 0, top = Math.max(...ROWS.map((r) => value(s, r, s.key === 'tax' ? 500000 : home) ?? 0)); return v > 0 ? Math.max(1, (v / top) * 100) : 0 }
   const options = ROWS.map((c) => <option key={c}>{c}</option>)
 
   const side = (s: Stat, c: City, k: string) => { const w = width(s, c); return <span className={`side ${k}`}><b>{show(s, c, home)}</b><span className="xc-bar">{w > 0 && <i style={{ width: `${w}%` }} />}</span></span> }
