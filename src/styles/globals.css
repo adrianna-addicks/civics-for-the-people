@@ -1401,6 +1401,6 @@ main .cities button { font-size: clamp(28px, 3.9vw, 50px); }
 .home .all-cities { margin-top: 0; padding-top: 72px; }
 .all-cities .pick-city { margin-top: 30px; }
 @media (min-width: 761px) and (max-width: 1199px) { .cover-top .masthead-in { flex-direction: column; gap: 14px; padding-top: 20px; } }
-@media (min-width: 1200px) { .cover-top .masthead-in { flex-flow: row nowrap; align-items: center; justify-content: space-between; gap: 28px; padding-top: 24px; } .cover-top .wordmark { flex: none; } .cover-top .wordmark { font-size: 50px; } .cover-top nav { flex-wrap: nowrap; margin: 0; } .cover-top nav a { padding: 11px 10px 14px; font-size: 17px; } }
+@media (min-width: 1200px) { .cover-top .masthead-in { flex-flow: row nowrap; align-items: center; justify-content: space-between; gap: 28px; padding-top: 24px; } .cover-top .wordmark { flex: none; } .cover-top .wordmark { font-size: 44px; } .cover-top .wordmark .scrawl { font-size: 21px; vertical-align: 7px; } .cover-top nav { flex-wrap: nowrap; margin: 0; } .cover-top nav a { padding: 11px 8px 14px; font-size: 15.5px; } }
 @media (max-width: 350px) { .went dl { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 1000px) { .front-in { grid-template-columns: minmax(0, 1fr); } .signs { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 12px 16px; font-size: 40px; } .signs .abstained, .signs .recused { font-size: 34px; } }

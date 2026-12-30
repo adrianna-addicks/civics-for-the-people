@@ -49,22 +49,24 @@ export function PhoneTabs() {
   return <nav className="phone-tabs" aria-label="Main">{tabs.map(([href, name, on]) => <Link key={name} href={href} aria-current={on ? 'page' : undefined}>{name}</Link>)}</nav>
 }
 
-export function PhoneHome({ surprise }: { surprise: (city: City | null) => void }) {
-  const { city, member, setCity } = usePlace(), me = official(member)
-  const choose = (c: City) => { setCity(c); window.scrollTo(0, 0) }
+/** The front page always opens with the same cover as the computer version, whether or not a city is saved. `front` is off on a city's own page. */
+export function PhoneHome({ surprise, front }: { surprise: (city: City | null) => void; front?: boolean }) {
+  const { city, member } = usePlace(), me = official(member)
+  const Heading = front ? 'h2' : 'h1'
   return (
     <>
-      <div className="ask">
+      {front && <div className="ask">
         <p className="wordmark"><span>Civics</span> <span className="scrawl">for the People</span></p>
         <p className="line">Oh, you just stumbled in?</p>
         <h1>Your city council voted. You should be informed.</h1>
         <FindMember phone />
         <Signs />
-      </div>
+        <p className="counted"><b>{data.votes.length} council votes from {CITIES.length} Texas cities.</b> This is a sample, not the whole picture. The goal is to keep going back for past votes and show them in maps and charts, so you have another way to get informed.</p>
+      </div>}
       <div className={`known ${city ? cityClass(city) : ''}`}>
-        <h1>Look something up</h1>
+        <Heading>Look something up</Heading>
         <ul className="doors">
-          <li className="own"><Link href={me ? `/members/${slug(me.id)}` : '/districts'}><span>{me ? fullName(me) : 'Find my council member'}<small>{me ? `Your council member, ${me.seat}` : 'Pick your district'}</small></span></Link></li>
+          {(me || !front) && <li className="own"><Link href={me ? `/members/${slug(me.id)}` : '/districts'}><span>{me ? fullName(me) : 'Find my council member'}<small>{me ? `Your council member, ${me.seat}` : 'Pick your district'}</small></span></Link></li>}
           {me && city && membersOf(city).some(isAtLarge) && <li><Link href="/districts"><span>Who else represents you<small>The mayor and {membersOf(city).filter(isAtLarge).length} members elected by the whole city</small></span></Link></li>}
           <li className="sky"><Link href="/decisions"><span>Look up a vote<small>Search, or pick a subject</small></span></Link></li>
           <li><Link href="/who-voted"><span>Who voted how<small>Every person and every vote on one page</small></span></Link></li>
@@ -72,8 +74,17 @@ export function PhoneHome({ surprise }: { surprise: (city: City | null) => void 
           <li><Link href={powerPath(city)}><span>Who runs the city<small>What the mayor and council do</small></span></Link></li>
         </ul>
         <button className="surprise" onClick={() => surprise(city)}>Show a random vote</button>
-        {city && <ReadThrough city={city} />}
-        <p className="tell aim">This is a sample, not the whole picture. The goal is to keep going back for past votes and show them in maps and charts, so you have another way to get informed.</p>
+        {front && <>
+          <h2>See more</h2>
+          <ul className="doors">
+            <li><a href="#cities"><span>Pick a city to see everything<small>Map and all {CITIES.length} cities</small></span></a></li>
+            <li><a href="#mayors"><span>When it didn’t go the mayor’s way<small>Votes that came out the other way</small></span></a></li>
+            <li><a href="#pairs"><span>Related votes<small>Two votes on the same subject, side by side</small></span></a></li>
+            <li><Link href="/quiz"><span>Take the quiz<small>Vote on five real items yourself</small></span></Link></li>
+          </ul>
+        </>}
+        {city && <ReadThrough city={city} name={front} />}
+        {!front && <p className="tell aim">This is a sample, not the whole picture. The goal is to keep going back for past votes and show them in maps and charts, so you have another way to get informed.</p>}
       </div>
     </>
   )

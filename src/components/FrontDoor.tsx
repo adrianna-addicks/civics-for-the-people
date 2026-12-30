@@ -25,7 +25,7 @@ export function FindMember({ phone, children }: { phone?: boolean; children?: Re
       <h2 id={phone ? 'find-phone' : 'find'}>Find your council member</h2>
       <p>Your council member works for you. Start with where you live.</p>
       {phone
-        ? <label className={cityClass(now)}><span>Your city</span><select value={now} onChange={(e) => setPicked(e.target.value as City)}>{CITIES.map((c) => <option key={c}>{c}</option>)}</select></label>
+        ? <label className={cityClass(now)}><span>Your city</span><select value={now} onChange={(e) => { setPicked(e.target.value as City); setCity(e.target.value as City) }}>{CITIES.map((c) => <option key={c}>{c}</option>)}</select></label>
         : <div className="chips" role="group" aria-label="Your city">{CITIES.map((c) => <button key={c} className={cityClass(c)} aria-pressed={c === now} onClick={() => setPicked(c)}>{c}</button>)}</div>}
       <div className="finder-go"><button className="find" onClick={go}>Find my council member</button>{children}</div>
     </section>

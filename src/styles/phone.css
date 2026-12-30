@@ -31,7 +31,7 @@
   .phone-bar select { min-height: 48px; padding: 4px 12px 6px; font: italic 900 19px/1 var(--display); color: var(--ink); background: var(--city, #fff); border: 3px solid #fff; border-radius: 0; }
   .phone-bar button { min-height: 48px; padding: 4px 11px 6px; font: italic 900 17px/1 var(--display); color: #fff; background: var(--ink); border: 0; }
   .phone-bar button[aria-pressed='true'] { color: var(--ink); background: var(--city); }
-  html:not([data-city]) .phone-bar.at-home, html:not([data-city]) .phone .known, html[data-city] .phone .ask { display: none; }
+  .phone-bar.at-home { display: none; }
   html[data-city] main > .switch, html[data-city] main > header > .cities, html[data-city] .parts.two { display: none; }
 
   .phone-tabs { position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(4, 1fr); padding-bottom: env(safe-area-inset-bottom); background: var(--ink); border-top: 4px solid #fff; }
@@ -46,7 +46,7 @@
   .phone-next a { display: block; padding: 18px 16px 20px; font: italic 900 23px/1.1 var(--display); color: var(--ink); text-decoration: none; background: var(--yellow); border: 5px solid var(--ink); }
 
   .home + footer { margin-top: 0; }
-  .ask { margin: -24px -18px -44px; padding: 40px 18px 60px; min-height: calc(100svh - 72px); background: var(--sky) radial-gradient(rgb(21 18 28 / 0.17) 22%, transparent 24%); background-size: auto, 11px 11px; background: radial-gradient(rgb(21 18 28 / 0.17) 22%, transparent 24%) 0 0 / 11px 11px, var(--sky); }
+  .ask { margin: -24px -18px 0; padding: 40px 18px 60px; background: var(--sky) radial-gradient(rgb(21 18 28 / 0.17) 22%, transparent 24%); background-size: auto, 11px 11px; background: radial-gradient(rgb(21 18 28 / 0.17) 22%, transparent 24%) 0 0 / 11px 11px, var(--sky); }
   .ask .wordmark { position: relative; margin: 0; padding-bottom: 26px; font: italic 900 min(26vw, 120px)/0.8 var(--display); letter-spacing: -0.04em; text-transform: uppercase; color: var(--ink); }
   .ask .scrawl { position: absolute; right: 0; bottom: 0; padding: 7px 12px 9px; color: var(--ink); font: 400 min(6.4vw, 30px)/1 var(--marker); letter-spacing: 0; text-transform: none; background: var(--pink); transform: rotate(-3deg); }
   .ask .what-is { margin: 0 0 20px; font-size: 20px; font-weight: 800; line-height: 1.3; }
@@ -116,4 +116,11 @@ a.report-email { color: var(--ink); }
   .signs, .ask .signs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 13px; margin-top: 30px; font-size: min(7.2vw, 28px); }
   .signs .abstained, .signs .recused { font-size: 1em; } .signs .say { padding: 2px 9px 5px; border-width: 3px; }
   .front h1 { font-size: 38px; } .front .finder { box-shadow: 7px 7px 0 var(--ink); margin-right: 7px; padding: 18px; }
+}
+
+/* The front page on a phone: the cover, then the menu. */
+@media (max-width: 760px) {
+  .home + footer { margin-top: 0; }
+  .ask .counted { margin-top: 30px; font-size: 18px; line-height: 1.45; } .ask .counted b { font-weight: 800; }
+  .ask + .known h2 { margin-top: 34px; font-size: 34px; text-transform: uppercase; }
 }
