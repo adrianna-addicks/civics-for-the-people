@@ -1,0 +1,2191 @@
+{
+ "updated": "2026-12-29",
+ "topics": {
+  "homes": [
+   "Housing",
+   "Land use",
+   "Development",
+   "Homelessness",
+   "Short-term rentals"
+  ],
+  "money": [
+   "Budget",
+   "City contracts",
+   "Business deals",
+   "Lawsuits and payouts"
+  ],
+  "water": [
+   "Water supply",
+   "Water rates",
+   "Desalination",
+   "Gas and electric",
+   "Oil and gas",
+   "Data centers"
+  ],
+  "safety": [
+   "Public safety",
+   "911 dispatch",
+   "Immigration"
+  ],
+  "streets": [
+   "Streets",
+   "Streets and fees",
+   "I-35 caps",
+   "Bridges and border",
+   "Deck plaza"
+  ],
+  "buildings": [
+   "Arena",
+   "Convention center",
+   "City Hall"
+  ],
+  "life": [
+   "Parks and animals",
+   "Health and services",
+   "Business rules"
+  ],
+  "council": [
+   "Council rules",
+   "Board seats",
+   "Mayor’s removal hearing",
+   null
+  ]
+ },
+ "stats": [
+  {
+   "key": "tax",
+   "group": "Bills",
+   "ask": "city property tax on a home",
+   "name": "Property tax",
+   "format": "usd",
+   "about": "What the city part of your tax bill comes to in a year. School and county taxes are separate and usually cost more.",
+   "mine": "",
+   "votes": "money",
+   "cities": {
+    "Austin": {
+     "value": 57.9948,
+     "note": "57.9948¢ per $100. Last year: 52.4017¢.",
+     "source": "City tax rate page",
+     "url": "https://www.austintexas.gov/budget-excellence/tax-rates"
+    },
+    "Brownsville": {
+     "value": 60.3504,
+     "note": "60.3504¢ per $100. Same rate as last year.",
+     "source": "City release, 2026",
+     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3425"
+    },
+    "Corpus Christi": {
+     "value": 59.9774,
+     "note": "59.9774¢ per $100. Same rate as last year.",
+     "source": "2026–27 adopted budget, page 3",
+     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf"
+    },
+    "Dallas": {
+     "value": 69.78,
+     "note": "69.78¢ per $100. Last year: 69.88¢.",
+     "source": "City manager’s memo, Sept. 18, 2026",
+     "url": "https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/FY%202026-27%20Adopted%20Budget.pdf"
+    },
+    "El Paso": {
+     "value": 79.8,
+     "note": "79.8¢ per $100. Last year: 75.9649¢.",
+     "source": "City release, Aug. 18, 2026",
+     "url": "https://www.elpasotexas.gov/assets/Press-Releases/2026.08.18-NEWS-RELEASE_City-Council-Adopts-FY-2027-Budget.pdf"
+    },
+    "Fort Worth": {
+     "value": 70.565,
+     "note": "70.565¢ per $100. Last year: 67¢.",
+     "source": "City tax rate page, 2026",
+     "url": "https://www.fortworthtexas.gov/fy27-budget"
+    },
+    "Houston": {
+     "value": 51.919,
+     "note": "51.919¢ per $100. Same rate as last year.",
+     "source": "Ordinance 2026-0884",
+     "url": "https://www.houstontx.gov/citysec/agenda/2026/20261013.pdf"
+    },
+    "Laredo": {
+     "value": 50.608,
+     "note": "50.608¢ per $100. Last year: 50.609¢.",
+     "source": "Notice of Adopted 2026 Tax Rate",
+     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/24575/639256763608370000"
+    },
+    "McAllen": {
+     "value": 44.8989,
+     "note": "44.8989¢ per $100.",
+     "source": "City 2026–27 approved budget",
+     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf"
+    },
+    "Midland": {
+     "value": 38.3092,
+     "note": "38.3092¢ per $100. Last year: 34.7999¢.",
+     "source": "City 2026–27 budget",
+     "url": "https://www.midlandtexas.gov/980/Budget"
+    },
+    "Odessa": {
+     "value": 47.1578,
+     "note": "47.1578¢ per $100. Last year: 47.07¢. The city’s budget book lists the rate as proposed.",
+     "source": "Odessa American on the final vote, Sept. 2026",
+     "url": "https://www.yahoo.com/news/us/articles/exempt-water-sewer-fee-hike-000100694.html"
+    },
+    "San Antonio": {
+     "value": 56.288,
+     "note": "56.288¢ per $100. Last year: 54.159¢.",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget"
+    }
+   }
+  },
+  {
+   "key": "rent",
+   "group": "Bills",
+   "ask": "typical rent",
+   "name": "Typical rent",
+   "format": "usd",
+   "about": "Half of renters pay more than this each month, half pay less. Utilities are included.",
+   "mine": "Your rent",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 1740,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Brownsville": {
+     "value": 1059,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Corpus Christi": {
+     "value": 1380,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Dallas": {
+     "value": 1623,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "El Paso": {
+     "value": 1139,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Fort Worth": {
+     "value": 1726,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Houston": {
+     "value": 1469,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Laredo": {
+     "value": 1150,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "McAllen": {
+     "value": 1194,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Midland": {
+     "value": 1700,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Odessa": {
+     "value": 1558,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "San Antonio": {
+     "value": 1356,
+     "note": "Utilities included",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    }
+   }
+  },
+  {
+   "key": "water",
+   "group": "Bills",
+   "ask": "water and sewer bills",
+   "name": "Water and sewer",
+   "format": "usd2",
+   "about": "One month at a house. Cities measure this differently, so read the note next to each one.",
+   "mine": "Your last bill",
+   "votes": "water",
+   "cities": {
+    "Austin": {
+     "value": 107.67,
+     "note": "Typical home, says the city. Up $7.76.",
+     "source": "Taxpayer Impact Statement",
+     "url": "https://austin.widen.net/view/pdf/mhy7dxxvyr",
+     "basis": "Austin"
+    },
+    "Brownsville": {
+     "value": 65.03,
+     "note": "5,000 gallons. Added up from posted rates.",
+     "source": "Brownsville Public Utilities Board",
+     "url": "https://www.bpub.com/rates/water-wastewater-rates",
+     "basis": "5k"
+    },
+    "Corpus Christi": {
+     "value": 109.94,
+     "note": "6,000 gallons of water, 5,000 of sewer. Starts January 2027, up $4.35.",
+     "source": "City 2027 rate sheets",
+     "url": "https://www.corpuschristitx.gov/department-directory/corpus-christi-water/utility-accounts/utility-rates-and-fees/",
+     "basis": "Corpus Christi"
+    },
+    "Dallas": {
+     "value": 79.01,
+     "note": "Average home, says the city",
+     "source": "2026–27 Budget in Brief",
+     "url": "https://dallascityhall.com/departments/budget/financialtransparency/AnnualBudget/zzz%20169443%20FY27%20Adopted%20Budget%20in%20Brief_17.5X9.pdf",
+     "basis": "Dallas"
+    },
+    "El Paso": {
+     "value": 84.65,
+     "note": "Typical home, says El Paso Water. Up $9.99 in 2026.",
+     "source": "El Paso Water 2026–27 budget slides, page 35",
+     "url": "https://www.epwater.org/ep-water/uploads/psb-budget-workshop-fy-26-27_ws.pdf",
+     "basis": "El Paso"
+    },
+    "Fort Worth": {
+     "value": 71.93,
+     "note": "Average home, says the city. The 2027 plan is $73.25.",
+     "source": "City rate report, Aug. 2026",
+     "url": "https://www.fortworthtexas.gov/files/assets/public/v/3/water/documents/rates/2026-rate-report.pdf",
+     "basis": "Fort Worth"
+    },
+    "Houston": {
+     "value": 124.5,
+     "note": "5,000 gallons. Rates since April 2026.",
+     "source": "City rate sheet, 2026",
+     "url": "https://www.houstonsecured.org/docs/2026%20APRIL%20WATER%20RATES%20.pdf",
+     "basis": "5k"
+    },
+    "Laredo": {
+     "value": 55.61,
+     "note": "5,000 gallons. Added up from city code rates, October 2026.",
+     "source": "City code, Sec. 31-92 and 31-138",
+     "url": "https://library.municode.com/tx/laredo/codes/code_of_ordinances?nodeId=PTIICOOR_CH31UT_ARTIISESEDI_DIV5RACH_S31-92RACH",
+     "basis": "5k"
+    },
+    "McAllen": {
+     "value": 55.5,
+     "note": "5,000 gallons. Added up from posted rates.",
+     "source": "McAllen Public Utility",
+     "url": "https://www.mcallenpublicutility.com/residential-commercial/rates-and-fees.html",
+     "basis": "5k"
+    },
+    "Midland": {
+     "value": 71.71,
+     "note": "5,000 gallons. Added up from posted rates.",
+     "source": "City rate page",
+     "url": "https://www.midlandtexas.gov/1447/Current-Water-and-Sewer-Rates",
+     "basis": "5k"
+    },
+    "Odessa": {
+     "value": null,
+     "note": "No city rate found yet",
+     "source": "",
+     "url": "",
+     "basis": "Odessa"
+    },
+    "San Antonio": {
+     "value": null,
+     "note": "Full bill not found. It goes up $3.91 a month in January 2027.",
+     "source": "SAWS release",
+     "url": "https://www.saws.org/city-council-approves-saws-rates/",
+     "basis": "San Antonio"
+    }
+   }
+  },
+  {
+   "key": "electric",
+   "group": "Bills",
+   "ask": "electric bills",
+   "name": "Electric bill",
+   "format": "usd2",
+   "about": "One month at a house. In most Texas cities you pick the company and council has no say in the price.",
+   "mine": "Your last bill",
+   "votes": "water",
+   "cities": {
+    "Austin": {
+     "value": 120.73,
+     "note": "860 kWh from Austin Energy, owned by the city. Up $3.66.",
+     "source": "Taxpayer Impact Statement",
+     "url": "https://austin.widen.net/view/pdf/mhy7dxxvyr",
+     "basis": "Austin"
+    },
+    "Brownsville": {
+     "value": 112.09,
+     "note": "1,000 kWh from the Brownsville Public Utilities Board, owned by the city",
+     "source": "Brownsville Public Utilities Board",
+     "url": "https://www.bpub.com/rates/rate-comparisons",
+     "basis": "1000"
+    },
+    "Corpus Christi": {
+     "value": null,
+     "note": "You pick a private company. City council doesn’t set the price.",
+     "source": "",
+     "url": "",
+     "basis": "Corpus Christi",
+     "instead": "You choose"
+    },
+    "Dallas": {
+     "value": null,
+     "note": "You pick a private company. City council doesn’t set the price.",
+     "source": "",
+     "url": "",
+     "basis": "Dallas",
+     "instead": "You choose"
+    },
+    "El Paso": {
+     "value": null,
+     "note": "El Paso Electric is a private company. No average bill found yet.",
+     "source": "",
+     "url": "",
+     "basis": "El Paso"
+    },
+    "Fort Worth": {
+     "value": null,
+     "note": "You pick a private company. City council doesn’t set the price.",
+     "source": "",
+     "url": "",
+     "basis": "Fort Worth",
+     "instead": "You choose"
+    },
+    "Houston": {
+     "value": null,
+     "note": "You pick a private company. City council doesn’t set the price.",
+     "source": "",
+     "url": "",
+     "basis": "Houston",
+     "instead": "You choose"
+    },
+    "Laredo": {
+     "value": null,
+     "note": "You pick a private company. City council doesn’t set the price.",
+     "source": "",
+     "url": "",
+     "basis": "Laredo",
+     "instead": "You choose"
+    },
+    "McAllen": {
+     "value": null,
+     "note": "You pick a private company. City council doesn’t set the price.",
+     "source": "",
+     "url": "",
+     "basis": "McAllen",
+     "instead": "You choose"
+    },
+    "Midland": {
+     "value": null,
+     "note": "You pick a private company. City council doesn’t set the price.",
+     "source": "",
+     "url": "",
+     "basis": "Midland",
+     "instead": "You choose"
+    },
+    "Odessa": {
+     "value": null,
+     "note": "You pick a private company. City council doesn’t set the price.",
+     "source": "",
+     "url": "",
+     "basis": "Odessa",
+     "instead": "You choose"
+    },
+    "San Antonio": {
+     "value": 131,
+     "note": "1,000 kWh at 13.1¢, the 2026 average. CPS Energy is owned by the city.",
+     "source": "CPS Energy",
+     "url": "https://www.cpsenergy.com/en/about-us/who-we-are/financial-information/fuel-charges.html",
+     "basis": "1000"
+    }
+   }
+  },
+  {
+   "key": "trash",
+   "group": "Bills",
+   "ask": "trash bills",
+   "name": "Trash bill",
+   "format": "usd2",
+   "about": "One month at a house. Cart sizes differ from city to city.",
+   "mine": "Your trash bill",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 38,
+     "note": "64-gallon cart. Up $1.70.",
+     "source": "Taxpayer Impact Statement",
+     "url": "https://austin.widen.net/view/pdf/mhy7dxxvyr",
+     "basis": "Austin"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "No city rate found yet",
+     "source": "",
+     "url": "",
+     "basis": "Brownsville"
+    },
+    "Corpus Christi": {
+     "value": 27.85,
+     "note": "One home, sales tax included",
+     "source": "City rate sheet",
+     "url": "https://www.corpuschristitx.gov/media/1wrddtyg/solid-waste-service-rates-fy2023.pdf",
+     "basis": "Corpus Christi"
+    },
+    "Dallas": {
+     "value": 40.09,
+     "note": "Average home, says the city",
+     "source": "2026–27 Budget in Brief",
+     "url": "https://dallascityhall.com/departments/budget/financialtransparency/AnnualBudget/zzz%20169443%20FY27%20Adopted%20Budget%20in%20Brief_17.5X9.pdf",
+     "basis": "Dallas"
+    },
+    "El Paso": {
+     "value": 22,
+     "note": "Was $21.50. From the preliminary fee list.",
+     "source": "City preliminary budget book",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Preliminary-Budget-Book.pdf",
+     "basis": "El Paso"
+    },
+    "Fort Worth": {
+     "value": 23.4,
+     "note": "64-gallon cart. Small $16.50, large $30.90. Tax added.",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
+     "basis": "Fort Worth"
+    },
+    "Houston": {
+     "value": 5,
+     "note": "A city fee that started July 1, 2026",
+     "source": "City trash fee page",
+     "url": "https://www.houstontx.gov/solidwaste/admnfee-faq08",
+     "basis": "Houston"
+    },
+    "Laredo": {
+     "value": 23,
+     "note": "One cart. A second is $11.",
+     "source": "City trash page",
+     "url": "https://www.cityoflaredo.com/departments/environmental-solid-waste-services/solid-waste-services/services/garbage-collection",
+     "basis": "Laredo"
+    },
+    "McAllen": {
+     "value": 15.5,
+     "note": "One bin",
+     "source": "City code",
+     "url": "https://ecode360.com/43406745",
+     "basis": "McAllen"
+    },
+    "Midland": {
+     "value": 24,
+     "note": "Lowest home rate, two pickups a week. February 2026.",
+     "source": "City fee schedule",
+     "url": "https://www.midlandtexas.gov/1113/Fee-Schedule",
+     "basis": "Midland"
+    },
+    "Odessa": {
+     "value": null,
+     "note": "No city rate found yet",
+     "source": "",
+     "url": "",
+     "basis": "Odessa"
+    },
+    "San Antonio": {
+     "value": 21.01,
+     "note": "Medium cart, trash fee only. City environmental fees add $5.50, for $26.51. Small cart $15.51, large $31.50.",
+     "source": "City rates page",
+     "url": "https://www.sa.gov/Directory/Departments/SWMD/Curbside-Service/Rates-Fees",
+     "basis": "San Antonio"
+    }
+   }
+  },
+  {
+   "key": "people",
+   "group": "People",
+   "ask": "how many people live there",
+   "name": "People",
+   "format": "num",
+   "about": "People inside the city limits on July 1, 2025.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 1002632,
+     "note": "958,151 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Brownsville": {
+     "value": 192957,
+     "note": "186,331 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Corpus Christi": {
+     "value": 317247,
+     "note": "318,090 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Dallas": {
+     "value": 1329491,
+     "note": "1,304,341 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "El Paso": {
+     "value": 683012,
+     "note": "678,932 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Fort Worth": {
+     "value": 1028117,
+     "note": "918,892 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Houston": {
+     "value": 2397315,
+     "note": "2,299,649 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Laredo": {
+     "value": 269515,
+     "note": "255,212 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "McAllen": {
+     "value": 150640,
+     "note": "142,188 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Midland": {
+     "value": 147615,
+     "note": "132,866 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Odessa": {
+     "value": 122707,
+     "note": "114,444 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "San Antonio": {
+     "value": 1548422,
+     "note": "1,433,348 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    }
+   }
+  },
+  {
+   "key": "growth",
+   "group": "People",
+   "ask": "how much it grew",
+   "name": "Growth since 2020",
+   "format": "pct1",
+   "about": "Change in the number of people from April 2020 to July 2025.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 4.6,
+     "note": "44,481 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Brownsville": {
+     "value": 3.6,
+     "note": "6,626 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Corpus Christi": {
+     "value": -0.3,
+     "note": "843 fewer people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Dallas": {
+     "value": 1.9,
+     "note": "25,150 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "El Paso": {
+     "value": 0.6,
+     "note": "4,080 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Fort Worth": {
+     "value": 11.9,
+     "note": "109,225 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Houston": {
+     "value": 4.2,
+     "note": "97,666 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Laredo": {
+     "value": 5.6,
+     "note": "14,303 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "McAllen": {
+     "value": 5.9,
+     "note": "8,452 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Midland": {
+     "value": 11.1,
+     "note": "14,749 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Odessa": {
+     "value": 7.2,
+     "note": "8,263 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "San Antonio": {
+     "value": 8.0,
+     "note": "115,074 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    }
+   }
+  },
+  {
+   "key": "age",
+   "group": "People",
+   "ask": "typical age",
+   "name": "Typical age",
+   "format": "dec1",
+   "about": "Half the people are older than this, half are younger.",
+   "mine": "Your age",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 33.6,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Brownsville": {
+     "value": 32.6,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Corpus Christi": {
+     "value": 37.7,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Dallas": {
+     "value": 33.5,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "El Paso": {
+     "value": 36.6,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Fort Worth": {
+     "value": 33.7,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Houston": {
+     "value": 34.0,
+     "note": "2024 survey",
+     "source": "Census Bureau, 2024 survey",
+     "url": "https://data.census.gov",
+     "basis": "older"
+    },
+    "Laredo": {
+     "value": 32.2,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "McAllen": {
+     "value": 33.9,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Midland": {
+     "value": 32.4,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Odessa": {
+     "value": 32.1,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "San Antonio": {
+     "value": 35.5,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    }
+   }
+  },
+  {
+   "key": "income",
+   "group": "People",
+   "ask": "typical household income",
+   "name": "Household income",
+   "format": "usd",
+   "about": "Everyone in the house added together, for a year. Half of households make more, half make less.",
+   "mine": "Your household",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 93706,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Brownsville": {
+     "value": 59609,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Corpus Christi": {
+     "value": 74717,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Dallas": {
+     "value": 73383,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "El Paso": {
+     "value": 60520,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Fort Worth": {
+     "value": 85437,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Houston": {
+     "value": 69942,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Laredo": {
+     "value": 68610,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "McAllen": {
+     "value": 63904,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Midland": {
+     "value": 99802,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Odessa": {
+     "value": 88311,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "San Antonio": {
+     "value": 66521,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    }
+   }
+  },
+  {
+   "key": "owners",
+   "group": "People",
+   "ask": "who owns their home",
+   "name": "Own their home",
+   "format": "pct",
+   "about": "Out of all the homes people live in, how many have the owner living there.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 40.2,
+     "note": "195,677 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Brownsville": {
+     "value": 61.9,
+     "note": "37,757 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Corpus Christi": {
+     "value": 61.8,
+     "note": "74,089 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Dallas": {
+     "value": 42.6,
+     "note": "231,691 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "El Paso": {
+     "value": 62.3,
+     "note": "158,423 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Fort Worth": {
+     "value": 55.4,
+     "note": "201,349 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Houston": {
+     "value": 42.6,
+     "note": "408,587 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Laredo": {
+     "value": 60.5,
+     "note": "50,190 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "McAllen": {
+     "value": 55.4,
+     "note": "29,024 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Midland": {
+     "value": 62.0,
+     "note": "35,220 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Odessa": {
+     "value": 63.9,
+     "note": "31,488 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "San Antonio": {
+     "value": 53.9,
+     "note": "307,679 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    }
+   }
+  },
+  {
+   "key": "spanish",
+   "group": "People",
+   "ask": "who speaks Spanish at home",
+   "name": "Speak Spanish at home",
+   "format": "pct",
+   "about": "People age 5 and up. Many of them speak English too.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 20.3,
+     "note": "193,369 people age 5 and up",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "The Census gave no Spanish count for Brownsville this year. 83% speak a language other than English.",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Corpus Christi": {
+     "value": 27.8,
+     "note": "83,075 people age 5 and up",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Dallas": {
+     "value": 35.6,
+     "note": "439,062 people age 5 and up",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "El Paso": {
+     "value": 59.9,
+     "note": "384,941 people age 5 and up",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Fort Worth": {
+     "value": 23.4,
+     "note": "225,522 people age 5 and up",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Houston": {
+     "value": 37.2,
+     "note": "808,128 people age 5 and up",
+     "source": "Census Bureau, 2020–24 survey",
+     "url": "https://data.census.gov",
+     "basis": "older"
+    },
+    "Laredo": {
+     "value": 85.4,
+     "note": "208,406 people age 5 and up",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "McAllen": {
+     "value": 71.4,
+     "note": "99,848 people age 5 and up",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Midland": {
+     "value": 32.2,
+     "note": "43,631 people age 5 and up",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Odessa": {
+     "value": 34.0,
+     "note": "38,767 people age 5 and up",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "San Antonio": {
+     "value": 35.7,
+     "note": "518,486 people age 5 and up",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    }
+   }
+  },
+  {
+   "key": "hispanic",
+   "group": "People",
+   "ask": "Hispanic or Latino residents",
+   "name": "Hispanic or Latino",
+   "format": "pct",
+   "about": "Hispanic or Latino people can be of any race and are counted once here.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 32.1,
+     "note": "319,416 people. 2024 survey",
+     "source": "Census Bureau, 2024 survey",
+     "url": "https://data.census.gov",
+     "basis": "2024"
+    },
+    "Brownsville": {
+     "value": 93.4,
+     "note": "180,132 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Corpus Christi": {
+     "value": 64.0,
+     "note": "203,132 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Dallas": {
+     "value": 44.4,
+     "note": "590,898 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "El Paso": {
+     "value": 80.8,
+     "note": "551,592 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Fort Worth": {
+     "value": 35.1,
+     "note": "363,426 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Houston": {
+     "value": 45.5,
+     "note": "1,087,001 people. 2024 survey",
+     "source": "Census Bureau, 2024 survey",
+     "url": "https://data.census.gov",
+     "basis": "2024"
+    },
+    "Laredo": {
+     "value": 94.4,
+     "note": "250,325 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "McAllen": {
+     "value": 85.4,
+     "note": "128,624 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Midland": {
+     "value": 49.2,
+     "note": "72,976 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Odessa": {
+     "value": 62.2,
+     "note": "76,233 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "San Antonio": {
+     "value": 64.7,
+     "note": "1,002,520 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    }
+   }
+  },
+  {
+   "key": "white",
+   "group": "People",
+   "ask": "White residents",
+   "name": "White",
+   "format": "pct",
+   "about": "People who are White and not Hispanic or Latino.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 45.2,
+     "note": "449,153 people. 2024 survey",
+     "source": "Census Bureau, 2024 survey",
+     "url": "https://data.census.gov",
+     "basis": "2024"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "The Census gave no further detail here this year.",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Corpus Christi": {
+     "value": 26.8,
+     "note": "84,984 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Dallas": {
+     "value": 26.0,
+     "note": "345,965 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "El Paso": {
+     "value": 11.2,
+     "note": "76,533 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Fort Worth": {
+     "value": 33.4,
+     "note": "345,091 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Houston": {
+     "value": 22.1,
+     "note": "527,578 people. 2024 survey",
+     "source": "Census Bureau, 2024 survey",
+     "url": "https://data.census.gov",
+     "basis": "2024"
+    },
+    "Laredo": {
+     "value": 4.1,
+     "note": "10,900 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "McAllen": {
+     "value": 8.1,
+     "note": "12,224 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Midland": {
+     "value": 36.7,
+     "note": "54,475 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Odessa": {
+     "value": 26.0,
+     "note": "31,863 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "San Antonio": {
+     "value": 21.4,
+     "note": "331,336 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    }
+   }
+  },
+  {
+   "key": "black",
+   "group": "People",
+   "ask": "Black residents",
+   "name": "Black",
+   "format": "pct",
+   "about": "People who are Black and not Hispanic or Latino.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 7.4,
+     "note": "73,699 people. 2024 survey",
+     "source": "Census Bureau, 2024 survey",
+     "url": "https://data.census.gov",
+     "basis": "2024"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "The Census gave no further detail here this year.",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Corpus Christi": {
+     "value": 4.1,
+     "note": "12,952 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Dallas": {
+     "value": 20.8,
+     "note": "275,967 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "El Paso": {
+     "value": 3.4,
+     "note": "23,418 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Fort Worth": {
+     "value": 20.0,
+     "note": "207,004 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Houston": {
+     "value": 22.0,
+     "note": "525,167 people. 2024 survey",
+     "source": "Census Bureau, 2024 survey",
+     "url": "https://data.census.gov",
+     "basis": "2024"
+    },
+    "Laredo": {
+     "value": 0.4,
+     "note": "1,053 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "McAllen": {
+     "value": 2.6,
+     "note": "3,847 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Midland": {
+     "value": 6.8,
+     "note": "10,019 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Odessa": {
+     "value": 6.6,
+     "note": "8,098 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "San Antonio": {
+     "value": 6.8,
+     "note": "105,031 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    }
+   }
+  },
+  {
+   "key": "asian",
+   "group": "People",
+   "ask": "Asian residents",
+   "name": "Asian",
+   "format": "pct",
+   "about": "People who are Asian and not Hispanic or Latino.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 10.7,
+     "note": "106,182 people. 2024 survey",
+     "source": "Census Bureau, 2024 survey",
+     "url": "https://data.census.gov",
+     "basis": "2024"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "The Census gave no further detail here this year.",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Corpus Christi": {
+     "value": 2.6,
+     "note": "8,288 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Dallas": {
+     "value": 4.5,
+     "note": "59,371 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "El Paso": {
+     "value": 1.8,
+     "note": "12,573 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Fort Worth": {
+     "value": 6.4,
+     "note": "65,700 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Houston": {
+     "value": 7.0,
+     "note": "167,374 people. 2024 survey",
+     "source": "Census Bureau, 2024 survey",
+     "url": "https://data.census.gov",
+     "basis": "2024"
+    },
+    "Laredo": {
+     "value": 0.5,
+     "note": "1,381 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "McAllen": {
+     "value": 2.9,
+     "note": "4,432 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Midland": {
+     "value": 2.8,
+     "note": "4,107 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Odessa": {
+     "value": 1.3,
+     "note": "1,554 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "San Antonio": {
+     "value": 3.8,
+     "note": "58,949 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    }
+   }
+  },
+  {
+   "key": "budget",
+   "group": "City hall",
+   "ask": "the city budget per person",
+   "name": "Budget per person",
+   "format": "usd",
+   "about": "The 2026–27 budget divided by the number of people. Some cities count more in their total than others.",
+   "mine": "",
+   "votes": "money",
+   "cities": {
+    "Austin": {
+     "value": 6583,
+     "note": "$6.6 billion in all. That includes the electric company the city owns.",
+     "source": "City budget release, Aug. 2026",
+     "url": "https://www.austintexas.gov/communications/news/austin-city-council-approves-66-billion-budget-fiscal-year-2026-2027",
+     "basis": "with electric"
+    },
+    "Brownsville": {
+     "value": 1276,
+     "note": "$246.3 million in all",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3424",
+     "basis": "all"
+    },
+    "Corpus Christi": {
+     "value": 3152,
+     "note": "$1 billion operating budget",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
+     "basis": "operating"
+    },
+    "Dallas": {
+     "value": 4257,
+     "note": "$5.66 billion in all",
+     "source": "City manager’s memo, Sept. 18, 2026",
+     "url": "https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/FY%202026-27%20Adopted%20Budget.pdf",
+     "basis": "all"
+    },
+    "El Paso": {
+     "value": 2064,
+     "note": "$1.41 billion in all",
+     "source": "Budget adoption slides, Aug. 2026",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Budget-Adoption-Final.pdf",
+     "basis": "all"
+    },
+    "Fort Worth": {
+     "value": 3243,
+     "note": "$3.33 billion operating budget",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
+     "basis": "operating"
+    },
+    "Houston": {
+     "value": 3129,
+     "note": "$7.5 billion in all",
+     "source": "City release, June 10, 2026",
+     "url": "https://www.houstontx.gov/moc/2026/pass-fy2027-budget.html",
+     "basis": "all"
+    },
+    "Laredo": {
+     "value": 3781,
+     "note": "$1.02 billion in all",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
+     "basis": "all"
+    },
+    "McAllen": {
+     "value": 4296,
+     "note": "$647 million in all",
+     "source": "City 2026–27 approved budget",
+     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf",
+     "basis": "all"
+    },
+    "Midland": {
+     "value": 3419,
+     "note": "$505 million in all",
+     "source": "City 2026–27 budget",
+     "url": "https://www.midlandtexas.gov/980/Budget",
+     "basis": "all"
+    },
+    "Odessa": {
+     "value": 3188,
+     "note": "$391 million in all",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.odessa-tx.gov/313/Finance",
+     "basis": "all"
+    },
+    "San Antonio": {
+     "value": 2842,
+     "note": "$4.4 billion in all",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
+     "basis": "all"
+    }
+   }
+  },
+  {
+   "key": "police",
+   "group": "City hall",
+   "ask": "police money per person",
+   "name": "Police money per person",
+   "format": "usd",
+   "about": "The 2026–27 police budget divided by the number of people. This is what was approved, not what gets spent.",
+   "mine": "",
+   "votes": "safety",
+   "cities": {
+    "Austin": {
+     "value": 548,
+     "note": "$549.6 million in the proposed budget",
+     "source": "City document 478126, proposed budget",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=478126",
+     "basis": "proposed"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "The city lists public safety as one total: $71.6 million",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3424",
+     "basis": "budget"
+    },
+    "Corpus Christi": {
+     "value": 302,
+     "note": "$95.8 million",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
+     "basis": "budget"
+    },
+    "Dallas": {
+     "value": 620,
+     "note": "$823.8 million, 40% of the General Fund",
+     "source": "2026–27 budget ordinance",
+     "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/26-2885A%20Ordinance.pdf",
+     "basis": "budget"
+    },
+    "El Paso": {
+     "value": null,
+     "note": "The city lists police and fire together: $371 million",
+     "source": "Budget adoption slides, Aug. 2026",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Budget-Adoption-Final.pdf",
+     "basis": "budget"
+    },
+    "Fort Worth": {
+     "value": 347,
+     "note": "$356.4 million, 31% of the General Fund",
+     "source": "2026–27 budget ordinance",
+     "url": "https://www.tarrantcountytx.gov/content/dam/main/county-clerk/CityofFortWorthFY27AdoptedBudgetOrdinance.pdf",
+     "basis": "budget"
+    },
+    "Houston": {
+     "value": 508,
+     "note": "$1.22 billion",
+     "source": "City 2026–27 budget, police",
+     "url": "https://www.houstontx.gov/budget/27budadopt/III_HPD.pdf",
+     "basis": "budget"
+    },
+    "Laredo": {
+     "value": null,
+     "note": "No police-only total found. Police and fire together: $190.9 million",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
+     "basis": "budget"
+    },
+    "McAllen": {
+     "value": 332,
+     "note": "$50 million, 28% of the General Fund",
+     "source": "City 2026–27 approved budget",
+     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf",
+     "basis": "budget"
+    },
+    "Midland": {
+     "value": 364,
+     "note": "$53.7 million, 27% of the General Fund",
+     "source": "City 2026–27 budget",
+     "url": "https://www.midlandtexas.gov/980/Budget",
+     "basis": "budget"
+    },
+    "Odessa": {
+     "value": 344,
+     "note": "$42.2 million, 27% of the General Fund",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.odessa-tx.gov/313/Finance",
+     "basis": "budget"
+    },
+    "San Antonio": {
+     "value": 437,
+     "note": "$676.5 million, 38% of the General Fund",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
+     "basis": "budget"
+    }
+   }
+  },
+  {
+   "key": "officers",
+   "group": "City hall",
+   "ask": "police officers per 1,000 people",
+   "name": "Officers per 1,000 people",
+   "format": "dec2",
+   "about": "Officer positions in the budget, except where the note says otherwise. Open jobs can be in this number.",
+   "mine": "",
+   "votes": "safety",
+   "cities": {
+    "Austin": {
+     "value": 1.81,
+     "note": "1,819 officer positions in the proposed budget",
+     "source": "City document 478126, proposed budget",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=478126",
+     "basis": "proposed"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "No officer count found yet",
+     "source": "",
+     "url": "",
+     "basis": "budget"
+    },
+    "Corpus Christi": {
+     "value": 1.58,
+     "note": "502 officer positions",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
+     "basis": "budget"
+    },
+    "Dallas": {
+     "value": 2.75,
+     "note": "3,651 officers, the city’s goal for the year",
+     "source": "2026–27 Budget in Brief",
+     "url": "https://dallascityhall.com/departments/budget/financialtransparency/AnnualBudget/zzz%20169443%20FY27%20Adopted%20Budget%20in%20Brief_17.5X9.pdf",
+     "basis": "goal"
+    },
+    "El Paso": {
+     "value": 1.7,
+     "note": "About 1,160 officers, August 2026",
+     "source": "City release, Aug. 4, 2026",
+     "url": "https://www.elpasotexas.gov/assets/Press-Releases/2026.08.04-NEWS-RELEASE_City-Presents-FY-2027-Budget-Proposal-Focused-on-Protecting-Essential-Services.pdf",
+     "basis": "about"
+    },
+    "Fort Worth": {
+     "value": null,
+     "note": "1,936 police jobs, but that counts officers and staff together",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
+     "basis": "budget"
+    },
+    "Houston": {
+     "value": 2.26,
+     "note": "5,425 officer positions",
+     "source": "City 2026–27 budget, police",
+     "url": "https://www.houstontx.gov/budget/27budadopt/III_HPD.pdf",
+     "basis": "budget"
+    },
+    "Laredo": {
+     "value": null,
+     "note": "No officer count found yet",
+     "source": "",
+     "url": "",
+     "basis": "budget"
+    },
+    "McAllen": {
+     "value": null,
+     "note": "No officer count found yet",
+     "source": "",
+     "url": "",
+     "basis": "budget"
+    },
+    "Midland": {
+     "value": null,
+     "note": "No officer count found yet",
+     "source": "",
+     "url": "",
+     "basis": "budget"
+    },
+    "Odessa": {
+     "value": 1.21,
+     "note": "148 officer jobs, chief to patrol",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.odessa-tx.gov/313/Finance",
+     "basis": "budget"
+    },
+    "San Antonio": {
+     "value": 1.91,
+     "note": "2,957 officer positions",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
+     "basis": "budget"
+    }
+   }
+  },
+  {
+   "key": "fire",
+   "group": "City hall",
+   "ask": "fire department money per person",
+   "name": "Fire money per person",
+   "format": "usd",
+   "about": "The 2026–27 fire budget divided by the number of people. This is what was approved, not what gets spent.",
+   "mine": "",
+   "votes": "safety",
+   "cities": {
+    "Austin": {
+     "value": null,
+     "note": "No dollar total found yet",
+     "source": "",
+     "url": "",
+     "basis": "proposed"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "The city lists public safety as one total: $71.6 million",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.brownsvilletx.gov/m/newsflash/home/detail/3424",
+     "basis": "budget"
+    },
+    "Corpus Christi": {
+     "value": 281,
+     "note": "$89.2 million",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.corpuschristitx.gov/media/njgnoncu/fy-2027-adopted-budget-book-final-online.pdf",
+     "basis": "budget"
+    },
+    "Dallas": {
+     "value": 354,
+     "note": "$471 million, 23% of the General Fund",
+     "source": "2026–27 budget ordinance",
+     "url": "https://dallascityhall.com/government/citymanager/Documents/Council%20Materials/26-2885A%20Ordinance.pdf",
+     "basis": "budget"
+    },
+    "El Paso": {
+     "value": null,
+     "note": "The city lists police and fire together: $371 million",
+     "source": "Budget adoption slides, Aug. 2026",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Budget-Adoption-Final.pdf",
+     "basis": "budget"
+    },
+    "Fort Worth": {
+     "value": 272,
+     "note": "$279.4 million, 24% of the General Fund",
+     "source": "2026–27 budget ordinance",
+     "url": "https://www.tarrantcountytx.gov/content/dam/main/county-clerk/CityofFortWorthFY27AdoptedBudgetOrdinance.pdf",
+     "basis": "budget"
+    },
+    "Houston": {
+     "value": 300,
+     "note": "$719 million",
+     "source": "City 2026–27 budget, fire",
+     "url": "https://www.houstontx.gov/budget/27budadopt/III_HFD.pdf",
+     "basis": "budget"
+    },
+    "Laredo": {
+     "value": 312,
+     "note": "$84.2 million, 28% of the General Fund",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
+     "basis": "budget"
+    },
+    "McAllen": {
+     "value": 201,
+     "note": "$30.3 million, 17% of the General Fund",
+     "source": "City 2026–27 approved budget",
+     "url": "https://www.mcallen.net/docs/default-source/omb/approved-operating-capital-budget-fy-26-27.pdf",
+     "basis": "budget"
+    },
+    "Midland": {
+     "value": 352,
+     "note": "$51.9 million, 26% of the General Fund",
+     "source": "City 2026–27 budget",
+     "url": "https://www.midlandtexas.gov/980/Budget",
+     "basis": "budget"
+    },
+    "Odessa": {
+     "value": 386,
+     "note": "$47.4 million, 30% of the General Fund",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.odessa-tx.gov/313/Finance",
+     "basis": "budget"
+    },
+    "San Antonio": {
+     "value": 291,
+     "note": "$451.2 million, 26% of the General Fund",
+     "source": "City budget release, Sept. 2026",
+     "url": "https://www.sa.gov/Directory/News-Releases/City-Adopts-Balanced-Fiscal-Year-2027-Budget",
+     "basis": "budget"
+    }
+   }
+  },
+  {
+   "key": "district",
+   "group": "City hall",
+   "ask": "people per council district",
+   "name": "People per district",
+   "format": "num",
+   "about": "How many people share one district council member, on average.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 100263,
+     "note": "10 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Brownsville": {
+     "value": 48239,
+     "note": "6 commissioners: 4 by district, 2 citywide. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Corpus Christi": {
+     "value": 63449,
+     "note": "8 council members: 5 by district, 3 citywide. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Dallas": {
+     "value": 94964,
+     "note": "14 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "El Paso": {
+     "value": 85377,
+     "note": "8 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Fort Worth": {
+     "value": 102812,
+     "note": "10 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Houston": {
+     "value": 217938,
+     "note": "16 council members: 11 by district, 5 citywide. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Laredo": {
+     "value": 33689,
+     "note": "8 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "McAllen": {
+     "value": 25107,
+     "note": "6 commissioners, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Midland": {
+     "value": 36904,
+     "note": "6 council members: 4 by district, 2 citywide. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Odessa": {
+     "value": 24541,
+     "note": "6 council members: 5 by district, 1 citywide. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "San Antonio": {
+     "value": 154842,
+     "note": "10 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    }
+   }
+  },
+  {
+   "key": "mayorpay",
+   "group": "City hall",
+   "ask": "what the mayor gets paid",
+   "name": "Mayor’s pay",
+   "format": "usd",
+   "about": "For a year of the job.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 134191,
+     "note": "Base pay set in Dec. 2022. Goes up when city staff get raises.",
+     "source": "Ordinance 20220817-014",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=390933",
+     "basis": "pay"
+    },
+    "Brownsville": {
+     "value": 40000,
+     "note": "$62,500 for newly elected mayors. Voters approved it Nov. 3, 2026.",
+     "source": "City charter, Article V",
+     "url": "https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH_ARTVADPR_S19INCO",
+     "basis": "pay"
+    },
+    "Corpus Christi": {
+     "value": 9000,
+     "note": "Set in the city charter",
+     "source": "City charter, Article II, Sec. 7",
+     "url": "https://library.municode.com/tx/corpus_christi/codes/code_of_ordinances?nodeId=PTICH_ARTIICICO_INGE_S15COBEEL",
+     "basis": "pay"
+    },
+    "Dallas": {
+     "value": 80000,
+     "note": "Set in the city charter",
+     "source": "Dallas City Charter, Chapter III, Sec. 4",
+     "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-50044",
+     "basis": "pay"
+    },
+    "El Paso": {
+     "value": null,
+     "note": "No city record found yet",
+     "source": "",
+     "url": "",
+     "basis": "pay"
+    },
+    "Fort Worth": {
+     "value": 60000,
+     "note": "Voters approved it May 2, 2026",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
+     "basis": "pay"
+    },
+    "Houston": {
+     "value": 236189,
+     "note": "As of June 30, 2026",
+     "source": "City financial report, 2026",
+     "url": "https://www.houstontx.gov/council/2026/acfr-fy2026.pdf",
+     "basis": "pay"
+    },
+    "Laredo": {
+     "value": null,
+     "note": "No city record found yet",
+     "source": "",
+     "url": "",
+     "basis": "pay"
+    },
+    "McAllen": {
+     "value": 600,
+     "note": "From the city charter",
+     "source": "City charter, Article 3",
+     "url": "https://www.mcallen.net/docs/default-source/city-info/citycharter.pdf?sfvrsn=6",
+     "basis": "pay"
+    },
+    "Midland": {
+     "value": 900,
+     "note": "$75 a month, 2024 candidate guide",
+     "source": "City candidate guide, 2024",
+     "url": "https://midlandtexas.gov/DocumentCenter/View/8571/Election-Information-and-Forms-for-City-of-Midland--Document",
+     "basis": "pay"
+    },
+    "Odessa": {
+     "value": 48000,
+     "note": "The most allowed: $4,000 a month. Voters approved it Nov. 3, 2026.",
+     "source": "City ballot propositions, 2026",
+     "url": "https://www.odessa-tx.gov/DocumentCenter/View/22044",
+     "basis": "most allowed",
+     "before": "Up to "
+    },
+    "San Antonio": {
+     "value": 87800,
+     "note": "October 2026 pay plan",
+     "source": "City pay plan, Oct. 2026",
+     "url": "https://www.sanantonio.gov/Portals/0/Files/EmployeeInformation/Compensation/PayPlan.pdf",
+     "basis": "pay"
+    }
+   }
+  },
+  {
+   "key": "councilpay",
+   "group": "City hall",
+   "ask": "what council gets paid",
+   "name": "Council pay",
+   "format": "usd",
+   "about": "One council member, for a year of the job.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 116688,
+     "note": "Base pay set in Dec. 2022. Goes up when city staff get raises.",
+     "source": "Ordinance 20220817-014",
+     "url": "https://services.austintexas.gov/edims/document.cfm?id=390933",
+     "basis": "pay"
+    },
+    "Brownsville": {
+     "value": 25000,
+     "note": "$50,000 for newly elected commissioners. Voters approved it Nov. 3, 2026.",
+     "source": "City charter, Article V",
+     "url": "https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH_ARTVADPR_S19INCO",
+     "basis": "pay"
+    },
+    "Corpus Christi": {
+     "value": 6000,
+     "note": "Set in the city charter",
+     "source": "City charter, Article II, Sec. 7",
+     "url": "https://library.municode.com/tx/corpus_christi/codes/code_of_ordinances?nodeId=PTICH_ARTIICICO_INGE_S15COBEEL",
+     "basis": "pay"
+    },
+    "Dallas": {
+     "value": 60000,
+     "note": "Set in the city charter",
+     "source": "Dallas City Charter, Chapter III, Sec. 4",
+     "url": "https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-50044",
+     "basis": "pay"
+    },
+    "El Paso": {
+     "value": null,
+     "note": "The charter ties it to local household income. No dollar amount found.",
+     "source": "El Paso City Charter",
+     "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/CityClerk/Others/City-Charter-amended.pdf",
+     "basis": "pay"
+    },
+    "Fort Worth": {
+     "value": 50000,
+     "note": "Voters approved it May 2, 2026",
+     "source": "2026–27 adopted budget",
+     "url": "https://www.fortworthtexas.gov/departments/the-fwlab/budget/fy2027",
+     "basis": "pay"
+    },
+    "Houston": {
+     "value": 62983,
+     "note": "As of June 30, 2026",
+     "source": "City financial report, 2026",
+     "url": "https://www.houstontx.gov/council/2026/acfr-fy2026.pdf",
+     "basis": "pay"
+    },
+    "Laredo": {
+     "value": null,
+     "note": "No city record found yet",
+     "source": "",
+     "url": "",
+     "basis": "pay"
+    },
+    "McAllen": {
+     "value": null,
+     "note": "$5 a meeting, from the city charter. Two paid meetings a month at most.",
+     "source": "City charter, Article 3",
+     "url": "https://www.mcallen.net/docs/default-source/city-info/citycharter.pdf?sfvrsn=6",
+     "basis": "pay",
+     "instead": "$5 a meeting"
+    },
+    "Midland": {
+     "value": 300,
+     "note": "$25 a month, 2024 candidate guide",
+     "source": "City candidate guide, 2024",
+     "url": "https://midlandtexas.gov/DocumentCenter/View/8571/Election-Information-and-Forms-for-City-of-Midland--Document",
+     "basis": "pay"
+    },
+    "Odessa": {
+     "value": 24000,
+     "note": "The most allowed: $2,000 a month. Voters approved it Nov. 3, 2026.",
+     "source": "City ballot propositions, 2026",
+     "url": "https://www.odessa-tx.gov/DocumentCenter/View/22044",
+     "basis": "most allowed",
+     "before": "Up to "
+    },
+    "San Antonio": {
+     "value": 70200,
+     "note": "October 2026 pay plan",
+     "source": "City pay plan, Oct. 2026",
+     "url": "https://www.sanantonio.gov/Portals/0/Files/EmployeeInformation/Compensation/PayPlan.pdf",
+     "basis": "pay"
+    }
+   }
+  },
+  {
+   "key": "turnout",
+   "group": "City hall",
+   "ask": "how many voters showed up",
+   "name": "Voter turnout",
+   "format": "pct",
+   "about": "These are different elections, so read the note next to each one. A presidential year brings out more people.",
+   "mine": "",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 51.9,
+     "note": "November 2024, votes for mayor. President was on the same ballot. 350,164 of 674,966 voters.",
+     "source": "Austin City Clerk",
+     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=218",
+     "basis": "Austin"
+    },
+    "Brownsville": {
+     "value": null,
+     "note": "44,239 ballots, Nov. 2026 charter election. No turnout rate found.",
+     "source": "City release, Nov. 2026",
+     "url": "https://www.brownsvilletx.gov/m/newsflash/Home/Detail/3621",
+     "basis": "Brownsville"
+    },
+    "Corpus Christi": {
+     "value": 14.5,
+     "note": "2024 runoff. 28,245 of 194,628 voters.",
+     "source": "Official results, Dec. 2024",
+     "url": "https://www.corpuschristitx.gov/media/iukbpaqg/official-cumulative-results-with-certificate-12-20-2024.pdf",
+     "basis": "mayor runoff"
+    },
+    "Dallas": {
+     "value": 7.1,
+     "note": "May 2025 council election, Dallas County part. Mayor wasn’t on the ballot. 47,127 of 664,062 voters.",
+     "source": "Dallas County results, added up by precinct",
+     "url": "https://www.dallascountyvotes.org/election-results/historical/may-3-2025-joint-special-election/",
+     "basis": "Dallas"
+    },
+    "El Paso": {
+     "value": 8.3,
+     "note": "Dec. 2024 mayoral runoff. 35,246 ballots of 426,872 voters. The county’s count includes Socorro.",
+     "source": "Final canvass report, Dec. 20, 2024",
+     "url": "https://www2.elpasotexas.gov/municipal-clerk/CCElectionDocs/elections/2024-11-05/docs/UNO%20FIN%20CANV%20ELEC%20CityEP.pdf",
+     "basis": "mayor runoff"
+    },
+    "Fort Worth": {
+     "value": null,
+     "note": "39,886 votes for mayor, May 2025. No turnout rate found.",
+     "source": "City election history page",
+     "url": "https://www.fortworthtexas.gov/departments/citysecretary/elections/election-history",
+     "basis": "Fort Worth"
+    },
+    "Houston": {
+     "value": 17.0,
+     "note": "Dec. 2023 mayoral runoff, Harris County part of the city. 198,809 of 1,172,118 voters.",
+     "source": "Official city canvass, Dec. 2023",
+     "url": "https://www.houstontx.gov/citysec/elections/120923.pdf",
+     "basis": "mayor runoff"
+    },
+    "Laredo": {
+     "value": null,
+     "note": "20,061 votes for mayor, Dec. 2026 runoff. Webb County marked the count unofficial and lists no turnout.",
+     "source": "Webb County precinct results",
+     "url": "https://www.webbcountytx.gov/867/Official-Results-2026",
+     "basis": "Laredo"
+    },
+    "McAllen": {
+     "value": null,
+     "note": "No official count found yet",
+     "source": "",
+     "url": "",
+     "basis": "McAllen"
+    },
+    "Midland": {
+     "value": null,
+     "note": "13,414 votes for mayor, November 2025. No turnout rate found.",
+     "source": "Midland County official results",
+     "url": "https://results.enr.clarityelections.com/TX/Midland/124190/web.345435/#/summary",
+     "basis": "Midland"
+    },
+    "Odessa": {
+     "value": null,
+     "note": "28,985 votes for mayor, November 2024, Ector County. No turnout rate found.",
+     "source": "Ector County official results",
+     "url": "https://www.ectorcountytx.gov/DocumentCenter/View/1092/OFFICIAL-CUMULATIVE-RESULTS-PDF",
+     "basis": "Odessa"
+    },
+    "San Antonio": {
+     "value": 17.0,
+     "note": "June 2025 mayoral runoff. 143,164 of 841,653 voters.",
+     "source": "Bexar County results",
+     "url": "https://www.bexar.org/2186/Historical-Election-Results",
+     "basis": "mayor runoff"
+    }
+   }
+  }
+ ]
+}

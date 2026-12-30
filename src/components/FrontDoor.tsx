@@ -4,11 +4,11 @@ import { useState } from 'react'
 import { CITIES, cityClass, type City } from '../lib/council'
 import { usePlace } from '../lib/place'
 
-/** The four things a member can do on a vote. The first two open the comparison, the others open what the words mean. */
+/** The four things a member can do on a vote. The first two open who voted how, the others open what the words mean. */
 export function Signs() {
   return (
     <p className="signs">
-      <Link href="/together"><span className="say yes">Voted yes.</span></Link> <Link href="/together"><span className="say no">Voted no.</span></Link>{' '}
+      <Link href="/who-voted"><span className="say yes">Voted yes.</span></Link> <Link href="/who-voted"><span className="say no">Voted no.</span></Link>{' '}
       <Link href="/method#words"><span className="say abstained">Abstained.</span></Link> <Link href="/method#words"><span className="say recused">Recused.</span></Link>
     </p>
   )

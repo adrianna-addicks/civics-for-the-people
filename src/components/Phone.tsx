@@ -43,8 +43,8 @@ export function PhoneTabs() {
   const tabs: [string, string, boolean][] = [
     ['/', 'Home', at === '/' || at.startsWith('/cities')],
     ['/districts', 'Members', at.startsWith('/members') || at.startsWith('/districts')],
-    ['/decisions', 'Votes', at.startsWith('/decisions') || at.startsWith('/votes')],
-    ['/more', 'More', !['/', '/members', '/districts', '/decisions', '/cities', '/votes'].some((p) => at === p || (p !== '/' && at.startsWith(p)))],
+    ['/decisions', 'Votes', at.startsWith('/decisions') || at.startsWith('/votes') || at.startsWith('/who-voted')],
+    ['/more', 'More', !['/', '/members', '/districts', '/decisions', '/cities', '/votes', '/who-voted'].some((p) => at === p || (p !== '/' && at.startsWith(p)))],
   ]
   return <nav className="phone-tabs" aria-label="Main">{tabs.map(([href, name, on]) => <Link key={name} href={href} aria-current={on ? 'page' : undefined}>{name}</Link>)}</nav>
 }
@@ -67,6 +67,8 @@ export function PhoneHome({ surprise }: { surprise: (city: City | null) => void 
           <li className="own"><Link href={me ? `/members/${slug(me.id)}` : '/districts'}><span>{me ? fullName(me) : 'Find my council member'}<small>{me ? `Your council member, ${me.seat}` : 'Pick your district'}</small></span></Link></li>
           {me && city && membersOf(city).some(isAtLarge) && <li><Link href="/districts"><span>Who else represents you<small>The mayor and {membersOf(city).filter(isAtLarge).length} members elected by the whole city</small></span></Link></li>}
           <li className="sky"><Link href="/decisions"><span>Look up a vote<small>Search, or pick a subject</small></span></Link></li>
+          <li><Link href="/who-voted"><span>Who voted how<small>Every person and every vote on one page</small></span></Link></li>
+          <li><Link href="/compare"><span>Compare cities<small>Rent, taxes, bills, pay and police</small></span></Link></li>
           <li><Link href={powerPath(city)}><span>Who runs the city<small>What the mayor and council do</small></span></Link></li>
         </ul>
         <button className="surprise" onClick={() => surprise(city)}>Show a random vote</button>

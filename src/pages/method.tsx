@@ -1,3 +1,4 @@
+import { CHECKED, STATS } from '../lib/stats'
 import Link from 'next/link'
 import { Layout } from '../components/Layout'
 import { byCity, CITIES, data, EVIDENCE, evidenceOf, FOLLOW, followCount, formatDate, meetings, membersOf, SEARCHED, sharedVotes, slug, type Evidence, type FollowUp, ABSTAINED, RECUSED } from '../lib/council'
@@ -18,6 +19,7 @@ const WORDS: [string, string][] = [
 const DOORS = [
   { id: 'labels', name: 'What the labels mean' },
   { id: 'choose', name: 'How votes are chosen' },
+  { id: 'city-numbers', name: 'Where the city numbers come from' },
   { id: 'followups', name: 'What happened after the vote' },
   { id: 'numbers', name: 'How to read the numbers' },
   { id: 'download', name: 'Download the data' },
@@ -70,6 +72,15 @@ export default function Method() {
         <p>For Odessa, all posted council minutes from November 26, 2024 to November 24, 2026 were searched. 19 of roughly 770 recorded votes had a no, and they appear here as {byCity('Odessa').length} entries. On June 23, 2026, a motion to pull a $3 million road item failed, but the minutes do not say who voted which way, so it is not listed. Minutes for December 8, 2026 are not posted.</p>
         <p>Known gaps: San Antonio’s and Austin’s December 2026 minutes are not posted. San Antonio’s three votes from December 17, 2026 come from news coverage. The cities’ lists cover different months, so be careful comparing totals.</p>
         <p>This is a sample, not the whole picture. It’s a count of who said yes, who said no and who sat it out. {ABSTAINED} {RECUSED} Those show up on each vote, but neither one counts as a yes or a no. Nobody expects a council to agree on everything. Most votes don’t get a single no, and those aren’t here, so don’t read this as how often they vote alike overall.</p>
+      </section>
+
+      <section aria-labelledby="city-numbers">
+        <h2 id="city-numbers">Where the city numbers come from</h2>
+        <p>The <Link href="/compare">Compare cities</Link> pages have {STATS.length} numbers for each city, last checked {formatDate(CHECKED)}. Each one was read in a city, county, utility or Census record, and links to it. When no record turned up, the page says “not found.” Odessa’s tax rate is the one exception: the city’s budget book lists it as proposed, so the final vote comes from news coverage.</p>
+        <p>Rent, income, age, language and home ownership come from the Census Bureau’s 2025 survey, which is an estimate from a sample of homes. A few use an older survey, and the note next to the number says which. Population is the bureau’s July 2025 estimate.</p>
+        <p>“Per person” means the city’s total divided by the number of people. Budgets are what council approved, not what was spent. Austin’s police and fire numbers, and its officer count, come from its proposed budget.</p>
+        <p>Cities don’t all count things the same way. One reports the average water bill, and another posts rates that have to be added up. When two cities didn’t count the same thing, the two-city page says so and gives no difference. None of this is a ranking.</p>
+        <p>A link from a number to council votes means the votes are on the same subject. It doesn’t mean a vote caused the number.</p>
       </section>
 
       <section aria-labelledby="followups">

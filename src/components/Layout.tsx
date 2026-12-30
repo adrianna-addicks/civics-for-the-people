@@ -13,7 +13,8 @@ export const EMAIL = 'hello@civicsforthepeople.org'
 const NAV: { href: string; label: string; ask: string; says: string; also: string[] }[] = [
   { href: '/districts', label: 'Council members', ask: 'Find my council member', says: 'Search by district', also: ['/members'] },
   { href: '/decisions', label: 'Votes', ask: 'Look up a vote', says: 'By subject, newest first', also: ['/votes'] },
-  { href: '/together', label: 'Compare members', ask: 'Compare members', says: 'How often any two vote the same way', also: [] },
+  { href: '/who-voted', label: 'Who voted how', ask: 'Who voted how', says: 'Every person, every vote, on one page', also: ['/together'] },
+  { href: '/compare', label: 'Compare cities', ask: 'Compare cities', says: 'Rent, taxes, bills, pay and police', also: [] },
   { href: '/power', label: 'Who runs the city', ask: 'Who runs the city', says: 'What the mayor, council and city manager do', also: [] },
   { href: '/more', label: 'More', ask: 'More', says: '', also: ['/patterns', '/quiz', '/method', '/report'] },
 ]

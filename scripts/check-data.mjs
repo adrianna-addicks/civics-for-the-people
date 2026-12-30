@@ -65,6 +65,17 @@ const read = JSON.parse(readFileSync(new URL('../src/data/read-through.json', im
 for (const city of Object.keys(PREFIX)) if (!realDate(read[city]?.through ?? '')) errors.push(`read-through.json: no date for ${city}`)
 for (const v of data.votes) if (v.official && read[v.city] && v.date > read[v.city].through) errors.push(`${v.id}: newer than the date in read-through.json for ${v.city}`)
 
+// City numbers: every city in every list, a link next to every source, and a source for every number.
+const { stats, topics } = JSON.parse(readFileSync(new URL('../src/data/stats.json', import.meta.url)))
+for (const s of stats) for (const city of Object.keys(PREFIX)) {
+  const e = s.cities[city]
+  if (!e) { errors.push(`stats.json: ${s.key} has nothing for ${city}`); continue }
+  if (e.value !== null && (typeof e.value !== 'number' || !e.source)) errors.push(`stats.json: ${s.key} for ${city} needs a number and a source`)
+  if (e.source && !/^https:\/\//.test(e.url)) errors.push(`stats.json: ${s.key} for ${city} has a source with no link`)
+}
+const sorted = new Set(Object.values(topics).flat())
+for (const t of new Set(data.votes.map((v) => v.topic))) if (!sorted.has(t)) errors.push(`stats.json: the subject "${t}" is not in a group for the Who voted how page`)
+
 // Every decision named on the Patterns page has to exist, in the right city.
 const links = readFileSync(new URL('../src/lib/links-between.ts', import.meta.url), 'utf8')
 for (const [id] of links.matchAll(/\b(sa|au|hou|dal|fw|ep|cc|lar|mc|bv|mi|od)-\d{4}-\d\d-\d\d-[a-z0-9-]+/g)) if (!data.votes.some((v) => v.id === id)) errors.push(`links-between.ts: no vote ${id}`)
