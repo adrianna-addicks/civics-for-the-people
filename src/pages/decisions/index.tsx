@@ -4,7 +4,7 @@ import { DecisionRow } from '../../components/DecisionRow'
 import { PhoneVotes, SearchBox } from '../../components/Phone'
 import { Layout } from '../../components/Layout'
 import { followCount, followUp, howCommon, search, topicsOf, byCity, CITIES, cityClass, formatDate, type City } from '../../lib/council'
-import { CitySwitch } from '../../components/PickCity'
+import { CityTop } from '../../components/CityTop'
 import { usePlace } from '../../lib/place'
 
 export default function Decisions() {
@@ -24,9 +24,9 @@ export default function Decisions() {
   const found = search(topic ? inYear.filter((v) => v.topic === topic) : inYear, typed), shown = known ? found.filter((v) => followUp(v) === 'found') : found
   return (
     <Layout title="Look up a vote" path="/decisions" description="City council votes: what each one did, who said yes, who said no, who sat it out, and what happened next." phone={<PhoneVotes />}>
-      <h1>Look up a vote</h1>
-      <p className="intro">Who said yes, who said no and who sat it out, newest first. Open one to see what it did and what happened next.</p>
-      <CitySwitch city={city} onPick={(c) => { setCity(c); setTopic(null); setTyped(''); remember(c) }} />
+      <CityTop city={city} title={`${city} votes`} onPick={(c) => { setCity(c); setTopic(null); setTyped(''); remember(c) }}>
+        <p className="intro">Who said yes, who said no and who sat it out, newest first. Open one to see what it did and what happened next.</p>
+      </CityTop>
       <SearchBox city={city} typed={typed} onType={(s) => { setTyped(s); setTopic(null) }} found={typed.trim() ? shown.length : null} />
       <div className="topics" role="group" aria-label="Subject">
         {[null, ...topics].map((t) => <button key={t ?? 'all'} aria-pressed={t === topic} onClick={() => { setTopic(t); setTyped('') }}>{t ?? 'All subjects'}</button>)}

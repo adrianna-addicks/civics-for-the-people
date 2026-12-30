@@ -4,6 +4,7 @@ import { useRouter } from 'next/router'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { data, formatDate, type City } from '../lib/council'
 import { powerPath } from '../lib/links'
+import { usePlace } from '../lib/place'
 import { PhoneBar, PhoneTabs } from './Phone'
 
 export const SITE = 'https://www.civicsforthepeople.org'
@@ -14,7 +15,7 @@ const NAV: { href: string; label: string; ask: string; says: string; also: strin
   { href: '/districts', label: 'Council members', ask: 'Find my council member', says: 'Search by district', also: ['/members'] },
   { href: '/decisions', label: 'Votes', ask: 'Look up a vote', says: 'By subject, newest first', also: ['/votes'] },
   { href: '/who-voted', label: 'Who voted how', ask: 'Who voted how', says: 'Every person, every vote, on one page', also: ['/together'] },
-  { href: '/compare', label: 'Compare cities', ask: 'Compare cities', says: 'Rent, taxes, bills, pay and police', also: [] },
+  { href: '/compare', label: 'City numbers', ask: 'City numbers', says: 'Rent, taxes, bills, pay, age and income', also: [] },
   { href: '/power', label: 'Who runs the city', ask: 'Who runs the city', says: 'What the mayor, council and city manager do', also: [] },
   { href: '/more', label: 'More', ask: 'More', says: '', also: ['/patterns', '/quiz', '/method', '/report'] },
 ]
@@ -34,7 +35,7 @@ interface Props { title: string; description: string; path: string; image?: stri
 export interface Door { id: string; name: string; says?: string }
 
 export function Layout({ title, description, path, image = '/cards/home.png', children, className, phone, doors, lead }: Props) {
-  const { pathname: at, events } = useRouter()
+  const { pathname: at, events } = useRouter(), { city: saved } = usePlace()
   const main = useRef<HTMLElement>(null)
   const short = !!(phone || doors)
   const [open, setOpen] = useState<string | null>(null)
@@ -87,7 +88,7 @@ export function Layout({ title, description, path, image = '/cards/home.png', ch
       <div className={path === '/' ? 'masthead cover-top' : 'masthead'}><div className="masthead-in">
         <Link href="/" className="wordmark"><span>Civics</span> <span className="scrawl">for the People</span></Link>
         <nav aria-label="Main">
-          {NAV.map((n) => <Link key={n.href} href={n.href} aria-current={n === here ? 'page' : undefined}>{n.label}</Link>)}
+          {NAV.map((n) => <Link key={n.href} href={n.href === '/power' ? powerPath(saved) : n.href} aria-current={n === here ? 'page' : undefined}>{n.label}</Link>)}
         </nav>
       </div></div>
       {short && mode === 'short' && (
@@ -98,7 +99,7 @@ export function Layout({ title, description, path, image = '/cards/home.png', ch
       {short && mode !== 'short' && <p className="phone-back"><a href="#start">Back</a></p>}
       <main id="main" ref={main} className={className} data-phone={mode}>{children}</main>
       {mode === 'one' && <p className="phone-next">{next && doors!.some((d) => d.id === open) ? <a href={`#${next.id}`}>Next: {next.name}</a> : <a href="#start">{doors ? 'Back to the list' : 'Back to the summary'}</a>}</p>}
-      {path !== '/' && path !== '/more' && !path.startsWith('/cities') && <aside className="keep-going" aria-labelledby="keep-going"><h2 id="keep-going">Other pages</h2><Doors not={here?.href} /></aside>}
+      {path !== '/' && path !== '/more' && !path.startsWith('/cities') && <aside className="keep-going" aria-labelledby="keep-going"><h2 id="keep-going">Other pages</h2><Doors not={here?.href} city={saved ?? undefined} /></aside>}
       <footer><div className="footer-in">
         <p>Run by Adrianna Addicks, a San Antonio resident. Records updated {formatDate(data.asOf)}.</p>
         <p><Link href="/method">Sources and methods</Link> <Link href="/report">Report an error</Link></p>

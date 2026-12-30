@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { CITIES, type City } from '../lib/council'
+import { type City } from '../lib/council'
 import { KINDS, money, onWhat, votedPath, votesOn, type Entry, type Kind, type Stat } from '../lib/stats'
 
 /** The big underlined words in a headline. They are a normal menu, so phones open their own list. */
@@ -9,7 +9,7 @@ export function BigPick({ label, shown, value, onPick, children }: { label: stri
 
 /** The two views of the same numbers. */
 export function CompareTabs({ at }: { at: 'all' | 'two' }) {
-  return <nav className="xc-views" aria-label="Ways to compare"><Link href="/compare" aria-current={at === 'all' ? 'page' : undefined}>All {CITIES.length} cities</Link><Link href="/compare/two" aria-current={at === 'two' ? 'page' : undefined}>Two cities side by side</Link></nav>
+  return <nav className="xc-views" aria-label="Ways to compare"><Link href="/compare" aria-current={at === 'all' ? 'page' : undefined}>City numbers</Link><Link href="/compare/two" aria-current={at === 'two' ? 'page' : undefined}>Two cities side by side</Link></nav>
 }
 
 export function Kinds({ now, onPick }: { now: Kind; onPick: (k: Kind) => void }) {

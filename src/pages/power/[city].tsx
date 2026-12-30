@@ -2,7 +2,7 @@ import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useEffect, type ReactNode } from 'react'
-import { CitySwitch } from '../../components/PickCity'
+import { CityTop } from '../../components/CityTop'
 import { Layout, type Door } from '../../components/Layout'
 import { Sources } from '../../components/Sources'
 import { byCity, called, CITIES, cityClass, membersOf, result, slug, tiesOnly, type City } from '../../lib/council'
@@ -45,11 +45,10 @@ export default function CityPower({ city }: { city: City }) {
   ]
   return (
     <Layout title={`Who runs ${city}`} path={powerPath(city)} description={`What ${city}’s charter says about who holds power: the mayor, council and who runs the city day to day.`} className={cityClass(city)} doors={doors} lead={<>{r.lede} If you want a rule changed, start with <Link href="/districts">your council member</Link>.</>}>
-      <p className="crumb"><Link href="/power">All cities</Link></p>
-      <CitySwitch city={city} onPick={(c) => router.push(powerPath(c))} />
-      <h1>Who runs {city}</h1>
+      <CityTop city={city} title={`Who runs ${city}`} onPick={(c) => router.push(powerPath(c))}>
       <p className="intro">{r.lede} If you want a rule changed, start with <Link href="/districts">your council member</Link>.</p>
-      <nav className="jump" aria-label="On this page">{doors.map((d) => <a key={d.id} href={`#${d.id}`}>{d.id === 'mayor' ? 'The mayor' : d.name}</a>)}</nav>
+      <nav className="jump" aria-label="On this page">{doors.map((d) => <a key={d.id} href={`#${d.id}`}>{d.id === 'mayor' ? 'The mayor' : d.name}</a>)}<Link href="/power">All cities</Link></nav>
+      </CityTop>
 
       <section aria-labelledby="mayor">
         <h2 id="mayor">What the mayor can and can’t do</h2>

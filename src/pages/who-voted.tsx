@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { BigPick } from '../components/BigPick'
+import { CityTop } from '../components/CityTop'
 import { CityShape } from '../components/CityShape'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
@@ -29,19 +29,19 @@ function useWidth<T extends HTMLElement>() {
 }
 
 export default function WhoVoted() {
-  const { city: own } = usePlace(), narrow = useNarrow(), box = useRef<HTMLDivElement>(null)
+  const { city: own, setCity: remember } = usePlace(), narrow = useNarrow(), box = useRef<HTMLDivElement>(null)
   const [city, setCity] = useState<City | null>('San Antonio'), [subject, setSubject] = useState('all'), [open, setOpen] = useState<string | null>(null), [who, setWho] = useState<string | null>(null)
   const [told, setTold] = useState(false)
   useAddress((h) => {
     if (!h) return
     const [c, ...rest] = h.split('+'), found = CITIES.find((x) => slug(x) === c)
     if (!found && c !== 'every-city') return
-    setTold(true); setCity(found ?? null); setSubject(rest.find((r) => SUBJECTS.some((s) => s.key === r)) ?? 'all'); setOpen(rest.find((r) => data.votes.some((v) => v.id === r)) ?? null); setWho(null)
+    setTold(true); setCity(found ?? null); if (found) remember(found); setSubject(rest.find((r) => SUBJECTS.some((s) => s.key === r)) ?? 'all'); setOpen(rest.find((r) => data.votes.some((v) => v.id === r)) ?? null); setWho(null)
   })
   // Start in the reader's own city, and follow along if they switch it at the top of the phone.
   const was = useRef<City | null>(null)
   useEffect(() => { if (!own) return; if (was.current ? was.current !== own : !told) { setCity(own); setOpen(null); setWho(null); if (was.current) setAddress(votedPath(own, subject).split('#')[1]) } was.current = own }, [own]) // eslint-disable-line react-hooks/exhaustive-deps
-  const go = (c: City | null, s: string, v: string | null = null) => { setTold(true); setCity(c); setSubject(s); setOpen(v); if (c !== city) setWho(null); setAddress(votedPath(c, s, v ?? undefined).split('#')[1]) }
+  const go = (c: City | null, s: string, v: string | null = null) => { setTold(true); setCity(c); if (c && c !== own) { was.current = c; remember(c) } setSubject(s); setOpen(v); if (c !== city) setWho(null); setAddress(votedPath(c, s, v ?? undefined).split('#')[1]) }
   const see = (v: string | null) => { go(city, subject, v); if (narrow) requestAnimationFrame(() => box.current?.scrollIntoView()) }
   const follow = (id: string) => setWho(who === id ? null : id)
 
@@ -49,11 +49,11 @@ export default function WhoVoted() {
   const on = subject === 'all' ? '' : ` on ${onWhat(subject)}`
   return (
     <Layout title="Who voted how" path="/who-voted" className="xc voted" description={`Every person on ${CITIES.length} Texas city councils and how they voted, one row per person. Follow one person or open any vote.`}>
-      <div className="xc-top">
-        <h1><span>How</span> <BigPick label="Pick a city" shown={city ?? 'every city'} value={city ?? 'every'} onPick={(c) => go(c === 'every' ? null : (c as City), subject)}>{CITIES.map((c) => <option key={c}>{c}</option>)}<option value="every">every city</option></BigPick> <span>voted</span></h1>
+      <CityTop city={city} title={`How ${city ?? 'every city'} voted`} onPick={(c) => go(c, subject)} onEvery={() => go(null, subject)}>
         <div className="picks" role="group" aria-label="Pick a subject">{SUBJECTS.map((s) => <button key={s.key} type="button" aria-pressed={s.key === subject} onClick={() => go(city, s.key)}>{s.name}</button>)}</div>
         <p className="xc-about">{city ? 'Each row is one person. Each column is one vote where someone said no. Pick a name to follow that person, or pick a vote to see what it was.' : 'Each block is one vote where someone said no. Pick a city to see how each person voted.'}</p>
-      </div>
+        {city && <p className="more-links"><button type="button" className="link" onClick={() => go(null, subject)}>See every city at once</button></p>}
+      </CityTop>
       {city ? (
         <div className="xc-in">
           <section aria-labelledby="grid">

@@ -75,4 +75,5 @@ export function useAddress(read: (hash: string) => void) {
     go(); window.addEventListener('hashchange', go); return () => window.removeEventListener('hashchange', go)
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
 }
-export const setAddress = (hash: string) => window.history.replaceState(window.history.state, '', `#${hash}`)
+/** Next keeps its own copy of the address and uses it when someone presses Back, so that copy changes too. */
+export const setAddress = (hash: string) => { const at = `${window.location.pathname}#${hash}`; window.history.replaceState({ ...window.history.state, url: at, as: at }, '', at) }

@@ -30,10 +30,10 @@ export function PickCity() {
 }
 
 /** One control for changing city. It stays the same size however many cities there are. */
-export function CitySwitch({ city, onPick, className = 'switch' }: { city: City; onPick: (c: City) => void; className?: string }) {
+export function CitySwitch({ city, onPick, onEvery, className = 'switch' }: { city: City | null; onPick: (c: City) => void; onEvery?: () => void; className?: string }) {
   return (
     <div className={className}>
-      <label className={`city-select ${cityClass(city)}`}><span>Your city</span><select value={city} onChange={(e) => onPick(e.target.value as City)}>{CITIES.map((c) => <option key={c}>{c}</option>)}</select></label>
+      <label className={`city-select ${city ? cityClass(city) : 'every'}`}><span>Your city</span><select value={city ?? 'every'} onChange={(e) => (e.target.value === 'every' ? onEvery?.() : onPick(e.target.value as City))}>{CITIES.map((c) => <option key={c}>{c}</option>)}{onEvery && <option value="every">Every city</option>}</select></label>
     </div>
   )
 }

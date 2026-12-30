@@ -2,7 +2,7 @@ import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useEffect } from 'react'
-import { Sticker } from '../../components/Cover'
+import { CityFacts, CityTop } from '../../components/CityTop'
 import { Deck } from '../../components/Deck'
 import { DecisionRow } from '../../components/DecisionRow'
 import { Doors, Layout } from '../../components/Layout'
@@ -10,11 +10,11 @@ import { Maps } from '../../components/Maps'
 import { PairCard } from '../../components/PairCard'
 import { PhoneHome } from '../../components/Phone'
 import { ReadThrough } from '../../components/ReadThrough'
-import { CitySwitch } from '../../components/PickCity'
 import { byCity, called, CITIES, cityClass, cityPath, data, formatDate, meetings, membersOf, outvoted, slug, tiesOnly, type City, howCommon } from '../../lib/council'
 import { powerPath } from '../../lib/links'
 import { PAIRS } from '../../lib/links-between'
 import { usePlace } from '../../lib/place'
+import { STATS } from '../../lib/stats'
 
 /** One city's front page. Opening it makes that city the reader's, so every other page follows. */
 export default function CityHome({ city }: { city: City }) {
@@ -23,18 +23,19 @@ export default function CityHome({ city }: { city: City }) {
   const votes = byCity(city), members = membersOf(city), mayor = members[0], lost = outvoted(mayor.id), pairs = PAIRS.filter((p) => p.city === city)
   const draw = (c: City | null) => { const of = c ? byCity(c) : data.votes; router.push(`/decisions/${of[Math.floor(Math.random() * of.length)].id}`) }
   return (
-    <Layout title={city} path={cityPath(city)} description={`Who sits on the ${city} city council, how they vote, who votes together, and who runs the city.`} className={`city-home ${cityClass(city)}`} phone={<PhoneHome surprise={draw} />}>
-      <div className="band city-top">
-        <div>
-          <CitySwitch city={city} onPick={(c) => router.push(cityPath(c))} />
-          <h1>{city}</h1>
+    <Layout title={city} path={cityPath(city)} description={`Who sits on the ${city} city council, how they vote, who votes together, and who runs the city.`} className={`city-home ${cityClass(city)}`} phone={<PhoneHome at={city} surprise={draw} />}>
+      <CityTop main city={city} title={city} onPick={(c) => router.push(cityPath(c))}>
           <p className="intro">{members.length} people on council. {votes.length} votes from {meetings(votes)} meetings between {formatDate(votes[votes.length - 1].date)} and {formatDate(votes[0].date)}. See who said yes, who said no and who sat it out. {howCommon(city)} It’s a sample, not the whole picture.</p>
           <ReadThrough city={city} />
-        </div>
-        <Sticker city={city} />
-      </div>
+      </CityTop>
 
-      <section aria-labelledby="start" className="starts">
+      <section aria-labelledby="numbers" className="starts">
+        <h2 id="numbers">{city} in numbers</h2>
+        <CityFacts city={city} />
+        <p><Link href="/compare">See all {STATS.length} numbers for {city}</Link></p>
+      </section>
+
+      <section aria-labelledby="start">
         <h2 id="start">Look something up</h2>
         <Doors city={city} />
       </section>

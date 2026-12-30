@@ -76,7 +76,7 @@ export default function Method() {
 
       <section aria-labelledby="city-numbers">
         <h2 id="city-numbers">Where the city numbers come from</h2>
-        <p>The <Link href="/compare">Compare cities</Link> pages have {STATS.length} numbers for each city, last checked {formatDate(CHECKED)}. Each one was read in a city, county, utility or Census record, and links to it. When no record turned up, the page says “not found.” Odessa’s tax rate is the one exception: the city’s budget book lists it as proposed, so the final vote comes from news coverage.</p>
+        <p>The <Link href="/compare">City numbers</Link> pages have {STATS.length} numbers for each city, last checked {formatDate(CHECKED)}. Each one was read in a city, county, utility or Census record, and links to it. When no record turned up, the page says “not found.” Odessa’s tax rate is the one exception: the city’s budget book lists it as proposed, so the final vote comes from news coverage.</p>
         <p>Rent, income, age, language and home ownership come from the Census Bureau’s 2025 survey, which is an estimate from a sample of homes. A few use an older survey, and the note next to the number says which. Population is the bureau’s July 2025 estimate.</p>
         <p>“Per person” means the city’s total divided by the number of people. Budgets are what council approved, not what was spent. Austin’s police and fire numbers, and its officer count, come from its proposed budget.</p>
         <p>Cities don’t all count things the same way. One reports the average water bill, and another posts rates that have to be added up. When two cities didn’t count the same thing, the two-city page says so and gives no difference. None of this is a ranking.</p>
