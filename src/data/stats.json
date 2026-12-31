@@ -58,79 +58,79 @@
    "ask": "typical rent",
    "name": "Typical rent",
    "format": "usd",
-   "about": "Half of renters pay more than this each month, half pay less. Utilities are included.",
-   "mine": "Your rent",
+   "about": "Half of renters pay more than this each month, half pay less. It is rent plus electricity, gas, water and sewer when the renter pays those bills.",
+   "mine": "Your rent plus utilities",
    "votes": "",
    "cities": {
     "Austin": {
      "value": 1740,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
     "Brownsville": {
      "value": 1059,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
     "Corpus Christi": {
      "value": 1380,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
     "Dallas": {
      "value": 1623,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
     "El Paso": {
      "value": 1139,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
     "Fort Worth": {
      "value": 1726,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
     "Houston": {
      "value": 1469,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
     "Laredo": {
      "value": 1150,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
     "McAllen": {
      "value": 1194,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
     "Midland": {
      "value": 1700,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
     "Odessa": {
      "value": 1558,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
     "San Antonio": {
      "value": 1356,
-     "note": "Utilities included",
+     "note": "Rent plus the utility bills renters pay",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     }
