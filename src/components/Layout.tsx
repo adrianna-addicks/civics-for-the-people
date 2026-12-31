@@ -10,13 +10,14 @@ import { PhoneBar, PhoneTabs } from './Phone'
 export const SITE = 'https://www.civicsforthepeople.org'
 export const EMAIL = 'hello@civicsforthepeople.org'
 
-/** The same five choices everywhere, in words that say what is inside. `also` lists pages that belong under each one. */
+/** The same choices everywhere, in words that say what is inside. `also` lists pages that belong under each one. */
 const NAV: { href: string; label: string; ask: string; says: string; also: string[] }[] = [
   { href: '/districts', label: 'Council members', ask: 'Find my council member', says: 'Search by district', also: ['/members'] },
   { href: '/decisions', label: 'Votes', ask: 'Look up a vote', says: 'By subject, newest first', also: ['/votes'] },
   { href: '/who-voted', label: 'Who voted how', ask: 'Who voted how', says: 'Every person, every vote, on one page', also: ['/together'] },
   { href: '/compare', label: 'City numbers', ask: 'City numbers', says: 'Rent, home values, jobs, taxes, pay and more', also: [] },
   { href: '/power', label: 'Who runs the city', ask: 'Who runs the city', says: 'What the mayor, council and city manager do', also: [] },
+  { href: '/elections', label: 'Elections', ask: 'Who’s up for election', says: 'Seats on the ballot in 2027, and the dates', also: [] },
   { href: '/more', label: 'More', ask: 'More', says: '', also: ['/patterns', '/quiz', '/method', '/report'] },
 ]
 

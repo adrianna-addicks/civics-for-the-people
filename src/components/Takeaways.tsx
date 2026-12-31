@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { byCity, called, cityClass, data, fullName, slug, ONLY_CAST } from '../lib/council'
+import { isUp, UP } from '../lib/elections'
 import { LIMITS, TERMS } from '../lib/terms'
 import { Sources } from './Sources'
 import { takeaways } from '../lib/takeaways'
@@ -32,7 +33,7 @@ export function Takeaways({ id, level: H = 'h3' }: { id: string; level?: 'h2' | 
         <div><dt>This term ends</dt><dd>{t.ends}</dd></div>
         <div><dt>Terms left after this</dt><dd>{t.left}</dd></div>
       </dl>
-      <p className="term-note">{t.note}{t.unsure && <> Know for sure? <Link href="/report">Send a correction</Link>.</>}</p>
+      <p className="term-note">{t.note}{t.unsure && <> Know for sure? <Link href="/report">Send a correction</Link>.</>}{isUp(member) && <> <Link href={`/elections#${slug(member.city)}`}>This seat is on the ballot {UP[member.city]!.on.day.replace(/^\w+, /, '')}.</Link></>}</p>
       <details key={`${id}-limits`}><summary><span>How term limits work in {member.city}</span></summary><div className="limits"><p>{LIMITS[member.city].text}</p><Sources items={[...LIMITS[member.city].sources, ...t.sources]} /></div></details>
 
       <table className="card-votes">

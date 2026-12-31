@@ -9,6 +9,7 @@ import { COMING } from '../lib/texas'
 import { usePlace } from '../lib/place'
 import { FindMember, Signs } from './FrontDoor'
 import { takeaways } from '../lib/takeaways'
+import { isUp, UP } from '../lib/elections'
 import { TERMS } from '../lib/terms'
 import { CityFacts } from './CityTop'
 import { Sticker } from './Cover'
@@ -75,6 +76,7 @@ export function PhoneHome({ surprise, front, at }: { surprise: (city: City | nul
           <li><Link href="/who-voted"><span>Who voted how<small>Every person and every vote on one page</small></span></Link></li>
           <li><Link href="/compare"><span>City numbers<small>Rent, home values, jobs, taxes, pay and more</small></span></Link></li>
           <li><Link href={powerPath(city)}><span>Who runs the city<small>What the mayor and council do</small></span></Link></li>
+          <li><Link href="/elections"><span>Who’s up for election<small>{city && UP[city] ? `${UP[city]!.seats} ${city} seats are on the ballot in 2027` : 'Seats on the ballot in 2027, and the dates'}</small></span></Link></li>
         </ul>
         <button className="surprise" onClick={() => surprise(city)}>Show a random vote</button>
         {front && <>
@@ -221,6 +223,7 @@ export function PhoneMember({ id }: { id: string }) {
       {m.status && <p className="tell"><strong>{m.status}</strong></p>}
       <p className="tell"><strong>{m.seat === 'Mayor' ? 'Before this job' : 'Before council'}:</strong> {t.before}</p>
       <dl className="quick"><div><dt>{m.seat === 'Mayor' ? 'Mayor since' : 'On council since'}</dt><dd>{t.since}</dd></div><div><dt>This term ends</dt><dd>{t.ends}</dd></div></dl>
+      {isUp(m) && <p className="tell"><Link href={`/elections#${slug(m.city)}`}>This seat is on the ballot {UP[m.city]!.on.day.replace(/^\w+, /, '')}</Link></p>}
       <h2>{joined ? 'Newest votes since joining' : 'Five key votes'}</h2>
       <ul className="all-votes big">{stands.map((s) => <li key={s.vote.id}><Link href={`/decisions/${s.vote.id}`}>{s.title}</Link> <b className={s.word === 'Yes' ? 'yes' : s.word === 'No' ? 'no' : 'none'}>{s.word}</b></li>)}</ul>
       <details><summary>Voting summary</summary>

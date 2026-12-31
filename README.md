@@ -21,6 +21,7 @@ Live site: https://www.civicsforthepeople.org
 | `/power/[city]` | One city's rules, what its mayor can and can't do (`MAYOR`, `RULES`), and council history for San Antonio and Austin (`src/lib/power.ts`) |
 | `/power/compare` | Two cities' rules side by side |
 | `/together` | Compare any two members: bars, a grid of every pair, and the web. `#castillo` opens a member, `#castillo+galvan` a pair |
+| `/elections` | Council seats on the ballot in 2027, who holds them, and the dates. `#dallas` opens a city. Dates and seats are in `src/lib/elections.ts`; the build stops if the seats don’t match `terms.ts` |
 | `/more` | The phone menu. Phones (760px and under) get their own view: `src/components/Phone.tsx`, `src/styles/phone.css`, `src/lib/place.tsx` |
 | `/report` | How to report an error, by email |
 
