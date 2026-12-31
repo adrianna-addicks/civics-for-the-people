@@ -226,93 +226,285 @@
    "ask": "water and sewer bills",
    "name": "Water and sewer",
    "format": "usd2",
-   "about": "One month at a house. Cities measure this differently, so read the note next to each one.",
+   "about": "One month of water and sewer together, for a home that uses 5,000 gallons. It’s the same amount in every city, so you can compare them. Drainage and trash aren’t in it.",
    "mine": "Your last bill",
    "votes": "water",
    "cities": {
     "Austin": {
-     "value": 107.67,
-     "note": "Typical home, says the city. Up $7.76.",
-     "source": "Taxpayer Impact Statement",
-     "url": "https://austin.widen.net/view/pdf/mhy7dxxvyr",
-     "basis": "Austin"
+     "value": 112.27,
+     "note": "5,000 gallons, added up from posted rates. Rates since October 2026. The city puts a typical home at $107.67.",
+     "source": "Austin Water rate sheet, Oct. 2026",
+     "url": "https://austin.widen.net/view/pdf/dtd6w5hyzo/ResidentialPublicRates_2027.pdf",
+     "basis": "5k"
     },
     "Brownsville": {
      "value": 65.03,
-     "note": "5,000 gallons. Added up from posted rates.",
+     "note": "5,000 gallons, added up from posted rates.",
      "source": "Brownsville Public Utilities Board",
      "url": "https://www.bpub.com/rates/water-wastewater-rates",
      "basis": "5k"
     },
     "Corpus Christi": {
-     "value": 109.94,
-     "note": "6,000 gallons of water, 5,000 of sewer. Starts January 2027, up $4.35.",
+     "value": 104.93,
+     "note": "5,000 gallons, added up from posted rates. January 2027 rates.",
      "source": "City 2027 rate sheets",
      "url": "https://www.corpuschristitx.gov/department-directory/corpus-christi-water/utility-accounts/utility-rates-and-fees/",
-     "basis": "Corpus Christi"
+     "basis": "5k"
     },
     "Dallas": {
-     "value": 79.01,
-     "note": "Average home, says the city",
-     "source": "2026–27 Budget in Brief",
-     "url": "https://dallascityhall.com/departments/budget/financialtransparency/AnnualBudget/zzz%20169443%20FY27%20Adopted%20Budget%20in%20Brief_17.5X9.pdf",
-     "basis": "Dallas"
+     "value": 55.71,
+     "note": "5,000 gallons, added up from posted rates. Rates since October 2026. The city puts the average home at $79.01.",
+     "source": "City rate sheet, Oct. 2026",
+     "url": "https://dallascityhall.com/departments/waterutilities/DCH%20Documents/monthly_rate_sheet.pdf",
+     "basis": "5k"
     },
     "El Paso": {
-     "value": 84.65,
-     "note": "Typical home, says El Paso Water. Up $9.99 in 2026.",
-     "source": "El Paso Water 2026–27 budget slides, page 35",
-     "url": "https://www.epwater.org/ep-water/uploads/psb-budget-workshop-fy-26-27_ws.pdf",
-     "basis": "El Paso"
+     "value": 75.65,
+     "note": "5,000 gallons, added up from posted rates. Rates since March 2026. El Paso Water puts a typical home at $84.65.",
+     "source": "El Paso Water rates, March 2026",
+     "url": "https://www.epwater.org/customer_service/rates_and_fees",
+     "basis": "5k"
     },
     "Fort Worth": {
-     "value": 71.93,
-     "note": "Average home, says the city. The 2027 plan is $73.25.",
-     "source": "City rate report, Aug. 2026",
-     "url": "https://www.fortworthtexas.gov/files/assets/public/v/3/water/documents/rates/2026-rate-report.pdf",
-     "basis": "Fort Worth"
+     "value": 67.6,
+     "note": "5,000 gallons, added up from posted rates. January 2027 rates. The city puts the average home at $73.25.",
+     "source": "City rate page, January 2027 rates",
+     "url": "https://fortworthtexas.gov/departments/water/rates",
+     "basis": "5k"
     },
     "Houston": {
      "value": 124.5,
-     "note": "5,000 gallons. Rates since April 2026.",
+     "note": "5,000 gallons, added up from posted rates. Rates since April 2026.",
      "source": "City rate sheet, 2026",
      "url": "https://www.houstonsecured.org/docs/2026%20APRIL%20WATER%20RATES%20.pdf",
      "basis": "5k"
     },
     "Laredo": {
      "value": 55.61,
-     "note": "5,000 gallons. Added up from city code rates, October 2026.",
+     "note": "5,000 gallons, added up from posted rates. October 2026 rates.",
      "source": "City code, Sec. 31-92 and 31-138",
      "url": "https://library.municode.com/tx/laredo/codes/code_of_ordinances?nodeId=PTIICOOR_CH31UT_ARTIISESEDI_DIV5RACH_S31-92RACH",
      "basis": "5k"
     },
     "McAllen": {
      "value": 55.5,
-     "note": "5,000 gallons. Added up from posted rates.",
+     "note": "5,000 gallons, added up from posted rates.",
      "source": "McAllen Public Utility",
      "url": "https://www.mcallenpublicutility.com/residential-commercial/rates-and-fees.html",
      "basis": "5k"
     },
     "Midland": {
      "value": 71.71,
-     "note": "5,000 gallons. Added up from posted rates.",
+     "note": "5,000 gallons, added up from posted rates.",
      "source": "City rate page",
      "url": "https://www.midlandtexas.gov/1447/Current-Water-and-Sewer-Rates",
      "basis": "5k"
     },
     "Odessa": {
-     "value": null,
-     "note": "No city rate found yet",
-     "source": "",
-     "url": "",
-     "basis": "Odessa"
+     "value": 67.96,
+     "note": "5,000 gallons, added up from posted rates. Council approved 3% more in September 2026. The posted rates don’t show it yet.",
+     "source": "City rate page",
+     "url": "https://www.odessa-tx.gov/159/Billing-and-Collection",
+     "basis": "5k"
     },
     "San Antonio": {
-     "value": null,
-     "note": "Full bill not found. It goes up $3.91 a month in January 2027.",
-     "source": "SAWS release",
-     "url": "https://www.saws.org/city-council-approves-saws-rates/",
-     "basis": "San Antonio"
+     "value": 53.57,
+     "note": "5,000 gallons, added up from posted rates. 2026 rates. SAWS says the average bill goes up $3.91 in January 2027.",
+     "source": "SAWS 2026 rates",
+     "url": "https://www.saws.org/service/water-sewer-rates/residential-water-service/",
+     "basis": "5k"
+    }
+   }
+  },
+  {
+   "key": "wateronly",
+   "group": "Bills",
+   "ask": "water bills",
+   "name": "Water only",
+   "format": "usd2",
+   "about": "One month of water, without sewer, for a home that uses 5,000 gallons.",
+   "mine": "Water on your last bill",
+   "votes": "water",
+   "cities": {
+    "Austin": {
+     "value": 39.71,
+     "note": "5,000 gallons, added up from posted rates. Rates since October 2026.",
+     "source": "Austin Water rate sheet, Oct. 2026",
+     "url": "https://austin.widen.net/view/pdf/dtd6w5hyzo/ResidentialPublicRates_2027.pdf",
+     "basis": "5k"
+    },
+    "Brownsville": {
+     "value": 30.21,
+     "note": "5,000 gallons, added up from posted rates.",
+     "source": "Brownsville Public Utilities Board",
+     "url": "https://www.bpub.com/rates/water-wastewater-rates",
+     "basis": "5k"
+    },
+    "Corpus Christi": {
+     "value": 39.54,
+     "note": "5,000 gallons, added up from posted rates. January 2027 rates.",
+     "source": "City 2027 rate sheets",
+     "url": "https://www.corpuschristitx.gov/department-directory/corpus-christi-water/utility-accounts/utility-rates-and-fees/",
+     "basis": "5k"
+    },
+    "Dallas": {
+     "value": 19.42,
+     "note": "5,000 gallons, added up from posted rates. Rates since October 2026.",
+     "source": "City rate sheet, Oct. 2026",
+     "url": "https://dallascityhall.com/departments/waterutilities/DCH%20Documents/monthly_rate_sheet.pdf",
+     "basis": "5k"
+    },
+    "El Paso": {
+     "value": 35.91,
+     "note": "5,000 gallons, added up from posted rates. Rates since March 2026.",
+     "source": "El Paso Water rates, March 2026",
+     "url": "https://www.epwater.org/customer_service/rates_and_fees",
+     "basis": "5k"
+    },
+    "Fort Worth": {
+     "value": 30.31,
+     "note": "5,000 gallons, added up from posted rates. January 2027 rates.",
+     "source": "City rate page, January 2027 rates",
+     "url": "https://fortworthtexas.gov/departments/water/rates",
+     "basis": "5k"
+    },
+    "Houston": {
+     "value": 53.91,
+     "note": "5,000 gallons, added up from posted rates. Rates since April 2026.",
+     "source": "City rate sheet, 2026",
+     "url": "https://www.houstonsecured.org/docs/2026%20APRIL%20WATER%20RATES%20.pdf",
+     "basis": "5k"
+    },
+    "Laredo": {
+     "value": 23.67,
+     "note": "5,000 gallons, added up from posted rates. October 2026 rates.",
+     "source": "City code, Sec. 31-92 and 31-138",
+     "url": "https://library.municode.com/tx/laredo/codes/code_of_ordinances?nodeId=PTIICOOR_CH31UT_ARTIISESEDI_DIV5RACH_S31-92RACH",
+     "basis": "5k"
+    },
+    "McAllen": {
+     "value": 29.25,
+     "note": "5,000 gallons, added up from posted rates.",
+     "source": "McAllen Public Utility",
+     "url": "https://www.mcallenpublicutility.com/residential-commercial/rates-and-fees.html",
+     "basis": "5k"
+    },
+    "Midland": {
+     "value": 44.5,
+     "note": "5,000 gallons, added up from posted rates.",
+     "source": "City rate page",
+     "url": "https://www.midlandtexas.gov/1447/Current-Water-and-Sewer-Rates",
+     "basis": "5k"
+    },
+    "Odessa": {
+     "value": 42.68,
+     "note": "5,000 gallons, added up from posted rates. Council approved 3% more in September 2026. The posted rates don’t show it yet.",
+     "source": "City rate page",
+     "url": "https://www.odessa-tx.gov/159/Billing-and-Collection",
+     "basis": "5k"
+    },
+    "San Antonio": {
+     "value": 28.38,
+     "note": "5,000 gallons, added up from posted rates. 2026 rates. SAWS says the average water and sewer bill goes up $3.91 in January 2027.",
+     "source": "SAWS 2026 rates",
+     "url": "https://www.saws.org/service/water-sewer-rates/residential-water-service/",
+     "basis": "5k"
+    }
+   }
+  },
+  {
+   "key": "sewer",
+   "group": "Bills",
+   "ask": "sewer bills",
+   "name": "Sewer only",
+   "format": "usd2",
+   "about": "One month of sewer for a home that uses 5,000 gallons of water. Most cities set this from how much water you use in winter.",
+   "mine": "Sewer on your last bill",
+   "votes": "water",
+   "cities": {
+    "Austin": {
+     "value": 72.56,
+     "note": "5,000 gallons, added up from posted rates. Rates since October 2026.",
+     "source": "Austin Water rate sheet, Oct. 2026",
+     "url": "https://austin.widen.net/view/pdf/dtd6w5hyzo/ResidentialPublicRates_2027.pdf",
+     "basis": "5k"
+    },
+    "Brownsville": {
+     "value": 34.82,
+     "note": "5,000 gallons, added up from posted rates.",
+     "source": "Brownsville Public Utilities Board",
+     "url": "https://www.bpub.com/rates/water-wastewater-rates",
+     "basis": "5k"
+    },
+    "Corpus Christi": {
+     "value": 65.39,
+     "note": "5,000 gallons, added up from posted rates. January 2027 rates.",
+     "source": "City 2027 rate sheets",
+     "url": "https://www.corpuschristitx.gov/department-directory/corpus-christi-water/utility-accounts/utility-rates-and-fees/",
+     "basis": "5k"
+    },
+    "Dallas": {
+     "value": 36.29,
+     "note": "5,000 gallons, added up from posted rates. Rates since October 2026.",
+     "source": "City rate sheet, Oct. 2026",
+     "url": "https://dallascityhall.com/departments/waterutilities/DCH%20Documents/monthly_rate_sheet.pdf",
+     "basis": "5k"
+    },
+    "El Paso": {
+     "value": 39.74,
+     "note": "5,000 gallons, added up from posted rates. Rates since March 2026.",
+     "source": "El Paso Water rates, March 2026",
+     "url": "https://www.epwater.org/customer_service/rates_and_fees",
+     "basis": "5k"
+    },
+    "Fort Worth": {
+     "value": 37.29,
+     "note": "5,000 gallons, added up from posted rates. January 2027 rates.",
+     "source": "City rate page, January 2027 rates",
+     "url": "https://fortworthtexas.gov/departments/water/rates",
+     "basis": "5k"
+    },
+    "Houston": {
+     "value": 70.59,
+     "note": "5,000 gallons, added up from posted rates. Rates since April 2026.",
+     "source": "City rate sheet, 2026",
+     "url": "https://www.houstonsecured.org/docs/2026%20APRIL%20WATER%20RATES%20.pdf",
+     "basis": "5k"
+    },
+    "Laredo": {
+     "value": 31.94,
+     "note": "5,000 gallons, added up from posted rates. October 2026 rates.",
+     "source": "City code, Sec. 31-92 and 31-138",
+     "url": "https://library.municode.com/tx/laredo/codes/code_of_ordinances?nodeId=PTIICOOR_CH31UT_ARTIISESEDI_DIV5RACH_S31-92RACH",
+     "basis": "5k"
+    },
+    "McAllen": {
+     "value": 26.25,
+     "note": "5,000 gallons, added up from posted rates.",
+     "source": "McAllen Public Utility",
+     "url": "https://www.mcallenpublicutility.com/residential-commercial/rates-and-fees.html",
+     "basis": "5k"
+    },
+    "Midland": {
+     "value": 27.21,
+     "note": "5,000 gallons, added up from posted rates.",
+     "source": "City rate page",
+     "url": "https://www.midlandtexas.gov/1447/Current-Water-and-Sewer-Rates",
+     "basis": "5k"
+    },
+    "Odessa": {
+     "value": 25.28,
+     "note": "5,000 gallons, added up from posted rates. Council approved 3% more in September 2026. The posted rates don’t show it yet.",
+     "source": "City rate page",
+     "url": "https://www.odessa-tx.gov/159/Billing-and-Collection",
+     "basis": "5k"
+    },
+    "San Antonio": {
+     "value": 25.19,
+     "note": "5,000 gallons, added up from posted rates. 2026 rates. SAWS says the average water and sewer bill goes up $3.91 in January 2027.",
+     "source": "SAWS 2026 rates",
+     "url": "https://www.saws.org/service/water-sewer-rates/residential-water-service/",
+     "basis": "5k"
     }
    }
   },
@@ -321,102 +513,190 @@
    "group": "Bills",
    "ask": "electric bills",
    "name": "Electric bill",
-   "format": "usd2",
-   "about": "One month at a house. In most Texas cities you pick the company and council has no say in the price.",
+   "format": "usd",
+   "about": "What homes with an electric bill paid in a month in 2024. Half paid more, half paid less. It’s an estimate, because the Census Bureau gives price ranges and not one number. It’s rounded to the nearest $5.",
    "mine": "Your last bill",
    "votes": "water",
    "cities": {
     "Austin": {
-     "value": 120.73,
-     "note": "860 kWh from Austin Energy, owned by the city. Up $3.66.",
-     "source": "Taxpayer Impact Statement",
-     "url": "https://austin.widen.net/view/pdf/mhy7dxxvyr",
-     "basis": "Austin"
+     "value": 140,
+     "note": "The middle home paid $100 to $149. Austin Energy is owned by the city and puts a typical home at $120.73 for 860 kWh.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000",
+     "basis": "2024"
     },
     "Brownsville": {
-     "value": 112.09,
-     "note": "1,000 kWh from the Brownsville Public Utilities Board, owned by the city",
-     "source": "Brownsville Public Utilities Board",
-     "url": "https://www.bpub.com/rates/rate-comparisons",
-     "basis": "1000"
+     "value": 200,
+     "note": "The middle home paid $150 to $199. The city-owned utility lists $112.09 for 1,000 kWh.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768",
+     "basis": "2024"
     },
     "Corpus Christi": {
-     "value": null,
-     "note": "You pick a private company. City council doesn’t set the price.",
-     "source": "",
-     "url": "",
-     "basis": "Corpus Christi",
-     "instead": "You choose"
+     "value": 200,
+     "note": "The middle home paid $200 to $249. You pick a private company. City council doesn’t set the price.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000",
+     "basis": "2024"
     },
     "Dallas": {
-     "value": null,
-     "note": "You pick a private company. City council doesn’t set the price.",
-     "source": "",
-     "url": "",
-     "basis": "Dallas",
-     "instead": "You choose"
+     "value": 175,
+     "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000",
+     "basis": "2024"
     },
     "El Paso": {
-     "value": null,
-     "note": "El Paso Electric is a private company. No average bill found yet.",
-     "source": "",
-     "url": "",
-     "basis": "El Paso"
+     "value": 115,
+     "note": "The middle home paid $100 to $149. El Paso Electric is a private company.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000",
+     "basis": "2024"
     },
     "Fort Worth": {
-     "value": null,
-     "note": "You pick a private company. City council doesn’t set the price.",
-     "source": "",
-     "url": "",
-     "basis": "Fort Worth",
-     "instead": "You choose"
+     "value": 195,
+     "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000",
+     "basis": "2024"
     },
     "Houston": {
-     "value": null,
-     "note": "You pick a private company. City council doesn’t set the price.",
-     "source": "",
-     "url": "",
-     "basis": "Houston",
-     "instead": "You choose"
+     "value": 165,
+     "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000",
+     "basis": "2024"
     },
     "Laredo": {
-     "value": null,
-     "note": "You pick a private company. City council doesn’t set the price.",
-     "source": "",
-     "url": "",
-     "basis": "Laredo",
-     "instead": "You choose"
+     "value": 215,
+     "note": "The middle home paid $200 to $249. You pick a private company. City council doesn’t set the price.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464",
+     "basis": "2024"
     },
     "McAllen": {
-     "value": null,
-     "note": "You pick a private company. City council doesn’t set the price.",
-     "source": "",
-     "url": "",
-     "basis": "McAllen",
-     "instead": "You choose"
+     "value": 195,
+     "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384",
+     "basis": "2024"
     },
     "Midland": {
-     "value": null,
-     "note": "You pick a private company. City council doesn’t set the price.",
-     "source": "",
-     "url": "",
-     "basis": "Midland",
-     "instead": "You choose"
+     "value": 190,
+     "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072",
+     "basis": "2024"
     },
     "Odessa": {
-     "value": null,
-     "note": "You pick a private company. City council doesn’t set the price.",
-     "source": "",
-     "url": "",
-     "basis": "Odessa",
-     "instead": "You choose"
+     "value": 185,
+     "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388",
+     "basis": "2024"
     },
     "San Antonio": {
-     "value": 131,
-     "note": "1,000 kWh at 13.1¢, the 2026 average. CPS Energy is owned by the city.",
-     "source": "CPS Energy",
-     "url": "https://www.cpsenergy.com/en/about-us/who-we-are/financial-information/fuel-charges.html",
-     "basis": "1000"
+     "value": 180,
+     "note": "The middle home paid $150 to $199. CPS Energy puts gas on the same bill, so some of this can be gas. The city owns CPS, which charged 13.1¢ per kWh on average in 2026, or $131 for 1,000 kWh.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000",
+     "basis": "CPS"
+    }
+   }
+  },
+  {
+   "key": "gas",
+   "group": "Bills",
+   "ask": "gas bills",
+   "name": "Gas bill",
+   "format": "usd",
+   "about": "What homes with a gas bill paid in a month in 2024. This is gas for the house, not the car. Half paid more, half paid less. It’s an estimate from Census price ranges, rounded to the nearest $5.",
+   "mine": "Your last bill",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 45,
+     "note": "The middle home paid $25 to $49. 46% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000",
+     "basis": "2024"
+    },
+    "Brownsville": {
+     "value": 40,
+     "note": "The middle home paid $25 to $49. 74% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768",
+     "basis": "2024"
+    },
+    "Corpus Christi": {
+     "value": 55,
+     "note": "The middle home paid $50 to $74. 63% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000",
+     "basis": "2024"
+    },
+    "Dallas": {
+     "value": 70,
+     "note": "The middle home paid $50 to $74. 60% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000",
+     "basis": "2024"
+    },
+    "El Paso": {
+     "value": 65,
+     "note": "The middle home paid $50 to $74. 18% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000",
+     "basis": "2024"
+    },
+    "Fort Worth": {
+     "value": 70,
+     "note": "The middle home paid $50 to $74. 55% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000",
+     "basis": "2024"
+    },
+    "Houston": {
+     "value": 50,
+     "note": "The middle home paid $25 to $49. 55% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000",
+     "basis": "2024"
+    },
+    "Laredo": {
+     "value": 55,
+     "note": "The middle home paid $50 to $74. 58% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464",
+     "basis": "2024"
+    },
+    "McAllen": {
+     "value": 45,
+     "note": "The middle home paid $25 to $49. 79% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384",
+     "basis": "2024"
+    },
+    "Midland": {
+     "value": 60,
+     "note": "The middle home paid $50 to $74. 35% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072",
+     "basis": "2024"
+    },
+    "Odessa": {
+     "value": 60,
+     "note": "The middle home paid $50 to $74. 35% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388",
+     "basis": "2024"
+    },
+    "San Antonio": {
+     "value": 50,
+     "note": "The middle home paid $50 to $74. 80% of homes have no gas bill of their own. CPS Energy puts gas and electric on one bill, so this only counts the homes that listed gas by itself.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000",
+     "basis": "CPS"
     }
    }
   },
@@ -501,10 +781,10 @@
      "basis": "Midland"
     },
     "Odessa": {
-     "value": null,
-     "note": "No city rate found yet",
-     "source": "",
-     "url": "",
+     "value": 24.71,
+     "note": "One home. Sales tax is added.",
+     "source": "City rate page",
+     "url": "https://www.odessa-tx.gov/159/Billing-and-Collection",
      "basis": "Odessa"
     },
     "San Antonio": {
