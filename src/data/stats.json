@@ -512,7 +512,7 @@
    "key": "electric",
    "group": "Bills",
    "ask": "electric bills",
-   "name": "Electric bill",
+   "name": "Typical electric bill",
    "format": "usd",
    "about": "What homes with an electric bill paid in a month in 2024. Half paid more, half paid less. It’s an estimate, because the Census Bureau gives price ranges and not one number. It’s rounded to the nearest $5.",
    "mine": "Your last bill",
@@ -523,84 +523,96 @@
      "note": "The middle home paid $100 to $149. Austin Energy is owned by the city and puts a typical home at $120.73 for 860 kWh.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Brownsville": {
      "value": 200,
      "note": "The middle home paid $150 to $199. The city-owned utility lists $112.09 for 1,000 kWh.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Corpus Christi": {
      "value": 200,
      "note": "The middle home paid $200 to $249. You pick a private company. City council doesn’t set the price.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Dallas": {
      "value": 175,
      "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "El Paso": {
      "value": 115,
      "note": "The middle home paid $100 to $149. El Paso Electric is a private company.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Fort Worth": {
      "value": 195,
      "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Houston": {
      "value": 165,
      "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Laredo": {
      "value": 215,
      "note": "The middle home paid $200 to $249. You pick a private company. City council doesn’t set the price.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "McAllen": {
      "value": 195,
      "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Midland": {
      "value": 190,
      "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Odessa": {
      "value": 185,
      "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "San Antonio": {
      "value": 180,
      "note": "The middle home paid $150 to $199. CPS Energy puts gas on the same bill, so some of this can be gas. The city owns CPS, which charged 13.1¢ per kWh on average in 2026, or $131 for 1,000 kWh.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000",
-     "basis": "CPS"
+     "basis": "CPS",
+     "before": "About "
     }
    }
   },
@@ -608,7 +620,7 @@
    "key": "gas",
    "group": "Bills",
    "ask": "gas bills",
-   "name": "Gas bill",
+   "name": "Typical gas bill",
    "format": "usd",
    "about": "What homes with a gas bill paid in a month in 2024. This is gas for the house, not the car. Half paid more, half paid less. It’s an estimate from Census price ranges, rounded to the nearest $5.",
    "mine": "Your last bill",
@@ -619,84 +631,96 @@
      "note": "The middle home paid $25 to $49. 46% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Brownsville": {
      "value": 40,
      "note": "The middle home paid $25 to $49. 74% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Corpus Christi": {
      "value": 55,
      "note": "The middle home paid $50 to $74. 63% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Dallas": {
      "value": 70,
      "note": "The middle home paid $50 to $74. 60% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "El Paso": {
      "value": 65,
      "note": "The middle home paid $50 to $74. 18% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Fort Worth": {
      "value": 70,
      "note": "The middle home paid $50 to $74. 55% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Houston": {
      "value": 50,
      "note": "The middle home paid $25 to $49. 55% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Laredo": {
      "value": 55,
      "note": "The middle home paid $50 to $74. 58% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "McAllen": {
      "value": 45,
      "note": "The middle home paid $25 to $49. 79% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Midland": {
      "value": 60,
      "note": "The middle home paid $50 to $74. 35% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "Odessa": {
      "value": 60,
      "note": "The middle home paid $50 to $74. 35% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388",
-     "basis": "2024"
+     "basis": "2024",
+     "before": "About "
     },
     "San Antonio": {
      "value": 50,
      "note": "The middle home paid $50 to $74. 80% of homes have no gas bill of their own. CPS Energy puts gas and electric on one bill, so this only counts the homes that listed gas by itself.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000",
-     "basis": "CPS"
+     "basis": "CPS",
+     "before": "About "
     }
    }
   },
