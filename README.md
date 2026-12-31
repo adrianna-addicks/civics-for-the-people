@@ -22,7 +22,7 @@ Live site: https://www.civicsforthepeople.org
 | `/power/compare` | Two cities' rules side by side |
 | `/together` | Compare any two members: bars, a grid of every pair, and the web. `#castillo` opens a member, `#castillo+galvan` a pair |
 | `/elections` | Council seats on the ballot in 2027, who holds them, and the dates. `#dallas` opens a city. Dates and seats are in `src/lib/elections.ts`; the build stops if the seats don’t match `terms.ts` |
-| `/ballot` | Council’s vote next to the public vote on the same question. `#dallas` opens a city. Questions, counts and sources are in `src/lib/ballot.ts`; a question tied to a listed council vote takes its count from `council.json`. Not in the top menu: it sits under Elections (`under` in `Layout.tsx`) |
+| `/ballot` | Council’s vote next to the public vote on the same question. `#dallas` opens a city. Questions, counts and sources are in `src/lib/ballot.ts`; a question tied to a listed council vote takes its count from `council.json`. `BY_DISTRICT` holds the public vote by council district (Corpus Christi so far), and the build stops if it doesn’t add up to the official total. Not in the top menu: it sits under Elections (`under` in `Layout.tsx`) |
 | `/more` | The phone menu. Phones (760px and under) get their own view: `src/components/Phone.tsx`, `src/styles/phone.css`, `src/lib/place.tsx` |
 | `/report` | How to report an error, by email |
 

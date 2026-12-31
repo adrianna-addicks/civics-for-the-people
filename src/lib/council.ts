@@ -33,7 +33,7 @@ export const data = raw as unknown as { asOf: string; officials: Official[]; vot
 export const TIES_ONLY: City[] = ['El Paso']
 export const tiesOnly = (o: Official) => o.seat === 'Mayor' && TIES_ONLY.includes(o.city)
 
-const isMayor = (id: string) => data.officials.find((o) => o.id === id)?.seat === 'Mayor'
+export const isMayor = (id: string) => data.officials.find((o) => o.id === id)?.seat === 'Mayor'
 
 /** Names as shown on the page. A mayor always carries the title. */
 export const called = (id: string) => (isMayor(id) ? `Mayor ${id}` : id)

@@ -72,6 +72,20 @@ export const QUESTIONS: Question[] = [
   { id: 'secretary', city: 'Odessa', election: 'od-26', title: 'Let the city secretary live outside Odessa', about: 'Would have dropped the rule that the city secretary has to live in Odessa.', council: { yes: 6, no: 0 }, minutes: odAug, did: 'to put 43 charter questions on the ballot', note: 'This was the only one of the 43 charter questions voters turned down.', asks: [{ letter: 'II', name: 'Drop the rule', yes: 8309, no: 8554 }] },
 ]
 
+/** The public vote added up by council district. `left` is what couldn't be placed in one district. Rows are in district order. */
+interface ByDistrict { turnout: [number, number][]; counts: Record<string, { rows: [number, number][]; left: [number, number] }>; note: string; source: Source }
+export const BY_DISTRICT: Partial<Record<City, ByDistrict>> = {
+  'Corpus Christi': {
+    turnout: [[14038, 36047], [17634, 39282], [15779, 38215], [19700, 41337], [22537, 43875]],
+    counts: {
+      fairwater: { rows: [[8766, 4126], [10955, 5019], [10256, 4249], [11955, 5964], [14539, 6639]], left: [669, 308] },
+      crimetax: { rows: [[9793, 3103], [11998, 3830], [10806, 3663], [13693, 4096], [16406, 4648]], left: [753, 218] },
+    },
+    note: 'This site added these up from the county’s count for each precinct. The same report lists which precincts vote in each council race. Precinct 92 is in both District 2 and District 4, and the county doesn’t say which votes came from which side, so it’s left out of both. Precincts 16 and 72 cross a line too, but almost everyone who voted there lives on one side (762 of 777 people, and 590 of 595), so they’re counted on that side.',
+    source: s('Nueces County official precinct count, attached to item 2, Nov. 17, 2026', 'https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1438303&GUID=4E547202-50D0-4298-BED3-9A56F486B175'),
+  },
+}
+
 /** Votes where council chose not to send something to voters. */
 const KEPT = ['sa-2026-10-29-separate', 'sa-2026-08-17-ballot', 'cc-2026-07-28-charterlater', 'ep-2026-02-17-charter', 'au-2026-07-30-recall', 'au-2026-07-30-finance']
 
@@ -94,5 +108,10 @@ for (const q of QUESTIONS) {
   if (q.vote ? v?.city !== q.city : !q.minutes) throw new Error(`ballot.ts: ${q.city} ${q.id} has no council record`)
   if (!ELECTIONS[q.election]?.sources.length) throw new Error(`ballot.ts: ${q.city} ${q.id} has no official count`)
   if (!CITIES.includes(q.city) || QUESTIONS.some((o) => o !== q && o.city === q.city && o.id === q.id)) throw new Error(`ballot.ts: ${q.city} ${q.id} is listed twice`)
+}
+// District rows and what was left out have to add up to the official total.
+for (const [c, d] of Object.entries(BY_DISTRICT)) for (const [id, { rows, left }] of Object.entries(d.counts)) {
+  const ask = QUESTIONS.find((q) => q.city === c && q.id === id)!.asks[0], sum = (i: 0 | 1) => rows.reduce((t, r) => t + r[i], left[i])
+  if (sum(0) !== ask.yes || sum(1) !== ask.no || rows.length !== d.turnout.length) throw new Error(`ballot.ts: ${c} ${id} districts don’t add up to the official count`)
 }
 for (const id of KEPT) if (!data.votes.some((v) => v.id === id)) throw new Error(`ballot.ts: ${id} is not in council.json`)
