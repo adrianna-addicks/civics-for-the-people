@@ -9,6 +9,7 @@ const REST: [string, string, string][] = [
   ['/together', 'Compare members', 'How often any two vote the same way'],
   ['/power', 'Who runs the city', 'What the mayor, council and city manager can do, and council history'],
   ['/elections', 'Who’s up for election', 'Seats on the ballot in 2027, and the dates to know'],
+  ['/ballot', 'Council said, voters said', 'City questions that went on the ballot, and how both sides voted'],
   ['/patterns', 'Related votes', 'Decisions on the same subject, and what happened after'],
   ['/votes', 'Vote maps', 'How each district voted'],
   ['/quiz', 'Quiz', 'Vote on five real items, then see what council did'],

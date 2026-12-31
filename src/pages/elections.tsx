@@ -30,7 +30,7 @@ export default function Elections() {
           </dl>}
           {up.on.maybe && !over && <p className="small">The state says the November dates could change after the 2027 legislative session.</p>}
         </> : <p className="xc-about"><b>No regular {city} council election in 2027.</b> The next one is in {LATER[city]}. A seat that opens up early can mean a special election before then.</p>}
-        <p className="more-links"><a href="https://www.votetexas.gov/" target="_blank" rel="noreferrer">Check your registration or where to vote at VoteTexas.gov</a></p>
+        <p className="more-links"><a href="https://www.votetexas.gov/" target="_blank" rel="noreferrer">Check your registration or where to vote at VoteTexas.gov</a> <Link href={`/ballot#${slug(city)}`}>See city questions that went to voters</Link></p>
       </CityTop>
 
       {up && <section aria-labelledby="seats">

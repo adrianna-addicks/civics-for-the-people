@@ -2967,11 +2967,15 @@
    "instrument": "Resolution",
    "number": "20250813-023",
    "didNot": null,
-   "next": "Voters turned down the tax increase in November 2025. On November 20, council passed a smaller budget 11–0.",
+   "next": "Voters turned down the tax increase in November 2025, 109,375 to 62,952. On November 20, council passed a smaller budget 11–0.",
    "conflict": null,
    "checked": "2026-12-28",
    "nextStatus": "Voters said no",
    "nextSources": [
+    {
+     "label": "Austin City Clerk, Nov. 2025 election",
+     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=220"
+    },
     {
      "label": "City of Austin, Nov. 20, 2025",
      "url": "https://www.austintexas.gov/communications/news/austin-city-council-approves-amended-fiscal-year-2025-2026-budget"
@@ -5129,10 +5133,16 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not change the charter by itself.",
-   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot. Voters turned this one down, 218,960 to 124,030, so council still has to meet at least once a week.",
    "conflict": null,
    "checked": "2026-12-26",
-   "cityList": "2026-12-29"
+   "cityList": "2026-12-29",
+   "nextSources": [
+    {
+     "label": "Austin City Clerk, Nov. 2026 election",
+     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=222"
+    }
+   ]
   },
   {
    "id": "au-2026-07-30-rules",
@@ -5174,10 +5184,16 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not change the charter by itself.",
-   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot. Voters turned this one down, 240,289 to 93,613, so the rule stays.",
    "conflict": null,
    "checked": "2026-12-26",
-   "cityList": "2026-12-29"
+   "cityList": "2026-12-29",
+   "nextSources": [
+    {
+     "label": "Austin City Clerk, Nov. 2026 election",
+     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=222"
+    }
+   ]
   },
   {
    "id": "au-2026-07-30-campaign",
@@ -5219,10 +5235,16 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not change the charter by itself.",
-   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot. Voters approved this one, 242,379 to 85,507.",
    "conflict": null,
    "checked": "2026-12-26",
-   "cityList": "2026-12-29"
+   "cityList": "2026-12-29",
+   "nextSources": [
+    {
+     "label": "Austin City Clerk, Nov. 2026 election",
+     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=222"
+    }
+   ]
   },
   {
    "id": "au-2026-07-30-petitions",
@@ -5264,10 +5286,16 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not change the charter by itself.",
-   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot. Voters approved this one, 206,892 to 117,071.",
    "conflict": null,
    "checked": "2026-12-26",
-   "cityList": "2026-12-29"
+   "cityList": "2026-12-29",
+   "nextSources": [
+    {
+     "label": "Austin City Clerk, Nov. 2026 election",
+     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=222"
+    }
+   ]
   },
   {
    "id": "au-2026-07-30-recallkeep",
@@ -5402,10 +5430,16 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not change the charter by itself.",
-   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot. Voters approved this one, 212,373 to 114,259.",
    "conflict": null,
    "checked": "2026-12-26",
-   "cityList": "2026-12-29"
+   "cityList": "2026-12-29",
+   "nextSources": [
+    {
+     "label": "Austin City Clerk, Nov. 2026 election",
+     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=222"
+    }
+   ]
   },
   {
    "id": "au-2026-07-30-finance",
@@ -5496,10 +5530,16 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not change the charter by itself.",
-   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot.",
+   "next": "On August 6, council voted 11–0 to put a set of charter changes on the November ballot. Voters approved this one, 238,914 to 91,474.",
    "conflict": "The minutes give a 9–2 count but name only eight different yes votes, with Vela listed twice. Duchen is the only member not named, so this site counts Duchen as a yes. The city’s voting list also shows Duchen as a yes.",
    "checked": "2026-12-26",
-   "cityList": "2026-12-29"
+   "cityList": "2026-12-29",
+   "nextSources": [
+    {
+     "label": "Austin City Clerk, Nov. 2026 election",
+     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=222"
+    }
+   ]
   },
   {
    "id": "au-2026-08-04-bond",
@@ -5606,10 +5646,16 @@
    "instrument": "Resolution",
    "number": "20260804-002",
    "didNot": "It did not call the election. It told the city manager to prepare the ordinance.",
-   "next": "On August 6, council voted 11–0 to call the election. Voters approved both measures on November 3, 2026, by about 60% each: $260 million for parks and $35 million for libraries. The percentages come from early results.",
+   "next": "On August 6, council voted 11–0 to call the election. Voters approved both measures on November 3, 2026: $260 million for parks, 222,003 to 142,337, and $35 million for libraries, 217,143 to 145,491.",
    "conflict": null,
    "checked": "2026-12-25",
-   "cityList": "2026-12-29"
+   "cityList": "2026-12-29",
+   "nextSources": [
+    {
+     "label": "Austin City Clerk, Nov. 2026 election",
+     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=222"
+    }
+   ]
   },
   {
    "id": "au-2026-08-04-libraries",
@@ -5651,9 +5697,15 @@
    "instrument": "Amendment",
    "number": null,
    "didNot": null,
-   "next": "Voters approved $35 million for libraries on November 3, 2026.",
+   "next": "Voters approved $35 million for libraries on November 3, 2026, 217,143 to 145,491.",
    "conflict": null,
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "nextSources": [
+    {
+     "label": "Austin City Clerk, Nov. 2026 election",
+     "url": "https://services.austintexas.gov/election/byrecord.cfm?eid=222"
+    }
+   ]
   },
   {
    "id": "au-2026-08-12-reserves",
@@ -23074,9 +23126,15 @@
    "instrument": "Motion",
    "number": null,
    "didNot": "It did not raise anyone’s pay. That took a vote of the people.",
-   "next": "Two weeks later all seven members agreed to put it on the ballot, as long as no one on the commission now gets the raise. Voters approved it in November 2026, along with 14 other charter changes.",
+   "next": "Two weeks later all seven members agreed to put it on the ballot, as long as no one on the commission now gets the raise. Voters approved it in November 2026, 25,537 to 12,708, along with 14 other charter changes. The county marked that count unofficial.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "Cameron County results for Brownsville, Nov. 12, 2026",
+     "url": "https://cameroncountytx.gov/elections/wp-content/uploads/2026/12/CBR_City_of_Brownsville_Summary.pdf"
+    }
+   ]
   },
   {
    "id": "bv-2026-11-03-poker",
@@ -31289,9 +31347,15 @@
    "instrument": "Ordinance",
    "number": "Item 73",
    "didNot": "It did not borrow the money. That was up to voters.",
-   "next": "Voters turned the bond down on November 3, 2026. More than 56% voted no.",
+   "next": "Voters turned the bond down on November 3, 2026. In Dallas County, 193,916 voted no and 150,393 voted yes. That count is marked unofficial and leaves out the parts of the city in Collin and Denton counties.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "Dallas County final results, Nov. 10, 2026",
+     "url": "https://www.dallascountyvotes.org/wp-content/uploads/2026/11/Unofficial-Final.pdf"
+    }
+   ]
   },
   {
    "id": "dal-2026-08-25-z3",
@@ -40144,7 +40208,13 @@
    "didNot": null,
    "next": "Voters turned down all four questions in May 2025, each by more than 80%.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "Webb County results, May 3, 2025",
+     "url": "https://www.webbcountytx.gov/DocumentCenter/View/2293/05-03-2025-City-Bond-Election-PDF"
+    }
+   ]
   },
   {
    "id": "lar-2025-02-11-bondparks",
@@ -41690,9 +41760,15 @@
    "instrument": "Motion",
    "number": "Item 47",
    "didNot": "The vote was advisory. It did not build a hospital or spend money.",
-   "next": "More than 90% of voters said yes.",
+   "next": "Voters said yes, 48,378 to 4,711. The county marked that count unofficial.",
    "conflict": null,
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "nextSources": [
+    {
+     "label": "Webb County precinct results, Nov. 2026",
+     "url": "https://www.webbcountytx.gov/DocumentCenter/View/12290"
+    }
+   ]
   },
   {
    "id": "lar-2026-08-20-fire27",
@@ -46741,10 +46817,14 @@
    "instrument": "Ordinance",
    "number": "Item 19",
    "didNot": "This was the first of two steps. It did not call the election.",
-   "next": "Council called the election on August 11, 2026, and voters kept the tax that November.",
+   "next": "Council called the election on August 11, 2026, and voters kept the tax that November, 63,449 to 19,558.",
    "conflict": null,
    "checked": "2026-12-29",
    "nextSources": [
+    {
+     "label": "Corpus Christi official results, Nov. 17, 2026 (item 2)",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1438303&GUID=4E547202-50D0-4298-BED3-9A56F486B175"
+    },
     {
      "label": "City of Corpus Christi, Nov. 2026",
      "url": "https://www.corpuschristitx.gov/news/posts/city-of-corpus-christi-statement-on-propositions-a-and-b-election-results/"
@@ -47126,10 +47206,14 @@
    "instrument": "Ordinance",
    "number": "Item 28",
    "didNot": null,
-   "next": "Voters passed it with 68% of the vote.",
+   "next": "Voters passed it, 57,140 to 26,305.",
    "conflict": null,
    "checked": "2026-12-29",
    "nextSources": [
+    {
+     "label": "Corpus Christi official results, Nov. 17, 2026 (item 2)",
+     "url": "https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1438303&GUID=4E547202-50D0-4298-BED3-9A56F486B175"
+    },
     {
      "label": "Caller Times, Nov. 2026",
      "url": "https://www.yahoo.com/news/politics/articles/proposition-end-drought-benefit-industry-051339076.html"

@@ -2709,10 +2709,10 @@
      "basis": "Austin"
     },
     "Brownsville": {
-     "value": null,
-     "note": "44,239 ballots, Nov. 2026 charter election. No turnout rate found.",
-     "source": "City release, Nov. 2026",
-     "url": "https://www.brownsvilletx.gov/m/newsflash/Home/Detail/3621",
+     "value": 40.4,
+     "note": "Nov. 2026 charter election. Governor was on the same ballot. 44,239 of 109,386 voters. The county marked the count unofficial.",
+     "source": "Cameron County results, Nov. 12, 2026",
+     "url": "https://cameroncountytx.gov/elections/wp-content/uploads/2026/12/CBR_City_of_Brownsville_Summary.pdf",
      "basis": "Brownsville"
     },
     "Corpus Christi": {
@@ -2732,8 +2732,8 @@
     "El Paso": {
      "value": 8.3,
      "note": "Dec. 2024 mayoral runoff. 35,246 ballots of 426,872 voters. The county’s count includes Socorro.",
-     "source": "Final canvass report, Dec. 20, 2024",
-     "url": "https://www2.elpasotexas.gov/municipal-clerk/CCElectionDocs/elections/2024-11-05/docs/UNO%20FIN%20CANV%20ELEC%20CityEP.pdf",
+     "source": "El Paso County official results, Dec. 14, 2024",
+     "url": "https://ep-county-elections-production.s3.amazonaws.com/documents/files/000/005/896/original/OFF_FIN_ELE_RES.pdf",
      "basis": "mayor runoff"
     },
     "Fort Worth": {

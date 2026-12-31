@@ -98,6 +98,13 @@ export default function Method() {
         <p>The cities are not equally covered, so don’t use these numbers to compare how well councils follow through. McAllen’s search was the shortest. If you know what happened after a vote, <Link href="/report">send it in</Link>.</p>
       </section>
 
+      <section aria-labelledby="ballot">
+        <h2 id="ballot">Council said, voters said</h2>
+        <p><Link href="/ballot">This page</Link> puts council’s vote next to the public vote on the same question. The public counts come from city and county election records. If a record is marked unofficial, or leaves out part of the city, the page says so.</p>
+        <p>It’s the one place on this site that includes council votes where nobody said no, because the public still voted on those questions. Council’s vote was usually about putting a question on the ballot, so a yes doesn’t always mean a member was for the idea. Percentages are of the people who answered that question, not of everyone who voted that day. County-run questions, like the 2025 Bexar County arena vote, aren’t included.</p>
+        <p>One city record has a typo. Corpus Christi’s ordinance says 9,558 people voted against the crime control tax. The county’s precinct count attached to it says 19,558, which matches the percentage in the ordinance, so this site uses 19,558.</p>
+      </section>
+
       <section aria-labelledby="numbers">
         <h2 id="numbers">How to read the numbers</h2>
         <p><strong>Same vote.</strong> Two members match when both vote yes, both vote no or both abstain. Votes either one missed are left out. It shows what they did, not why.</p>

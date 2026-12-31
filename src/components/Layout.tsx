@@ -10,14 +10,15 @@ import { PhoneBar, PhoneTabs } from './Phone'
 export const SITE = 'https://www.civicsforthepeople.org'
 export const EMAIL = 'hello@civicsforthepeople.org'
 
-/** The same choices everywhere, in words that say what is inside. `also` lists pages that belong under each one. */
-const NAV: { href: string; label: string; ask: string; says: string; also: string[] }[] = [
+/** The same choices everywhere, in words that say what is inside. `also` lists pages that belong under each one. `under` keeps a page out of the top menu and lights up another choice instead. */
+const NAV: { href: string; label: string; ask: string; says: string; also: string[]; under?: string }[] = [
   { href: '/districts', label: 'Council members', ask: 'Find my council member', says: 'Search by district', also: ['/members'] },
   { href: '/decisions', label: 'Votes', ask: 'Look up a vote', says: 'By subject, newest first', also: ['/votes'] },
   { href: '/who-voted', label: 'Who voted how', ask: 'Who voted how', says: 'Every person, every vote, on one page', also: ['/together'] },
   { href: '/compare', label: 'City numbers', ask: 'City numbers', says: 'Rent, home values, salaries, taxes and more', also: [] },
   { href: '/power', label: 'Who runs the city', ask: 'Who runs the city', says: 'What the mayor, council and city manager do', also: [] },
   { href: '/elections', label: 'Elections', ask: 'Who’s up for election', says: 'Seats on the ballot in 2027, and the dates', also: [] },
+  { href: '/ballot', label: 'Council said, voters said', ask: 'Council said, voters said', says: 'City questions on the ballot, and how both sides voted', also: [], under: '/elections' },
   { href: '/more', label: 'More', ask: 'More', says: '', also: ['/patterns', '/quiz', '/method', '/report'] },
 ]
 
@@ -89,7 +90,7 @@ export function Layout({ title, description, path, image = '/cards/home.png', ch
       <div className={path === '/' ? 'masthead cover-top' : 'masthead'}><div className="masthead-in">
         <Link href="/" className="wordmark"><span>Civics</span> <span className="scrawl">for the People</span></Link>
         <nav aria-label="Main">
-          {NAV.map((n) => <Link key={n.href} href={n.href === '/power' ? powerPath(saved) : n.href} aria-current={n === here ? 'page' : undefined}>{n.label}</Link>)}
+          {NAV.filter((n) => !n.under).map((n) => <Link key={n.href} href={n.href === '/power' ? powerPath(saved) : n.href} aria-current={n === here ? 'page' : n.href === here?.under ? 'true' : undefined}>{n.label}</Link>)}
         </nav>
       </div></div>
       {short && mode === 'short' && (
