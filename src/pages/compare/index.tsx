@@ -53,7 +53,7 @@ export default function Numbers() {
   }
 
   return (
-    <Layout title="City numbers" path="/compare" className="xc" description={`Rent, home values, property tax, unemployment, city debt, mayor’s pay, age, income and ${STATS.length - 8} more numbers for ${ROWS.length} Texas cities, with where each one came from.`}>
+    <Layout title="City numbers" path="/compare" className="xc" description={`Rent, home values, property tax, salaries, unemployment, city debt, mayor’s pay, age, income and ${STATS.length - 9} more numbers for ${ROWS.length} Texas cities, with where each one came from.`}>
       <CityTop city={city} title={`${city} in numbers`} onPick={choose}>
         <Kinds now={s.group} onPick={(k) => pick(last.current[k])} />
         <div className={near.length % 5 && near.length !== 6 ? 'facts by-four' : near.length === 6 ? 'facts by-three' : 'facts by-five'} role="group" aria-label={`${s.group} in ${city}`}>{near.map((x) => <button key={x.key} type="button" aria-pressed={x === s} onClick={() => pick(x.key, true)}><b className={value(x, city, home) === null ? 'no-number' : undefined}>{show(x, city, home)}</b><span>{x.name}</span></button>)}</div>

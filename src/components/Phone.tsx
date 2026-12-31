@@ -74,7 +74,7 @@ export function PhoneHome({ surprise, front, at }: { surprise: (city: City | nul
           {me && city && membersOf(city).some(isAtLarge) && <li><Link href="/districts"><span>Who else represents you<small>The mayor and {membersOf(city).filter(isAtLarge).length} members elected by the whole city</small></span></Link></li>}
           <li className="sky"><Link href="/decisions"><span>Look up a vote<small>Search, or pick a subject</small></span></Link></li>
           <li><Link href="/who-voted"><span>Who voted how<small>Every person and every vote on one page</small></span></Link></li>
-          <li><Link href="/compare"><span>City numbers<small>Rent, home values, jobs, taxes, pay and more</small></span></Link></li>
+          <li><Link href="/compare"><span>City numbers<small>Rent, home values, salaries, taxes and more</small></span></Link></li>
           <li><Link href={powerPath(city)}><span>Who runs the city<small>What the mayor and council do</small></span></Link></li>
           <li><Link href="/elections"><span>Who’s up for election<small>{city && UP[city] ? `${UP[city]!.seats} ${city} seats are on the ballot in 2027` : 'Seats on the ballot in 2027, and the dates'}</small></span></Link></li>
         </ul>

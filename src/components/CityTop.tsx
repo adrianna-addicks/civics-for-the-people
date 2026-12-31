@@ -20,8 +20,8 @@ export function CityTop({ city, title, onPick, onEvery, main, art, children }: {
   )
 }
 
-const FACTS = ['people', 'age', 'income', 'rent', 'homevalue', 'tax', 'mayorpay', 'jobless', 'commute']
+const FACTS = ['people', 'age', 'salary', 'income', 'rent', 'homevalue', 'tax', 'mayorpay', 'jobless']
 /** Nine numbers for one city. Each one opens the graph with all the cities. */
 export function CityFacts({ city }: { city: City }) {
-  return <ul className="facts">{FACTS.map((k) => stat(k)!).map((s) => <li key={s.key}><Link href={`/compare#${s.key}`}><b>{show(s, city, 300000)}</b><span>{s.key === 'tax' ? 'City tax a year on a $300,000 home' : s.key === 'rent' ? 'Typical rent a month' : s.key === 'income' ? 'Household income a year' : s.key === 'mayorpay' ? 'Mayor’s pay a year' : s.key === 'jobless' ? 'Unemployment, November 2026' : s.key === 'commute' ? 'Average trip to work, one way' : s.name}</span></Link></li>)}</ul>
+  return <ul className="facts">{FACTS.map((k) => stat(k)!).map((s) => <li key={s.key}><Link href={`/compare#${s.key}`}><b>{show(s, city, 300000)}</b><span>{s.key === 'tax' ? 'City tax a year on a $300,000 home' : s.key === 'rent' ? 'Typical rent a month' : s.key === 'income' ? 'Household income a year' : s.key === 'mayorpay' ? 'Mayor’s pay a year' : s.key === 'jobless' ? 'Unemployment, November 2026' : s.name}</span></Link></li>)}</ul>
 }

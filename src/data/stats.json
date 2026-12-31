@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "topics": {
   "homes": [
    "Housing",
@@ -1101,6 +1101,174 @@
      "note": "",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
+    }
+   }
+  },
+  {
+   "key": "salary",
+   "group": "Income and jobs",
+   "ask": "what one full-time worker makes",
+   "name": "Average full-time salary",
+   "format": "usd",
+   "about": "One person’s pay for a year of full-time work, before taxes. It’s everyone’s pay added up and split evenly, so a few very high salaries pull it up.",
+   "mine": "Your salary",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 105900,
+     "note": "About 462,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 56400,
+     "note": "About 60,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 64700,
+     "note": "About 114,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 84600,
+     "note": "About 546,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 59000,
+     "note": "About 239,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 77200,
+     "note": "About 392,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 83200,
+     "note": "About 896,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 53600,
+     "note": "About 93,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 67600,
+     "note": "About 50,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 93000,
+     "note": "About 54,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 82600,
+     "note": "About 49,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 64900,
+     "note": "About 551,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
+    }
+   }
+  },
+  {
+   "key": "pay",
+   "group": "Income and jobs",
+   "ask": "what one worker makes",
+   "name": "Typical pay, all workers",
+   "format": "usd",
+   "about": "One person’s pay for a year, before taxes. Half of workers make more, half make less. Part-time and part-year workers count too.",
+   "mine": "Your pay",
+   "votes": "",
+   "cities": {
+    "Austin": {
+     "value": 60226,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4805000"
+    },
+    "Brownsville": {
+     "value": 32381,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4810768"
+    },
+    "Corpus Christi": {
+     "value": 40507,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4817000"
+    },
+    "Dallas": {
+     "value": 46037,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4819000"
+    },
+    "El Paso": {
+     "value": 35101,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4824000"
+    },
+    "Fort Worth": {
+     "value": 46488,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4827000"
+    },
+    "Houston": {
+     "value": 41097,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4835000"
+    },
+    "Laredo": {
+     "value": 35440,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "McAllen": {
+     "value": 35068,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845384"
+    },
+    "Midland": {
+     "value": 50270,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4848072"
+    },
+    "Odessa": {
+     "value": 51505,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4853388"
+    },
+    "San Antonio": {
+     "value": 37315,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4865000"
     }
    }
   },
