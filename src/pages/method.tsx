@@ -102,7 +102,8 @@ export default function Method() {
         <h2 id="ballot">Council said, voters said</h2>
         <p><Link href="/ballot">This page</Link> puts council’s vote next to the public vote on the same question. The public counts come from city and county election records. If a record is marked unofficial, or leaves out part of the city, the page says so.</p>
         <p>It’s the one place on this site that includes council votes where nobody said no, because the public still voted on those questions. Council’s vote was usually about putting a question on the ballot, so a yes doesn’t always mean a member was for the idea. Percentages are of the people who answered that question, not of everyone who voted that day. County-run questions, like the 2025 Bexar County arena vote, aren’t included.</p>
-        <p>For Corpus Christi, the page also shows how each council district voted. This site added that up from the county’s precinct counts, and the total matches the official one.</p>
+        <p>The page also shows how each voting precinct and council district voted. Those come from the counties’ own precinct counts, and they add up to the official totals. Under each map, “How these were counted” says how precincts were matched to districts and what’s left out. The precinct shapes are the Texas Legislative Council’s, simplified and trimmed to the city.</p>
+        <p>Dallas and Odessa cross county lines, and no single count covers either one. This site added the counties’ counts together.</p>
         <p>One city record has a typo. Corpus Christi’s ordinance says 9,558 people voted against the crime control tax. The county’s precinct count attached to it says 19,558, which matches the percentage in the ordinance, so this site uses 19,558.</p>
       </section>
 

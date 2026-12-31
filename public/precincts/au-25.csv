@@ -1,0 +1,221 @@
+county,precinct,council_district,proposition,yes,no
+Travis,100,1,Q,393,446
+Travis,101,1,Q,315,343
+Travis,102,1,Q,519,432
+Travis,103,1 and 9,Q,406,296
+Travis,104,9,Q,737,568
+Travis,105,1,Q,427,462
+Travis,106,9,Q,880,848
+Travis,107,9,Q,678,498
+Travis,110,1,Q,355,391
+Travis,111,1,Q,353,490
+Travis,112,1,Q,322,286
+Travis,113,4,Q,478,498
+Travis,114,4,Q,498,337
+Travis,115,4,Q,33,22
+Travis,116,4,Q,449,410
+Travis,117,1,Q,411,499
+Travis,120,1,Q,143,220
+Travis,121,1,Q,190,345
+Travis,122,1,Q,164,236
+Travis,123,1,Q,139,165
+Travis,124,1,Q,148,227
+Travis,126,1,Q,38,79
+Travis,130,1 and 4,Q,371,314
+Travis,131,1 and 4,Q,215,260
+Travis,132,4,Q,220,298
+Travis,133,4,Q,190,277
+Travis,134,1,Q,281,307
+Travis,135,1,Q,147,218
+Travis,136,1,Q,168,300
+Travis,137,1,Q,285,441
+Travis,138,1,Q,443,583
+Travis,140,1,Q,23,30
+Travis,141,1,Q,421,719
+Travis,180,7,Q,54,53
+Travis,181,7,Q,38,65
+Travis,182,7,Q,15,6
+Travis,183,7,Q,53,87
+Travis,184,7,Q,30,33
+Travis,186,7,Q,160,259
+Travis,200,9,Q,510,725
+Travis,201,10,Q,265,1373
+Travis,202,9 and 10,Q,348,253
+Travis,203,9,Q,440,293
+Travis,204,9,Q,432,360
+Travis,205,10,Q,709,961
+Travis,206,9,Q,510,370
+Travis,207,9,Q,604,508
+Travis,210,7 and 10,Q,280,608
+Travis,211,7,Q,416,624
+Travis,212,7,Q,638,550
+Travis,213,9,Q,731,467
+Travis,214,4,Q,448,327
+Travis,215,4,Q,200,138
+Travis,216,4,Q,571,557
+Travis,220,7,Q,453,840
+Travis,221,7,Q,755,925
+Travis,223,7,Q,322,560
+Travis,224,7,Q,448,566
+Travis,225,7,Q,575,492
+Travis,226,7,Q,446,573
+Travis,227,4,Q,440,519
+Travis,230,10,Q,291,1195
+Travis,231,10,Q,249,1640
+Travis,232,10,Q,372,1321
+Travis,233,10,Q,404,1337
+Travis,234,10,Q,423,781
+Travis,235,10,Q,324,1243
+Travis,236,10,Q,358,1030
+Travis,237,10,Q,317,829
+Travis,238,10,Q,438,944
+Travis,240,4,Q,360,496
+Travis,241,4 and 7,Q,254,339
+Travis,242,4,Q,254,517
+Travis,243,4 and 7,Q,382,715
+Travis,244,7,Q,233,150
+Travis,245,7,Q,221,208
+Travis,246,7,Q,325,567
+Travis,247,7,Q,173,219
+Travis,250,4 and 7,Q,244,330
+Travis,251,1,Q,215,313
+Travis,252,1,Q,39,66
+Travis,253,1,Q,109,164
+Travis,254,7,Q,352,715
+Travis,255,7,Q,340,538
+Travis,256,6 and 7,Q,273,643
+Travis,260,7,Q,228,469
+Travis,261,6 and 7,Q,207,459
+Travis,262,6,Q,292,616
+Travis,263,6,Q,214,309
+Travis,264,7,Q,396,947
+Travis,265,7,Q,220,314
+Travis,266,10,Q,405,523
+Travis,267,10,Q,338,1102
+Travis,268,6,Q,125,644
+Travis,270,10,Q,143,285
+Travis,271,10,Q,110,929
+Travis,272,10,Q,fewer than 10 votes,
+Travis,273,10,Q,fewer than 10 votes,
+Travis,274,10,Q,13,33
+Travis,275,10,Q,81,337
+Travis,290,8,Q,88,640
+Travis,291,10,Q,39,213
+Travis,300,9,Q,237,424
+Travis,301,9,Q,166,377
+Travis,302,9,Q,316,551
+Travis,303,9,Q,15,30
+Travis,304,5 and 9,Q,380,573
+Travis,305,8,Q,215,193
+Travis,306,5,Q,462,958
+Travis,307,5,Q,458,1005
+Travis,310,9 and 10,Q,393,135
+Travis,311,9,Q,431,118
+Travis,312,9,Q,498,118
+Travis,313,9,Q,370,96
+Travis,314,9,Q,386,139
+Travis,315,9,Q,351,82
+Travis,320,8,Q,266,1026
+Travis,321,8,Q,25,148
+Travis,323,10,Q,fewer than 10 votes,
+Travis,324,10,Q,3,16
+Travis,326,8,Q,fewer than 10 votes,
+Travis,327,8,Q,43,214
+Travis,330,5 and 8,Q,380,479
+Travis,331,5,Q,275,439
+Travis,332,5 and 8,Q,320,527
+Travis,333,5,Q,209,491
+Travis,334,5,Q,228,666
+Travis,335,8,Q,200,710
+Travis,336,5,Q,70,172
+Travis,337,5,Q,201,458
+Travis,340,8,Q,357,1115
+Travis,341,8,Q,307,815
+Travis,342,8,Q,347,653
+Travis,343,8,Q,232,870
+Travis,344,8,Q,260,870
+Travis,345,8,Q,229,762
+Travis,346,8,Q,330,1255
+Travis,347,8,Q,289,1088
+Travis,348,8,Q,233,957
+Travis,349,8,Q,54,277
+Travis,350,8,Q,431,857
+Travis,351,8,Q,231,708
+Travis,352,8,Q,105,196
+Travis,353,8,Q,12,131
+Travis,354,8,Q,395,1326
+Travis,355,8,Q,68,81
+Travis,356,8,Q,236,699
+Travis,357,8,Q,303,724
+Travis,358,8,Q,333,993
+Travis,380,10,Q,337,1224
+Travis,381,10,Q,124,230
+Travis,382,10,Q,338,612
+Travis,383,10,Q,367,1238
+Travis,384,6,Q,288,1131
+Travis,385,6,Q,274,1216
+Travis,386,6,Q,239,775
+Travis,387,6 and 10,Q,155,327
+Travis,390,6 and 10,Q,18,93
+Travis,400,9,Q,177,379
+Travis,401,3,Q,318,406
+Travis,402,3,Q,384,511
+Travis,403,3,Q,318,453
+Travis,404,1,Q,20,40
+Travis,405,3,Q,534,702
+Travis,410,9,Q,329,582
+Travis,411,9,Q,280,503
+Travis,412,3,Q,210,422
+Travis,413,9,Q,258,463
+Travis,414,5,Q,478,568
+Travis,415,3 and 5,Q,368,392
+Travis,416,3,Q,335,530
+Travis,417,3,Q,237,290
+Travis,418,3,Q,281,256
+Travis,420,3 and 9,Q,319,359
+Travis,421,3,Q,269,213
+Travis,422,3,Q,103,56
+Travis,423,3,Q,252,310
+Travis,424,3,Q,361,459
+Travis,425,3,Q,294,305
+Travis,426,3,Q,156,187
+Travis,427,3,Q,207,142
+Travis,430,5,Q,334,503
+Travis,431,5,Q,431,562
+Travis,432,3,Q,141,186
+Travis,433,2,Q,89,134
+Travis,434,3,Q,187,255
+Travis,435,3,Q,275,418
+Travis,436,5,Q,306,395
+Travis,437,2,Q,490,680
+Travis,438,2,Q,223,358
+Travis,439,2 and 3,Q,220,167
+Travis,445,5,Q,323,609
+Travis,446,5,Q,459,812
+Travis,447,2 and 5,Q,137,289
+Travis,448,2,Q,247,429
+Travis,449,5,Q,342,766
+Travis,450,2 and 5,Q,504,880
+Travis,451,2,Q,273,358
+Travis,452,5,Q,257,626
+Travis,453,5,Q,183,391
+Travis,454,5,Q,186,260
+Travis,455,5,Q,194,526
+Travis,456,5,Q,209,249
+Travis,460,2,Q,120,182
+Travis,461,2,Q,153,278
+Travis,462,2,Q,197,371
+Travis,463,2,Q,113,183
+Travis,464,2,Q,186,299
+Travis,465,2,Q,134,123
+Travis,466,2,Q,193,432
+Travis,467,2,Q,172,481
+Travis,470,5,Q,229,402
+Travis,471,2,Q,347,694
+Travis,472,5,Q,241,860
+Travis,473,2,Q,224,519
+Travis,474,2,Q,53,124
+Travis,480,2 and 3,Q,31,74
+Travis,481,2,Q,111,305
+Travis,482,2,Q,fewer than 10 votes,
+Travis,483,2,Q,44,105

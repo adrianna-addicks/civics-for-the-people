@@ -1,11 +1,11 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { ByDistrict } from '../components/ByDistrict'
+import { ByPrecinct } from '../components/ByPrecinct'
 import { CityTop } from '../components/CityTop'
 import { DecisionRow } from '../components/DecisionRow'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
-import { ALL_ASKS, asksOf, BY_DISTRICT, councilTally, councilVote, ELECTIONS, electionsOf, keptOf, passed, questionsOf, share, type Ask, type Question } from '../lib/ballot'
+import { ALL_ASKS, asksOf, councilTally, councilVote, ELECTIONS, electionsOf, keptOf, passed, questionsOf, share, type Ask, type Question } from '../lib/ballot'
 import { CITIES, cityClass, formatDate, slug, type City } from '../lib/council'
 import { usePlace } from '../lib/place'
 import { setAddress, stat, useAddress } from '../lib/stats'
@@ -33,7 +33,7 @@ function Voters({ ask, solo }: { ask: Ask; solo: boolean }) {
   )
 }
 
-function Card({ q, wide, onDistricts }: { q: Question; wide: boolean; onDistricts?: () => void }) {
+function Card({ q, wide, onMap }: { q: Question; wide: boolean; onMap: () => void }) {
   const v = councilVote(q), e = ELECTIONS[q.election], solo = q.asks.length === 1
   const letters = q.asks.length > 2 ? `Propositions ${q.asks[0].letter} to ${q.asks[q.asks.length - 1].letter}` : solo ? `Proposition ${q.asks[0].letter}` : `Propositions ${q.asks.map((a) => a.letter).join(' and ')}`
   return (
@@ -47,7 +47,7 @@ function Card({ q, wide, onDistricts }: { q: Question; wide: boolean; onDistrict
       </div>
       {q.petition && <p className="by-petition">Residents got this on the ballot with a petition, so council’s yes doesn’t mean it was for the idea.</p>}
       {q.note && <p>{q.note}</p>}
-      <p className="more-links">{v ? <Link href={`/decisions/${v.id}`}>See how each member voted</Link> : <a href={q.minutes!.url} target="_blank" rel="noreferrer">{q.minutes!.label}</a>}{onDistricts && <button type="button" className="text" onClick={onDistricts}>See it by district</button>}</p>
+      <p className="more-links">{v ? <Link href={`/decisions/${v.id}`}>See how each member voted</Link> : <a href={q.minutes!.url} target="_blank" rel="noreferrer">{q.minutes!.label}</a>}<button type="button" className="text" onClick={onMap}>See it by precinct</button></p>
     </li>
   )
 }
@@ -60,7 +60,7 @@ export default function Ballot() {
   const choose = (c: City, up?: boolean) => { setCity(c); setAddress(slug(c)); if (up) window.scrollTo({ top: 0, behavior: 'smooth' }) }
   const [all, setAll] = useState(false), [split, setSplit] = useState<string | null>(null)
   useEffect(() => { setAll(false); setSplit(null) }, [city])
-  const openDistricts = (id: string) => { setSplit(id); document.getElementById('district-votes')?.scrollIntoView({ behavior: 'smooth' }) }
+  const openMap = (key: string) => { setSplit(key); document.getElementById('precincts')?.scrollIntoView({ behavior: 'smooth' }) }
   const qs = questionsOf(city), shown = all || qs.length <= FIRST + 1 ? qs : qs.slice(0, FIRST), narrow = shown.filter((q) => q.asks.length === 1), odd = narrow.length % 2 ? narrow[narrow.length - 1] : null, asks = asksOf(city), won = asks.filter(passed).length, days = electionsOf(city), kept = keptOf(city), turnout = stat('turnout')!
   return (
     <Layout title="Council said, voters said" path="/ballot" className="xc elections ballot" description={`${ALL_ASKS} city questions that went to voters in Texas since 2024. See how council voted on each one, and how the public voted.`}>
@@ -74,11 +74,11 @@ export default function Ballot() {
 
       {qs.length > 0 && <section aria-labelledby="asked">
         <h2 id="asked">What went to voters in {city}</h2>
-        <ul className={`asked-list ${cityClass(city)}`}>{shown.map((q) => <Card key={q.id} q={q} wide={q.asks.length > 1 || q === odd} onDistricts={BY_DISTRICT[city]?.counts[q.id] ? () => openDistricts(q.id) : undefined} />)}</ul>
+        <ul className={`asked-list ${cityClass(city)}`}>{shown.map((q) => <Card key={q.id} q={q} wide={q.asks.length > 1 || q === odd} onMap={() => openMap(`${q.id}:${q.asks[0].letter}`)} />)}</ul>
         {shown.length < qs.length && <button type="button" className="show-rest" onClick={() => setAll(true)}>Show the other {qs.length - shown.length} {city} questions</button>}
       </section>}
 
-      <ByDistrict city={city} picked={split} onPick={setSplit} />
+      <ByPrecinct city={city} picked={split} onPick={setSplit} />
 
       {kept.length > 0 && <section aria-labelledby="kept">
         <h2 id="kept">What council didn’t send to voters</h2>

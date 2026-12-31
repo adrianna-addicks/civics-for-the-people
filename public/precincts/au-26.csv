@@ -1,0 +1,2481 @@
+county,precinct,council_district,proposition,yes,no
+Travis,100,1,A,646,290
+Travis,101,1,A,971,418
+Travis,102,1,A,1468,499
+Travis,103,1 and 9,A,1265,326
+Travis,104,9,A,1711,457
+Travis,105,1,A,1332,572
+Travis,106,9,A,2249,912
+Travis,107,9,A,1888,620
+Travis,108,1,A,544,307
+Travis,110,1,A,1130,587
+Travis,111,1,A,1231,636
+Travis,112,1,A,770,370
+Travis,113,4,A,1305,527
+Travis,114,4,A,1168,361
+Travis,115,4,A,157,60
+Travis,116,4,A,1241,562
+Travis,117,1,A,1115,517
+Travis,120,1,A,1268,839
+Travis,121,1,A,762,539
+Travis,122,1,A,720,396
+Travis,123,1 and 2,A,377,296
+Travis,126,1,A,192,148
+Travis,130,1 and 4,A,1180,629
+Travis,131,1 and 4,A,1280,979
+Travis,132,4,A,900,689
+Travis,134,1,A,888,531
+Travis,135,1,A,421,330
+Travis,137,1,A,1530,1097
+Travis,138,1,A,1655,1147
+Travis,140,1,A,93,77
+Travis,141,1,A,1480,1245
+Travis,148,1,A,65,57
+Travis,180,7,A,155,153
+Travis,181,7,A,213,200
+Travis,182,7,A,50,47
+Travis,184,7,A,82,74
+Travis,185,1 and 7,A,246,236
+Travis,186,7,A,612,600
+Travis,192,7,A,0,0
+Travis,193,6,A,0,0
+Travis,200,9,A,990,415
+Travis,201,10,A,1252,1261
+Travis,203,9,A,1349,316
+Travis,204,9,A,1525,472
+Travis,205,10,A,2064,981
+Travis,206,9 and 10,A,2467,646
+Travis,207,9,A,1604,478
+Travis,208,9 and 10,A,682,319
+Travis,210,7 and 10,A,837,564
+Travis,211,7,A,1235,524
+Travis,212,7,A,1874,621
+Travis,213,9,A,1703,429
+Travis,214,4,A,1181,410
+Travis,215,4,A,522,158
+Travis,216,4,A,1731,695
+Travis,220,7,A,2607,1099
+Travis,221,7,A,2136,884
+Travis,223,7,A,1057,503
+Travis,225,7,A,1510,480
+Travis,226,7,A,1301,605
+Travis,227,4,A,1220,531
+Travis,229,10,A,38,34
+Travis,230,10,A,1387,1145
+Travis,231,10,A,1219,1494
+Travis,232,10,A,1246,1258
+Travis,233,10,A,1343,1248
+Travis,234,10,A,1314,776
+Travis,235,10,A,1288,1250
+Travis,236,10,A,1362,1033
+Travis,237,10,A,983,815
+Travis,238,10,A,1360,1017
+Travis,240,4,A,1046,709
+Travis,241,4 and 7,A,1104,649
+Travis,242,4,A,1022,736
+Travis,243,4 and 7,A,1143,866
+Travis,244,7,A,1462,714
+Travis,245,7,A,1042,650
+Travis,246,7,A,1238,759
+Travis,248,1,A,fewer than 10 votes,
+Travis,250,4 and 7,A,769,455
+Travis,251,1,A,849,706
+Travis,252,1,A,273,283
+Travis,253,1,A,503,514
+Travis,254,7,A,1268,1139
+Travis,255,7,A,1200,882
+Travis,256,6 and 7,A,1386,947
+Travis,260,7,A,915,594
+Travis,261,6 and 7,A,710,501
+Travis,262,6,A,951,696
+Travis,264,7,A,1344,932
+Travis,266,10,A,1366,777
+Travis,267,10,A,901,843
+Travis,268,6,A,533,690
+Travis,269,6 and 7,A,117,83
+Travis,270,10,A,563,399
+Travis,271,10,A,647,1127
+Travis,272,10,A,fewer than 10 votes,
+Travis,273,10,A,fewer than 10 votes,
+Travis,274,10,A,89,75
+Travis,275,10,A,348,459
+Travis,276,7,A,1025,645
+Travis,278,6,A,28,20
+Travis,285,10,A,159,229
+Travis,286,6,A,76,88
+Travis,290,8,A,401,745
+Travis,291,10,A,178,214
+Travis,300,9,A,1699,1100
+Travis,301,9,A,849,624
+Travis,303,9,A,128,58
+Travis,304,5 and 9,A,1662,745
+Travis,305,8,A,868,309
+Travis,306,5,A,1677,823
+Travis,307,5,A,1609,874
+Travis,308,9,A,2110,754
+Travis,311,9,A,2159,751
+Travis,312,9,A,2187,774
+Travis,313,9,A,1521,478
+Travis,314,9,A,1424,401
+Travis,315,9,A,1471,415
+Travis,317,8,A,131,169
+Travis,318,8,A,389,386
+Travis,320,8,A,1053,1200
+Travis,321,8,A,103,140
+Travis,323,10,A,fewer than 10 votes,
+Travis,324,10,A,8,7
+Travis,325,10,A,0,0
+Travis,326,8,A,4,10
+Travis,327,8,A,212,241
+Travis,328,8,A,603,604
+Travis,329,8,A,273,217
+Travis,330,5 and 8,A,1261,609
+Travis,331,5,A,829,446
+Travis,332,5 and 8,A,1051,589
+Travis,333,5,A,877,552
+Travis,334,5,A,933,800
+Travis,335,8,A,647,666
+Travis,336,5,A,309,245
+Travis,337,5,A,850,737
+Travis,340,8,A,1331,1188
+Travis,341,8,A,1077,895
+Travis,342,8,A,1198,839
+Travis,343,8,A,497,570
+Travis,344,8,A,1189,947
+Travis,345,8,A,990,884
+Travis,346,8,A,718,973
+Travis,347,8,A,843,979
+Travis,348,8,A,1030,1272
+Travis,349,8,A,228,342
+Travis,350,8,A,1743,982
+Travis,351,8,A,1059,977
+Travis,352,8,A,435,338
+Travis,353,8,A,70,152
+Travis,354,8,A,1425,1365
+Travis,355,8,A,229,129
+Travis,356,8,A,865,883
+Travis,357,8,A,1146,886
+Travis,358,8,A,1238,967
+Travis,360,8,A,0,0
+Travis,368,6 and 10,A,28,20
+Travis,369,,A,fewer than 10 votes,
+Travis,370,10,A,0,0
+Travis,371,10,A,0,0
+Travis,377,6 and 10,A,640,616
+Travis,378,10,A,424,245
+Travis,380,10,A,1125,1271
+Travis,381,10,A,627,485
+Travis,382,10,A,1130,812
+Travis,383,10,A,712,675
+Travis,384,6,A,1128,1316
+Travis,385,6,A,1025,1361
+Travis,386,6,A,862,1076
+Travis,387,6,A,271,324
+Travis,390,6 and 10,A,112,148
+Travis,392,10,A,0,0
+Travis,400,9,A,885,655
+Travis,401,3,A,1241,580
+Travis,402,3,A,1365,703
+Travis,403,3,A,1167,576
+Travis,404,1,A,152,74
+Travis,405,3,A,2066,906
+Travis,410,3 and 9,A,1969,958
+Travis,411,9,A,1142,491
+Travis,413,9,A,959,362
+Travis,414,5,A,1649,671
+Travis,415,3 and 5,A,1167,451
+Travis,416,3,A,1190,592
+Travis,417,3,A,774,314
+Travis,418,3,A,983,376
+Travis,420,3 and 9,A,1196,487
+Travis,421,3,A,1130,466
+Travis,423,3,A,1198,630
+Travis,424,3,A,1431,831
+Travis,425,3,A,980,493
+Travis,426,3,A,552,286
+Travis,427,3,A,726,289
+Travis,430,5,A,920,540
+Travis,432,3,A,420,211
+Travis,433,2,A,273,159
+Travis,434,3,A,656,323
+Travis,435,3,A,1165,569
+Travis,436,5,A,2177,1073
+Travis,437,2,A,1606,955
+Travis,438,2,A,785,543
+Travis,439,2 and 3,A,744,276
+Travis,440,5,A,22,7
+Travis,441,5,A,fewer than 10 votes,
+Travis,442,5,A,382,178
+Travis,445,5,A,1114,737
+Travis,446,5,A,1546,918
+Travis,447,2 and 5,A,536,366
+Travis,448,2,A,911,592
+Travis,449,5,A,1254,906
+Travis,450,2 and 5,A,1646,1099
+Travis,451,2,A,1066,575
+Travis,452,5,A,1020,818
+Travis,453,5,A,816,585
+Travis,454,5,A,809,487
+Travis,455,5,A,766,632
+Travis,456,5,A,540,362
+Travis,459,2,A,24,15
+Travis,460,2,A,530,411
+Travis,462,2,A,919,704
+Travis,463,2,A,1170,862
+Travis,464,2,A,864,514
+Travis,465,2,A,587,277
+Travis,466,2,A,941,843
+Travis,467,2,A,847,809
+Travis,470,5,A,820,592
+Travis,471,2,A,1456,1146
+Travis,472,5,A,1154,1231
+Travis,473,2,A,939,806
+Travis,474,2,A,237,166
+Travis,480,2 and 3,A,260,207
+Travis,481,2,A,695,730
+Travis,483,2,A,242,268
+Williamson,117,6,A,1483,1132
+Williamson,118,6,A,962,938
+Williamson,147,6,A,1282,1010
+Williamson,151,6,A,986,771
+Williamson,166,6,A,90,52
+Williamson,174,6,A,737,628
+Williamson,175,6,A,1226,940
+Williamson,186,6,A,668,954
+Williamson,189,6,A,1097,1159
+Williamson,198,6,A,15,21
+Williamson,303,6,A,655,1013
+Williamson,340,6,A,18,29
+Williamson,399,6,A,148,241
+Travis,100,1,B,612,319
+Travis,101,1,B,922,458
+Travis,102,1,B,1399,554
+Travis,103,1 and 9,B,1211,377
+Travis,104,9,B,1676,480
+Travis,105,1,B,1247,644
+Travis,106,9,B,2202,955
+Travis,107,9,B,1857,654
+Travis,108,1,B,521,325
+Travis,110,1,B,1111,595
+Travis,111,1,B,1202,665
+Travis,112,1,B,755,371
+Travis,113,4,B,1308,524
+Travis,114,4,B,1161,366
+Travis,115,4,B,163,51
+Travis,116,4,B,1233,548
+Travis,117,1,B,1094,529
+Travis,120,1,B,1250,855
+Travis,121,1,B,741,546
+Travis,122,1,B,713,398
+Travis,123,1 and 2,B,377,293
+Travis,126,1,B,183,156
+Travis,130,1 and 4,B,1216,584
+Travis,131,1 and 4,B,1348,925
+Travis,132,4,B,947,653
+Travis,134,1,B,877,539
+Travis,135,1,B,421,327
+Travis,137,1,B,1531,1075
+Travis,138,1,B,1651,1134
+Travis,140,1,B,94,76
+Travis,141,1,B,1491,1217
+Travis,148,1,B,69,54
+Travis,180,7,B,168,142
+Travis,181,7,B,215,202
+Travis,182,7,B,43,56
+Travis,184,7,B,81,74
+Travis,185,1 and 7,B,248,232
+Travis,186,7,B,630,610
+Travis,192,7,B,0,0
+Travis,193,6,B,0,0
+Travis,200,9,B,892,503
+Travis,201,10,B,1145,1353
+Travis,203,9,B,1303,342
+Travis,204,9,B,1494,498
+Travis,205,10,B,1946,1082
+Travis,206,9 and 10,B,2399,691
+Travis,207,9,B,1558,517
+Travis,208,9 and 10,B,643,360
+Travis,210,7 and 10,B,835,573
+Travis,211,7,B,1225,529
+Travis,212,7,B,1836,660
+Travis,213,9,B,1666,446
+Travis,214,4,B,1169,421
+Travis,215,4,B,532,150
+Travis,216,4,B,1722,690
+Travis,220,7,B,2534,1145
+Travis,221,7,B,2123,877
+Travis,223,7,B,1050,495
+Travis,225,7,B,1461,520
+Travis,226,7,B,1312,594
+Travis,227,4,B,1225,522
+Travis,229,10,B,38,34
+Travis,230,10,B,1260,1263
+Travis,231,10,B,1123,1585
+Travis,232,10,B,1207,1274
+Travis,233,10,B,1310,1266
+Travis,234,10,B,1303,776
+Travis,235,10,B,1277,1253
+Travis,236,10,B,1386,1005
+Travis,237,10,B,1008,789
+Travis,238,10,B,1386,984
+Travis,240,4,B,1071,687
+Travis,241,4 and 7,B,1093,663
+Travis,242,4,B,1063,717
+Travis,243,4 and 7,B,1159,862
+Travis,244,7,B,1441,736
+Travis,245,7,B,1018,675
+Travis,246,7,B,1261,750
+Travis,248,1,B,fewer than 10 votes,
+Travis,250,4 and 7,B,784,447
+Travis,251,1,B,851,691
+Travis,252,1,B,281,272
+Travis,253,1,B,498,509
+Travis,254,7,B,1315,1114
+Travis,255,7,B,1217,862
+Travis,256,6 and 7,B,1393,930
+Travis,260,7,B,910,596
+Travis,261,6 and 7,B,714,506
+Travis,262,6,B,972,672
+Travis,264,7,B,1351,922
+Travis,266,10,B,1417,725
+Travis,267,10,B,903,848
+Travis,268,6,B,538,683
+Travis,269,6 and 7,B,127,73
+Travis,270,10,B,561,397
+Travis,271,10,B,581,1183
+Travis,272,10,B,fewer than 10 votes,
+Travis,273,10,B,fewer than 10 votes,
+Travis,274,10,B,77,81
+Travis,275,10,B,359,458
+Travis,276,7,B,1056,625
+Travis,278,6,B,33,15
+Travis,285,10,B,156,234
+Travis,286,6,B,71,90
+Travis,290,8,B,341,800
+Travis,291,10,B,160,235
+Travis,300,9,B,1451,1326
+Travis,301,9,B,722,746
+Travis,303,9,B,106,76
+Travis,304,5 and 9,B,1455,925
+Travis,305,8,B,793,375
+Travis,306,5,B,1564,910
+Travis,307,5,B,1519,952
+Travis,308,9,B,1988,849
+Travis,311,9,B,2018,849
+Travis,312,9,B,2061,876
+Travis,313,9,B,1408,541
+Travis,314,9,B,1354,452
+Travis,315,9,B,1417,439
+Travis,317,8,B,134,164
+Travis,318,8,B,403,376
+Travis,320,8,B,990,1245
+Travis,321,8,B,100,141
+Travis,323,10,B,fewer than 10 votes,
+Travis,324,10,B,8,7
+Travis,325,10,B,0,0
+Travis,326,8,B,2,11
+Travis,327,8,B,189,257
+Travis,328,8,B,640,568
+Travis,329,8,B,262,228
+Travis,330,5 and 8,B,1208,660
+Travis,331,5,B,805,469
+Travis,332,5 and 8,B,1037,594
+Travis,333,5,B,878,549
+Travis,334,5,B,941,787
+Travis,335,8,B,660,645
+Travis,336,5,B,320,230
+Travis,337,5,B,848,725
+Travis,340,8,B,1396,1122
+Travis,341,8,B,1096,863
+Travis,342,8,B,1210,815
+Travis,343,8,B,515,553
+Travis,344,8,B,1185,935
+Travis,345,8,B,999,865
+Travis,346,8,B,721,967
+Travis,347,8,B,862,954
+Travis,348,8,B,1044,1245
+Travis,349,8,B,237,325
+Travis,350,8,B,1730,990
+Travis,351,8,B,1029,1005
+Travis,352,8,B,420,344
+Travis,353,8,B,69,150
+Travis,354,8,B,1400,1385
+Travis,355,8,B,204,151
+Travis,356,8,B,895,849
+Travis,357,8,B,1160,870
+Travis,358,8,B,1251,945
+Travis,360,8,B,0,0
+Travis,368,6 and 10,B,27,24
+Travis,369,,B,fewer than 10 votes,
+Travis,370,10,B,0,0
+Travis,371,10,B,0,0
+Travis,377,6 and 10,B,654,601
+Travis,378,10,B,435,225
+Travis,380,10,B,1131,1253
+Travis,381,10,B,619,500
+Travis,382,10,B,1181,758
+Travis,383,10,B,735,655
+Travis,384,6,B,1113,1328
+Travis,385,6,B,1028,1340
+Travis,386,6,B,867,1066
+Travis,387,6,B,290,300
+Travis,390,6 and 10,B,115,143
+Travis,392,10,B,0,0
+Travis,400,9,B,767,754
+Travis,401,3,B,1132,669
+Travis,402,3,B,1248,802
+Travis,403,3,B,1064,671
+Travis,404,1,B,150,71
+Travis,405,3,B,1959,993
+Travis,410,3 and 9,B,1816,1086
+Travis,411,9,B,1027,595
+Travis,413,9,B,886,427
+Travis,414,5,B,1560,742
+Travis,415,3 and 5,B,1110,494
+Travis,416,3,B,1138,631
+Travis,417,3,B,725,354
+Travis,418,3,B,949,399
+Travis,420,3 and 9,B,1168,506
+Travis,421,3,B,1013,569
+Travis,423,3,B,1175,638
+Travis,424,3,B,1374,875
+Travis,425,3,B,943,520
+Travis,426,3,B,532,302
+Travis,427,3,B,714,291
+Travis,430,5,B,912,537
+Travis,432,3,B,404,228
+Travis,433,2,B,272,157
+Travis,434,3,B,638,337
+Travis,435,3,B,1098,615
+Travis,436,5,B,2117,1109
+Travis,437,2,B,1592,968
+Travis,438,2,B,809,516
+Travis,439,2 and 3,B,719,294
+Travis,440,5,B,19,10
+Travis,441,5,B,fewer than 10 votes,
+Travis,442,5,B,353,203
+Travis,445,5,B,1107,732
+Travis,446,5,B,1524,919
+Travis,447,2 and 5,B,539,364
+Travis,448,2,B,888,596
+Travis,449,5,B,1250,897
+Travis,450,2 and 5,B,1615,1112
+Travis,451,2,B,1042,591
+Travis,452,5,B,993,836
+Travis,453,5,B,815,577
+Travis,454,5,B,787,502
+Travis,455,5,B,754,634
+Travis,456,5,B,526,366
+Travis,459,2,B,20,18
+Travis,460,2,B,533,407
+Travis,462,2,B,916,691
+Travis,463,2,B,1129,888
+Travis,464,2,B,850,517
+Travis,465,2,B,562,293
+Travis,466,2,B,923,857
+Travis,467,2,B,837,807
+Travis,470,5,B,811,586
+Travis,471,2,B,1443,1147
+Travis,472,5,B,1131,1243
+Travis,473,2,B,934,803
+Travis,474,2,B,239,163
+Travis,480,2 and 3,B,239,222
+Travis,481,2,B,660,741
+Travis,483,2,B,224,281
+Williamson,117,6,B,1430,1161
+Williamson,118,6,B,937,945
+Williamson,147,6,B,1302,975
+Williamson,151,6,B,989,755
+Williamson,166,6,B,86,59
+Williamson,174,6,B,748,611
+Williamson,175,6,B,1259,906
+Williamson,186,6,B,641,962
+Williamson,189,6,B,1066,1172
+Williamson,198,6,B,14,22
+Williamson,303,6,B,654,993
+Williamson,340,6,B,18,29
+Williamson,399,6,B,143,240
+Travis,100,1,C,631,228
+Travis,101,1,C,895,333
+Travis,102,1,C,1361,428
+Travis,103,1 and 9,C,1144,294
+Travis,104,9,C,1580,383
+Travis,105,1,C,1239,489
+Travis,106,9,C,2235,635
+Travis,107,9,C,1786,463
+Travis,108,1,C,534,218
+Travis,110,1,C,1073,484
+Travis,111,1,C,1210,509
+Travis,112,1,C,757,301
+Travis,113,4,C,1254,411
+Travis,114,4,C,1080,297
+Travis,115,4,C,144,53
+Travis,116,4,C,1243,410
+Travis,117,1,C,1096,413
+Travis,120,1,C,1235,700
+Travis,121,1,C,756,418
+Travis,122,1,C,718,306
+Travis,123,1 and 2,C,394,226
+Travis,126,1,C,560,269
+Travis,130,1 and 4,C,1198,459
+Travis,131,1 and 4,C,1422,698
+Travis,132,4,C,926,559
+Travis,134,1,C,885,386
+Travis,135,1,C,439,245
+Travis,137,1,C,1565,853
+Travis,138,1,C,1689,862
+Travis,140,1,C,99,61
+Travis,141,1,C,1620,923
+Travis,148,1,C,69,40
+Travis,180,7,C,169,122
+Travis,181,7,C,233,156
+Travis,182,7,C,57,35
+Travis,184,7,C,86,51
+Travis,185,1 and 7,C,273,174
+Travis,186,7,C,678,463
+Travis,192,7,C,fewer than 10 votes,
+Travis,193,6,C,fewer than 10 votes,
+Travis,200,9,C,933,320
+Travis,201,10,C,1386,852
+Travis,203,9,C,1178,299
+Travis,204,9,C,1360,397
+Travis,205,10,C,2052,701
+Travis,206,9 and 10,C,2171,630
+Travis,207,9,C,1477,424
+Travis,208,9 and 10,C,658,261
+Travis,210,7 and 10,C,922,364
+Travis,211,7,C,1251,367
+Travis,212,7,C,1741,512
+Travis,213,9,C,1514,398
+Travis,214,4,C,1126,317
+Travis,215,4,C,476,137
+Travis,216,4,C,1658,551
+Travis,220,7,C,2689,750
+Travis,221,7,C,2182,589
+Travis,223,7,C,1093,341
+Travis,225,7,C,1433,370
+Travis,226,7,C,1316,446
+Travis,227,4,C,1223,398
+Travis,229,10,C,39,27
+Travis,230,10,C,1467,778
+Travis,231,10,C,1382,1016
+Travis,232,10,C,1530,762
+Travis,233,10,C,1546,781
+Travis,234,10,C,1355,537
+Travis,235,10,C,1555,737
+Travis,236,10,C,1456,721
+Travis,237,10,C,1126,505
+Travis,238,10,C,1492,673
+Travis,240,4,C,1161,472
+Travis,241,4 and 7,C,1073,542
+Travis,242,4,C,1079,568
+Travis,243,4 and 7,C,1260,622
+Travis,244,7,C,1343,625
+Travis,245,7,C,982,534
+Travis,246,7,C,1275,560
+Travis,248,1,C,fewer than 10 votes,
+Travis,250,4 and 7,C,754,377
+Travis,251,1,C,894,517
+Travis,252,1,C,302,192
+Travis,253,1,C,544,362
+Travis,254,7,C,1467,783
+Travis,255,7,C,1264,671
+Travis,256,6 and 7,C,1376,717
+Travis,260,7,C,901,462
+Travis,261,6 and 7,C,753,385
+Travis,262,6,C,1002,496
+Travis,264,7,C,1466,609
+Travis,266,10,C,1333,613
+Travis,267,10,C,1055,517
+Travis,268,6,C,784,427
+Travis,269,6 and 7,C,109,71
+Travis,270,10,C,1424,729
+Travis,271,10,C,895,679
+Travis,272,10,C,174,93
+Travis,273,10,C,62,39
+Travis,274,10,C,140,105
+Travis,275,10,C,672,363
+Travis,276,7,C,1052,480
+Travis,278,6,C,24,18
+Travis,285,10,C,204,157
+Travis,286,6,C,189,99
+Travis,290,8,C,702,624
+Travis,291,10,C,249,175
+Travis,300,9,C,1589,847
+Travis,301,9,C,808,472
+Travis,303,9,C,108,54
+Travis,304,5 and 9,C,1465,647
+Travis,305,8,C,733,305
+Travis,306,5,C,1599,626
+Travis,307,5,C,1620,607
+Travis,308,9,C,1834,565
+Travis,311,9,C,1905,545
+Travis,312,9,C,1992,560
+Travis,313,9,C,1348,338
+Travis,314,9,C,1206,333
+Travis,315,9,C,1286,333
+Travis,317,8,C,177,103
+Travis,318,8,C,452,252
+Travis,320,8,C,1217,851
+Travis,321,8,C,124,93
+Travis,323,10,C,135,61
+Travis,324,10,C,114,76
+Travis,325,10,C,fewer than 10 votes,
+Travis,326,8,C,24,18
+Travis,327,8,C,256,156
+Travis,328,8,C,714,385
+Travis,329,8,C,287,163
+Travis,330,5 and 8,C,1205,493
+Travis,331,5,C,826,326
+Travis,332,5 and 8,C,1058,451
+Travis,333,5,C,907,402
+Travis,334,5,C,1057,526
+Travis,335,8,C,756,451
+Travis,336,5,C,346,203
+Travis,337,5,C,1504,832
+Travis,340,8,C,1535,795
+Travis,341,8,C,1184,620
+Travis,342,8,C,1223,637
+Travis,343,8,C,605,355
+Travis,344,8,C,1242,687
+Travis,345,8,C,1166,568
+Travis,346,8,C,924,615
+Travis,347,8,C,1049,610
+Travis,348,8,C,1284,785
+Travis,349,8,C,327,200
+Travis,350,8,C,1660,811
+Travis,351,8,C,1121,691
+Travis,352,8,C,510,289
+Travis,353,8,C,144,135
+Travis,354,8,C,1609,934
+Travis,355,8,C,210,118
+Travis,356,8,C,1004,604
+Travis,357,8,C,1257,624
+Travis,358,8,C,1313,668
+Travis,360,8,C,36,15
+Travis,368,6 and 10,C,33,13
+Travis,369,,C,fewer than 10 votes,
+Travis,370,10,C,51,28
+Travis,371,10,C,16,8
+Travis,377,6 and 10,C,757,385
+Travis,378,10,C,357,236
+Travis,380,10,C,1403,755
+Travis,381,10,C,595,425
+Travis,382,10,C,1161,618
+Travis,383,10,C,851,428
+Travis,384,6,C,1393,834
+Travis,385,6,C,1317,855
+Travis,386,6,C,1134,635
+Travis,387,6,C,349,233
+Travis,390,6 and 10,C,167,122
+Travis,392,10,C,17,11
+Travis,400,9,C,863,505
+Travis,401,3,C,1130,491
+Travis,402,3,C,1271,588
+Travis,403,3,C,1070,498
+Travis,404,1,C,142,62
+Travis,405,3,C,1884,813
+Travis,410,3 and 9,C,1914,739
+Travis,411,9,C,1057,400
+Travis,413,9,C,892,312
+Travis,414,5,C,1493,558
+Travis,415,3 and 5,C,1040,405
+Travis,416,3,C,1169,463
+Travis,417,3,C,729,254
+Travis,418,3,C,880,342
+Travis,420,3 and 9,C,1079,453
+Travis,421,3,C,950,436
+Travis,423,3,C,1127,573
+Travis,424,3,C,1392,682
+Travis,425,3,C,928,411
+Travis,426,3,C,537,239
+Travis,427,3,C,636,274
+Travis,430,5,C,925,416
+Travis,432,3,C,420,155
+Travis,433,2,C,268,132
+Travis,434,3,C,627,262
+Travis,435,3,C,1075,497
+Travis,436,5,C,2142,835
+Travis,437,2,C,1640,709
+Travis,438,2,C,784,434
+Travis,439,2 and 3,C,662,285
+Travis,440,5,C,23,5
+Travis,441,5,C,fewer than 10 votes,
+Travis,442,5,C,340,166
+Travis,445,5,C,1128,570
+Travis,446,5,C,1566,697
+Travis,447,2 and 5,C,588,250
+Travis,448,2,C,911,458
+Travis,449,5,C,1320,656
+Travis,450,2 and 5,C,1710,826
+Travis,451,2,C,1005,472
+Travis,452,5,C,1044,638
+Travis,453,5,C,846,459
+Travis,454,5,C,783,416
+Travis,455,5,C,795,476
+Travis,456,5,C,536,282
+Travis,459,2,C,20,17
+Travis,460,2,C,550,321
+Travis,462,2,C,989,510
+Travis,463,2,C,1160,692
+Travis,464,2,C,1638,694
+Travis,465,2,C,539,235
+Travis,466,2,C,1001,663
+Travis,467,2,C,932,605
+Travis,470,5,C,855,433
+Travis,471,2,C,1500,882
+Travis,472,5,C,1301,880
+Travis,473,2,C,974,614
+Travis,474,2,C,1393,535
+Travis,480,2 and 3,C,252,180
+Travis,481,2,C,721,602
+Travis,483,2,C,1017,603
+Williamson,117,6,C,1381,857
+Williamson,118,6,C,988,695
+Williamson,147,6,C,1245,776
+Williamson,151,6,C,1030,519
+Williamson,166,6,C,82,41
+Williamson,174,6,C,720,493
+Williamson,175,6,C,1293,646
+Williamson,186,6,C,822,588
+Williamson,189,6,C,1162,754
+Williamson,198,6,C,21,10
+Williamson,303,6,C,827,625
+Williamson,340,6,C,26,17
+Williamson,399,6,C,218,121
+Travis,100,1,D,308,561
+Travis,101,1,D,419,839
+Travis,102,1,D,662,1144
+Travis,103,1 and 9,D,569,884
+Travis,104,9,D,612,1364
+Travis,105,1,D,627,1133
+Travis,106,9,D,1122,1805
+Travis,107,9,D,853,1429
+Travis,108,1,D,267,497
+Travis,110,1,D,566,1029
+Travis,111,1,D,655,1082
+Travis,112,1,D,352,724
+Travis,113,4,D,586,1087
+Travis,114,4,D,488,912
+Travis,115,4,D,94,107
+Travis,116,4,D,606,1084
+Travis,117,1,D,510,1012
+Travis,120,1,D,689,1276
+Travis,121,1,D,448,750
+Travis,122,1,D,359,687
+Travis,123,1 and 2,D,220,415
+Travis,126,1,D,310,550
+Travis,130,1 and 4,D,630,1059
+Travis,131,1 and 4,D,772,1381
+Travis,132,4,D,543,946
+Travis,134,1,D,493,804
+Travis,135,1,D,274,425
+Travis,137,1,D,873,1585
+Travis,138,1,D,969,1606
+Travis,140,1,D,58,99
+Travis,141,1,D,989,1573
+Travis,148,1,D,37,76
+Travis,180,7,D,99,194
+Travis,181,7,D,129,266
+Travis,182,7,D,31,60
+Travis,184,7,D,52,89
+Travis,185,1 and 7,D,184,269
+Travis,186,7,D,387,755
+Travis,192,7,D,fewer than 10 votes,
+Travis,193,6,D,6,4
+Travis,200,9,D,472,801
+Travis,201,10,D,854,1424
+Travis,203,9,D,565,929
+Travis,204,9,D,630,1155
+Travis,205,10,D,1117,1605
+Travis,206,9 and 10,D,1026,1810
+Travis,207,9,D,666,1265
+Travis,208,9 and 10,D,340,577
+Travis,210,7 and 10,D,470,829
+Travis,211,7,D,557,1074
+Travis,212,7,D,799,1491
+Travis,213,9,D,682,1265
+Travis,214,4,D,539,922
+Travis,215,4,D,215,409
+Travis,216,4,D,771,1466
+Travis,220,7,D,1206,2208
+Travis,221,7,D,920,1868
+Travis,223,7,D,490,948
+Travis,225,7,D,678,1126
+Travis,226,7,D,581,1166
+Travis,227,4,D,642,987
+Travis,229,10,D,23,45
+Travis,230,10,D,892,1413
+Travis,231,10,D,915,1551
+Travis,232,10,D,898,1437
+Travis,233,10,D,929,1433
+Travis,234,10,D,696,1218
+Travis,235,10,D,872,1434
+Travis,236,10,D,788,1412
+Travis,237,10,D,585,1068
+Travis,238,10,D,770,1414
+Travis,240,4,D,607,1037
+Travis,241,4 and 7,D,559,1065
+Travis,242,4,D,580,1091
+Travis,243,4 and 7,D,708,1201
+Travis,244,7,D,759,1245
+Travis,245,7,D,522,1014
+Travis,246,7,D,672,1175
+Travis,248,1,D,fewer than 10 votes,
+Travis,250,4 and 7,D,360,794
+Travis,251,1,D,534,894
+Travis,252,1,D,192,301
+Travis,253,1,D,340,589
+Travis,254,7,D,824,1459
+Travis,255,7,D,737,1217
+Travis,256,6 and 7,D,710,1428
+Travis,260,7,D,499,877
+Travis,261,6 and 7,D,377,772
+Travis,262,6,D,531,988
+Travis,264,7,D,724,1382
+Travis,266,10,D,771,1203
+Travis,267,10,D,565,1033
+Travis,268,6,D,458,754
+Travis,269,6 and 7,D,71,112
+Travis,270,10,D,853,1329
+Travis,271,10,D,576,1029
+Travis,272,10,D,104,159
+Travis,273,10,D,50,58
+Travis,274,10,D,75,178
+Travis,275,10,D,403,639
+Travis,276,7,D,522,1036
+Travis,278,6,D,23,22
+Travis,285,10,D,121,241
+Travis,286,6,D,111,184
+Travis,290,8,D,482,877
+Travis,291,10,D,165,279
+Travis,300,9,D,913,1610
+Travis,301,9,D,495,847
+Travis,303,9,D,64,99
+Travis,304,5 and 9,D,754,1417
+Travis,305,8,D,397,660
+Travis,306,5,D,765,1498
+Travis,307,5,D,803,1471
+Travis,308,9,D,953,1496
+Travis,311,9,D,970,1494
+Travis,312,9,D,897,1678
+Travis,313,9,D,686,1033
+Travis,314,9,D,599,949
+Travis,315,9,D,643,995
+Travis,317,8,D,102,180
+Travis,318,8,D,243,470
+Travis,320,8,D,804,1314
+Travis,321,8,D,84,135
+Travis,323,10,D,82,119
+Travis,324,10,D,71,112
+Travis,325,10,D,fewer than 10 votes,
+Travis,326,8,D,12,30
+Travis,327,8,D,144,271
+Travis,328,8,D,424,690
+Travis,329,8,D,157,294
+Travis,330,5 and 8,D,640,1077
+Travis,331,5,D,438,751
+Travis,332,5 and 8,D,538,971
+Travis,333,5,D,470,857
+Travis,334,5,D,570,1046
+Travis,335,8,D,437,798
+Travis,336,5,D,170,382
+Travis,337,5,D,868,1504
+Travis,340,8,D,828,1547
+Travis,341,8,D,606,1223
+Travis,342,8,D,616,1283
+Travis,343,8,D,384,596
+Travis,344,8,D,668,1294
+Travis,345,8,D,616,1129
+Travis,346,8,D,568,1003
+Travis,347,8,D,545,1150
+Travis,348,8,D,765,1331
+Travis,349,8,D,179,343
+Travis,350,8,D,888,1619
+Travis,351,8,D,653,1218
+Travis,352,8,D,307,512
+Travis,353,8,D,100,187
+Travis,354,8,D,890,1677
+Travis,355,8,D,132,205
+Travis,356,8,D,533,1089
+Travis,357,8,D,692,1213
+Travis,358,8,D,697,1318
+Travis,360,8,D,21,29
+Travis,368,6 and 10,D,15,33
+Travis,369,,D,fewer than 10 votes,
+Travis,370,10,D,32,44
+Travis,371,10,D,11,11
+Travis,377,6 and 10,D,443,727
+Travis,378,10,D,211,394
+Travis,380,10,D,835,1371
+Travis,381,10,D,361,667
+Travis,382,10,D,641,1162
+Travis,383,10,D,447,856
+Travis,384,6,D,827,1436
+Travis,385,6,D,795,1400
+Travis,386,6,D,667,1105
+Travis,387,6,D,189,393
+Travis,390,6 and 10,D,102,187
+Travis,392,10,D,11,17
+Travis,400,9,D,491,876
+Travis,401,3,D,556,1072
+Travis,402,3,D,682,1181
+Travis,403,3,D,579,968
+Travis,404,1,D,86,124
+Travis,405,3,D,1013,1654
+Travis,410,3 and 9,D,932,1702
+Travis,411,9,D,527,907
+Travis,413,9,D,458,743
+Travis,414,5,D,772,1326
+Travis,415,3 and 5,D,501,958
+Travis,416,3,D,573,1035
+Travis,417,3,D,350,618
+Travis,418,3,D,427,797
+Travis,420,3 and 9,D,540,991
+Travis,421,3,D,523,854
+Travis,423,3,D,673,1011
+Travis,424,3,D,768,1283
+Travis,425,3,D,504,837
+Travis,426,3,D,305,474
+Travis,427,3,D,307,613
+Travis,430,5,D,477,885
+Travis,432,3,D,198,386
+Travis,433,2,D,118,284
+Travis,434,3,D,333,550
+Travis,435,3,D,582,995
+Travis,436,5,D,948,2057
+Travis,437,2,D,831,1548
+Travis,438,2,D,415,816
+Travis,439,2 and 3,D,348,602
+Travis,440,5,D,6,21
+Travis,441,5,D,fewer than 10 votes,
+Travis,442,5,D,176,344
+Travis,445,5,D,584,1124
+Travis,446,5,D,765,1513
+Travis,447,2 and 5,D,292,553
+Travis,448,2,D,478,898
+Travis,449,5,D,667,1341
+Travis,450,2 and 5,D,877,1685
+Travis,451,2,D,564,934
+Travis,452,5,D,608,1094
+Travis,453,5,D,469,849
+Travis,454,5,D,485,717
+Travis,455,5,D,396,903
+Travis,456,5,D,327,509
+Travis,459,2,D,9,25
+Travis,460,2,D,363,519
+Travis,462,2,D,580,936
+Travis,463,2,D,651,1233
+Travis,464,2,D,944,1402
+Travis,465,2,D,302,474
+Travis,466,2,D,610,1090
+Travis,467,2,D,605,940
+Travis,470,5,D,495,796
+Travis,471,2,D,877,1541
+Travis,472,5,D,788,1430
+Travis,473,2,D,597,1021
+Travis,474,2,D,806,1172
+Travis,480,2 and 3,D,162,268
+Travis,481,2,D,510,828
+Travis,483,2,D,646,997
+Williamson,117,6,D,869,1447
+Williamson,118,6,D,617,1132
+Williamson,147,6,D,756,1337
+Williamson,151,6,D,535,1036
+Williamson,166,6,D,46,79
+Williamson,174,6,D,380,867
+Williamson,175,6,D,727,1274
+Williamson,186,6,D,550,889
+Williamson,189,6,D,727,1267
+Williamson,198,6,D,18,13
+Williamson,303,6,D,534,928
+Williamson,340,6,D,17,27
+Williamson,399,6,D,168,180
+Travis,100,1,E,234,621
+Travis,101,1,E,321,896
+Travis,102,1,E,478,1275
+Travis,103,1 and 9,E,426,998
+Travis,104,9,E,429,1509
+Travis,105,1,E,479,1244
+Travis,106,9,E,825,2003
+Travis,107,9,E,690,1525
+Travis,108,1,E,219,527
+Travis,110,1,E,422,1132
+Travis,111,1,E,518,1174
+Travis,112,1,E,252,799
+Travis,113,4,E,413,1206
+Travis,114,4,E,324,1028
+Travis,115,4,E,71,126
+Travis,116,4,E,421,1234
+Travis,117,1,E,388,1111
+Travis,120,1,E,553,1380
+Travis,121,1,E,345,834
+Travis,122,1,E,276,753
+Travis,123,1 and 2,E,168,454
+Travis,126,1,E,243,590
+Travis,130,1 and 4,E,473,1185
+Travis,131,1 and 4,E,621,1489
+Travis,132,4,E,446,1027
+Travis,134,1,E,359,896
+Travis,135,1,E,193,491
+Travis,137,1,E,673,1745
+Travis,138,1,E,777,1763
+Travis,140,1,E,54,101
+Travis,141,1,E,830,1693
+Travis,148,1,E,32,77
+Travis,180,7,E,79,206
+Travis,181,7,E,122,264
+Travis,182,7,E,29,61
+Travis,184,7,E,42,94
+Travis,185,1 and 7,E,139,308
+Travis,186,7,E,335,787
+Travis,192,7,E,fewer than 10 votes,
+Travis,193,6,E,fewer than 10 votes,
+Travis,200,9,E,344,894
+Travis,201,10,E,556,1652
+Travis,203,9,E,391,1026
+Travis,204,9,E,492,1232
+Travis,205,10,E,826,1810
+Travis,206,9 and 10,E,716,2021
+Travis,207,9,E,412,1457
+Travis,208,9 and 10,E,216,673
+Travis,210,7 and 10,E,325,927
+Travis,211,7,E,387,1201
+Travis,212,7,E,525,1690
+Travis,213,9,E,422,1460
+Travis,214,4,E,357,1067
+Travis,215,4,E,146,460
+Travis,216,4,E,539,1640
+Travis,220,7,E,810,2516
+Travis,221,7,E,655,2081
+Travis,223,7,E,304,1095
+Travis,225,7,E,478,1272
+Travis,226,7,E,422,1298
+Travis,227,4,E,491,1122
+Travis,229,10,E,18,47
+Travis,230,10,E,604,1626
+Travis,231,10,E,619,1787
+Travis,232,10,E,596,1675
+Travis,233,10,E,609,1689
+Travis,234,10,E,490,1378
+Travis,235,10,E,582,1666
+Travis,236,10,E,554,1595
+Travis,237,10,E,409,1210
+Travis,238,10,E,531,1604
+Travis,240,4,E,453,1163
+Travis,241,4 and 7,E,433,1151
+Travis,242,4,E,487,1149
+Travis,243,4 and 7,E,515,1349
+Travis,244,7,E,579,1370
+Travis,245,7,E,450,1040
+Travis,246,7,E,479,1332
+Travis,248,1,E,fewer than 10 votes,
+Travis,250,4 and 7,E,278,850
+Travis,251,1,E,402,999
+Travis,252,1,E,166,310
+Travis,253,1,E,279,634
+Travis,254,7,E,632,1600
+Travis,255,7,E,570,1335
+Travis,256,6 and 7,E,558,1527
+Travis,260,7,E,362,980
+Travis,261,6 and 7,E,274,842
+Travis,262,6,E,389,1082
+Travis,264,7,E,529,1527
+Travis,266,10,E,579,1336
+Travis,267,10,E,399,1158
+Travis,268,6,E,338,847
+Travis,269,6 and 7,E,60,119
+Travis,270,10,E,612,1515
+Travis,271,10,E,412,1144
+Travis,272,10,E,77,182
+Travis,273,10,E,33,67
+Travis,274,10,E,69,179
+Travis,275,10,E,319,708
+Travis,276,7,E,392,1131
+Travis,278,6,E,20,23
+Travis,285,10,E,78,276
+Travis,286,6,E,87,192
+Travis,290,8,E,332,983
+Travis,291,10,E,115,319
+Travis,300,9,E,731,1698
+Travis,301,9,E,399,891
+Travis,303,9,E,42,113
+Travis,304,5 and 9,E,625,1461
+Travis,305,8,E,314,712
+Travis,306,5,E,539,1646
+Travis,307,5,E,575,1640
+Travis,308,9,E,808,1541
+Travis,311,9,E,927,1402
+Travis,312,9,E,892,1595
+Travis,313,9,E,639,992
+Travis,314,9,E,539,947
+Travis,315,9,E,580,984
+Travis,317,8,E,68,208
+Travis,318,8,E,171,521
+Travis,320,8,E,538,1530
+Travis,321,8,E,55,161
+Travis,323,10,E,71,127
+Travis,324,10,E,48,129
+Travis,325,10,E,fewer than 10 votes,
+Travis,326,8,E,9,34
+Travis,327,8,E,109,295
+Travis,328,8,E,316,771
+Travis,329,8,E,115,333
+Travis,330,5 and 8,E,483,1192
+Travis,331,5,E,321,834
+Travis,332,5 and 8,E,361,1120
+Travis,333,5,E,377,918
+Travis,334,5,E,431,1146
+Travis,335,8,E,333,867
+Travis,336,5,E,141,406
+Travis,337,5,E,696,1626
+Travis,340,8,E,601,1707
+Travis,341,8,E,464,1314
+Travis,342,8,E,504,1364
+Travis,343,8,E,264,691
+Travis,344,8,E,516,1399
+Travis,345,8,E,469,1245
+Travis,346,8,E,388,1147
+Travis,347,8,E,427,1233
+Travis,348,8,E,582,1458
+Travis,349,8,E,159,361
+Travis,350,8,E,733,1721
+Travis,351,8,E,498,1332
+Travis,352,8,E,230,564
+Travis,353,8,E,75,200
+Travis,354,8,E,579,1937
+Travis,355,8,E,107,215
+Travis,356,8,E,409,1180
+Travis,357,8,E,513,1350
+Travis,358,8,E,537,1437
+Travis,360,8,E,13,36
+Travis,368,6 and 10,E,13,35
+Travis,369,,E,fewer than 10 votes,
+Travis,370,10,E,19,55
+Travis,371,10,E,3,18
+Travis,377,6 and 10,E,313,838
+Travis,378,10,E,176,413
+Travis,380,10,E,556,1595
+Travis,381,10,E,303,700
+Travis,382,10,E,489,1275
+Travis,383,10,E,319,957
+Travis,384,6,E,615,1592
+Travis,385,6,E,568,1594
+Travis,386,6,E,490,1248
+Travis,387,6,E,144,425
+Travis,390,6 and 10,E,81,204
+Travis,392,10,E,5,20
+Travis,400,9,E,410,905
+Travis,401,3,E,458,1079
+Travis,402,3,E,519,1267
+Travis,403,3,E,403,1085
+Travis,404,1,E,61,144
+Travis,405,3,E,729,1849
+Travis,410,3 and 9,E,681,1842
+Travis,411,9,E,401,982
+Travis,413,9,E,325,829
+Travis,414,5,E,556,1466
+Travis,415,3 and 5,E,370,1044
+Travis,416,3,E,426,1131
+Travis,417,3,E,255,670
+Travis,418,3,E,342,827
+Travis,420,3 and 9,E,393,1074
+Travis,421,3,E,429,849
+Travis,423,3,E,531,1088
+Travis,424,3,E,602,1383
+Travis,425,3,E,398,886
+Travis,426,3,E,213,537
+Travis,427,3,E,252,630
+Travis,430,5,E,343,984
+Travis,432,3,E,139,429
+Travis,433,2,E,96,298
+Travis,434,3,E,232,626
+Travis,435,3,E,432,1090
+Travis,436,5,E,705,2247
+Travis,437,2,E,637,1710
+Travis,438,2,E,323,880
+Travis,439,2 and 3,E,273,655
+Travis,440,5,E,4,22
+Travis,441,5,E,fewer than 10 votes,
+Travis,442,5,E,160,351
+Travis,445,5,E,447,1247
+Travis,446,5,E,552,1681
+Travis,447,2 and 5,E,212,615
+Travis,448,2,E,340,1005
+Travis,449,5,E,517,1454
+Travis,450,2 and 5,E,662,1857
+Travis,451,2,E,421,1054
+Travis,452,5,E,448,1216
+Travis,453,5,E,336,961
+Travis,454,5,E,379,805
+Travis,455,5,E,290,979
+Travis,456,5,E,247,564
+Travis,459,2,E,7,25
+Travis,460,2,E,299,567
+Travis,462,2,E,474,1016
+Travis,463,2,E,528,1322
+Travis,464,2,E,695,1594
+Travis,465,2,E,222,539
+Travis,466,2,E,502,1169
+Travis,467,2,E,514,1011
+Travis,470,5,E,349,919
+Travis,471,2,E,707,1670
+Travis,472,5,E,607,1561
+Travis,473,2,E,450,1136
+Travis,474,2,E,647,1251
+Travis,480,2 and 3,E,133,289
+Travis,481,2,E,437,882
+Travis,483,2,E,549,1077
+Williamson,117,6,E,707,1533
+Williamson,118,6,E,473,1217
+Williamson,147,6,E,614,1406
+Williamson,151,6,E,423,1096
+Williamson,166,6,E,39,82
+Williamson,174,6,E,297,906
+Williamson,175,6,E,546,1385
+Williamson,186,6,E,457,952
+Williamson,189,6,E,595,1333
+Williamson,198,6,E,13,17
+Williamson,303,6,E,430,997
+Williamson,340,6,E,10,32
+Williamson,399,6,E,128,200
+Travis,100,1,F,639,183
+Travis,101,1,F,944,251
+Travis,102,1,F,1418,308
+Travis,103,1 and 9,F,1145,240
+Travis,104,9,F,1603,297
+Travis,105,1,F,1353,329
+Travis,106,9,F,2308,502
+Travis,107,9,F,1821,355
+Travis,108,1,F,563,159
+Travis,110,1,F,1164,366
+Travis,111,1,F,1303,379
+Travis,112,1,F,782,252
+Travis,113,4,F,1336,298
+Travis,114,4,F,1118,243
+Travis,115,4,F,149,46
+Travis,116,4,F,1296,318
+Travis,117,1,F,1183,295
+Travis,120,1,F,1394,499
+Travis,121,1,F,826,324
+Travis,122,1,F,741,249
+Travis,123,1 and 2,F,419,193
+Travis,126,1,F,601,216
+Travis,130,1 and 4,F,1242,388
+Travis,131,1 and 4,F,1512,548
+Travis,132,4,F,1010,431
+Travis,134,1,F,926,320
+Travis,135,1,F,489,179
+Travis,137,1,F,1708,651
+Travis,138,1,F,1839,635
+Travis,140,1,F,102,47
+Travis,141,1,F,1792,680
+Travis,148,1,F,82,27
+Travis,180,7,F,195,76
+Travis,181,7,F,258,112
+Travis,182,7,F,55,32
+Travis,184,7,F,92,42
+Travis,185,1 and 7,F,319,115
+Travis,186,7,F,769,330
+Travis,192,7,F,fewer than 10 votes,
+Travis,193,6,F,fewer than 10 votes,
+Travis,200,9,F,943,254
+Travis,201,10,F,1408,717
+Travis,203,9,F,1178,230
+Travis,204,9,F,1378,322
+Travis,205,10,F,1963,590
+Travis,206,9 and 10,F,2253,464
+Travis,207,9,F,1505,332
+Travis,208,9 and 10,F,661,206
+Travis,210,7 and 10,F,952,274
+Travis,211,7,F,1252,301
+Travis,212,7,F,1763,429
+Travis,213,9,F,1543,307
+Travis,214,4,F,1150,240
+Travis,215,4,F,510,90
+Travis,216,4,F,1682,451
+Travis,220,7,F,2619,651
+Travis,221,7,F,2201,493
+Travis,223,7,F,1089,284
+Travis,225,7,F,1435,274
+Travis,226,7,F,1331,365
+Travis,227,4,F,1237,343
+Travis,229,10,F,40,26
+Travis,230,10,F,1503,641
+Travis,231,10,F,1503,828
+Travis,232,10,F,1562,639
+Travis,233,10,F,1587,653
+Travis,234,10,F,1362,450
+Travis,235,10,F,1521,665
+Travis,236,10,F,1476,614
+Travis,237,10,F,1174,416
+Travis,238,10,F,1545,539
+Travis,240,4,F,1193,375
+Travis,241,4 and 7,F,1176,400
+Travis,242,4,F,1184,423
+Travis,243,4 and 7,F,1324,495
+Travis,244,7,F,1453,482
+Travis,245,7,F,1066,389
+Travis,246,7,F,1301,456
+Travis,248,1,F,fewer than 10 votes,
+Travis,250,4 and 7,F,787,308
+Travis,251,1,F,988,398
+Travis,252,1,F,327,146
+Travis,253,1,F,644,244
+Travis,254,7,F,1542,642
+Travis,255,7,F,1346,511
+Travis,256,6 and 7,F,1459,585
+Travis,260,7,F,974,352
+Travis,261,6 and 7,F,781,311
+Travis,262,6,F,1027,419
+Travis,264,7,F,1509,501
+Travis,266,10,F,1406,467
+Travis,267,10,F,1052,478
+Travis,268,6,F,783,399
+Travis,269,6 and 7,F,130,43
+Travis,270,10,F,1434,651
+Travis,271,10,F,884,612
+Travis,272,10,F,167,90
+Travis,273,10,F,64,38
+Travis,274,10,F,162,78
+Travis,275,10,F,658,339
+Travis,276,7,F,1098,404
+Travis,278,6,F,27,14
+Travis,285,10,F,214,130
+Travis,286,6,F,187,91
+Travis,290,8,F,711,559
+Travis,291,10,F,249,165
+Travis,300,9,F,1707,630
+Travis,301,9,F,857,390
+Travis,303,9,F,117,33
+Travis,304,5 and 9,F,1556,482
+Travis,305,8,F,773,234
+Travis,306,5,F,1613,510
+Travis,307,5,F,1671,495
+Travis,308,9,F,1879,434
+Travis,311,9,F,1981,331
+Travis,312,9,F,2028,427
+Travis,313,9,F,1378,226
+Travis,314,9,F,1241,226
+Travis,315,9,F,1331,248
+Travis,317,8,F,180,92
+Travis,318,8,F,471,205
+Travis,320,8,F,1269,712
+Travis,321,8,F,131,81
+Travis,323,10,F,136,58
+Travis,324,10,F,108,64
+Travis,325,10,F,fewer than 10 votes,
+Travis,326,8,F,29,13
+Travis,327,8,F,267,133
+Travis,328,8,F,752,301
+Travis,329,8,F,323,118
+Travis,330,5 and 8,F,1240,413
+Travis,331,5,F,864,264
+Travis,332,5 and 8,F,1107,350
+Travis,333,5,F,959,330
+Travis,334,5,F,1111,431
+Travis,335,8,F,824,346
+Travis,336,5,F,382,148
+Travis,337,5,F,1647,638
+Travis,340,8,F,1585,668
+Travis,341,8,F,1263,490
+Travis,342,8,F,1320,487
+Travis,343,8,F,622,297
+Travis,344,8,F,1330,543
+Travis,345,8,F,1231,471
+Travis,346,8,F,974,516
+Travis,347,8,F,1099,520
+Travis,348,8,F,1347,645
+Travis,349,8,F,356,156
+Travis,350,8,F,1799,599
+Travis,351,8,F,1180,601
+Travis,352,8,F,551,218
+Travis,353,8,F,154,116
+Travis,354,8,F,1659,789
+Travis,355,8,F,224,92
+Travis,356,8,F,1081,477
+Travis,357,8,F,1319,519
+Travis,358,8,F,1376,563
+Travis,360,8,F,37,14
+Travis,368,6 and 10,F,30,16
+Travis,369,,F,fewer than 10 votes,
+Travis,370,10,F,56,19
+Travis,371,10,F,17,6
+Travis,377,6 and 10,F,766,343
+Travis,378,10,F,407,171
+Travis,380,10,F,1491,602
+Travis,381,10,F,693,296
+Travis,382,10,F,1249,465
+Travis,383,10,F,857,391
+Travis,384,6,F,1434,721
+Travis,385,6,F,1359,757
+Travis,386,6,F,1116,571
+Travis,387,6,F,349,210
+Travis,390,6 and 10,F,176,96
+Travis,392,10,F,15,11
+Travis,400,9,F,915,408
+Travis,401,3,F,1197,353
+Travis,402,3,F,1328,451
+Travis,403,3,F,1151,348
+Travis,404,1,F,148,47
+Travis,405,3,F,1995,576
+Travis,410,3 and 9,F,1955,567
+Travis,411,9,F,1073,316
+Travis,413,9,F,906,247
+Travis,414,5,F,1556,444
+Travis,415,3 and 5,F,1065,313
+Travis,416,3,F,1187,368
+Travis,417,3,F,729,211
+Travis,418,3,F,894,266
+Travis,420,3 and 9,F,1126,352
+Travis,421,3,F,997,301
+Travis,423,3,F,1229,392
+Travis,424,3,F,1476,501
+Travis,425,3,F,988,315
+Travis,426,3,F,592,165
+Travis,427,3,F,655,213
+Travis,430,5,F,960,329
+Travis,432,3,F,425,125
+Travis,433,2,F,290,105
+Travis,434,3,F,665,199
+Travis,435,3,F,1141,372
+Travis,436,5,F,2237,637
+Travis,437,2,F,1725,551
+Travis,438,2,F,851,335
+Travis,439,2 and 3,F,709,214
+Travis,440,5,F,23,3
+Travis,441,5,F,fewer than 10 votes,
+Travis,442,5,F,375,124
+Travis,445,5,F,1194,454
+Travis,446,5,F,1623,564
+Travis,447,2 and 5,F,587,215
+Travis,448,2,F,993,346
+Travis,449,5,F,1411,529
+Travis,450,2 and 5,F,1791,667
+Travis,451,2,F,1102,345
+Travis,452,5,F,1133,501
+Travis,453,5,F,946,336
+Travis,454,5,F,862,305
+Travis,455,5,F,865,376
+Travis,456,5,F,593,206
+Travis,459,2,F,21,11
+Travis,460,2,F,599,244
+Travis,462,2,F,1026,433
+Travis,463,2,F,1242,544
+Travis,464,2,F,1697,553
+Travis,465,2,F,578,188
+Travis,466,2,F,1106,511
+Travis,467,2,F,1029,468
+Travis,470,5,F,923,322
+Travis,471,2,F,1683,658
+Travis,472,5,F,1448,679
+Travis,473,2,F,1120,423
+Travis,474,2,F,1455,461
+Travis,480,2 and 3,F,291,136
+Travis,481,2,F,811,455
+Travis,483,2,F,1125,483
+Williamson,117,6,F,1609,650
+Williamson,118,6,F,1114,566
+Williamson,147,6,F,1376,624
+Williamson,151,6,F,1097,406
+Williamson,166,6,F,83,39
+Williamson,174,6,F,787,411
+Williamson,175,6,F,1367,552
+Williamson,186,6,F,885,510
+Williamson,189,6,F,1298,602
+Williamson,198,6,F,22,5
+Williamson,303,6,F,886,537
+Williamson,340,6,F,24,14
+Williamson,399,6,F,222,106
+Travis,100,1,G,536,261
+Travis,101,1,G,764,391
+Travis,102,1,G,1138,540
+Travis,103,1 and 9,G,962,405
+Travis,104,9,G,1206,653
+Travis,105,1,G,1074,566
+Travis,106,9,G,1793,969
+Travis,107,9,G,1441,698
+Travis,108,1,G,478,215
+Travis,110,1,G,970,521
+Travis,111,1,G,1106,550
+Travis,112,1,G,657,364
+Travis,113,4,G,1016,585
+Travis,114,4,G,932,408
+Travis,115,4,G,139,55
+Travis,116,4,G,1076,523
+Travis,117,1,G,941,504
+Travis,120,1,G,1283,600
+Travis,121,1,G,730,401
+Travis,122,1,G,683,285
+Travis,123,1 and 2,G,398,206
+Travis,126,1,G,561,243
+Travis,130,1 and 4,G,1113,498
+Travis,131,1 and 4,G,1355,675
+Travis,132,4,G,975,445
+Travis,134,1,G,841,398
+Travis,135,1,G,411,249
+Travis,137,1,G,1526,773
+Travis,138,1,G,1607,844
+Travis,140,1,G,102,46
+Travis,141,1,G,1652,804
+Travis,148,1,G,74,34
+Travis,180,7,G,180,90
+Travis,181,7,G,272,99
+Travis,182,7,G,59,27
+Travis,184,7,G,85,47
+Travis,185,1 and 7,G,317,118
+Travis,186,7,G,742,339
+Travis,192,7,G,fewer than 10 votes,
+Travis,193,6,G,fewer than 10 votes,
+Travis,200,9,G,752,420
+Travis,201,10,G,1144,957
+Travis,203,9,G,887,500
+Travis,204,9,G,1130,530
+Travis,205,10,G,1633,900
+Travis,206,9 and 10,G,1688,966
+Travis,207,9,G,1169,629
+Travis,208,9 and 10,G,547,315
+Travis,210,7 and 10,G,692,523
+Travis,211,7,G,932,576
+Travis,212,7,G,1403,751
+Travis,213,9,G,1216,618
+Travis,214,4,G,883,485
+Travis,215,4,G,404,189
+Travis,216,4,G,1428,686
+Travis,220,7,G,1931,1286
+Travis,221,7,G,1622,1018
+Travis,223,7,G,778,568
+Travis,225,7,G,1088,600
+Travis,226,7,G,1064,617
+Travis,227,4,G,836,710
+Travis,229,10,G,30,36
+Travis,230,10,G,1242,873
+Travis,231,10,G,1231,1075
+Travis,232,10,G,1194,966
+Travis,233,10,G,1292,918
+Travis,234,10,G,1075,712
+Travis,235,10,G,1245,913
+Travis,236,10,G,1188,883
+Travis,237,10,G,945,621
+Travis,238,10,G,1254,793
+Travis,240,4,G,1027,510
+Travis,241,4 and 7,G,1033,516
+Travis,242,4,G,1029,561
+Travis,243,4 and 7,G,1130,670
+Travis,244,7,G,1349,555
+Travis,245,7,G,1048,401
+Travis,246,7,G,1107,633
+Travis,248,1,G,fewer than 10 votes,
+Travis,250,4 and 7,G,701,386
+Travis,251,1,G,916,446
+Travis,252,1,G,327,137
+Travis,253,1,G,627,243
+Travis,254,7,G,1390,753
+Travis,255,7,G,1199,644
+Travis,256,6 and 7,G,1313,695
+Travis,260,7,G,853,446
+Travis,261,6 and 7,G,673,404
+Travis,262,6,G,832,588
+Travis,264,7,G,1239,737
+Travis,266,10,G,1230,606
+Travis,267,10,G,880,630
+Travis,268,6,G,688,498
+Travis,269,6 and 7,G,124,50
+Travis,270,10,G,1327,746
+Travis,271,10,G,823,667
+Travis,272,10,G,165,85
+Travis,273,10,G,76,27
+Travis,274,10,G,154,81
+Travis,275,10,G,644,345
+Travis,276,7,G,931,557
+Travis,278,6,G,28,13
+Travis,285,10,G,187,157
+Travis,286,6,G,163,116
+Travis,290,8,G,673,585
+Travis,291,10,G,252,166
+Travis,300,9,G,1458,849
+Travis,301,9,G,797,438
+Travis,303,9,G,101,46
+Travis,304,5 and 9,G,1302,707
+Travis,305,8,G,694,305
+Travis,306,5,G,1219,870
+Travis,307,5,G,1251,862
+Travis,308,9,G,1429,953
+Travis,311,9,G,1422,1037
+Travis,312,9,G,1481,1096
+Travis,313,9,G,931,778
+Travis,314,9,G,861,685
+Travis,315,9,G,914,748
+Travis,317,8,G,180,92
+Travis,318,8,G,420,251
+Travis,320,8,G,1067,885
+Travis,321,8,G,115,92
+Travis,323,10,G,129,60
+Travis,324,10,G,103,60
+Travis,325,10,G,fewer than 10 votes,
+Travis,326,8,G,20,20
+Travis,327,8,G,223,173
+Travis,328,8,G,621,406
+Travis,329,8,G,269,164
+Travis,330,5 and 8,G,1064,550
+Travis,331,5,G,692,408
+Travis,332,5 and 8,G,924,510
+Travis,333,5,G,807,471
+Travis,334,5,G,934,595
+Travis,335,8,G,710,446
+Travis,336,5,G,337,190
+Travis,337,5,G,1557,720
+Travis,340,8,G,1362,851
+Travis,341,8,G,1061,666
+Travis,342,8,G,1109,696
+Travis,343,8,G,553,355
+Travis,344,8,G,1113,759
+Travis,345,8,G,1011,660
+Travis,346,8,G,831,643
+Travis,347,8,G,874,703
+Travis,348,8,G,1195,788
+Travis,349,8,G,314,191
+Travis,350,8,G,1575,772
+Travis,351,8,G,1072,682
+Travis,352,8,G,526,238
+Travis,353,8,G,164,104
+Travis,354,8,G,1379,1035
+Travis,355,8,G,190,115
+Travis,356,8,G,934,592
+Travis,357,8,G,1176,621
+Travis,358,8,G,1157,744
+Travis,360,8,G,29,21
+Travis,368,6 and 10,G,29,16
+Travis,369,,G,fewer than 10 votes,
+Travis,370,10,G,57,16
+Travis,371,10,G,12,11
+Travis,377,6 and 10,G,630,460
+Travis,378,10,G,405,153
+Travis,380,10,G,1187,879
+Travis,381,10,G,647,320
+Travis,382,10,G,1063,626
+Travis,383,10,G,722,517
+Travis,384,6,G,1225,905
+Travis,385,6,G,1144,934
+Travis,386,6,G,1010,673
+Travis,387,6,G,327,234
+Travis,390,6 and 10,G,179,92
+Travis,392,10,G,15,10
+Travis,400,9,G,823,472
+Travis,401,3,G,1041,470
+Travis,402,3,G,1142,614
+Travis,403,3,G,956,507
+Travis,404,1,G,134,58
+Travis,405,3,G,1709,828
+Travis,410,3 and 9,G,1554,921
+Travis,411,9,G,884,475
+Travis,413,9,G,726,414
+Travis,414,5,G,1290,659
+Travis,415,3 and 5,G,899,448
+Travis,416,3,G,946,575
+Travis,417,3,G,626,308
+Travis,418,3,G,805,337
+Travis,420,3 and 9,G,986,478
+Travis,421,3,G,921,350
+Travis,423,3,G,1115,512
+Travis,424,3,G,1352,594
+Travis,425,3,G,897,385
+Travis,426,3,G,516,228
+Travis,427,3,G,638,230
+Travis,430,5,G,817,445
+Travis,432,3,G,377,160
+Travis,433,2,G,232,154
+Travis,434,3,G,564,292
+Travis,435,3,G,1011,475
+Travis,436,5,G,1824,975
+Travis,437,2,G,1509,736
+Travis,438,2,G,758,420
+Travis,439,2 and 3,G,644,251
+Travis,440,5,G,18,7
+Travis,441,5,G,fewer than 10 votes,
+Travis,442,5,G,370,117
+Travis,445,5,G,1029,597
+Travis,446,5,G,1345,807
+Travis,447,2 and 5,G,538,256
+Travis,448,2,G,882,441
+Travis,449,5,G,1173,726
+Travis,450,2 and 5,G,1535,897
+Travis,451,2,G,1017,392
+Travis,452,5,G,1028,591
+Travis,453,5,G,830,433
+Travis,454,5,G,790,344
+Travis,455,5,G,730,494
+Travis,456,5,G,531,263
+Travis,459,2,G,22,11
+Travis,460,2,G,569,260
+Travis,462,2,G,990,440
+Travis,463,2,G,1214,573
+Travis,464,2,G,1588,662
+Travis,465,2,G,528,216
+Travis,466,2,G,1048,552
+Travis,467,2,G,986,501
+Travis,470,5,G,823,399
+Travis,471,2,G,1563,730
+Travis,472,5,G,1395,703
+Travis,473,2,G,1002,513
+Travis,474,2,G,1300,582
+Travis,480,2 and 3,G,292,134
+Travis,481,2,G,848,414
+Travis,483,2,G,1161,448
+Williamson,117,6,G,1574,653
+Williamson,118,6,G,1028,642
+Williamson,147,6,G,1325,658
+Williamson,151,6,G,985,521
+Williamson,166,6,G,94,26
+Williamson,174,6,G,778,418
+Williamson,175,6,G,1263,650
+Williamson,186,6,G,862,515
+Williamson,189,6,G,1244,666
+Williamson,198,6,G,21,7
+Williamson,303,6,G,849,558
+Williamson,340,6,G,25,16
+Williamson,399,6,G,223,101
+Travis,100,1,H,592,237
+Travis,101,1,H,862,329
+Travis,102,1,H,1268,429
+Travis,103,1 and 9,H,1039,345
+Travis,104,9,H,1502,395
+Travis,105,1,H,1165,487
+Travis,106,9,H,2085,712
+Travis,107,9,H,1659,507
+Travis,108,1,H,464,252
+Travis,110,1,H,1069,454
+Travis,111,1,H,1146,537
+Travis,112,1,H,732,297
+Travis,113,4,H,1213,419
+Travis,114,4,H,1043,319
+Travis,115,4,H,126,66
+Travis,116,4,H,1181,417
+Travis,117,1,H,1083,387
+Travis,120,1,H,1252,628
+Travis,121,1,H,746,402
+Travis,122,1,H,689,300
+Travis,123,1 and 2,H,382,230
+Travis,126,1,H,523,297
+Travis,130,1 and 4,H,1142,480
+Travis,131,1 and 4,H,1375,678
+Travis,132,4,H,944,478
+Travis,134,1,H,805,426
+Travis,135,1,H,434,237
+Travis,137,1,H,1501,845
+Travis,138,1,H,1584,869
+Travis,140,1,H,90,60
+Travis,141,1,H,1511,934
+Travis,148,1,H,68,38
+Travis,180,7,H,162,105
+Travis,181,7,H,216,160
+Travis,182,7,H,53,33
+Travis,184,7,H,84,50
+Travis,185,1 and 7,H,271,156
+Travis,186,7,H,686,404
+Travis,192,7,H,fewer than 10 votes,
+Travis,193,6,H,fewer than 10 votes,
+Travis,200,9,H,816,390
+Travis,201,10,H,1164,967
+Travis,203,9,H,1045,347
+Travis,204,9,H,1158,530
+Travis,205,10,H,1714,846
+Travis,206,9 and 10,H,2007,684
+Travis,207,9,H,1358,480
+Travis,208,9 and 10,H,613,264
+Travis,210,7 and 10,H,831,395
+Travis,211,7,H,1100,454
+Travis,212,7,H,1596,591
+Travis,213,9,H,1414,432
+Travis,214,4,H,1032,360
+Travis,215,4,H,446,151
+Travis,216,4,H,1556,565
+Travis,220,7,H,2341,930
+Travis,221,7,H,1955,715
+Travis,223,7,H,980,382
+Travis,225,7,H,1306,412
+Travis,226,7,H,1162,523
+Travis,227,4,H,1174,400
+Travis,229,10,H,37,28
+Travis,230,10,H,1262,878
+Travis,231,10,H,1246,1093
+Travis,232,10,H,1342,874
+Travis,233,10,H,1397,840
+Travis,234,10,H,1221,595
+Travis,235,10,H,1322,881
+Travis,236,10,H,1257,826
+Travis,237,10,H,1016,567
+Travis,238,10,H,1347,728
+Travis,240,4,H,1086,475
+Travis,241,4 and 7,H,1004,550
+Travis,242,4,H,1033,567
+Travis,243,4 and 7,H,1162,650
+Travis,244,7,H,1262,645
+Travis,245,7,H,908,535
+Travis,246,7,H,1142,613
+Travis,248,1,H,fewer than 10 votes,
+Travis,250,4 and 7,H,734,356
+Travis,251,1,H,868,502
+Travis,252,1,H,284,179
+Travis,253,1,H,527,345
+Travis,254,7,H,1356,821
+Travis,255,7,H,1169,678
+Travis,256,6 and 7,H,1238,785
+Travis,260,7,H,815,496
+Travis,261,6 and 7,H,680,411
+Travis,262,6,H,917,527
+Travis,264,7,H,1340,662
+Travis,266,10,H,1243,620
+Travis,267,10,H,895,641
+Travis,268,6,H,692,477
+Travis,269,6 and 7,H,109,62
+Travis,270,10,H,1186,909
+Travis,271,10,H,676,820
+Travis,272,10,H,130,125
+Travis,273,10,H,50,57
+Travis,274,10,H,113,124
+Travis,275,10,H,538,455
+Travis,276,7,H,975,532
+Travis,278,6,H,27,16
+Travis,285,10,H,186,164
+Travis,286,6,H,152,130
+Travis,290,8,H,544,731
+Travis,291,10,H,191,229
+Travis,300,9,H,1439,910
+Travis,301,9,H,706,551
+Travis,303,9,H,89,55
+Travis,304,5 and 9,H,1356,677
+Travis,305,8,H,661,334
+Travis,306,5,H,1438,695
+Travis,307,5,H,1498,668
+Travis,308,9,H,1602,668
+Travis,311,9,H,1588,652
+Travis,312,9,H,1665,741
+Travis,313,9,H,1137,410
+Travis,314,9,H,1047,382
+Travis,315,9,H,1072,443
+Travis,317,8,H,145,130
+Travis,318,8,H,416,270
+Travis,320,8,H,1083,898
+Travis,321,8,H,110,102
+Travis,323,10,H,108,81
+Travis,324,10,H,91,80
+Travis,325,10,H,fewer than 10 votes,
+Travis,326,8,H,21,19
+Travis,327,8,H,234,167
+Travis,328,8,H,630,427
+Travis,329,8,H,264,171
+Travis,330,5 and 8,H,1091,543
+Travis,331,5,H,807,325
+Travis,332,5 and 8,H,988,460
+Travis,333,5,H,802,477
+Travis,334,5,H,967,564
+Travis,335,8,H,701,461
+Travis,336,5,H,340,185
+Travis,337,5,H,1477,801
+Travis,340,8,H,1372,882
+Travis,341,8,H,1087,671
+Travis,342,8,H,1132,694
+Travis,343,8,H,544,372
+Travis,344,8,H,1153,719
+Travis,345,8,H,1073,608
+Travis,346,8,H,796,692
+Travis,347,8,H,920,695
+Travis,348,8,H,1177,824
+Travis,349,8,H,299,208
+Travis,350,8,H,1577,803
+Travis,351,8,H,981,789
+Travis,352,8,H,463,309
+Travis,353,8,H,131,141
+Travis,354,8,H,1422,1037
+Travis,355,8,H,184,127
+Travis,356,8,H,892,645
+Travis,357,8,H,1109,714
+Travis,358,8,H,1189,749
+Travis,360,8,H,32,17
+Travis,368,6 and 10,H,31,14
+Travis,369,,H,fewer than 10 votes,
+Travis,370,10,H,38,37
+Travis,371,10,H,12,12
+Travis,377,6 and 10,H,669,445
+Travis,378,10,H,335,239
+Travis,380,10,H,1242,870
+Travis,381,10,H,583,405
+Travis,382,10,H,1086,628
+Travis,383,10,H,756,500
+Travis,384,6,H,1264,881
+Travis,385,6,H,1107,994
+Travis,386,6,H,960,746
+Travis,387,6,H,318,253
+Travis,390,6 and 10,H,141,132
+Travis,392,10,H,13,13
+Travis,400,9,H,783,536
+Travis,401,3,H,1071,473
+Travis,402,3,H,1202,589
+Travis,403,3,H,1003,493
+Travis,404,1,H,144,51
+Travis,405,3,H,1855,741
+Travis,410,3 and 9,H,1771,778
+Travis,411,9,H,949,441
+Travis,413,9,H,854,315
+Travis,414,5,H,1363,614
+Travis,415,3 and 5,H,982,383
+Travis,416,3,H,1077,485
+Travis,417,3,H,659,279
+Travis,418,3,H,799,371
+Travis,420,3 and 9,H,1042,438
+Travis,421,3,H,828,455
+Travis,423,3,H,1103,511
+Travis,424,3,H,1318,658
+Travis,425,3,H,892,411
+Travis,426,3,H,526,230
+Travis,427,3,H,618,264
+Travis,430,5,H,885,409
+Travis,432,3,H,379,168
+Travis,433,2,H,256,135
+Travis,434,3,H,608,256
+Travis,435,3,H,1036,483
+Travis,436,5,H,1997,859
+Travis,437,2,H,1530,741
+Travis,438,2,H,774,421
+Travis,439,2 and 3,H,654,265
+Travis,440,5,H,20,5
+Travis,441,5,H,fewer than 10 votes,
+Travis,442,5,H,307,177
+Travis,445,5,H,1085,562
+Travis,446,5,H,1428,740
+Travis,447,2 and 5,H,519,282
+Travis,448,2,H,843,485
+Travis,449,5,H,1245,665
+Travis,450,2 and 5,H,1593,855
+Travis,451,2,H,978,439
+Travis,452,5,H,991,639
+Travis,453,5,H,797,464
+Travis,454,5,H,723,423
+Travis,455,5,H,764,481
+Travis,456,5,H,536,253
+Travis,459,2,H,17,15
+Travis,460,2,H,554,282
+Travis,462,2,H,919,525
+Travis,463,2,H,1149,644
+Travis,464,2,H,1500,743
+Travis,465,2,H,512,235
+Travis,466,2,H,991,631
+Travis,467,2,H,936,561
+Travis,470,5,H,814,422
+Travis,471,2,H,1481,832
+Travis,472,5,H,1265,861
+Travis,473,2,H,937,585
+Travis,474,2,H,1276,619
+Travis,480,2 and 3,H,262,161
+Travis,481,2,H,749,520
+Travis,483,2,H,1005,599
+Williamson,117,6,H,1332,893
+Williamson,118,6,H,957,705
+Williamson,147,6,H,1187,820
+Williamson,151,6,H,905,598
+Williamson,166,6,H,73,48
+Williamson,174,6,H,681,526
+Williamson,175,6,H,1165,735
+Williamson,186,6,H,776,603
+Williamson,189,6,H,1084,829
+Williamson,198,6,H,15,12
+Williamson,303,6,H,791,617
+Williamson,340,6,H,18,23
+Williamson,399,6,H,200,129
+Travis,100,1,I,357,508
+Travis,101,1,I,473,791
+Travis,102,1,I,578,1243
+Travis,103,1 and 9,I,520,963
+Travis,104,9,I,506,1509
+Travis,105,1,I,622,1131
+Travis,106,9,I,941,2002
+Travis,107,9,I,755,1560
+Travis,108,1,I,322,439
+Travis,110,1,I,635,958
+Travis,111,1,I,703,1049
+Travis,112,1,I,353,718
+Travis,113,4,I,543,1175
+Travis,114,4,I,435,1007
+Travis,115,4,I,79,122
+Travis,116,4,I,592,1089
+Travis,117,1,I,521,1025
+Travis,120,1,I,855,1101
+Travis,121,1,I,523,659
+Travis,122,1,I,456,573
+Travis,123,1 and 2,I,282,349
+Travis,126,1,I,464,377
+Travis,130,1 and 4,I,684,1004
+Travis,131,1 and 4,I,925,1220
+Travis,132,4,I,663,819
+Travis,134,1,I,580,733
+Travis,135,1,I,321,380
+Travis,137,1,I,1125,1310
+Travis,138,1,I,1185,1371
+Travis,140,1,I,76,77
+Travis,141,1,I,1362,1167
+Travis,148,1,I,53,55
+Travis,180,7,I,161,120
+Travis,181,7,I,231,153
+Travis,182,7,I,51,34
+Travis,184,7,I,71,69
+Travis,185,1 and 7,I,241,201
+Travis,186,7,I,629,515
+Travis,192,7,I,fewer than 10 votes,
+Travis,193,6,I,fewer than 10 votes,
+Travis,200,9,I,541,744
+Travis,201,10,I,1288,1023
+Travis,203,9,I,465,1035
+Travis,204,9,I,706,1085
+Travis,205,10,I,1096,1709
+Travis,206,9 and 10,I,881,2000
+Travis,207,9,I,575,1366
+Travis,208,9 and 10,I,353,574
+Travis,210,7 and 10,I,517,811
+Travis,211,7,I,515,1162
+Travis,212,7,I,748,1581
+Travis,213,9,I,527,1459
+Travis,214,4,I,438,1049
+Travis,215,4,I,183,460
+Travis,216,4,I,744,1529
+Travis,220,7,I,1000,2494
+Travis,221,7,I,833,2016
+Travis,223,7,I,472,976
+Travis,225,7,I,498,1374
+Travis,226,7,I,678,1106
+Travis,227,4,I,528,1135
+Travis,229,10,I,24,42
+Travis,230,10,I,1187,1150
+Travis,231,10,I,1460,1043
+Travis,232,10,I,1120,1225
+Travis,233,10,I,1131,1280
+Travis,234,10,I,803,1136
+Travis,235,10,I,1199,1179
+Travis,236,10,I,1065,1160
+Travis,237,10,I,754,917
+Travis,238,10,I,907,1301
+Travis,240,4,I,698,952
+Travis,241,4 and 7,I,753,869
+Travis,242,4,I,720,933
+Travis,243,4 and 7,I,847,1029
+Travis,244,7,I,958,1047
+Travis,245,7,I,833,681
+Travis,246,7,I,808,1027
+Travis,248,1,I,fewer than 10 votes,
+Travis,250,4 and 7,I,461,676
+Travis,251,1,I,762,644
+Travis,252,1,I,264,217
+Travis,253,1,I,518,385
+Travis,254,7,I,1137,1113
+Travis,255,7,I,921,1013
+Travis,256,6 and 7,I,1063,1077
+Travis,260,7,I,659,714
+Travis,261,6 and 7,I,535,584
+Travis,262,6,I,738,784
+Travis,264,7,I,940,1154
+Travis,266,10,I,901,1032
+Travis,267,10,I,845,774
+Travis,268,6,I,680,552
+Travis,269,6 and 7,I,99,81
+Travis,270,10,I,1300,903
+Travis,271,10,I,1019,586
+Travis,272,10,I,180,92
+Travis,273,10,I,86,24
+Travis,274,10,I,147,101
+Travis,275,10,I,633,428
+Travis,276,7,I,729,844
+Travis,278,6,I,31,13
+Travis,285,10,I,208,159
+Travis,286,6,I,150,147
+Travis,290,8,I,925,412
+Travis,291,10,I,292,145
+Travis,300,9,I,1301,1221
+Travis,301,9,I,751,561
+Travis,303,9,I,90,74
+Travis,304,5 and 9,I,950,1221
+Travis,305,8,I,443,636
+Travis,306,5,I,890,1394
+Travis,307,5,I,926,1380
+Travis,308,9,I,1006,1533
+Travis,311,9,I,1110,1503
+Travis,312,9,I,1254,1394
+Travis,313,9,I,695,1104
+Travis,314,9,I,622,1023
+Travis,315,9,I,681,1038
+Travis,317,8,I,140,141
+Travis,318,8,I,385,332
+Travis,320,8,I,1210,898
+Travis,321,8,I,132,92
+Travis,323,10,I,136,69
+Travis,324,10,I,111,66
+Travis,325,10,I,fewer than 10 votes,
+Travis,326,8,I,20,25
+Travis,327,8,I,246,180
+Travis,328,8,I,538,576
+Travis,329,8,I,200,251
+Travis,330,5 and 8,I,740,994
+Travis,331,5,I,473,713
+Travis,332,5 and 8,I,606,932
+Travis,333,5,I,583,775
+Travis,334,5,I,733,892
+Travis,335,8,I,645,591
+Travis,336,5,I,225,337
+Travis,337,5,I,1232,1130
+Travis,340,8,I,1129,1225
+Travis,341,8,I,807,1040
+Travis,342,8,I,820,1093
+Travis,343,8,I,512,454
+Travis,344,8,I,951,1018
+Travis,345,8,I,815,966
+Travis,346,8,I,826,761
+Travis,347,8,I,842,853
+Travis,348,8,I,1208,919
+Travis,349,8,I,298,235
+Travis,350,8,I,1109,1404
+Travis,351,8,I,1037,848
+Travis,352,8,I,462,344
+Travis,353,8,I,197,89
+Travis,354,8,I,1310,1306
+Travis,355,8,I,172,152
+Travis,356,8,I,821,804
+Travis,357,8,I,978,944
+Travis,358,8,I,927,1105
+Travis,360,8,I,35,16
+Travis,368,6 and 10,I,26,22
+Travis,369,,I,fewer than 10 votes,
+Travis,370,10,I,55,23
+Travis,371,10,I,20,5
+Travis,377,6 and 10,I,602,569
+Travis,378,10,I,307,287
+Travis,380,10,I,1192,1053
+Travis,381,10,I,552,462
+Travis,382,10,I,825,947
+Travis,383,10,I,632,697
+Travis,384,6,I,1258,1011
+Travis,385,6,I,1241,980
+Travis,386,6,I,963,844
+Travis,387,6,I,330,255
+Travis,390,6 and 10,I,185,102
+Travis,392,10,I,20,7
+Travis,400,9,I,782,599
+Travis,401,3,I,716,926
+Travis,402,3,I,792,1109
+Travis,403,3,I,612,990
+Travis,404,1,I,83,121
+Travis,405,3,I,1063,1664
+Travis,410,3 and 9,I,1093,1598
+Travis,411,9,I,609,880
+Travis,413,9,I,440,792
+Travis,414,5,I,864,1259
+Travis,415,3 and 5,I,557,918
+Travis,416,3,I,633,1029
+Travis,417,3,I,375,626
+Travis,418,3,I,559,683
+Travis,420,3 and 9,I,662,900
+Travis,421,3,I,707,688
+Travis,423,3,I,796,914
+Travis,424,3,I,989,1090
+Travis,425,3,I,615,770
+Travis,426,3,I,325,464
+Travis,427,3,I,435,490
+Travis,430,5,I,566,794
+Travis,432,3,I,240,339
+Travis,433,2,I,179,225
+Travis,434,3,I,376,549
+Travis,435,3,I,646,958
+Travis,436,5,I,1156,1864
+Travis,437,2,I,972,1418
+Travis,438,2,I,537,696
+Travis,439,2 and 3,I,371,569
+Travis,440,5,I,9,18
+Travis,441,5,I,fewer than 10 votes,
+Travis,442,5,I,246,269
+Travis,445,5,I,717,1021
+Travis,446,5,I,871,1413
+Travis,447,2 and 5,I,359,480
+Travis,448,2,I,551,836
+Travis,449,5,I,840,1204
+Travis,450,2 and 5,I,1023,1550
+Travis,451,2,I,649,847
+Travis,452,5,I,743,970
+Travis,453,5,I,583,743
+Travis,454,5,I,502,696
+Travis,455,5,I,574,725
+Travis,456,5,I,367,461
+Travis,459,2,I,18,16
+Travis,460,2,I,416,454
+Travis,462,2,I,674,814
+Travis,463,2,I,842,1032
+Travis,464,2,I,1115,1261
+Travis,465,2,I,379,409
+Travis,466,2,I,804,863
+Travis,467,2,I,759,791
+Travis,470,5,I,607,695
+Travis,471,2,I,1124,1304
+Travis,472,5,I,1252,955
+Travis,473,2,I,775,833
+Travis,474,2,I,1001,986
+Travis,480,2 and 3,I,237,211
+Travis,481,2,I,715,595
+Travis,483,2,I,984,661
+Williamson,117,6,I,1400,894
+Williamson,118,6,I,944,799
+Williamson,147,6,I,1167,929
+Williamson,151,6,I,841,754
+Williamson,166,6,I,76,46
+Williamson,174,6,I,727,527
+Williamson,175,6,I,1070,918
+Williamson,186,6,I,897,530
+Williamson,189,6,I,1231,758
+Williamson,198,6,I,22,8
+Williamson,303,6,I,931,510
+Williamson,340,6,I,33,9
+Williamson,399,6,I,224,112
+Travis,100,1,J,649,188
+Travis,101,1,J,909,298
+Travis,102,1,J,1333,415
+Travis,103,1 and 9,J,1036,360
+Travis,104,9,J,1538,406
+Travis,105,1,J,1247,442
+Travis,106,9,J,2289,556
+Travis,107,9,J,1779,441
+Travis,108,1,J,495,224
+Travis,110,1,J,1070,452
+Travis,111,1,J,1197,479
+Travis,112,1,J,737,291
+Travis,113,4,J,1254,384
+Travis,114,4,J,1033,336
+Travis,115,4,J,134,58
+Travis,116,4,J,1192,421
+Travis,117,1,J,1132,350
+Travis,120,1,J,1208,674
+Travis,121,1,J,768,382
+Travis,122,1,J,654,335
+Travis,123,1 and 2,J,408,209
+Travis,126,1,J,591,222
+Travis,130,1 and 4,J,1127,507
+Travis,131,1 and 4,J,1384,677
+Travis,132,4,J,910,519
+Travis,134,1,J,849,411
+Travis,135,1,J,473,190
+Travis,137,1,J,1618,738
+Travis,138,1,J,1670,786
+Travis,140,1,J,89,60
+Travis,141,1,J,1687,785
+Travis,148,1,J,77,32
+Travis,180,7,J,187,87
+Travis,181,7,J,242,132
+Travis,182,7,J,49,36
+Travis,184,7,J,96,40
+Travis,185,1 and 7,J,322,112
+Travis,186,7,J,749,357
+Travis,192,7,J,fewer than 10 votes,
+Travis,193,6,J,fewer than 10 votes,
+Travis,200,9,J,967,260
+Travis,201,10,J,1586,599
+Travis,203,9,J,1084,354
+Travis,204,9,J,1371,374
+Travis,205,10,J,2072,519
+Travis,206,9 and 10,J,2100,644
+Travis,207,9,J,1381,489
+Travis,208,9 and 10,J,668,221
+Travis,210,7 and 10,J,993,253
+Travis,211,7,J,1278,316
+Travis,212,7,J,1648,570
+Travis,213,9,J,1438,458
+Travis,214,4,J,1056,365
+Travis,215,4,J,428,178
+Travis,216,4,J,1557,614
+Travis,220,7,J,2743,611
+Travis,221,7,J,2168,578
+Travis,223,7,J,1110,292
+Travis,225,7,J,1380,391
+Travis,226,7,J,1312,405
+Travis,227,4,J,1232,358
+Travis,229,10,J,45,21
+Travis,230,10,J,1628,558
+Travis,231,10,J,1635,726
+Travis,232,10,J,1690,546
+Travis,233,10,J,1751,514
+Travis,234,10,J,1405,445
+Travis,235,10,J,1683,543
+Travis,236,10,J,1552,587
+Travis,237,10,J,1213,386
+Travis,238,10,J,1605,506
+Travis,240,4,J,1118,457
+Travis,241,4 and 7,J,1103,466
+Travis,242,4,J,1129,493
+Travis,243,4 and 7,J,1323,498
+Travis,244,7,J,1374,578
+Travis,245,7,J,1085,379
+Travis,246,7,J,1273,497
+Travis,248,1,J,fewer than 10 votes,
+Travis,250,4 and 7,J,783,324
+Travis,251,1,J,930,443
+Travis,252,1,J,294,177
+Travis,253,1,J,591,290
+Travis,254,7,J,1531,659
+Travis,255,7,J,1300,569
+Travis,256,6 and 7,J,1502,556
+Travis,260,7,J,945,391
+Travis,261,6 and 7,J,796,308
+Travis,262,6,J,1103,369
+Travis,264,7,J,1581,456
+Travis,266,10,J,1375,511
+Travis,267,10,J,1201,366
+Travis,268,6,J,886,309
+Travis,269,6 and 7,J,134,41
+Travis,270,10,J,1568,555
+Travis,271,10,J,1018,508
+Travis,272,10,J,179,69
+Travis,273,10,J,82,25
+Travis,274,10,J,164,70
+Travis,275,10,J,734,267
+Travis,276,7,J,1130,398
+Travis,278,6,J,25,16
+Travis,285,10,J,256,98
+Travis,286,6,J,201,81
+Travis,290,8,J,862,415
+Travis,291,10,J,286,129
+Travis,300,9,J,1772,624
+Travis,301,9,J,920,349
+Travis,303,9,J,111,39
+Travis,304,5 and 9,J,1587,493
+Travis,305,8,J,748,257
+Travis,306,5,J,1629,531
+Travis,307,5,J,1695,504
+Travis,308,9,J,1738,570
+Travis,311,9,J,1790,483
+Travis,312,9,J,1931,526
+Travis,313,9,J,1238,342
+Travis,314,9,J,1142,326
+Travis,315,9,J,1184,358
+Travis,317,8,J,187,82
+Travis,318,8,J,506,182
+Travis,320,8,J,1397,596
+Travis,321,8,J,137,70
+Travis,323,10,J,145,48
+Travis,324,10,J,143,39
+Travis,325,10,J,fewer than 10 votes,
+Travis,326,8,J,31,11
+Travis,327,8,J,316,92
+Travis,328,8,J,805,270
+Travis,329,8,J,336,110
+Travis,330,5 and 8,J,1199,451
+Travis,331,5,J,844,289
+Travis,332,5 and 8,J,1029,421
+Travis,333,5,J,937,361
+Travis,334,5,J,1115,444
+Travis,335,8,J,835,329
+Travis,336,5,J,366,162
+Travis,337,5,J,1605,673
+Travis,340,8,J,1662,621
+Travis,341,8,J,1296,477
+Travis,342,8,J,1314,517
+Travis,343,8,J,670,248
+Travis,344,8,J,1387,515
+Travis,345,8,J,1223,468
+Travis,346,8,J,1056,448
+Travis,347,8,J,1158,476
+Travis,348,8,J,1455,564
+Travis,349,8,J,365,143
+Travis,350,8,J,1772,636
+Travis,351,8,J,1218,564
+Travis,352,8,J,549,224
+Travis,353,8,J,173,101
+Travis,354,8,J,1757,730
+Travis,355,8,J,235,83
+Travis,356,8,J,1083,475
+Travis,357,8,J,1325,521
+Travis,358,8,J,1404,537
+Travis,360,8,J,37,13
+Travis,368,6 and 10,J,36,10
+Travis,369,,J,fewer than 10 votes,
+Travis,370,10,J,57,16
+Travis,371,10,J,17,6
+Travis,377,6 and 10,J,845,281
+Travis,378,10,J,399,172
+Travis,380,10,J,1632,513
+Travis,381,10,J,670,309
+Travis,382,10,J,1266,479
+Travis,383,10,J,937,346
+Travis,384,6,J,1564,626
+Travis,385,6,J,1497,635
+Travis,386,6,J,1229,488
+Travis,387,6,J,396,174
+Travis,390,6 and 10,J,193,74
+Travis,392,10,J,16,9
+Travis,400,9,J,1007,336
+Travis,401,3,J,1178,407
+Travis,402,3,J,1361,462
+Travis,403,3,J,1063,461
+Travis,404,1,J,112,83
+Travis,405,3,J,1861,743
+Travis,410,3 and 9,J,2001,576
+Travis,411,9,J,1120,297
+Travis,413,9,J,904,268
+Travis,414,5,J,1435,584
+Travis,415,3 and 5,J,1015,379
+Travis,416,3,J,1162,424
+Travis,417,3,J,695,255
+Travis,418,3,J,865,322
+Travis,420,3 and 9,J,1057,440
+Travis,421,3,J,966,368
+Travis,423,3,J,1076,547
+Travis,424,3,J,1337,659
+Travis,425,3,J,921,406
+Travis,426,3,J,524,237
+Travis,427,3,J,609,265
+Travis,430,5,J,958,342
+Travis,432,3,J,400,154
+Travis,433,2,J,274,122
+Travis,434,3,J,642,226
+Travis,435,3,J,1058,464
+Travis,436,5,J,2106,760
+Travis,437,2,J,1564,723
+Travis,438,2,J,787,399
+Travis,439,2 and 3,J,632,290
+Travis,440,5,J,22,3
+Travis,441,5,J,fewer than 10 votes,
+Travis,442,5,J,330,164
+Travis,445,5,J,1157,516
+Travis,446,5,J,1590,598
+Travis,447,2 and 5,J,573,240
+Travis,448,2,J,900,440
+Travis,449,5,J,1376,551
+Travis,450,2 and 5,J,1688,785
+Travis,451,2,J,964,477
+Travis,452,5,J,1120,515
+Travis,453,5,J,871,402
+Travis,454,5,J,766,391
+Travis,455,5,J,827,416
+Travis,456,5,J,588,221
+Travis,459,2,J,24,9
+Travis,460,2,J,504,320
+Travis,462,2,J,846,583
+Travis,463,2,J,1137,652
+Travis,464,2,J,1582,667
+Travis,465,2,J,515,242
+Travis,466,2,J,938,666
+Travis,467,2,J,977,517
+Travis,470,5,J,866,378
+Travis,471,2,J,1505,805
+Travis,472,5,J,1417,694
+Travis,473,2,J,1046,506
+Travis,474,2,J,1424,475
+Travis,480,2 and 3,J,253,176
+Travis,481,2,J,732,535
+Travis,483,2,J,1003,577
+Williamson,117,6,J,1605,625
+Williamson,118,6,J,1157,505
+Williamson,147,6,J,1412,611
+Williamson,151,6,J,1088,437
+Williamson,166,6,J,89,33
+Williamson,174,6,J,844,361
+Williamson,175,6,J,1437,490
+Williamson,186,6,J,981,410
+Williamson,189,6,J,1392,540
+Williamson,198,6,J,24,5
+Williamson,303,6,J,1006,404
+Williamson,340,6,J,31,11
+Williamson,399,6,J,242,84

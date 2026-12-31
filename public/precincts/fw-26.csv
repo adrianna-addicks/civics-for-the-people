@@ -1,0 +1,4726 @@
+county,precinct,council_district,proposition,yes,no
+Denton,4215,10,A,55,75
+Denton,4222,10,A,36,57
+Denton,4223,10,A,38,54
+Denton,4233,10,A,43,39
+Tarrant,1005,8,A,23,15
+Tarrant,1006,9,A,27,6
+Tarrant,1008,11,A,10,7
+Tarrant,1010,8,A,8,4
+Tarrant,1011,8 and 11,A,13,10
+Tarrant,1012,5,A,67,57
+Tarrant,1019,11,A,16,15
+Tarrant,1056,8 and 11,A,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,A,15,10
+Tarrant,1060,9,A,149,38
+Tarrant,1062,9,A,fewer than 10 votes,
+Tarrant,1066,8 and 11,A,31,8
+Tarrant,1074,8 and 11,A,6,7
+Tarrant,1075,8 and 11,A,10,11
+Tarrant,1077,9,A,19,11
+Tarrant,1078,8,A,12,7
+Tarrant,1079,8 and 11,A,15,14
+Tarrant,1080,8,A,14,20
+Tarrant,1082,11,A,9,3
+Tarrant,1083,8 and 11,A,9,8
+Tarrant,1088,11,A,8,11
+Tarrant,1089,8,A,29,22
+Tarrant,1090,8,A,15,16
+Tarrant,1096,9,A,102,31
+Tarrant,1097,9 and 11,A,16,19
+Tarrant,1098,5 and 11,A,10,19
+Tarrant,1099,5 and 11,A,9,4
+Tarrant,1104,8,A,76,45
+Tarrant,1106,5 and 11,A,31,25
+Tarrant,1107,8 and 11,A,16,6
+Tarrant,1109,11,A,19,11
+Tarrant,1119,6,A,102,76
+Tarrant,1126,5,A,57,35
+Tarrant,1127,5,A,36,24
+Tarrant,1132,8 and 11,A,24,17
+Tarrant,1146,5 and 11,A,105,61
+Tarrant,1149,11,A,34,36
+Tarrant,1150,8 and 9,A,28,20
+Tarrant,1151,5,A,56,31
+Tarrant,1154,8,A,fewer than 10 votes,
+Tarrant,1170,11,A,122,60
+Tarrant,1186,6,A,106,27
+Tarrant,1188,5,A,15,5
+Tarrant,1195,11,A,24,14
+Tarrant,1201,11,A,15,15
+Tarrant,1207,6 and 9,A,63,48
+Tarrant,1211,5,A,37,36
+Tarrant,1227,5,A,37,26
+Tarrant,1233,9 and 11,A,29,27
+Tarrant,1236,11,A,52,20
+Tarrant,1238,6 and 9,A,101,49
+Tarrant,1251,6 and 8,A,39,38
+Tarrant,1255,6,A,70,80
+Tarrant,1256,9,A,6,7
+Tarrant,1257,6 and 9,A,38,26
+Tarrant,1265,6 and 9,A,96,49
+Tarrant,1277,5,A,87,41
+Tarrant,1278,5,A,53,51
+Tarrant,1279,5,A,62,42
+Tarrant,1288,11,A,fewer than 10 votes,
+Tarrant,1291,8,A,44,42
+Tarrant,1292,6,A,23,17
+Tarrant,1297,5 and 11,A,58,35
+Tarrant,1300,8,A,58,45
+Tarrant,1311,5,A,63,39
+Tarrant,1312,9,A,fewer than 10 votes,
+Tarrant,1329,5,A,4,12
+Tarrant,1346,5,A,13,16
+Tarrant,1347,6,A,90,94
+Tarrant,1378,8,A,59,43
+Tarrant,1404,5,A,35,15
+Tarrant,1407,11,A,0,0
+Tarrant,1415,5 and 11,A,36,20
+Tarrant,1436,8,A,22,13
+Tarrant,1437,5,A,25,8
+Tarrant,1439,8,A,fewer than 10 votes,
+Tarrant,1440,6 and 8,A,34,34
+Tarrant,1444,,A,fewer than 10 votes,
+Tarrant,1459,6,A,42,25
+Tarrant,1460,5,A,56,38
+Tarrant,1473,11,A,7,5
+Tarrant,1475,9,A,8,2
+Tarrant,1476,11,A,fewer than 10 votes,
+Tarrant,1477,8 and 11,A,11,8
+Tarrant,1479,11,A,5,7
+Tarrant,1481,9,A,fewer than 10 votes,
+Tarrant,1482,11,A,6,5
+Tarrant,1489,5,A,36,29
+Tarrant,1490,5,A,14,6
+Tarrant,1495,8,A,fewer than 10 votes,
+Tarrant,1518,5,A,6,9
+Tarrant,1543,6 and 8,A,16,7
+Tarrant,1550,11,A,fewer than 10 votes,
+Tarrant,1559,8,A,fewer than 10 votes,
+Tarrant,1576,8,A,fewer than 10 votes,
+Tarrant,1577,8,A,12,14
+Tarrant,1578,8,A,11,9
+Tarrant,1587,11,A,fewer than 10 votes,
+Tarrant,1589,5,A,fewer than 10 votes,
+Tarrant,1597,9,A,7,8
+Tarrant,1608,9,A,90,31
+Tarrant,1610,5,A,fewer than 10 votes,
+Tarrant,1617,11,A,fewer than 10 votes,
+Tarrant,1621,8,A,fewer than 10 votes,
+Tarrant,1639,6,A,23,20
+Tarrant,1641,6,A,87,58
+Tarrant,1642,6 and 8,A,28,30
+Tarrant,1652,9,A,fewer than 10 votes,
+Tarrant,1677,9,A,9,1
+Tarrant,1714,5,A,97,90
+Tarrant,1715,6,A,51,18
+Tarrant,1718,6,A,30,31
+Tarrant,1722,5,A,6,7
+Tarrant,1723,6,A,8,5
+Tarrant,1734,6,A,57,55
+Tarrant,1738,5,A,fewer than 10 votes,
+Tarrant,1831,6,A,63,49
+Tarrant,1848,8,A,24,26
+Tarrant,1856,8,A,fewer than 10 votes,
+Tarrant,1857,6,A,62,43
+Tarrant,2004,9,A,106,48
+Tarrant,2014,6,A,11,11
+Tarrant,2022,9,A,53,22
+Tarrant,2024,8,A,15,11
+Tarrant,2070,6,A,125,43
+Tarrant,2071,6,A,33,14
+Tarrant,2085,9,A,12,6
+Tarrant,2105,6 and 9,A,117,43
+Tarrant,2111,3,A,94,20
+Tarrant,2129,3,A,51,29
+Tarrant,2133,9,A,89,54
+Tarrant,2135,3,A,35,25
+Tarrant,2136,3,A,32,37
+Tarrant,2142,9,A,59,30
+Tarrant,2155,9 and 11,A,38,11
+Tarrant,2165,9,A,12,4
+Tarrant,2167,6 and 9,A,63,35
+Tarrant,2179,3,A,34,23
+Tarrant,2184,5,A,7,12
+Tarrant,2230,3,A,116,62
+Tarrant,2237,9,A,7,4
+Tarrant,2264,9,A,99,50
+Tarrant,2270,5,A,10,12
+Tarrant,2273,9,A,25,23
+Tarrant,2296,3 and 6,A,114,63
+Tarrant,2339,3,A,fewer than 10 votes,
+Tarrant,2342,3,A,108,58
+Tarrant,2345,8,A,fewer than 10 votes,
+Tarrant,2348,6,A,fewer than 10 votes,
+Tarrant,2377,3 and 6,A,152,87
+Tarrant,2423,3,A,129,55
+Tarrant,2431,8,A,fewer than 10 votes,
+Tarrant,2445,9,A,fewer than 10 votes,
+Tarrant,2456,3,A,54,35
+Tarrant,2710,6,A,fewer than 10 votes,
+Tarrant,3175,5,A,24,19
+Tarrant,3197,5,A,31,31
+Tarrant,3199,11,A,18,35
+Tarrant,3240,4 and 10,A,83,83
+Tarrant,3332,4,A,0,0
+Tarrant,3372,10,A,90,105
+Tarrant,3388,5,A,19,24
+Tarrant,3409,5,A,fewer than 10 votes,
+Tarrant,3417,10,A,59,65
+Tarrant,3465,10,A,153,101
+Tarrant,3486,10,A,161,155
+Tarrant,3552,4,A,48,71
+Tarrant,3588,4,A,131,86
+Tarrant,3637,4,A,39,34
+Tarrant,3646,10,A,52,80
+Tarrant,3647,4 and 10,A,190,130
+Tarrant,3648,10,A,150,155
+Tarrant,3695,4,A,92,49
+Tarrant,3696,10,A,154,152
+Tarrant,3698,4,A,127,109
+Tarrant,3701,5,A,12,10
+Tarrant,3709,10,A,40,39
+Tarrant,3729,4,A,12,5
+Tarrant,3842,4 and 10,A,108,79
+Tarrant,3845,5,A,46,43
+Tarrant,4001,9,A,106,38
+Tarrant,4015,3 and 9,A,29,4
+Tarrant,4016,3 and 7,A,110,40
+Tarrant,4017,2,A,28,11
+Tarrant,4044,7,A,48,25
+Tarrant,4045,7,A,88,72
+Tarrant,4048,2,A,fewer than 10 votes,
+Tarrant,4050,2,A,20,7
+Tarrant,4053,7,A,16,20
+Tarrant,4057,9,A,168,15
+Tarrant,4061,8 and 9 and 11,A,10,5
+Tarrant,4067,2,A,16,12
+Tarrant,4068,2,A,16,10
+Tarrant,4069,3,A,56,64
+Tarrant,4073,2,A,11,6
+Tarrant,4076,9,A,112,38
+Tarrant,4081,3,A,19,5
+Tarrant,4086,7,A,168,74
+Tarrant,4087,2,A,5,7
+Tarrant,4092,2,A,16,10
+Tarrant,4093,2,A,24,17
+Tarrant,4094,3,A,53,30
+Tarrant,4095,3 and 9,A,70,32
+Tarrant,4101,11,A,33,23
+Tarrant,4108,9,A,137,41
+Tarrant,4110,2,A,34,14
+Tarrant,4113,7,A,11,11
+Tarrant,4115,3 and 7,A,fewer than 10 votes,
+Tarrant,4116,7,A,150,64
+Tarrant,4117,3,A,133,50
+Tarrant,4118,3,A,49,23
+Tarrant,4120,3 and 6,A,62,79
+Tarrant,4121,2,A,5,9
+Tarrant,4122,2,A,20,11
+Tarrant,4123,2,A,16,13
+Tarrant,4124,9 and 11,A,97,60
+Tarrant,4125,2,A,9,12
+Tarrant,4130,3,A,183,48
+Tarrant,4137,7,A,82,36
+Tarrant,4162,11,A,fewer than 10 votes,
+Tarrant,4163,3,A,82,36
+Tarrant,4178,3,A,127,59
+Tarrant,4182,3,A,188,79
+Tarrant,4192,4 and 10,A,fewer than 10 votes,
+Tarrant,4203,3,A,62,18
+Tarrant,4231,2,A,13,13
+Tarrant,4232,7,A,26,25
+Tarrant,4234,4,A,104,87
+Tarrant,4242,7,A,8,16
+Tarrant,4243,7,A,70,44
+Tarrant,4250,2 and 4,A,61,29
+Tarrant,4252,3,A,47,34
+Tarrant,4253,9,A,18,7
+Tarrant,4261,4,A,63,40
+Tarrant,4272,7,A,21,13
+Tarrant,4276,7,A,80,93
+Tarrant,4285,7,A,12,2
+Tarrant,4298,9,A,117,45
+Tarrant,4343,3,A,111,52
+Tarrant,4344,3 and 7,A,95,35
+Tarrant,4350,7,A,84,40
+Tarrant,4369,7,A,152,152
+Tarrant,4373,7,A,fewer than 10 votes,
+Tarrant,4374,4,A,53,57
+Tarrant,4375,7,A,57,58
+Tarrant,4376,9,A,fewer than 10 votes,
+Tarrant,4397,2,A,7,13
+Tarrant,4408,9,A,fewer than 10 votes,
+Tarrant,4410,4,A,fewer than 10 votes,
+Tarrant,4416,9 and 11,A,10,3
+Tarrant,4429,7,A,50,49
+Tarrant,4452,4 and 7,A,67,54
+Tarrant,4454,7,A,19,16
+Tarrant,4472,3,A,31,3
+Tarrant,4480,3,A,28,11
+Tarrant,4485,11,A,fewer than 10 votes,
+Tarrant,4492,9,A,45,8
+Tarrant,4493,9,A,97,26
+Tarrant,4494,2 and 9,A,fewer than 10 votes,
+Tarrant,4496,9,A,20,6
+Tarrant,4497,3,A,24,14
+Tarrant,4498,3,A,43,9
+Tarrant,4499,2,A,11,22
+Tarrant,4503,11,A,17,7
+Tarrant,4508,4,A,85,75
+Tarrant,4528,4,A,79,85
+Tarrant,4532,7,A,23,10
+Tarrant,4534,7,A,91,88
+Tarrant,4540,4,A,60,69
+Tarrant,4551,2,A,56,37
+Tarrant,4565,2,A,fewer than 10 votes,
+Tarrant,4567,10,A,66,60
+Tarrant,4568,2,A,fewer than 10 votes,
+Tarrant,4570,4,A,46,60
+Tarrant,4572,9,A,fewer than 10 votes,
+Tarrant,4591,7 and 10,A,94,72
+Tarrant,4596,11,A,fewer than 10 votes,
+Tarrant,4599,4 and 10,A,40,58
+Tarrant,4622,11,A,fewer than 10 votes,
+Tarrant,4634,9,A,27,19
+Tarrant,4638,10,A,38,32
+Tarrant,4640,9,A,12,4
+Tarrant,4650,2,A,80,71
+Tarrant,4676,3 and 6,A,7,9
+Tarrant,4678,9 and 11,A,fewer than 10 votes,
+Tarrant,4682,11,A,fewer than 10 votes,
+Tarrant,4684,9,A,24,7
+Tarrant,4687,2,A,fewer than 10 votes,
+Tarrant,4689,2,A,fewer than 10 votes,
+Tarrant,4694,7 and 10,A,49,54
+Tarrant,4700,10,A,36,45
+Tarrant,4702,2,A,26,24
+Tarrant,4703,2,A,23,22
+Tarrant,4705,4,A,27,38
+Tarrant,4707,7,A,22,18
+Tarrant,4711,2,A,50,37
+Tarrant,4713,3 and 7,A,100,70
+Tarrant,4730,7 and 10,A,96,87
+Tarrant,4732,7,A,8,11
+Tarrant,4733,4,A,12,22
+Tarrant,4829,7,A,34,41
+Tarrant,4830,7,A,34,15
+Tarrant,4832,7,A,24,29
+Tarrant,4836,2,A,57,29
+Tarrant,4841,10,A,93,75
+Tarrant,4844,7,A,15,17
+Tarrant,4846,2 and 4,A,29,20
+Tarrant,4847,10,A,89,81
+Tarrant,4849,10,A,66,48
+Tarrant,4850,10,A,64,46
+Tarrant,4852,7,A,21,24
+Denton,4215,10,B,52,78
+Denton,4222,10,B,39,53
+Denton,4223,10,B,37,56
+Denton,4233,10,B,31,51
+Tarrant,1005,8,B,20,18
+Tarrant,1006,9,B,28,5
+Tarrant,1008,11,B,12,5
+Tarrant,1010,8,B,8,4
+Tarrant,1011,8 and 11,B,16,7
+Tarrant,1012,5,B,72,52
+Tarrant,1019,11,B,19,13
+Tarrant,1056,8 and 11,B,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,B,17,9
+Tarrant,1060,9,B,169,17
+Tarrant,1062,9,B,fewer than 10 votes,
+Tarrant,1066,8 and 11,B,31,8
+Tarrant,1074,8 and 11,B,6,7
+Tarrant,1075,8 and 11,B,15,5
+Tarrant,1077,9,B,24,6
+Tarrant,1078,8,B,14,5
+Tarrant,1079,8 and 11,B,15,13
+Tarrant,1080,8,B,20,14
+Tarrant,1082,11,B,8,4
+Tarrant,1083,8 and 11,B,9,8
+Tarrant,1088,11,B,9,9
+Tarrant,1089,8,B,31,19
+Tarrant,1090,8,B,13,18
+Tarrant,1096,9,B,125,12
+Tarrant,1097,9 and 11,B,20,15
+Tarrant,1098,5 and 11,B,14,15
+Tarrant,1099,5 and 11,B,5,8
+Tarrant,1104,8,B,74,47
+Tarrant,1106,5 and 11,B,28,27
+Tarrant,1107,8 and 11,B,19,3
+Tarrant,1109,11,B,26,4
+Tarrant,1119,6,B,107,70
+Tarrant,1126,5,B,58,32
+Tarrant,1127,5,B,37,23
+Tarrant,1132,8 and 11,B,22,19
+Tarrant,1146,5 and 11,B,115,47
+Tarrant,1149,11,B,41,29
+Tarrant,1150,8 and 9,B,21,26
+Tarrant,1151,5,B,58,29
+Tarrant,1154,8,B,fewer than 10 votes,
+Tarrant,1170,11,B,123,58
+Tarrant,1186,6,B,96,37
+Tarrant,1188,5,B,12,7
+Tarrant,1195,11,B,22,15
+Tarrant,1201,11,B,16,14
+Tarrant,1207,6 and 9,B,67,44
+Tarrant,1211,5,B,41,32
+Tarrant,1227,5,B,35,27
+Tarrant,1233,9 and 11,B,38,18
+Tarrant,1236,11,B,58,15
+Tarrant,1238,6 and 9,B,101,49
+Tarrant,1251,6 and 8,B,41,36
+Tarrant,1255,6,B,77,73
+Tarrant,1256,9,B,6,7
+Tarrant,1257,6 and 9,B,39,23
+Tarrant,1265,6 and 9,B,86,58
+Tarrant,1277,5,B,93,34
+Tarrant,1278,5,B,61,42
+Tarrant,1279,5,B,58,45
+Tarrant,1288,11,B,fewer than 10 votes,
+Tarrant,1291,8,B,59,29
+Tarrant,1292,6,B,26,14
+Tarrant,1297,5 and 11,B,52,40
+Tarrant,1300,8,B,60,45
+Tarrant,1311,5,B,57,44
+Tarrant,1312,9,B,fewer than 10 votes,
+Tarrant,1329,5,B,4,12
+Tarrant,1346,5,B,15,14
+Tarrant,1347,6,B,95,90
+Tarrant,1378,8,B,62,42
+Tarrant,1404,5,B,39,11
+Tarrant,1407,11,B,fewer than 10 votes,
+Tarrant,1415,5 and 11,B,35,19
+Tarrant,1436,8,B,21,14
+Tarrant,1437,5,B,23,10
+Tarrant,1439,8,B,fewer than 10 votes,
+Tarrant,1440,6 and 8,B,31,37
+Tarrant,1444,,B,fewer than 10 votes,
+Tarrant,1459,6,B,46,21
+Tarrant,1460,5,B,61,31
+Tarrant,1473,11,B,10,2
+Tarrant,1475,9,B,9,1
+Tarrant,1476,11,B,fewer than 10 votes,
+Tarrant,1477,8 and 11,B,11,9
+Tarrant,1479,11,B,6,6
+Tarrant,1481,9,B,fewer than 10 votes,
+Tarrant,1482,11,B,6,5
+Tarrant,1489,5,B,31,35
+Tarrant,1490,5,B,16,4
+Tarrant,1495,8,B,fewer than 10 votes,
+Tarrant,1518,5,B,6,8
+Tarrant,1543,6 and 8,B,15,8
+Tarrant,1550,11,B,fewer than 10 votes,
+Tarrant,1559,8,B,fewer than 10 votes,
+Tarrant,1576,8,B,fewer than 10 votes,
+Tarrant,1577,8,B,10,16
+Tarrant,1578,8,B,10,10
+Tarrant,1587,11,B,fewer than 10 votes,
+Tarrant,1589,5,B,fewer than 10 votes,
+Tarrant,1597,9,B,7,8
+Tarrant,1608,9,B,99,25
+Tarrant,1610,5,B,fewer than 10 votes,
+Tarrant,1617,11,B,fewer than 10 votes,
+Tarrant,1621,8,B,fewer than 10 votes,
+Tarrant,1639,6,B,23,20
+Tarrant,1641,6,B,92,51
+Tarrant,1642,6 and 8,B,29,29
+Tarrant,1652,9,B,fewer than 10 votes,
+Tarrant,1677,9,B,9,1
+Tarrant,1714,5,B,112,74
+Tarrant,1715,6,B,46,21
+Tarrant,1718,6,B,32,29
+Tarrant,1722,5,B,9,4
+Tarrant,1723,6,B,3,10
+Tarrant,1734,6,B,62,50
+Tarrant,1738,5,B,fewer than 10 votes,
+Tarrant,1831,6,B,63,50
+Tarrant,1848,8,B,17,34
+Tarrant,1856,8,B,fewer than 10 votes,
+Tarrant,1857,6,B,62,43
+Tarrant,2004,9,B,114,41
+Tarrant,2014,6,B,10,11
+Tarrant,2022,9,B,58,17
+Tarrant,2024,8,B,13,13
+Tarrant,2070,6,B,108,57
+Tarrant,2071,6,B,29,20
+Tarrant,2085,9,B,11,7
+Tarrant,2105,6 and 9,B,106,54
+Tarrant,2111,3,B,90,24
+Tarrant,2129,3,B,50,31
+Tarrant,2133,9,B,97,49
+Tarrant,2135,3,B,39,20
+Tarrant,2136,3,B,37,32
+Tarrant,2142,9,B,62,28
+Tarrant,2155,9 and 11,B,35,13
+Tarrant,2165,9,B,12,4
+Tarrant,2167,6 and 9,B,72,26
+Tarrant,2179,3,B,44,14
+Tarrant,2184,5,B,9,10
+Tarrant,2230,3,B,117,61
+Tarrant,2237,9,B,6,5
+Tarrant,2264,9,B,98,51
+Tarrant,2270,5,B,12,10
+Tarrant,2273,9,B,32,16
+Tarrant,2296,3 and 6,B,119,58
+Tarrant,2339,3,B,fewer than 10 votes,
+Tarrant,2342,3,B,100,67
+Tarrant,2345,8,B,fewer than 10 votes,
+Tarrant,2348,6,B,fewer than 10 votes,
+Tarrant,2377,3 and 6,B,160,82
+Tarrant,2423,3,B,112,72
+Tarrant,2431,8,B,fewer than 10 votes,
+Tarrant,2445,9,B,fewer than 10 votes,
+Tarrant,2456,3,B,58,30
+Tarrant,2710,6,B,fewer than 10 votes,
+Tarrant,3175,5,B,26,17
+Tarrant,3197,5,B,37,23
+Tarrant,3199,11,B,21,32
+Tarrant,3240,4 and 10,B,81,86
+Tarrant,3332,4,B,0,0
+Tarrant,3372,10,B,100,93
+Tarrant,3388,5,B,18,25
+Tarrant,3409,5,B,fewer than 10 votes,
+Tarrant,3417,10,B,67,58
+Tarrant,3465,10,B,140,115
+Tarrant,3486,10,B,170,144
+Tarrant,3552,4,B,55,64
+Tarrant,3588,4,B,134,83
+Tarrant,3637,4,B,37,36
+Tarrant,3646,10,B,66,69
+Tarrant,3647,4 and 10,B,173,151
+Tarrant,3648,10,B,145,161
+Tarrant,3695,4,B,97,45
+Tarrant,3696,10,B,156,150
+Tarrant,3698,4,B,136,100
+Tarrant,3701,5,B,16,6
+Tarrant,3709,10,B,38,39
+Tarrant,3729,4,B,13,4
+Tarrant,3842,4 and 10,B,100,87
+Tarrant,3845,5,B,52,37
+Tarrant,4001,9,B,113,30
+Tarrant,4015,3 and 9,B,30,4
+Tarrant,4016,3 and 7,B,115,34
+Tarrant,4017,2,B,30,8
+Tarrant,4044,7,B,45,27
+Tarrant,4045,7,B,89,71
+Tarrant,4048,2,B,fewer than 10 votes,
+Tarrant,4050,2,B,23,4
+Tarrant,4053,7,B,19,18
+Tarrant,4057,9,B,172,11
+Tarrant,4061,8 and 9 and 11,B,9,6
+Tarrant,4067,2,B,19,9
+Tarrant,4068,2,B,17,9
+Tarrant,4069,3,B,53,66
+Tarrant,4073,2,B,9,8
+Tarrant,4076,9,B,121,27
+Tarrant,4081,3,B,19,5
+Tarrant,4086,7,B,176,65
+Tarrant,4087,2,B,7,4
+Tarrant,4092,2,B,22,5
+Tarrant,4093,2,B,26,17
+Tarrant,4094,3,B,69,16
+Tarrant,4095,3 and 9,B,72,30
+Tarrant,4101,11,B,36,21
+Tarrant,4108,9,B,146,31
+Tarrant,4110,2,B,35,13
+Tarrant,4113,7,B,12,10
+Tarrant,4115,3 and 7,B,fewer than 10 votes,
+Tarrant,4116,7,B,155,59
+Tarrant,4117,3,B,143,39
+Tarrant,4118,3,B,52,20
+Tarrant,4120,3 and 6,B,90,53
+Tarrant,4121,2,B,7,6
+Tarrant,4122,2,B,17,13
+Tarrant,4123,2,B,14,15
+Tarrant,4124,9 and 11,B,121,38
+Tarrant,4125,2,B,5,15
+Tarrant,4130,3,B,181,52
+Tarrant,4137,7,B,84,34
+Tarrant,4162,11,B,fewer than 10 votes,
+Tarrant,4163,3,B,88,30
+Tarrant,4178,3,B,129,56
+Tarrant,4182,3,B,197,67
+Tarrant,4192,4 and 10,B,fewer than 10 votes,
+Tarrant,4203,3,B,54,26
+Tarrant,4231,2,B,17,12
+Tarrant,4232,7,B,27,24
+Tarrant,4234,4,B,101,91
+Tarrant,4242,7,B,8,16
+Tarrant,4243,7,B,82,33
+Tarrant,4250,2 and 4,B,64,26
+Tarrant,4252,3,B,49,33
+Tarrant,4253,9,B,18,7
+Tarrant,4261,4,B,69,34
+Tarrant,4272,7,B,18,16
+Tarrant,4276,7,B,80,92
+Tarrant,4285,7,B,10,4
+Tarrant,4298,9,B,123,39
+Tarrant,4343,3,B,117,46
+Tarrant,4344,3 and 7,B,98,32
+Tarrant,4350,7,B,95,31
+Tarrant,4369,7,B,140,164
+Tarrant,4373,7,B,fewer than 10 votes,
+Tarrant,4374,4,B,52,58
+Tarrant,4375,7,B,58,58
+Tarrant,4376,9,B,fewer than 10 votes,
+Tarrant,4397,2,B,10,10
+Tarrant,4408,9,B,fewer than 10 votes,
+Tarrant,4410,4,B,fewer than 10 votes,
+Tarrant,4416,9 and 11,B,11,2
+Tarrant,4429,7,B,44,56
+Tarrant,4452,4 and 7,B,71,50
+Tarrant,4454,7,B,17,19
+Tarrant,4472,3,B,31,4
+Tarrant,4480,3,B,30,9
+Tarrant,4485,11,B,fewer than 10 votes,
+Tarrant,4492,9,B,48,5
+Tarrant,4493,9,B,97,25
+Tarrant,4494,2 and 9,B,fewer than 10 votes,
+Tarrant,4496,9,B,15,10
+Tarrant,4497,3,B,18,20
+Tarrant,4498,3,B,45,6
+Tarrant,4499,2,B,17,16
+Tarrant,4503,11,B,13,12
+Tarrant,4508,4,B,85,75
+Tarrant,4528,4,B,80,83
+Tarrant,4532,7,B,20,13
+Tarrant,4534,7,B,88,93
+Tarrant,4540,4,B,67,62
+Tarrant,4551,2,B,52,42
+Tarrant,4565,2,B,fewer than 10 votes,
+Tarrant,4567,10,B,50,74
+Tarrant,4568,2,B,fewer than 10 votes,
+Tarrant,4570,4,B,53,54
+Tarrant,4572,9,B,fewer than 10 votes,
+Tarrant,4591,7 and 10,B,96,68
+Tarrant,4596,11,B,fewer than 10 votes,
+Tarrant,4599,4 and 10,B,42,56
+Tarrant,4622,11,B,fewer than 10 votes,
+Tarrant,4634,9,B,32,14
+Tarrant,4638,10,B,29,41
+Tarrant,4640,9,B,12,4
+Tarrant,4650,2,B,72,80
+Tarrant,4676,3 and 6,B,12,4
+Tarrant,4678,9 and 11,B,fewer than 10 votes,
+Tarrant,4682,11,B,fewer than 10 votes,
+Tarrant,4684,9,B,24,7
+Tarrant,4687,2,B,fewer than 10 votes,
+Tarrant,4689,2,B,fewer than 10 votes,
+Tarrant,4694,7 and 10,B,44,58
+Tarrant,4700,10,B,40,42
+Tarrant,4702,2,B,27,23
+Tarrant,4703,2,B,26,19
+Tarrant,4705,4,B,29,36
+Tarrant,4707,7,B,26,14
+Tarrant,4711,2,B,42,45
+Tarrant,4713,3 and 7,B,93,76
+Tarrant,4730,7 and 10,B,94,89
+Tarrant,4732,7,B,5,14
+Tarrant,4733,4,B,19,15
+Tarrant,4829,7,B,41,34
+Tarrant,4830,7,B,24,22
+Tarrant,4832,7,B,19,33
+Tarrant,4836,2,B,53,33
+Tarrant,4841,10,B,74,94
+Tarrant,4844,7,B,11,21
+Tarrant,4846,2 and 4,B,26,22
+Tarrant,4847,10,B,63,107
+Tarrant,4849,10,B,53,61
+Tarrant,4850,10,B,59,50
+Tarrant,4852,7,B,19,26
+Denton,4215,10,C,58,72
+Denton,4222,10,C,41,51
+Denton,4223,10,C,39,54
+Denton,4233,10,C,36,46
+Tarrant,1005,8,C,24,14
+Tarrant,1006,9,C,28,5
+Tarrant,1008,11,C,12,5
+Tarrant,1010,8,C,8,4
+Tarrant,1011,8 and 11,C,14,9
+Tarrant,1012,5,C,76,48
+Tarrant,1019,11,C,23,9
+Tarrant,1056,8 and 11,C,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,C,20,6
+Tarrant,1060,9,C,163,24
+Tarrant,1062,9,C,fewer than 10 votes,
+Tarrant,1066,8 and 11,C,30,9
+Tarrant,1074,8 and 11,C,5,8
+Tarrant,1075,8 and 11,C,14,6
+Tarrant,1077,9,C,22,8
+Tarrant,1078,8,C,14,5
+Tarrant,1079,8 and 11,C,15,14
+Tarrant,1080,8,C,19,15
+Tarrant,1082,11,C,9,5
+Tarrant,1083,8 and 11,C,11,6
+Tarrant,1088,11,C,11,7
+Tarrant,1089,8,C,41,10
+Tarrant,1090,8,C,18,13
+Tarrant,1096,9,C,121,16
+Tarrant,1097,9 and 11,C,21,13
+Tarrant,1098,5 and 11,C,19,10
+Tarrant,1099,5 and 11,C,6,7
+Tarrant,1104,8,C,81,38
+Tarrant,1106,5 and 11,C,32,22
+Tarrant,1107,8 and 11,C,19,3
+Tarrant,1109,11,C,25,5
+Tarrant,1119,6,C,111,68
+Tarrant,1126,5,C,65,25
+Tarrant,1127,5,C,38,22
+Tarrant,1132,8 and 11,C,27,14
+Tarrant,1146,5 and 11,C,121,42
+Tarrant,1149,11,C,41,27
+Tarrant,1150,8 and 9,C,25,23
+Tarrant,1151,5,C,54,34
+Tarrant,1154,8,C,fewer than 10 votes,
+Tarrant,1170,11,C,129,53
+Tarrant,1186,6,C,100,34
+Tarrant,1188,5,C,16,4
+Tarrant,1195,11,C,29,9
+Tarrant,1201,11,C,19,11
+Tarrant,1207,6 and 9,C,67,43
+Tarrant,1211,5,C,50,23
+Tarrant,1227,5,C,36,27
+Tarrant,1233,9 and 11,C,38,18
+Tarrant,1236,11,C,57,16
+Tarrant,1238,6 and 9,C,113,35
+Tarrant,1251,6 and 8,C,43,35
+Tarrant,1255,6,C,85,66
+Tarrant,1256,9,C,7,6
+Tarrant,1257,6 and 9,C,38,25
+Tarrant,1265,6 and 9,C,98,46
+Tarrant,1277,5,C,92,35
+Tarrant,1278,5,C,58,45
+Tarrant,1279,5,C,69,34
+Tarrant,1288,11,C,fewer than 10 votes,
+Tarrant,1291,8,C,63,25
+Tarrant,1292,6,C,28,12
+Tarrant,1297,5 and 11,C,70,23
+Tarrant,1300,8,C,70,33
+Tarrant,1311,5,C,65,36
+Tarrant,1312,9,C,fewer than 10 votes,
+Tarrant,1329,5,C,4,12
+Tarrant,1346,5,C,17,12
+Tarrant,1347,6,C,105,79
+Tarrant,1378,8,C,72,32
+Tarrant,1404,5,C,41,9
+Tarrant,1407,11,C,fewer than 10 votes,
+Tarrant,1415,5 and 11,C,33,22
+Tarrant,1436,8,C,15,20
+Tarrant,1437,5,C,23,10
+Tarrant,1439,8,C,fewer than 10 votes,
+Tarrant,1440,6 and 8,C,40,28
+Tarrant,1444,,C,fewer than 10 votes,
+Tarrant,1459,6,C,47,20
+Tarrant,1460,5,C,65,27
+Tarrant,1473,11,C,11,1
+Tarrant,1475,9,C,10,0
+Tarrant,1476,11,C,fewer than 10 votes,
+Tarrant,1477,8 and 11,C,11,8
+Tarrant,1479,11,C,5,7
+Tarrant,1481,9,C,fewer than 10 votes,
+Tarrant,1482,11,C,8,3
+Tarrant,1489,5,C,39,26
+Tarrant,1490,5,C,13,7
+Tarrant,1495,8,C,fewer than 10 votes,
+Tarrant,1518,5,C,8,7
+Tarrant,1543,6 and 8,C,15,8
+Tarrant,1550,11,C,fewer than 10 votes,
+Tarrant,1559,8,C,fewer than 10 votes,
+Tarrant,1576,8,C,fewer than 10 votes,
+Tarrant,1577,8,C,14,12
+Tarrant,1578,8,C,12,8
+Tarrant,1587,11,C,fewer than 10 votes,
+Tarrant,1589,5,C,fewer than 10 votes,
+Tarrant,1597,9,C,7,8
+Tarrant,1608,9,C,96,28
+Tarrant,1610,5,C,fewer than 10 votes,
+Tarrant,1617,11,C,fewer than 10 votes,
+Tarrant,1621,8,C,fewer than 10 votes,
+Tarrant,1639,6,C,26,17
+Tarrant,1641,6,C,91,53
+Tarrant,1642,6 and 8,C,40,19
+Tarrant,1652,9,C,fewer than 10 votes,
+Tarrant,1677,9,C,9,1
+Tarrant,1714,5,C,118,65
+Tarrant,1715,6,C,52,16
+Tarrant,1718,6,C,31,30
+Tarrant,1722,5,C,9,4
+Tarrant,1723,6,C,6,7
+Tarrant,1734,6,C,71,41
+Tarrant,1738,5,C,fewer than 10 votes,
+Tarrant,1831,6,C,61,51
+Tarrant,1848,8,C,22,29
+Tarrant,1856,8,C,fewer than 10 votes,
+Tarrant,1857,6,C,70,35
+Tarrant,2004,9,C,120,36
+Tarrant,2014,6,C,11,9
+Tarrant,2022,9,C,58,17
+Tarrant,2024,8,C,14,12
+Tarrant,2070,6,C,114,52
+Tarrant,2071,6,C,38,13
+Tarrant,2085,9,C,11,7
+Tarrant,2105,6 and 9,C,109,50
+Tarrant,2111,3,C,86,28
+Tarrant,2129,3,C,50,31
+Tarrant,2133,9,C,98,47
+Tarrant,2135,3,C,44,16
+Tarrant,2136,3,C,42,28
+Tarrant,2142,9,C,69,20
+Tarrant,2155,9 and 11,C,38,11
+Tarrant,2165,9,C,12,4
+Tarrant,2167,6 and 9,C,70,28
+Tarrant,2179,3,C,42,16
+Tarrant,2184,5,C,10,9
+Tarrant,2230,3,C,114,64
+Tarrant,2237,9,C,7,4
+Tarrant,2264,9,C,106,44
+Tarrant,2270,5,C,10,12
+Tarrant,2273,9,C,34,14
+Tarrant,2296,3 and 6,C,109,67
+Tarrant,2339,3,C,fewer than 10 votes,
+Tarrant,2342,3,C,105,61
+Tarrant,2345,8,C,fewer than 10 votes,
+Tarrant,2348,6,C,fewer than 10 votes,
+Tarrant,2377,3 and 6,C,159,83
+Tarrant,2423,3,C,112,73
+Tarrant,2431,8,C,fewer than 10 votes,
+Tarrant,2445,9,C,fewer than 10 votes,
+Tarrant,2456,3,C,55,34
+Tarrant,2710,6,C,fewer than 10 votes,
+Tarrant,3175,5,C,26,17
+Tarrant,3197,5,C,39,23
+Tarrant,3199,11,C,21,31
+Tarrant,3240,4 and 10,C,78,87
+Tarrant,3332,4,C,0,0
+Tarrant,3372,10,C,99,95
+Tarrant,3388,5,C,25,18
+Tarrant,3409,5,C,fewer than 10 votes,
+Tarrant,3417,10,C,73,51
+Tarrant,3465,10,C,142,114
+Tarrant,3486,10,C,172,144
+Tarrant,3552,4,C,54,65
+Tarrant,3588,4,C,138,79
+Tarrant,3637,4,C,47,27
+Tarrant,3646,10,C,60,75
+Tarrant,3647,4 and 10,C,172,152
+Tarrant,3648,10,C,143,163
+Tarrant,3695,4,C,91,51
+Tarrant,3696,10,C,147,158
+Tarrant,3698,4,C,137,99
+Tarrant,3701,5,C,14,8
+Tarrant,3709,10,C,37,41
+Tarrant,3729,4,C,14,3
+Tarrant,3842,4 and 10,C,93,92
+Tarrant,3845,5,C,55,34
+Tarrant,4001,9,C,109,34
+Tarrant,4015,3 and 9,C,29,5
+Tarrant,4016,3 and 7,C,115,35
+Tarrant,4017,2,C,30,8
+Tarrant,4044,7,C,38,33
+Tarrant,4045,7,C,77,83
+Tarrant,4048,2,C,fewer than 10 votes,
+Tarrant,4050,2,C,21,6
+Tarrant,4053,7,C,21,16
+Tarrant,4057,9,C,163,20
+Tarrant,4061,8 and 9 and 11,C,10,5
+Tarrant,4067,2,C,15,12
+Tarrant,4068,2,C,18,7
+Tarrant,4069,3,C,52,66
+Tarrant,4073,2,C,10,7
+Tarrant,4076,9,C,119,29
+Tarrant,4081,3,C,19,5
+Tarrant,4086,7,C,163,77
+Tarrant,4087,2,C,6,6
+Tarrant,4092,2,C,25,2
+Tarrant,4093,2,C,34,8
+Tarrant,4094,3,C,68,17
+Tarrant,4095,3 and 9,C,72,30
+Tarrant,4101,11,C,35,21
+Tarrant,4108,9,C,146,32
+Tarrant,4110,2,C,39,9
+Tarrant,4113,7,C,10,12
+Tarrant,4115,3 and 7,C,fewer than 10 votes,
+Tarrant,4116,7,C,149,65
+Tarrant,4117,3,C,146,37
+Tarrant,4118,3,C,55,16
+Tarrant,4120,3 and 6,C,90,51
+Tarrant,4121,2,C,8,6
+Tarrant,4122,2,C,19,12
+Tarrant,4123,2,C,20,10
+Tarrant,4124,9 and 11,C,128,31
+Tarrant,4125,2,C,10,10
+Tarrant,4130,3,C,182,51
+Tarrant,4137,7,C,82,35
+Tarrant,4162,11,C,fewer than 10 votes,
+Tarrant,4163,3,C,92,28
+Tarrant,4178,3,C,129,57
+Tarrant,4182,3,C,188,77
+Tarrant,4192,4 and 10,C,fewer than 10 votes,
+Tarrant,4203,3,C,60,20
+Tarrant,4231,2,C,20,9
+Tarrant,4232,7,C,30,21
+Tarrant,4234,4,C,106,87
+Tarrant,4242,7,C,8,16
+Tarrant,4243,7,C,84,31
+Tarrant,4250,2 and 4,C,64,26
+Tarrant,4252,3,C,49,33
+Tarrant,4253,9,C,19,6
+Tarrant,4261,4,C,75,28
+Tarrant,4272,7,C,15,19
+Tarrant,4276,7,C,91,82
+Tarrant,4285,7,C,11,2
+Tarrant,4298,9,C,122,41
+Tarrant,4343,3,C,111,53
+Tarrant,4344,3 and 7,C,89,41
+Tarrant,4350,7,C,92,34
+Tarrant,4369,7,C,143,162
+Tarrant,4373,7,C,fewer than 10 votes,
+Tarrant,4374,4,C,58,51
+Tarrant,4375,7,C,54,61
+Tarrant,4376,9,C,fewer than 10 votes,
+Tarrant,4397,2,C,11,9
+Tarrant,4408,9,C,fewer than 10 votes,
+Tarrant,4410,4,C,fewer than 10 votes,
+Tarrant,4416,9 and 11,C,8,5
+Tarrant,4429,7,C,45,54
+Tarrant,4452,4 and 7,C,78,43
+Tarrant,4454,7,C,15,21
+Tarrant,4472,3,C,30,4
+Tarrant,4480,3,C,26,13
+Tarrant,4485,11,C,fewer than 10 votes,
+Tarrant,4492,9,C,48,4
+Tarrant,4493,9,C,98,24
+Tarrant,4494,2 and 9,C,fewer than 10 votes,
+Tarrant,4496,9,C,17,9
+Tarrant,4497,3,C,22,15
+Tarrant,4498,3,C,41,11
+Tarrant,4499,2,C,15,18
+Tarrant,4503,11,C,14,11
+Tarrant,4508,4,C,100,59
+Tarrant,4528,4,C,87,77
+Tarrant,4532,7,C,19,14
+Tarrant,4534,7,C,99,82
+Tarrant,4540,4,C,76,53
+Tarrant,4551,2,C,52,41
+Tarrant,4565,2,C,fewer than 10 votes,
+Tarrant,4567,10,C,52,72
+Tarrant,4568,2,C,fewer than 10 votes,
+Tarrant,4570,4,C,54,53
+Tarrant,4572,9,C,fewer than 10 votes,
+Tarrant,4591,7 and 10,C,92,73
+Tarrant,4596,11,C,fewer than 10 votes,
+Tarrant,4599,4 and 10,C,39,59
+Tarrant,4622,11,C,fewer than 10 votes,
+Tarrant,4634,9,C,32,14
+Tarrant,4638,10,C,38,32
+Tarrant,4640,9,C,12,4
+Tarrant,4650,2,C,80,72
+Tarrant,4676,3 and 6,C,11,5
+Tarrant,4678,9 and 11,C,fewer than 10 votes,
+Tarrant,4682,11,C,fewer than 10 votes,
+Tarrant,4684,9,C,26,5
+Tarrant,4687,2,C,fewer than 10 votes,
+Tarrant,4689,2,C,fewer than 10 votes,
+Tarrant,4694,7 and 10,C,48,55
+Tarrant,4700,10,C,34,48
+Tarrant,4702,2,C,25,25
+Tarrant,4703,2,C,27,18
+Tarrant,4705,4,C,28,37
+Tarrant,4707,7,C,28,12
+Tarrant,4711,2,C,47,40
+Tarrant,4713,3 and 7,C,99,70
+Tarrant,4730,7 and 10,C,88,96
+Tarrant,4732,7,C,6,13
+Tarrant,4733,4,C,19,15
+Tarrant,4829,7,C,46,27
+Tarrant,4830,7,C,28,19
+Tarrant,4832,7,C,21,30
+Tarrant,4836,2,C,57,30
+Tarrant,4841,10,C,78,89
+Tarrant,4844,7,C,16,16
+Tarrant,4846,2 and 4,C,31,16
+Tarrant,4847,10,C,67,103
+Tarrant,4849,10,C,55,57
+Tarrant,4850,10,C,55,54
+Tarrant,4852,7,C,20,25
+Denton,4215,10,D,45,85
+Denton,4222,10,D,33,59
+Denton,4223,10,D,23,69
+Denton,4233,10,D,24,58
+Tarrant,1005,8,D,29,9
+Tarrant,1006,9,D,29,4
+Tarrant,1008,11,D,11,6
+Tarrant,1010,8,D,10,2
+Tarrant,1011,8 and 11,D,17,6
+Tarrant,1012,5,D,72,53
+Tarrant,1019,11,D,21,11
+Tarrant,1056,8 and 11,D,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,D,20,6
+Tarrant,1060,9,D,162,25
+Tarrant,1062,9,D,fewer than 10 votes,
+Tarrant,1066,8 and 11,D,28,11
+Tarrant,1074,8 and 11,D,7,5
+Tarrant,1075,8 and 11,D,17,4
+Tarrant,1077,9,D,21,9
+Tarrant,1078,8,D,15,4
+Tarrant,1079,8 and 11,D,16,13
+Tarrant,1080,8,D,23,11
+Tarrant,1082,11,D,9,5
+Tarrant,1083,8 and 11,D,8,8
+Tarrant,1088,11,D,10,8
+Tarrant,1089,8,D,37,13
+Tarrant,1090,8,D,24,7
+Tarrant,1096,9,D,120,17
+Tarrant,1097,9 and 11,D,18,16
+Tarrant,1098,5 and 11,D,20,9
+Tarrant,1099,5 and 11,D,6,6
+Tarrant,1104,8,D,92,27
+Tarrant,1106,5 and 11,D,34,20
+Tarrant,1107,8 and 11,D,18,4
+Tarrant,1109,11,D,25,5
+Tarrant,1119,6,D,107,71
+Tarrant,1126,5,D,67,25
+Tarrant,1127,5,D,43,16
+Tarrant,1132,8 and 11,D,31,10
+Tarrant,1146,5 and 11,D,110,54
+Tarrant,1149,11,D,48,23
+Tarrant,1150,8 and 9,D,27,21
+Tarrant,1151,5,D,53,34
+Tarrant,1154,8,D,fewer than 10 votes,
+Tarrant,1170,11,D,125,56
+Tarrant,1186,6,D,94,38
+Tarrant,1188,5,D,16,4
+Tarrant,1195,11,D,23,14
+Tarrant,1201,11,D,15,14
+Tarrant,1207,6 and 9,D,71,39
+Tarrant,1211,5,D,52,20
+Tarrant,1227,5,D,43,19
+Tarrant,1233,9 and 11,D,38,18
+Tarrant,1236,11,D,51,22
+Tarrant,1238,6 and 9,D,100,48
+Tarrant,1251,6 and 8,D,52,26
+Tarrant,1255,6,D,78,73
+Tarrant,1256,9,D,6,7
+Tarrant,1257,6 and 9,D,37,26
+Tarrant,1265,6 and 9,D,88,57
+Tarrant,1277,5,D,97,28
+Tarrant,1278,5,D,59,44
+Tarrant,1279,5,D,67,37
+Tarrant,1288,11,D,fewer than 10 votes,
+Tarrant,1291,8,D,66,20
+Tarrant,1292,6,D,29,12
+Tarrant,1297,5 and 11,D,69,26
+Tarrant,1300,8,D,63,41
+Tarrant,1311,5,D,68,32
+Tarrant,1312,9,D,fewer than 10 votes,
+Tarrant,1329,5,D,4,12
+Tarrant,1346,5,D,19,10
+Tarrant,1347,6,D,94,91
+Tarrant,1378,8,D,65,39
+Tarrant,1404,5,D,39,11
+Tarrant,1407,11,D,fewer than 10 votes,
+Tarrant,1415,5 and 11,D,36,20
+Tarrant,1436,8,D,19,16
+Tarrant,1437,5,D,21,12
+Tarrant,1439,8,D,fewer than 10 votes,
+Tarrant,1440,6 and 8,D,39,29
+Tarrant,1444,,D,fewer than 10 votes,
+Tarrant,1459,6,D,45,22
+Tarrant,1460,5,D,64,29
+Tarrant,1473,11,D,11,1
+Tarrant,1475,9,D,10,0
+Tarrant,1476,11,D,fewer than 10 votes,
+Tarrant,1477,8 and 11,D,13,7
+Tarrant,1479,11,D,8,4
+Tarrant,1481,9,D,fewer than 10 votes,
+Tarrant,1482,11,D,6,5
+Tarrant,1489,5,D,39,26
+Tarrant,1490,5,D,16,4
+Tarrant,1495,8,D,fewer than 10 votes,
+Tarrant,1518,5,D,8,7
+Tarrant,1543,6 and 8,D,15,8
+Tarrant,1550,11,D,fewer than 10 votes,
+Tarrant,1559,8,D,fewer than 10 votes,
+Tarrant,1576,8,D,fewer than 10 votes,
+Tarrant,1577,8,D,15,11
+Tarrant,1578,8,D,11,9
+Tarrant,1587,11,D,fewer than 10 votes,
+Tarrant,1589,5,D,fewer than 10 votes,
+Tarrant,1597,9,D,9,6
+Tarrant,1608,9,D,94,29
+Tarrant,1610,5,D,fewer than 10 votes,
+Tarrant,1617,11,D,fewer than 10 votes,
+Tarrant,1621,8,D,fewer than 10 votes,
+Tarrant,1639,6,D,25,17
+Tarrant,1641,6,D,85,60
+Tarrant,1642,6 and 8,D,38,21
+Tarrant,1652,9,D,fewer than 10 votes,
+Tarrant,1677,9,D,8,2
+Tarrant,1714,5,D,117,68
+Tarrant,1715,6,D,46,22
+Tarrant,1718,6,D,32,29
+Tarrant,1722,5,D,7,6
+Tarrant,1723,6,D,6,7
+Tarrant,1734,6,D,73,38
+Tarrant,1738,5,D,fewer than 10 votes,
+Tarrant,1831,6,D,66,47
+Tarrant,1848,8,D,18,33
+Tarrant,1856,8,D,fewer than 10 votes,
+Tarrant,1857,6,D,59,45
+Tarrant,2004,9,D,110,47
+Tarrant,2014,6,D,12,9
+Tarrant,2022,9,D,54,21
+Tarrant,2024,8,D,12,13
+Tarrant,2070,6,D,105,61
+Tarrant,2071,6,D,32,17
+Tarrant,2085,9,D,11,7
+Tarrant,2105,6 and 9,D,100,59
+Tarrant,2111,3,D,73,41
+Tarrant,2129,3,D,47,34
+Tarrant,2133,9,D,89,56
+Tarrant,2135,3,D,40,20
+Tarrant,2136,3,D,36,34
+Tarrant,2142,9,D,63,27
+Tarrant,2155,9 and 11,D,36,12
+Tarrant,2165,9,D,11,5
+Tarrant,2167,6 and 9,D,59,39
+Tarrant,2179,3,D,39,19
+Tarrant,2184,5,D,12,7
+Tarrant,2230,3,D,96,83
+Tarrant,2237,9,D,5,6
+Tarrant,2264,9,D,95,54
+Tarrant,2270,5,D,8,14
+Tarrant,2273,9,D,32,16
+Tarrant,2296,3 and 6,D,111,65
+Tarrant,2339,3,D,fewer than 10 votes,
+Tarrant,2342,3,D,100,67
+Tarrant,2345,8,D,fewer than 10 votes,
+Tarrant,2348,6,D,fewer than 10 votes,
+Tarrant,2377,3 and 6,D,141,98
+Tarrant,2423,3,D,102,84
+Tarrant,2431,8,D,fewer than 10 votes,
+Tarrant,2445,9,D,fewer than 10 votes,
+Tarrant,2456,3,D,50,39
+Tarrant,2710,6,D,fewer than 10 votes,
+Tarrant,3175,5,D,24,19
+Tarrant,3197,5,D,40,22
+Tarrant,3199,11,D,21,32
+Tarrant,3240,4 and 10,D,73,93
+Tarrant,3332,4,D,0,0
+Tarrant,3372,10,D,89,103
+Tarrant,3388,5,D,19,24
+Tarrant,3409,5,D,fewer than 10 votes,
+Tarrant,3417,10,D,64,60
+Tarrant,3465,10,D,127,130
+Tarrant,3486,10,D,138,176
+Tarrant,3552,4,D,49,70
+Tarrant,3588,4,D,118,100
+Tarrant,3637,4,D,43,29
+Tarrant,3646,10,D,50,85
+Tarrant,3647,4 and 10,D,133,190
+Tarrant,3648,10,D,125,181
+Tarrant,3695,4,D,69,74
+Tarrant,3696,10,D,133,172
+Tarrant,3698,4,D,106,131
+Tarrant,3701,5,D,15,7
+Tarrant,3709,10,D,31,47
+Tarrant,3729,4,D,12,5
+Tarrant,3842,4 and 10,D,75,109
+Tarrant,3845,5,D,51,38
+Tarrant,4001,9,D,105,38
+Tarrant,4015,3 and 9,D,29,5
+Tarrant,4016,3 and 7,D,110,40
+Tarrant,4017,2,D,27,12
+Tarrant,4044,7,D,34,37
+Tarrant,4045,7,D,66,94
+Tarrant,4048,2,D,fewer than 10 votes,
+Tarrant,4050,2,D,21,6
+Tarrant,4053,7,D,24,13
+Tarrant,4057,9,D,153,28
+Tarrant,4061,8 and 9 and 11,D,9,5
+Tarrant,4067,2,D,18,10
+Tarrant,4068,2,D,17,9
+Tarrant,4069,3,D,42,77
+Tarrant,4073,2,D,11,6
+Tarrant,4076,9,D,117,33
+Tarrant,4081,3,D,19,5
+Tarrant,4086,7,D,160,83
+Tarrant,4087,2,D,5,7
+Tarrant,4092,2,D,24,2
+Tarrant,4093,2,D,29,14
+Tarrant,4094,3,D,70,14
+Tarrant,4095,3 and 9,D,69,32
+Tarrant,4101,11,D,37,20
+Tarrant,4108,9,D,127,50
+Tarrant,4110,2,D,39,9
+Tarrant,4113,7,D,10,12
+Tarrant,4115,3 and 7,D,fewer than 10 votes,
+Tarrant,4116,7,D,141,74
+Tarrant,4117,3,D,141,42
+Tarrant,4118,3,D,46,25
+Tarrant,4120,3 and 6,D,106,36
+Tarrant,4121,2,D,8,6
+Tarrant,4122,2,D,16,15
+Tarrant,4123,2,D,15,15
+Tarrant,4124,9 and 11,D,109,49
+Tarrant,4125,2,D,8,12
+Tarrant,4130,3,D,155,74
+Tarrant,4137,7,D,70,48
+Tarrant,4162,11,D,fewer than 10 votes,
+Tarrant,4163,3,D,76,43
+Tarrant,4178,3,D,121,65
+Tarrant,4182,3,D,163,102
+Tarrant,4192,4 and 10,D,fewer than 10 votes,
+Tarrant,4203,3,D,53,27
+Tarrant,4231,2,D,19,9
+Tarrant,4232,7,D,28,23
+Tarrant,4234,4,D,89,103
+Tarrant,4242,7,D,8,16
+Tarrant,4243,7,D,80,34
+Tarrant,4250,2 and 4,D,50,40
+Tarrant,4252,3,D,47,35
+Tarrant,4253,9,D,17,8
+Tarrant,4261,4,D,59,44
+Tarrant,4272,7,D,13,20
+Tarrant,4276,7,D,72,99
+Tarrant,4285,7,D,14,0
+Tarrant,4298,9,D,117,43
+Tarrant,4343,3,D,99,64
+Tarrant,4344,3 and 7,D,82,46
+Tarrant,4350,7,D,94,32
+Tarrant,4369,7,D,113,192
+Tarrant,4373,7,D,fewer than 10 votes,
+Tarrant,4374,4,D,49,59
+Tarrant,4375,7,D,54,61
+Tarrant,4376,9,D,fewer than 10 votes,
+Tarrant,4397,2,D,12,8
+Tarrant,4408,9,D,fewer than 10 votes,
+Tarrant,4410,4,D,0,0
+Tarrant,4416,9 and 11,D,8,5
+Tarrant,4429,7,D,39,59
+Tarrant,4452,4 and 7,D,56,65
+Tarrant,4454,7,D,16,18
+Tarrant,4472,3,D,30,5
+Tarrant,4480,3,D,20,19
+Tarrant,4485,11,D,fewer than 10 votes,
+Tarrant,4492,9,D,43,10
+Tarrant,4493,9,D,93,29
+Tarrant,4494,2 and 9,D,fewer than 10 votes,
+Tarrant,4496,9,D,22,4
+Tarrant,4497,3,D,23,15
+Tarrant,4498,3,D,36,15
+Tarrant,4499,2,D,18,15
+Tarrant,4503,11,D,16,8
+Tarrant,4508,4,D,88,71
+Tarrant,4528,4,D,80,84
+Tarrant,4532,7,D,18,15
+Tarrant,4534,7,D,67,111
+Tarrant,4540,4,D,62,67
+Tarrant,4551,2,D,53,41
+Tarrant,4565,2,D,fewer than 10 votes,
+Tarrant,4567,10,D,37,86
+Tarrant,4568,2,D,fewer than 10 votes,
+Tarrant,4570,4,D,50,57
+Tarrant,4572,9,D,fewer than 10 votes,
+Tarrant,4591,7 and 10,D,82,83
+Tarrant,4596,11,D,fewer than 10 votes,
+Tarrant,4599,4 and 10,D,39,59
+Tarrant,4622,11,D,fewer than 10 votes,
+Tarrant,4634,9,D,28,18
+Tarrant,4638,10,D,24,46
+Tarrant,4640,9,D,10,6
+Tarrant,4650,2,D,69,82
+Tarrant,4676,3 and 6,D,11,5
+Tarrant,4678,9 and 11,D,fewer than 10 votes,
+Tarrant,4682,11,D,fewer than 10 votes,
+Tarrant,4684,9,D,22,9
+Tarrant,4687,2,D,fewer than 10 votes,
+Tarrant,4689,2,D,fewer than 10 votes,
+Tarrant,4694,7 and 10,D,33,70
+Tarrant,4700,10,D,25,57
+Tarrant,4702,2,D,25,25
+Tarrant,4703,2,D,22,22
+Tarrant,4705,4,D,28,37
+Tarrant,4707,7,D,24,16
+Tarrant,4711,2,D,30,56
+Tarrant,4713,3 and 7,D,86,84
+Tarrant,4730,7 and 10,D,77,107
+Tarrant,4732,7,D,8,11
+Tarrant,4733,4,D,16,18
+Tarrant,4829,7,D,36,39
+Tarrant,4830,7,D,20,28
+Tarrant,4832,7,D,21,31
+Tarrant,4836,2,D,57,28
+Tarrant,4841,10,D,48,121
+Tarrant,4844,7,D,16,16
+Tarrant,4846,2 and 4,D,30,17
+Tarrant,4847,10,D,55,115
+Tarrant,4849,10,D,51,62
+Tarrant,4850,10,D,58,51
+Tarrant,4852,7,D,22,23
+Denton,4215,10,E,85,44
+Denton,4222,10,E,53,40
+Denton,4223,10,E,61,32
+Denton,4233,10,E,43,38
+Tarrant,1005,8,E,22,16
+Tarrant,1006,9,E,17,16
+Tarrant,1008,11,E,11,6
+Tarrant,1010,8,E,9,3
+Tarrant,1011,8 and 11,E,15,8
+Tarrant,1012,5,E,80,45
+Tarrant,1019,11,E,20,11
+Tarrant,1056,8 and 11,E,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,E,13,12
+Tarrant,1060,9,E,128,58
+Tarrant,1062,9,E,fewer than 10 votes,
+Tarrant,1066,8 and 11,E,25,14
+Tarrant,1074,8 and 11,E,6,6
+Tarrant,1075,8 and 11,E,11,10
+Tarrant,1077,9,E,17,13
+Tarrant,1078,8,E,11,8
+Tarrant,1079,8 and 11,E,10,19
+Tarrant,1080,8,E,20,14
+Tarrant,1082,11,E,10,2
+Tarrant,1083,8 and 11,E,10,6
+Tarrant,1088,11,E,8,11
+Tarrant,1089,8,E,26,24
+Tarrant,1090,8,E,14,18
+Tarrant,1096,9,E,90,42
+Tarrant,1097,9 and 11,E,15,20
+Tarrant,1098,5 and 11,E,17,12
+Tarrant,1099,5 and 11,E,7,6
+Tarrant,1104,8,E,78,40
+Tarrant,1106,5 and 11,E,43,12
+Tarrant,1107,8 and 11,E,12,10
+Tarrant,1109,11,E,16,14
+Tarrant,1119,6,E,111,69
+Tarrant,1126,5,E,66,24
+Tarrant,1127,5,E,39,21
+Tarrant,1132,8 and 11,E,26,15
+Tarrant,1146,5 and 11,E,101,63
+Tarrant,1149,11,E,46,24
+Tarrant,1150,8 and 9,E,32,16
+Tarrant,1151,5,E,44,41
+Tarrant,1154,8,E,fewer than 10 votes,
+Tarrant,1170,11,E,109,72
+Tarrant,1186,6,E,102,33
+Tarrant,1188,5,E,14,6
+Tarrant,1195,11,E,29,9
+Tarrant,1201,11,E,22,7
+Tarrant,1207,6 and 9,E,72,39
+Tarrant,1211,5,E,53,21
+Tarrant,1227,5,E,41,21
+Tarrant,1233,9 and 11,E,29,27
+Tarrant,1236,11,E,54,17
+Tarrant,1238,6 and 9,E,107,41
+Tarrant,1251,6 and 8,E,43,35
+Tarrant,1255,6,E,87,63
+Tarrant,1256,9,E,9,4
+Tarrant,1257,6 and 9,E,39,24
+Tarrant,1265,6 and 9,E,103,42
+Tarrant,1277,5,E,92,35
+Tarrant,1278,5,E,65,39
+Tarrant,1279,5,E,69,33
+Tarrant,1288,11,E,fewer than 10 votes,
+Tarrant,1291,8,E,56,28
+Tarrant,1292,6,E,23,18
+Tarrant,1297,5 and 11,E,66,26
+Tarrant,1300,8,E,71,33
+Tarrant,1311,5,E,63,38
+Tarrant,1312,9,E,fewer than 10 votes,
+Tarrant,1329,5,E,8,8
+Tarrant,1346,5,E,16,13
+Tarrant,1347,6,E,119,64
+Tarrant,1378,8,E,63,39
+Tarrant,1404,5,E,35,15
+Tarrant,1407,11,E,fewer than 10 votes,
+Tarrant,1415,5 and 11,E,35,21
+Tarrant,1436,8,E,21,14
+Tarrant,1437,5,E,22,11
+Tarrant,1439,8,E,fewer than 10 votes,
+Tarrant,1440,6 and 8,E,36,32
+Tarrant,1444,,E,fewer than 10 votes,
+Tarrant,1459,6,E,47,20
+Tarrant,1460,5,E,60,33
+Tarrant,1473,11,E,7,5
+Tarrant,1475,9,E,5,5
+Tarrant,1476,11,E,fewer than 10 votes,
+Tarrant,1477,8 and 11,E,11,9
+Tarrant,1479,11,E,6,6
+Tarrant,1481,9,E,fewer than 10 votes,
+Tarrant,1482,11,E,8,3
+Tarrant,1489,5,E,42,24
+Tarrant,1490,5,E,13,7
+Tarrant,1495,8,E,fewer than 10 votes,
+Tarrant,1518,5,E,4,11
+Tarrant,1543,6 and 8,E,16,7
+Tarrant,1550,11,E,fewer than 10 votes,
+Tarrant,1559,8,E,fewer than 10 votes,
+Tarrant,1576,8,E,fewer than 10 votes,
+Tarrant,1577,8,E,14,12
+Tarrant,1578,8,E,10,10
+Tarrant,1587,11,E,fewer than 10 votes,
+Tarrant,1589,5,E,fewer than 10 votes,
+Tarrant,1597,9,E,10,5
+Tarrant,1608,9,E,83,38
+Tarrant,1610,5,E,fewer than 10 votes,
+Tarrant,1617,11,E,fewer than 10 votes,
+Tarrant,1621,8,E,fewer than 10 votes,
+Tarrant,1639,6,E,23,20
+Tarrant,1641,6,E,84,58
+Tarrant,1642,6 and 8,E,38,21
+Tarrant,1652,9,E,fewer than 10 votes,
+Tarrant,1677,9,E,5,5
+Tarrant,1714,5,E,109,76
+Tarrant,1715,6,E,52,17
+Tarrant,1718,6,E,33,28
+Tarrant,1722,5,E,7,6
+Tarrant,1723,6,E,8,5
+Tarrant,1734,6,E,67,44
+Tarrant,1738,5,E,fewer than 10 votes,
+Tarrant,1831,6,E,64,49
+Tarrant,1848,8,E,25,25
+Tarrant,1856,8,E,fewer than 10 votes,
+Tarrant,1857,6,E,67,37
+Tarrant,2004,9,E,112,41
+Tarrant,2014,6,E,14,8
+Tarrant,2022,9,E,43,32
+Tarrant,2024,8,E,20,6
+Tarrant,2070,6,E,124,42
+Tarrant,2071,6,E,35,11
+Tarrant,2085,9,E,13,5
+Tarrant,2105,6 and 9,E,116,43
+Tarrant,2111,3,E,94,20
+Tarrant,2129,3,E,51,29
+Tarrant,2133,9,E,88,56
+Tarrant,2135,3,E,35,25
+Tarrant,2136,3,E,41,28
+Tarrant,2142,9,E,59,30
+Tarrant,2155,9 and 11,E,35,13
+Tarrant,2165,9,E,7,9
+Tarrant,2167,6 and 9,E,67,31
+Tarrant,2179,3,E,36,21
+Tarrant,2184,5,E,10,9
+Tarrant,2230,3,E,114,64
+Tarrant,2237,9,E,7,4
+Tarrant,2264,9,E,110,40
+Tarrant,2270,5,E,12,10
+Tarrant,2273,9,E,28,19
+Tarrant,2296,3 and 6,E,125,50
+Tarrant,2339,3,E,fewer than 10 votes,
+Tarrant,2342,3,E,108,58
+Tarrant,2345,8,E,fewer than 10 votes,
+Tarrant,2348,6,E,fewer than 10 votes,
+Tarrant,2377,3 and 6,E,176,65
+Tarrant,2423,3,E,136,49
+Tarrant,2431,8,E,fewer than 10 votes,
+Tarrant,2445,9,E,fewer than 10 votes,
+Tarrant,2456,3,E,64,25
+Tarrant,2710,6,E,fewer than 10 votes,
+Tarrant,3175,5,E,24,19
+Tarrant,3197,5,E,40,22
+Tarrant,3199,11,E,26,26
+Tarrant,3240,4 and 10,E,112,55
+Tarrant,3332,4,E,0,0
+Tarrant,3372,10,E,120,76
+Tarrant,3388,5,E,21,22
+Tarrant,3409,5,E,fewer than 10 votes,
+Tarrant,3417,10,E,68,56
+Tarrant,3465,10,E,179,74
+Tarrant,3486,10,E,202,110
+Tarrant,3552,4,E,65,54
+Tarrant,3588,4,E,144,73
+Tarrant,3637,4,E,49,24
+Tarrant,3646,10,E,74,61
+Tarrant,3647,4 and 10,E,214,107
+Tarrant,3648,10,E,196,108
+Tarrant,3695,4,E,92,51
+Tarrant,3696,10,E,193,116
+Tarrant,3698,4,E,148,88
+Tarrant,3701,5,E,13,9
+Tarrant,3709,10,E,47,31
+Tarrant,3729,4,E,9,8
+Tarrant,3842,4 and 10,E,122,65
+Tarrant,3845,5,E,54,35
+Tarrant,4001,9,E,117,26
+Tarrant,4015,3 and 9,E,22,12
+Tarrant,4016,3 and 7,E,107,42
+Tarrant,4017,2,E,25,14
+Tarrant,4044,7,E,48,24
+Tarrant,4045,7,E,103,57
+Tarrant,4048,2,E,fewer than 10 votes,
+Tarrant,4050,2,E,19,8
+Tarrant,4053,7,E,16,20
+Tarrant,4057,9,E,166,15
+Tarrant,4061,8 and 9 and 11,E,8,7
+Tarrant,4067,2,E,15,13
+Tarrant,4068,2,E,21,5
+Tarrant,4069,3,E,70,49
+Tarrant,4073,2,E,12,5
+Tarrant,4076,9,E,109,40
+Tarrant,4081,3,E,20,4
+Tarrant,4086,7,E,190,52
+Tarrant,4087,2,E,7,5
+Tarrant,4092,2,E,16,9
+Tarrant,4093,2,E,26,16
+Tarrant,4094,3,E,48,35
+Tarrant,4095,3 and 9,E,69,32
+Tarrant,4101,11,E,40,16
+Tarrant,4108,9,E,125,52
+Tarrant,4110,2,E,30,17
+Tarrant,4113,7,E,13,9
+Tarrant,4115,3 and 7,E,fewer than 10 votes,
+Tarrant,4116,7,E,141,74
+Tarrant,4117,3,E,144,39
+Tarrant,4118,3,E,43,29
+Tarrant,4120,3 and 6,E,54,86
+Tarrant,4121,2,E,6,7
+Tarrant,4122,2,E,13,17
+Tarrant,4123,2,E,19,11
+Tarrant,4124,9 and 11,E,98,58
+Tarrant,4125,2,E,14,6
+Tarrant,4130,3,E,188,43
+Tarrant,4137,7,E,85,33
+Tarrant,4162,11,E,fewer than 10 votes,
+Tarrant,4163,3,E,84,32
+Tarrant,4178,3,E,129,55
+Tarrant,4182,3,E,185,80
+Tarrant,4192,4 and 10,E,fewer than 10 votes,
+Tarrant,4203,3,E,60,19
+Tarrant,4231,2,E,16,11
+Tarrant,4232,7,E,24,27
+Tarrant,4234,4,E,120,73
+Tarrant,4242,7,E,13,11
+Tarrant,4243,7,E,67,48
+Tarrant,4250,2 and 4,E,65,23
+Tarrant,4252,3,E,44,38
+Tarrant,4253,9,E,16,9
+Tarrant,4261,4,E,53,50
+Tarrant,4272,7,E,18,15
+Tarrant,4276,7,E,99,72
+Tarrant,4285,7,E,13,1
+Tarrant,4298,9,E,123,36
+Tarrant,4343,3,E,119,44
+Tarrant,4344,3 and 7,E,106,25
+Tarrant,4350,7,E,90,35
+Tarrant,4369,7,E,179,122
+Tarrant,4373,7,E,fewer than 10 votes,
+Tarrant,4374,4,E,67,42
+Tarrant,4375,7,E,63,53
+Tarrant,4376,9,E,fewer than 10 votes,
+Tarrant,4397,2,E,10,10
+Tarrant,4408,9,E,fewer than 10 votes,
+Tarrant,4410,4,E,0,0
+Tarrant,4416,9 and 11,E,9,4
+Tarrant,4429,7,E,55,43
+Tarrant,4452,4 and 7,E,76,45
+Tarrant,4454,7,E,19,16
+Tarrant,4472,3,E,31,3
+Tarrant,4480,3,E,28,11
+Tarrant,4485,11,E,fewer than 10 votes,
+Tarrant,4492,9,E,32,21
+Tarrant,4493,9,E,85,36
+Tarrant,4494,2 and 9,E,fewer than 10 votes,
+Tarrant,4496,9,E,20,6
+Tarrant,4497,3,E,23,15
+Tarrant,4498,3,E,39,13
+Tarrant,4499,2,E,16,17
+Tarrant,4503,11,E,18,7
+Tarrant,4508,4,E,96,63
+Tarrant,4528,4,E,99,63
+Tarrant,4532,7,E,24,9
+Tarrant,4534,7,E,112,69
+Tarrant,4540,4,E,75,54
+Tarrant,4551,2,E,60,33
+Tarrant,4565,2,E,fewer than 10 votes,
+Tarrant,4567,10,E,70,55
+Tarrant,4568,2,E,fewer than 10 votes,
+Tarrant,4570,4,E,63,43
+Tarrant,4572,9,E,fewer than 10 votes,
+Tarrant,4591,7 and 10,E,102,63
+Tarrant,4596,11,E,fewer than 10 votes,
+Tarrant,4599,4 and 10,E,60,37
+Tarrant,4622,11,E,fewer than 10 votes,
+Tarrant,4634,9,E,30,16
+Tarrant,4638,10,E,47,23
+Tarrant,4640,9,E,9,7
+Tarrant,4650,2,E,84,66
+Tarrant,4676,3 and 6,E,7,9
+Tarrant,4678,9 and 11,E,fewer than 10 votes,
+Tarrant,4682,11,E,fewer than 10 votes,
+Tarrant,4684,9,E,24,7
+Tarrant,4687,2,E,fewer than 10 votes,
+Tarrant,4689,2,E,fewer than 10 votes,
+Tarrant,4694,7 and 10,E,57,46
+Tarrant,4700,10,E,44,36
+Tarrant,4702,2,E,27,23
+Tarrant,4703,2,E,20,25
+Tarrant,4705,4,E,30,34
+Tarrant,4707,7,E,24,16
+Tarrant,4711,2,E,63,24
+Tarrant,4713,3 and 7,E,99,72
+Tarrant,4730,7 and 10,E,115,68
+Tarrant,4732,7,E,10,9
+Tarrant,4733,4,E,14,20
+Tarrant,4829,7,E,40,35
+Tarrant,4830,7,E,33,15
+Tarrant,4832,7,E,22,30
+Tarrant,4836,2,E,63,23
+Tarrant,4841,10,E,102,65
+Tarrant,4844,7,E,22,10
+Tarrant,4846,2 and 4,E,36,13
+Tarrant,4847,10,E,101,69
+Tarrant,4849,10,E,68,45
+Tarrant,4850,10,E,68,40
+Tarrant,4852,7,E,25,20
+Denton,4215,10,F,52,79
+Denton,4222,10,F,33,58
+Denton,4223,10,F,37,55
+Denton,4233,10,F,35,47
+Tarrant,1005,8,F,16,22
+Tarrant,1006,9,F,27,6
+Tarrant,1008,11,F,10,8
+Tarrant,1010,8,F,7,5
+Tarrant,1011,8 and 11,F,17,6
+Tarrant,1012,5,F,69,54
+Tarrant,1019,11,F,16,15
+Tarrant,1056,8 and 11,F,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,F,13,11
+Tarrant,1060,9,F,155,32
+Tarrant,1062,9,F,fewer than 10 votes,
+Tarrant,1066,8 and 11,F,27,12
+Tarrant,1074,8 and 11,F,3,9
+Tarrant,1075,8 and 11,F,14,7
+Tarrant,1077,9,F,21,9
+Tarrant,1078,8,F,8,11
+Tarrant,1079,8 and 11,F,12,17
+Tarrant,1080,8,F,12,21
+Tarrant,1082,11,F,11,3
+Tarrant,1083,8 and 11,F,9,8
+Tarrant,1088,11,F,9,10
+Tarrant,1089,8,F,23,28
+Tarrant,1090,8,F,17,15
+Tarrant,1096,9,F,114,21
+Tarrant,1097,9 and 11,F,22,12
+Tarrant,1098,5 and 11,F,14,15
+Tarrant,1099,5 and 11,F,10,3
+Tarrant,1104,8,F,61,58
+Tarrant,1106,5 and 11,F,27,29
+Tarrant,1107,8 and 11,F,13,9
+Tarrant,1109,11,F,24,6
+Tarrant,1119,6,F,97,82
+Tarrant,1126,5,F,59,32
+Tarrant,1127,5,F,27,34
+Tarrant,1132,8 and 11,F,20,21
+Tarrant,1146,5 and 11,F,120,44
+Tarrant,1149,11,F,37,32
+Tarrant,1150,8 and 9,F,21,27
+Tarrant,1151,5,F,56,32
+Tarrant,1154,8,F,fewer than 10 votes,
+Tarrant,1170,11,F,123,57
+Tarrant,1186,6,F,88,44
+Tarrant,1188,5,F,10,10
+Tarrant,1195,11,F,29,9
+Tarrant,1201,11,F,17,12
+Tarrant,1207,6 and 9,F,68,42
+Tarrant,1211,5,F,41,31
+Tarrant,1227,5,F,33,29
+Tarrant,1233,9 and 11,F,37,19
+Tarrant,1236,11,F,57,16
+Tarrant,1238,6 and 9,F,97,52
+Tarrant,1251,6 and 8,F,34,44
+Tarrant,1255,6,F,79,72
+Tarrant,1256,9,F,8,5
+Tarrant,1257,6 and 9,F,35,28
+Tarrant,1265,6 and 9,F,89,57
+Tarrant,1277,5,F,90,35
+Tarrant,1278,5,F,51,53
+Tarrant,1279,5,F,62,41
+Tarrant,1288,11,F,fewer than 10 votes,
+Tarrant,1291,8,F,34,51
+Tarrant,1292,6,F,25,16
+Tarrant,1297,5 and 11,F,39,52
+Tarrant,1300,8,F,60,45
+Tarrant,1311,5,F,58,43
+Tarrant,1312,9,F,fewer than 10 votes,
+Tarrant,1329,5,F,2,14
+Tarrant,1346,5,F,11,18
+Tarrant,1347,6,F,87,96
+Tarrant,1378,8,F,62,39
+Tarrant,1404,5,F,38,12
+Tarrant,1407,11,F,fewer than 10 votes,
+Tarrant,1415,5 and 11,F,33,22
+Tarrant,1436,8,F,18,17
+Tarrant,1437,5,F,18,15
+Tarrant,1439,8,F,fewer than 10 votes,
+Tarrant,1440,6 and 8,F,34,33
+Tarrant,1444,,F,fewer than 10 votes,
+Tarrant,1459,6,F,40,26
+Tarrant,1460,5,F,64,29
+Tarrant,1473,11,F,10,2
+Tarrant,1475,9,F,8,2
+Tarrant,1476,11,F,fewer than 10 votes,
+Tarrant,1477,8 and 11,F,10,10
+Tarrant,1479,11,F,8,4
+Tarrant,1481,9,F,fewer than 10 votes,
+Tarrant,1482,11,F,7,4
+Tarrant,1489,5,F,36,30
+Tarrant,1490,5,F,15,5
+Tarrant,1495,8,F,fewer than 10 votes,
+Tarrant,1518,5,F,7,8
+Tarrant,1543,6 and 8,F,12,11
+Tarrant,1550,11,F,fewer than 10 votes,
+Tarrant,1559,8,F,fewer than 10 votes,
+Tarrant,1576,8,F,fewer than 10 votes,
+Tarrant,1577,8,F,10,16
+Tarrant,1578,8,F,10,10
+Tarrant,1587,11,F,fewer than 10 votes,
+Tarrant,1589,5,F,fewer than 10 votes,
+Tarrant,1597,9,F,9,6
+Tarrant,1608,9,F,100,24
+Tarrant,1610,5,F,fewer than 10 votes,
+Tarrant,1617,11,F,fewer than 10 votes,
+Tarrant,1621,8,F,fewer than 10 votes,
+Tarrant,1639,6,F,21,22
+Tarrant,1641,6,F,79,64
+Tarrant,1642,6 and 8,F,22,37
+Tarrant,1652,9,F,fewer than 10 votes,
+Tarrant,1677,9,F,9,1
+Tarrant,1714,5,F,99,86
+Tarrant,1715,6,F,44,24
+Tarrant,1718,6,F,27,34
+Tarrant,1722,5,F,9,4
+Tarrant,1723,6,F,4,9
+Tarrant,1734,6,F,56,55
+Tarrant,1738,5,F,fewer than 10 votes,
+Tarrant,1831,6,F,50,61
+Tarrant,1848,8,F,18,32
+Tarrant,1856,8,F,fewer than 10 votes,
+Tarrant,1857,6,F,53,52
+Tarrant,2004,9,F,112,43
+Tarrant,2014,6,F,15,6
+Tarrant,2022,9,F,57,17
+Tarrant,2024,8,F,15,11
+Tarrant,2070,6,F,114,53
+Tarrant,2071,6,F,30,19
+Tarrant,2085,9,F,8,10
+Tarrant,2105,6 and 9,F,100,59
+Tarrant,2111,3,F,78,36
+Tarrant,2129,3,F,53,28
+Tarrant,2133,9,F,99,43
+Tarrant,2135,3,F,41,19
+Tarrant,2136,3,F,43,25
+Tarrant,2142,9,F,64,26
+Tarrant,2155,9 and 11,F,34,14
+Tarrant,2165,9,F,11,5
+Tarrant,2167,6 and 9,F,68,30
+Tarrant,2179,3,F,43,15
+Tarrant,2184,5,F,9,10
+Tarrant,2230,3,F,114,64
+Tarrant,2237,9,F,7,4
+Tarrant,2264,9,F,102,47
+Tarrant,2270,5,F,11,11
+Tarrant,2273,9,F,32,14
+Tarrant,2296,3 and 6,F,105,69
+Tarrant,2339,3,F,fewer than 10 votes,
+Tarrant,2342,3,F,112,54
+Tarrant,2345,8,F,fewer than 10 votes,
+Tarrant,2348,6,F,fewer than 10 votes,
+Tarrant,2377,3 and 6,F,150,91
+Tarrant,2423,3,F,114,71
+Tarrant,2431,8,F,fewer than 10 votes,
+Tarrant,2445,9,F,fewer than 10 votes,
+Tarrant,2456,3,F,61,28
+Tarrant,2710,6,F,fewer than 10 votes,
+Tarrant,3175,5,F,21,19
+Tarrant,3197,5,F,37,25
+Tarrant,3199,11,F,15,37
+Tarrant,3240,4 and 10,F,90,79
+Tarrant,3332,4,F,0,0
+Tarrant,3372,10,F,105,90
+Tarrant,3388,5,F,16,27
+Tarrant,3409,5,F,fewer than 10 votes,
+Tarrant,3417,10,F,65,60
+Tarrant,3465,10,F,149,103
+Tarrant,3486,10,F,180,134
+Tarrant,3552,4,F,56,61
+Tarrant,3588,4,F,130,87
+Tarrant,3637,4,F,35,39
+Tarrant,3646,10,F,59,76
+Tarrant,3647,4 and 10,F,163,158
+Tarrant,3648,10,F,155,149
+Tarrant,3695,4,F,79,61
+Tarrant,3696,10,F,159,145
+Tarrant,3698,4,F,126,109
+Tarrant,3701,5,F,12,10
+Tarrant,3709,10,F,37,40
+Tarrant,3729,4,F,11,6
+Tarrant,3842,4 and 10,F,102,82
+Tarrant,3845,5,F,46,43
+Tarrant,4001,9,F,112,31
+Tarrant,4015,3 and 9,F,28,6
+Tarrant,4016,3 and 7,F,114,35
+Tarrant,4017,2,F,26,12
+Tarrant,4044,7,F,44,27
+Tarrant,4045,7,F,93,67
+Tarrant,4048,2,F,fewer than 10 votes,
+Tarrant,4050,2,F,17,10
+Tarrant,4053,7,F,19,18
+Tarrant,4057,9,F,154,30
+Tarrant,4061,8 and 9 and 11,F,7,8
+Tarrant,4067,2,F,16,12
+Tarrant,4068,2,F,15,11
+Tarrant,4069,3,F,56,63
+Tarrant,4073,2,F,9,8
+Tarrant,4076,9,F,113,37
+Tarrant,4081,3,F,18,6
+Tarrant,4086,7,F,168,74
+Tarrant,4087,2,F,5,7
+Tarrant,4092,2,F,20,7
+Tarrant,4093,2,F,30,13
+Tarrant,4094,3,F,64,20
+Tarrant,4095,3 and 9,F,65,36
+Tarrant,4101,11,F,40,17
+Tarrant,4108,9,F,122,55
+Tarrant,4110,2,F,41,7
+Tarrant,4113,7,F,12,10
+Tarrant,4115,3 and 7,F,fewer than 10 votes,
+Tarrant,4116,7,F,128,87
+Tarrant,4117,3,F,136,47
+Tarrant,4118,3,F,51,20
+Tarrant,4120,3 and 6,F,74,67
+Tarrant,4121,2,F,10,3
+Tarrant,4122,2,F,16,15
+Tarrant,4123,2,F,17,13
+Tarrant,4124,9 and 11,F,126,32
+Tarrant,4125,2,F,8,12
+Tarrant,4130,3,F,151,80
+Tarrant,4137,7,F,81,36
+Tarrant,4162,11,F,fewer than 10 votes,
+Tarrant,4163,3,F,84,35
+Tarrant,4178,3,F,124,62
+Tarrant,4182,3,F,173,93
+Tarrant,4192,4 and 10,F,fewer than 10 votes,
+Tarrant,4203,3,F,53,27
+Tarrant,4231,2,F,15,13
+Tarrant,4232,7,F,33,18
+Tarrant,4234,4,F,102,91
+Tarrant,4242,7,F,7,17
+Tarrant,4243,7,F,84,30
+Tarrant,4250,2 and 4,F,55,35
+Tarrant,4252,3,F,50,32
+Tarrant,4253,9,F,19,6
+Tarrant,4261,4,F,65,38
+Tarrant,4272,7,F,16,17
+Tarrant,4276,7,F,84,86
+Tarrant,4285,7,F,12,2
+Tarrant,4298,9,F,120,43
+Tarrant,4343,3,F,110,53
+Tarrant,4344,3 and 7,F,92,39
+Tarrant,4350,7,F,93,33
+Tarrant,4369,7,F,148,152
+Tarrant,4373,7,F,fewer than 10 votes,
+Tarrant,4374,4,F,53,57
+Tarrant,4375,7,F,56,60
+Tarrant,4376,9,F,fewer than 10 votes,
+Tarrant,4397,2,F,13,7
+Tarrant,4408,9,F,fewer than 10 votes,
+Tarrant,4410,4,F,0,0
+Tarrant,4416,9 and 11,F,10,3
+Tarrant,4429,7,F,47,51
+Tarrant,4452,4 and 7,F,68,52
+Tarrant,4454,7,F,19,17
+Tarrant,4472,3,F,27,6
+Tarrant,4480,3,F,21,18
+Tarrant,4485,11,F,fewer than 10 votes,
+Tarrant,4492,9,F,40,13
+Tarrant,4493,9,F,88,34
+Tarrant,4494,2 and 9,F,fewer than 10 votes,
+Tarrant,4496,9,F,17,9
+Tarrant,4497,3,F,21,16
+Tarrant,4498,3,F,36,16
+Tarrant,4499,2,F,15,18
+Tarrant,4503,11,F,12,13
+Tarrant,4508,4,F,102,57
+Tarrant,4528,4,F,83,82
+Tarrant,4532,7,F,18,14
+Tarrant,4534,7,F,86,94
+Tarrant,4540,4,F,76,53
+Tarrant,4551,2,F,66,29
+Tarrant,4565,2,F,fewer than 10 votes,
+Tarrant,4567,10,F,52,71
+Tarrant,4568,2,F,fewer than 10 votes,
+Tarrant,4570,4,F,59,48
+Tarrant,4572,9,F,fewer than 10 votes,
+Tarrant,4591,7 and 10,F,93,73
+Tarrant,4596,11,F,fewer than 10 votes,
+Tarrant,4599,4 and 10,F,48,49
+Tarrant,4622,11,F,fewer than 10 votes,
+Tarrant,4634,9,F,29,17
+Tarrant,4638,10,F,34,36
+Tarrant,4640,9,F,10,6
+Tarrant,4650,2,F,74,78
+Tarrant,4676,3 and 6,F,10,6
+Tarrant,4678,9 and 11,F,fewer than 10 votes,
+Tarrant,4682,11,F,fewer than 10 votes,
+Tarrant,4684,9,F,25,6
+Tarrant,4687,2,F,fewer than 10 votes,
+Tarrant,4689,2,F,fewer than 10 votes,
+Tarrant,4694,7 and 10,F,44,58
+Tarrant,4700,10,F,37,45
+Tarrant,4702,2,F,26,24
+Tarrant,4703,2,F,22,22
+Tarrant,4705,4,F,28,37
+Tarrant,4707,7,F,23,17
+Tarrant,4711,2,F,41,45
+Tarrant,4713,3 and 7,F,96,73
+Tarrant,4730,7 and 10,F,96,88
+Tarrant,4732,7,F,7,11
+Tarrant,4733,4,F,18,16
+Tarrant,4829,7,F,50,25
+Tarrant,4830,7,F,23,25
+Tarrant,4832,7,F,28,24
+Tarrant,4836,2,F,53,28
+Tarrant,4841,10,F,71,98
+Tarrant,4844,7,F,19,13
+Tarrant,4846,2 and 4,F,32,15
+Tarrant,4847,10,F,70,100
+Tarrant,4849,10,F,57,58
+Tarrant,4850,10,F,58,51
+Tarrant,4852,7,F,20,25
+Denton,4215,10,G,71,58
+Denton,4222,10,G,49,42
+Denton,4223,10,G,48,44
+Denton,4233,10,G,39,43
+Tarrant,1005,8,G,18,19
+Tarrant,1006,9,G,18,15
+Tarrant,1008,11,G,10,7
+Tarrant,1010,8,G,6,6
+Tarrant,1011,8 and 11,G,12,11
+Tarrant,1012,5,G,61,63
+Tarrant,1019,11,G,17,15
+Tarrant,1056,8 and 11,G,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,G,13,13
+Tarrant,1060,9,G,141,46
+Tarrant,1062,9,G,fewer than 10 votes,
+Tarrant,1066,8 and 11,G,23,16
+Tarrant,1074,8 and 11,G,4,9
+Tarrant,1075,8 and 11,G,11,10
+Tarrant,1077,9,G,19,11
+Tarrant,1078,8,G,8,11
+Tarrant,1079,8 and 11,G,11,17
+Tarrant,1080,8,G,13,20
+Tarrant,1082,11,G,5,9
+Tarrant,1083,8 and 11,G,7,9
+Tarrant,1088,11,G,8,11
+Tarrant,1089,8,G,24,27
+Tarrant,1090,8,G,13,19
+Tarrant,1096,9,G,110,26
+Tarrant,1097,9 and 11,G,16,19
+Tarrant,1098,5 and 11,G,10,18
+Tarrant,1099,5 and 11,G,3,10
+Tarrant,1104,8,G,56,64
+Tarrant,1106,5 and 11,G,26,30
+Tarrant,1107,8 and 11,G,11,11
+Tarrant,1109,11,G,17,12
+Tarrant,1119,6,G,102,75
+Tarrant,1126,5,G,43,48
+Tarrant,1127,5,G,26,34
+Tarrant,1132,8 and 11,G,13,27
+Tarrant,1146,5 and 11,G,98,67
+Tarrant,1149,11,G,28,41
+Tarrant,1150,8 and 9,G,24,24
+Tarrant,1151,5,G,44,42
+Tarrant,1154,8,G,fewer than 10 votes,
+Tarrant,1170,11,G,83,96
+Tarrant,1186,6,G,87,42
+Tarrant,1188,5,G,7,13
+Tarrant,1195,11,G,18,19
+Tarrant,1201,11,G,8,21
+Tarrant,1207,6 and 9,G,54,55
+Tarrant,1211,5,G,27,47
+Tarrant,1227,5,G,28,34
+Tarrant,1233,9 and 11,G,33,23
+Tarrant,1236,11,G,47,26
+Tarrant,1238,6 and 9,G,78,68
+Tarrant,1251,6 and 8,G,40,38
+Tarrant,1255,6,G,66,84
+Tarrant,1256,9,G,6,7
+Tarrant,1257,6 and 9,G,28,35
+Tarrant,1265,6 and 9,G,91,54
+Tarrant,1277,5,G,73,54
+Tarrant,1278,5,G,45,59
+Tarrant,1279,5,G,51,51
+Tarrant,1288,11,G,fewer than 10 votes,
+Tarrant,1291,8,G,42,44
+Tarrant,1292,6,G,21,19
+Tarrant,1297,5 and 11,G,34,57
+Tarrant,1300,8,G,42,60
+Tarrant,1311,5,G,50,52
+Tarrant,1312,9,G,fewer than 10 votes,
+Tarrant,1329,5,G,6,10
+Tarrant,1346,5,G,16,12
+Tarrant,1347,6,G,86,97
+Tarrant,1378,8,G,50,54
+Tarrant,1404,5,G,34,16
+Tarrant,1407,11,G,fewer than 10 votes,
+Tarrant,1415,5 and 11,G,24,32
+Tarrant,1436,8,G,18,17
+Tarrant,1437,5,G,23,10
+Tarrant,1439,8,G,fewer than 10 votes,
+Tarrant,1440,6 and 8,G,31,36
+Tarrant,1444,,G,fewer than 10 votes,
+Tarrant,1459,6,G,33,32
+Tarrant,1460,5,G,53,39
+Tarrant,1473,11,G,6,6
+Tarrant,1475,9,G,5,5
+Tarrant,1476,11,G,fewer than 10 votes,
+Tarrant,1477,8 and 11,G,9,11
+Tarrant,1479,11,G,5,7
+Tarrant,1481,9,G,fewer than 10 votes,
+Tarrant,1482,11,G,7,4
+Tarrant,1489,5,G,29,37
+Tarrant,1490,5,G,15,5
+Tarrant,1495,8,G,fewer than 10 votes,
+Tarrant,1518,5,G,5,10
+Tarrant,1543,6 and 8,G,11,12
+Tarrant,1550,11,G,fewer than 10 votes,
+Tarrant,1559,8,G,fewer than 10 votes,
+Tarrant,1576,8,G,fewer than 10 votes,
+Tarrant,1577,8,G,10,16
+Tarrant,1578,8,G,6,14
+Tarrant,1587,11,G,fewer than 10 votes,
+Tarrant,1589,5,G,fewer than 10 votes,
+Tarrant,1597,9,G,9,6
+Tarrant,1608,9,G,82,42
+Tarrant,1610,5,G,fewer than 10 votes,
+Tarrant,1617,11,G,fewer than 10 votes,
+Tarrant,1621,8,G,fewer than 10 votes,
+Tarrant,1639,6,G,20,22
+Tarrant,1641,6,G,67,76
+Tarrant,1642,6 and 8,G,31,28
+Tarrant,1652,9,G,fewer than 10 votes,
+Tarrant,1677,9,G,7,3
+Tarrant,1714,5,G,91,95
+Tarrant,1715,6,G,39,29
+Tarrant,1718,6,G,29,32
+Tarrant,1722,5,G,8,5
+Tarrant,1723,6,G,6,7
+Tarrant,1734,6,G,49,61
+Tarrant,1738,5,G,fewer than 10 votes,
+Tarrant,1831,6,G,54,58
+Tarrant,1848,8,G,23,27
+Tarrant,1856,8,G,fewer than 10 votes,
+Tarrant,1857,6,G,54,50
+Tarrant,2004,9,G,92,63
+Tarrant,2014,6,G,9,13
+Tarrant,2022,9,G,42,32
+Tarrant,2024,8,G,12,13
+Tarrant,2070,6,G,85,81
+Tarrant,2071,6,G,29,20
+Tarrant,2085,9,G,11,6
+Tarrant,2105,6 and 9,G,91,66
+Tarrant,2111,3,G,81,32
+Tarrant,2129,3,G,39,41
+Tarrant,2133,9,G,79,65
+Tarrant,2135,3,G,30,30
+Tarrant,2136,3,G,35,33
+Tarrant,2142,9,G,57,33
+Tarrant,2155,9 and 11,G,25,22
+Tarrant,2165,9,G,10,6
+Tarrant,2167,6 and 9,G,56,42
+Tarrant,2179,3,G,26,29
+Tarrant,2184,5,G,9,10
+Tarrant,2230,3,G,100,76
+Tarrant,2237,9,G,5,6
+Tarrant,2264,9,G,82,67
+Tarrant,2270,5,G,12,10
+Tarrant,2273,9,G,27,20
+Tarrant,2296,3 and 6,G,104,67
+Tarrant,2339,3,G,fewer than 10 votes,
+Tarrant,2342,3,G,94,71
+Tarrant,2345,8,G,fewer than 10 votes,
+Tarrant,2348,6,G,fewer than 10 votes,
+Tarrant,2377,3 and 6,G,120,120
+Tarrant,2423,3,G,116,69
+Tarrant,2431,8,G,fewer than 10 votes,
+Tarrant,2445,9,G,fewer than 10 votes,
+Tarrant,2456,3,G,53,36
+Tarrant,2710,6,G,fewer than 10 votes,
+Tarrant,3175,5,G,21,22
+Tarrant,3197,5,G,43,17
+Tarrant,3199,11,G,20,33
+Tarrant,3240,4 and 10,G,87,79
+Tarrant,3332,4,G,fewer than 10 votes,
+Tarrant,3372,10,G,105,88
+Tarrant,3388,5,G,21,22
+Tarrant,3409,5,G,fewer than 10 votes,
+Tarrant,3417,10,G,83,40
+Tarrant,3465,10,G,143,109
+Tarrant,3486,10,G,162,151
+Tarrant,3552,4,G,66,50
+Tarrant,3588,4,G,117,99
+Tarrant,3637,4,G,47,28
+Tarrant,3646,10,G,49,83
+Tarrant,3647,4 and 10,G,188,132
+Tarrant,3648,10,G,172,130
+Tarrant,3695,4,G,84,54
+Tarrant,3696,10,G,176,128
+Tarrant,3698,4,G,141,93
+Tarrant,3701,5,G,14,7
+Tarrant,3709,10,G,47,31
+Tarrant,3729,4,G,9,8
+Tarrant,3842,4 and 10,G,108,77
+Tarrant,3845,5,G,51,36
+Tarrant,4001,9,G,94,49
+Tarrant,4015,3 and 9,G,20,14
+Tarrant,4016,3 and 7,G,104,45
+Tarrant,4017,2,G,19,19
+Tarrant,4044,7,G,33,38
+Tarrant,4045,7,G,89,70
+Tarrant,4048,2,G,fewer than 10 votes,
+Tarrant,4050,2,G,10,17
+Tarrant,4053,7,G,16,21
+Tarrant,4057,9,G,139,44
+Tarrant,4061,8 and 9 and 11,G,7,8
+Tarrant,4067,2,G,10,18
+Tarrant,4068,2,G,6,20
+Tarrant,4069,3,G,43,76
+Tarrant,4073,2,G,6,11
+Tarrant,4076,9,G,105,44
+Tarrant,4081,3,G,20,4
+Tarrant,4086,7,G,165,77
+Tarrant,4087,2,G,4,8
+Tarrant,4092,2,G,16,10
+Tarrant,4093,2,G,20,23
+Tarrant,4094,3,G,53,32
+Tarrant,4095,3 and 9,G,66,34
+Tarrant,4101,11,G,31,26
+Tarrant,4108,9,G,125,50
+Tarrant,4110,2,G,18,30
+Tarrant,4113,7,G,10,12
+Tarrant,4115,3 and 7,G,fewer than 10 votes,
+Tarrant,4116,7,G,130,84
+Tarrant,4117,3,G,128,56
+Tarrant,4118,3,G,36,33
+Tarrant,4120,3 and 6,G,58,83
+Tarrant,4121,2,G,7,7
+Tarrant,4122,2,G,12,18
+Tarrant,4123,2,G,9,20
+Tarrant,4124,9 and 11,G,94,62
+Tarrant,4125,2,G,5,15
+Tarrant,4130,3,G,174,60
+Tarrant,4137,7,G,74,44
+Tarrant,4162,11,G,fewer than 10 votes,
+Tarrant,4163,3,G,77,39
+Tarrant,4178,3,G,121,63
+Tarrant,4182,3,G,182,85
+Tarrant,4192,4 and 10,G,fewer than 10 votes,
+Tarrant,4203,3,G,42,38
+Tarrant,4231,2,G,17,12
+Tarrant,4232,7,G,25,26
+Tarrant,4234,4,G,103,88
+Tarrant,4242,7,G,15,8
+Tarrant,4243,7,G,69,43
+Tarrant,4250,2 and 4,G,61,27
+Tarrant,4252,3,G,47,35
+Tarrant,4253,9,G,18,7
+Tarrant,4261,4,G,56,47
+Tarrant,4272,7,G,13,18
+Tarrant,4276,7,G,78,91
+Tarrant,4285,7,G,10,4
+Tarrant,4298,9,G,101,60
+Tarrant,4343,3,G,107,54
+Tarrant,4344,3 and 7,G,85,45
+Tarrant,4350,7,G,71,53
+Tarrant,4369,7,G,136,165
+Tarrant,4373,7,G,fewer than 10 votes,
+Tarrant,4374,4,G,54,53
+Tarrant,4375,7,G,55,61
+Tarrant,4376,9,G,fewer than 10 votes,
+Tarrant,4397,2,G,11,9
+Tarrant,4408,9,G,fewer than 10 votes,
+Tarrant,4410,4,G,0,0
+Tarrant,4416,9 and 11,G,9,4
+Tarrant,4429,7,G,51,49
+Tarrant,4452,4 and 7,G,66,53
+Tarrant,4454,7,G,18,18
+Tarrant,4472,3,G,33,2
+Tarrant,4480,3,G,22,17
+Tarrant,4485,11,G,fewer than 10 votes,
+Tarrant,4492,9,G,40,13
+Tarrant,4493,9,G,87,35
+Tarrant,4494,2 and 9,G,fewer than 10 votes,
+Tarrant,4496,9,G,15,11
+Tarrant,4497,3,G,12,25
+Tarrant,4498,3,G,30,21
+Tarrant,4499,2,G,13,20
+Tarrant,4503,11,G,10,15
+Tarrant,4508,4,G,77,82
+Tarrant,4528,4,G,76,88
+Tarrant,4532,7,G,23,10
+Tarrant,4534,7,G,89,91
+Tarrant,4540,4,G,42,84
+Tarrant,4551,2,G,49,45
+Tarrant,4565,2,G,fewer than 10 votes,
+Tarrant,4567,10,G,66,52
+Tarrant,4568,2,G,fewer than 10 votes,
+Tarrant,4570,4,G,61,46
+Tarrant,4572,9,G,fewer than 10 votes,
+Tarrant,4591,7 and 10,G,80,83
+Tarrant,4596,11,G,fewer than 10 votes,
+Tarrant,4599,4 and 10,G,50,47
+Tarrant,4622,11,G,fewer than 10 votes,
+Tarrant,4634,9,G,32,14
+Tarrant,4638,10,G,43,27
+Tarrant,4640,9,G,10,5
+Tarrant,4650,2,G,76,75
+Tarrant,4676,3 and 6,G,9,7
+Tarrant,4678,9 and 11,G,fewer than 10 votes,
+Tarrant,4682,11,G,fewer than 10 votes,
+Tarrant,4684,9,G,19,11
+Tarrant,4687,2,G,fewer than 10 votes,
+Tarrant,4689,2,G,fewer than 10 votes,
+Tarrant,4694,7 and 10,G,64,38
+Tarrant,4700,10,G,35,45
+Tarrant,4702,2,G,22,28
+Tarrant,4703,2,G,21,23
+Tarrant,4705,4,G,35,30
+Tarrant,4707,7,G,20,20
+Tarrant,4711,2,G,39,47
+Tarrant,4713,3 and 7,G,89,79
+Tarrant,4730,7 and 10,G,111,73
+Tarrant,4732,7,G,9,10
+Tarrant,4733,4,G,20,14
+Tarrant,4829,7,G,46,29
+Tarrant,4830,7,G,25,24
+Tarrant,4832,7,G,24,29
+Tarrant,4836,2,G,52,34
+Tarrant,4841,10,G,97,66
+Tarrant,4844,7,G,13,19
+Tarrant,4846,2 and 4,G,23,24
+Tarrant,4847,10,G,83,86
+Tarrant,4849,10,G,68,45
+Tarrant,4850,10,G,62,47
+Tarrant,4852,7,G,29,15
+Denton,4215,10,H,71,55
+Denton,4222,10,H,41,47
+Denton,4223,10,H,44,38
+Denton,4233,10,H,31,49
+Tarrant,1005,8,H,10,26
+Tarrant,1006,9,H,11,21
+Tarrant,1008,11,H,5,11
+Tarrant,1010,8,H,5,7
+Tarrant,1011,8 and 11,H,9,13
+Tarrant,1012,5,H,53,69
+Tarrant,1019,11,H,12,20
+Tarrant,1056,8 and 11,H,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,H,5,20
+Tarrant,1060,9,H,68,112
+Tarrant,1062,9,H,fewer than 10 votes,
+Tarrant,1066,8 and 11,H,18,20
+Tarrant,1074,8 and 11,H,6,7
+Tarrant,1075,8 and 11,H,12,7
+Tarrant,1077,9,H,10,18
+Tarrant,1078,8,H,4,15
+Tarrant,1079,8 and 11,H,8,20
+Tarrant,1080,8,H,17,17
+Tarrant,1082,11,H,6,7
+Tarrant,1083,8 and 11,H,9,8
+Tarrant,1088,11,H,6,11
+Tarrant,1089,8,H,15,33
+Tarrant,1090,8,H,16,16
+Tarrant,1096,9,H,47,82
+Tarrant,1097,9 and 11,H,11,20
+Tarrant,1098,5 and 11,H,13,15
+Tarrant,1099,5 and 11,H,7,6
+Tarrant,1104,8,H,43,73
+Tarrant,1106,5 and 11,H,28,26
+Tarrant,1107,8 and 11,H,10,12
+Tarrant,1109,11,H,13,16
+Tarrant,1119,6,H,93,82
+Tarrant,1126,5,H,44,42
+Tarrant,1127,5,H,24,34
+Tarrant,1132,8 and 11,H,17,23
+Tarrant,1146,5 and 11,H,63,96
+Tarrant,1149,11,H,25,43
+Tarrant,1150,8 and 9,H,20,28
+Tarrant,1151,5,H,36,48
+Tarrant,1154,8,H,fewer than 10 votes,
+Tarrant,1170,11,H,74,105
+Tarrant,1186,6,H,75,54
+Tarrant,1188,5,H,7,13
+Tarrant,1195,11,H,18,19
+Tarrant,1201,11,H,9,16
+Tarrant,1207,6 and 9,H,46,60
+Tarrant,1211,5,H,25,47
+Tarrant,1227,5,H,25,35
+Tarrant,1233,9 and 11,H,22,34
+Tarrant,1236,11,H,29,42
+Tarrant,1238,6 and 9,H,85,60
+Tarrant,1251,6 and 8,H,36,41
+Tarrant,1255,6,H,67,79
+Tarrant,1256,9,H,4,8
+Tarrant,1257,6 and 9,H,33,30
+Tarrant,1265,6 and 9,H,72,68
+Tarrant,1277,5,H,80,43
+Tarrant,1278,5,H,43,58
+Tarrant,1279,5,H,45,58
+Tarrant,1288,11,H,fewer than 10 votes,
+Tarrant,1291,8,H,38,49
+Tarrant,1292,6,H,19,21
+Tarrant,1297,5 and 11,H,43,45
+Tarrant,1300,8,H,43,54
+Tarrant,1311,5,H,48,49
+Tarrant,1312,9,H,fewer than 10 votes,
+Tarrant,1329,5,H,7,9
+Tarrant,1346,5,H,13,14
+Tarrant,1347,6,H,81,97
+Tarrant,1378,8,H,52,50
+Tarrant,1404,5,H,28,20
+Tarrant,1407,11,H,fewer than 10 votes,
+Tarrant,1415,5 and 11,H,21,32
+Tarrant,1436,8,H,16,19
+Tarrant,1437,5,H,14,18
+Tarrant,1439,8,H,fewer than 10 votes,
+Tarrant,1440,6 and 8,H,28,38
+Tarrant,1444,,H,fewer than 10 votes,
+Tarrant,1459,6,H,27,39
+Tarrant,1460,5,H,45,46
+Tarrant,1473,11,H,3,9
+Tarrant,1475,9,H,2,8
+Tarrant,1476,11,H,fewer than 10 votes,
+Tarrant,1477,8 and 11,H,8,12
+Tarrant,1479,11,H,4,8
+Tarrant,1481,9,H,fewer than 10 votes,
+Tarrant,1482,11,H,7,4
+Tarrant,1489,5,H,26,38
+Tarrant,1490,5,H,10,8
+Tarrant,1495,8,H,fewer than 10 votes,
+Tarrant,1518,5,H,5,9
+Tarrant,1543,6 and 8,H,12,11
+Tarrant,1550,11,H,fewer than 10 votes,
+Tarrant,1559,8,H,fewer than 10 votes,
+Tarrant,1576,8,H,fewer than 10 votes,
+Tarrant,1577,8,H,10,16
+Tarrant,1578,8,H,10,10
+Tarrant,1587,11,H,fewer than 10 votes,
+Tarrant,1589,5,H,fewer than 10 votes,
+Tarrant,1597,9,H,7,7
+Tarrant,1608,9,H,54,65
+Tarrant,1610,5,H,fewer than 10 votes,
+Tarrant,1617,11,H,fewer than 10 votes,
+Tarrant,1621,8,H,fewer than 10 votes,
+Tarrant,1639,6,H,16,24
+Tarrant,1641,6,H,71,69
+Tarrant,1642,6 and 8,H,24,34
+Tarrant,1652,9,H,fewer than 10 votes,
+Tarrant,1677,9,H,2,8
+Tarrant,1714,5,H,70,109
+Tarrant,1715,6,H,35,29
+Tarrant,1718,6,H,29,28
+Tarrant,1722,5,H,9,4
+Tarrant,1723,6,H,2,11
+Tarrant,1734,6,H,46,58
+Tarrant,1738,5,H,fewer than 10 votes,
+Tarrant,1831,6,H,56,55
+Tarrant,1848,8,H,22,28
+Tarrant,1856,8,H,fewer than 10 votes,
+Tarrant,1857,6,H,38,66
+Tarrant,2004,9,H,59,92
+Tarrant,2014,6,H,5,16
+Tarrant,2022,9,H,34,38
+Tarrant,2024,8,H,11,12
+Tarrant,2070,6,H,90,69
+Tarrant,2071,6,H,20,22
+Tarrant,2085,9,H,10,8
+Tarrant,2105,6 and 9,H,94,64
+Tarrant,2111,3,H,67,46
+Tarrant,2129,3,H,31,46
+Tarrant,2133,9,H,46,93
+Tarrant,2135,3,H,30,26
+Tarrant,2136,3,H,32,33
+Tarrant,2142,9,H,36,53
+Tarrant,2155,9 and 11,H,22,25
+Tarrant,2165,9,H,6,9
+Tarrant,2167,6 and 9,H,34,63
+Tarrant,2179,3,H,24,28
+Tarrant,2184,5,H,10,8
+Tarrant,2230,3,H,81,92
+Tarrant,2237,9,H,1,10
+Tarrant,2264,9,H,68,76
+Tarrant,2270,5,H,11,10
+Tarrant,2273,9,H,20,25
+Tarrant,2296,3 and 6,H,111,54
+Tarrant,2339,3,H,fewer than 10 votes,
+Tarrant,2342,3,H,77,78
+Tarrant,2345,8,H,fewer than 10 votes,
+Tarrant,2348,6,H,fewer than 10 votes,
+Tarrant,2377,3 and 6,H,120,106
+Tarrant,2423,3,H,113,65
+Tarrant,2431,8,H,fewer than 10 votes,
+Tarrant,2445,9,H,fewer than 10 votes,
+Tarrant,2456,3,H,47,40
+Tarrant,2710,6,H,fewer than 10 votes,
+Tarrant,3175,5,H,24,19
+Tarrant,3197,5,H,20,38
+Tarrant,3199,11,H,30,21
+Tarrant,3240,4 and 10,H,80,80
+Tarrant,3332,4,H,0,0
+Tarrant,3372,10,H,89,93
+Tarrant,3388,5,H,20,21
+Tarrant,3409,5,H,fewer than 10 votes,
+Tarrant,3417,10,H,62,58
+Tarrant,3465,10,H,124,122
+Tarrant,3486,10,H,160,143
+Tarrant,3552,4,H,68,48
+Tarrant,3588,4,H,97,113
+Tarrant,3637,4,H,31,42
+Tarrant,3646,10,H,63,62
+Tarrant,3647,4 and 10,H,149,156
+Tarrant,3648,10,H,167,123
+Tarrant,3695,4,H,80,53
+Tarrant,3696,10,H,154,136
+Tarrant,3698,4,H,116,106
+Tarrant,3701,5,H,9,12
+Tarrant,3709,10,H,48,29
+Tarrant,3729,4,H,9,7
+Tarrant,3842,4 and 10,H,97,81
+Tarrant,3845,5,H,42,45
+Tarrant,4001,9,H,72,67
+Tarrant,4015,3 and 9,H,15,19
+Tarrant,4016,3 and 7,H,62,86
+Tarrant,4017,2,H,7,30
+Tarrant,4044,7,H,28,42
+Tarrant,4045,7,H,75,81
+Tarrant,4048,2,H,fewer than 10 votes,
+Tarrant,4050,2,H,9,18
+Tarrant,4053,7,H,12,25
+Tarrant,4057,9,H,100,74
+Tarrant,4061,8 and 9 and 11,H,7,8
+Tarrant,4067,2,H,11,16
+Tarrant,4068,2,H,9,15
+Tarrant,4069,3,H,61,52
+Tarrant,4073,2,H,8,9
+Tarrant,4076,9,H,67,74
+Tarrant,4081,3,H,17,6
+Tarrant,4086,7,H,137,95
+Tarrant,4087,2,H,5,7
+Tarrant,4092,2,H,9,18
+Tarrant,4093,2,H,16,26
+Tarrant,4094,3,H,28,56
+Tarrant,4095,3 and 9,H,57,42
+Tarrant,4101,11,H,28,28
+Tarrant,4108,9,H,80,90
+Tarrant,4110,2,H,21,25
+Tarrant,4113,7,H,11,11
+Tarrant,4115,3 and 7,H,fewer than 10 votes,
+Tarrant,4116,7,H,106,101
+Tarrant,4117,3,H,91,85
+Tarrant,4118,3,H,25,39
+Tarrant,4120,3 and 6,H,37,101
+Tarrant,4121,2,H,7,6
+Tarrant,4122,2,H,7,23
+Tarrant,4123,2,H,9,20
+Tarrant,4124,9 and 11,H,51,98
+Tarrant,4125,2,H,9,11
+Tarrant,4130,3,H,151,71
+Tarrant,4137,7,H,59,53
+Tarrant,4162,11,H,fewer than 10 votes,
+Tarrant,4163,3,H,56,55
+Tarrant,4178,3,H,95,82
+Tarrant,4182,3,H,145,115
+Tarrant,4192,4 and 10,H,fewer than 10 votes,
+Tarrant,4203,3,H,44,31
+Tarrant,4231,2,H,14,12
+Tarrant,4232,7,H,27,24
+Tarrant,4234,4,H,91,96
+Tarrant,4242,7,H,12,12
+Tarrant,4243,7,H,49,58
+Tarrant,4250,2 and 4,H,50,36
+Tarrant,4252,3,H,33,48
+Tarrant,4253,9,H,8,16
+Tarrant,4261,4,H,31,70
+Tarrant,4272,7,H,19,11
+Tarrant,4276,7,H,61,98
+Tarrant,4285,7,H,9,5
+Tarrant,4298,9,H,79,76
+Tarrant,4343,3,H,100,56
+Tarrant,4344,3 and 7,H,76,49
+Tarrant,4350,7,H,61,60
+Tarrant,4369,7,H,130,147
+Tarrant,4373,7,H,fewer than 10 votes,
+Tarrant,4374,4,H,49,57
+Tarrant,4375,7,H,60,53
+Tarrant,4376,9,H,fewer than 10 votes,
+Tarrant,4397,2,H,12,8
+Tarrant,4408,9,H,fewer than 10 votes,
+Tarrant,4410,4,H,0,0
+Tarrant,4416,9 and 11,H,9,4
+Tarrant,4429,7,H,43,56
+Tarrant,4452,4 and 7,H,63,53
+Tarrant,4454,7,H,15,18
+Tarrant,4472,3,H,29,5
+Tarrant,4480,3,H,22,17
+Tarrant,4485,11,H,fewer than 10 votes,
+Tarrant,4492,9,H,22,30
+Tarrant,4493,9,H,68,51
+Tarrant,4494,2 and 9,H,fewer than 10 votes,
+Tarrant,4496,9,H,17,9
+Tarrant,4497,3,H,16,22
+Tarrant,4498,3,H,34,16
+Tarrant,4499,2,H,19,14
+Tarrant,4503,11,H,12,11
+Tarrant,4508,4,H,64,94
+Tarrant,4528,4,H,74,88
+Tarrant,4532,7,H,21,12
+Tarrant,4534,7,H,77,95
+Tarrant,4540,4,H,50,75
+Tarrant,4551,2,H,41,49
+Tarrant,4565,2,H,fewer than 10 votes,
+Tarrant,4567,10,H,68,50
+Tarrant,4568,2,H,fewer than 10 votes,
+Tarrant,4570,4,H,47,60
+Tarrant,4572,9,H,fewer than 10 votes,
+Tarrant,4591,7 and 10,H,72,86
+Tarrant,4596,11,H,fewer than 10 votes,
+Tarrant,4599,4 and 10,H,46,50
+Tarrant,4622,11,H,fewer than 10 votes,
+Tarrant,4634,9,H,26,19
+Tarrant,4638,10,H,39,28
+Tarrant,4640,9,H,3,11
+Tarrant,4650,2,H,70,74
+Tarrant,4676,3 and 6,H,4,12
+Tarrant,4678,9 and 11,H,fewer than 10 votes,
+Tarrant,4682,11,H,fewer than 10 votes,
+Tarrant,4684,9,H,11,19
+Tarrant,4687,2,H,fewer than 10 votes,
+Tarrant,4689,2,H,fewer than 10 votes,
+Tarrant,4694,7 and 10,H,49,53
+Tarrant,4700,10,H,40,40
+Tarrant,4702,2,H,23,26
+Tarrant,4703,2,H,15,29
+Tarrant,4705,4,H,28,35
+Tarrant,4707,7,H,19,21
+Tarrant,4711,2,H,45,37
+Tarrant,4713,3 and 7,H,75,86
+Tarrant,4730,7 and 10,H,91,81
+Tarrant,4732,7,H,12,7
+Tarrant,4733,4,H,19,15
+Tarrant,4829,7,H,32,40
+Tarrant,4830,7,H,29,18
+Tarrant,4832,7,H,15,36
+Tarrant,4836,2,H,46,36
+Tarrant,4841,10,H,87,72
+Tarrant,4844,7,H,17,15
+Tarrant,4846,2 and 4,H,24,20
+Tarrant,4847,10,H,96,69
+Tarrant,4849,10,H,62,46
+Tarrant,4850,10,H,52,49
+Tarrant,4852,7,H,23,20
+Denton,4215,10,I,87,38
+Denton,4222,10,I,58,31
+Denton,4223,10,I,60,25
+Denton,4233,10,I,38,43
+Tarrant,1005,8,I,13,22
+Tarrant,1006,9,I,14,18
+Tarrant,1008,11,I,4,12
+Tarrant,1010,8,I,7,5
+Tarrant,1011,8 and 11,I,11,11
+Tarrant,1012,5,I,63,59
+Tarrant,1019,11,I,16,16
+Tarrant,1056,8 and 11,I,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,I,9,17
+Tarrant,1060,9,I,69,111
+Tarrant,1062,9,I,fewer than 10 votes,
+Tarrant,1066,8 and 11,I,22,16
+Tarrant,1074,8 and 11,I,7,6
+Tarrant,1075,8 and 11,I,10,9
+Tarrant,1077,9,I,13,15
+Tarrant,1078,8,I,9,10
+Tarrant,1079,8 and 11,I,13,15
+Tarrant,1080,8,I,16,17
+Tarrant,1082,11,I,7,6
+Tarrant,1083,8 and 11,I,10,7
+Tarrant,1088,11,I,10,7
+Tarrant,1089,8,I,23,26
+Tarrant,1090,8,I,15,17
+Tarrant,1096,9,I,56,74
+Tarrant,1097,9 and 11,I,11,21
+Tarrant,1098,5 and 11,I,15,13
+Tarrant,1099,5 and 11,I,9,4
+Tarrant,1104,8,I,60,54
+Tarrant,1106,5 and 11,I,31,24
+Tarrant,1107,8 and 11,I,10,11
+Tarrant,1109,11,I,13,15
+Tarrant,1119,6,I,102,70
+Tarrant,1126,5,I,60,29
+Tarrant,1127,5,I,35,25
+Tarrant,1132,8 and 11,I,26,15
+Tarrant,1146,5 and 11,I,80,81
+Tarrant,1149,11,I,38,31
+Tarrant,1150,8 and 9,I,22,26
+Tarrant,1151,5,I,36,49
+Tarrant,1154,8,I,fewer than 10 votes,
+Tarrant,1170,11,I,85,94
+Tarrant,1186,6,I,92,37
+Tarrant,1188,5,I,9,11
+Tarrant,1195,11,I,16,20
+Tarrant,1201,11,I,13,12
+Tarrant,1207,6 and 9,I,57,50
+Tarrant,1211,5,I,45,26
+Tarrant,1227,5,I,38,22
+Tarrant,1233,9 and 11,I,22,34
+Tarrant,1236,11,I,38,32
+Tarrant,1238,6 and 9,I,104,43
+Tarrant,1251,6 and 8,I,45,33
+Tarrant,1255,6,I,87,59
+Tarrant,1256,9,I,5,7
+Tarrant,1257,6 and 9,I,33,30
+Tarrant,1265,6 and 9,I,95,45
+Tarrant,1277,5,I,80,41
+Tarrant,1278,5,I,59,41
+Tarrant,1279,5,I,55,47
+Tarrant,1288,11,I,fewer than 10 votes,
+Tarrant,1291,8,I,40,46
+Tarrant,1292,6,I,25,15
+Tarrant,1297,5 and 11,I,55,33
+Tarrant,1300,8,I,58,43
+Tarrant,1311,5,I,57,41
+Tarrant,1312,9,I,fewer than 10 votes,
+Tarrant,1329,5,I,8,8
+Tarrant,1346,5,I,16,12
+Tarrant,1347,6,I,111,70
+Tarrant,1378,8,I,56,45
+Tarrant,1404,5,I,29,20
+Tarrant,1407,11,I,fewer than 10 votes,
+Tarrant,1415,5 and 11,I,30,25
+Tarrant,1436,8,I,20,15
+Tarrant,1437,5,I,21,12
+Tarrant,1439,8,I,fewer than 10 votes,
+Tarrant,1440,6 and 8,I,32,32
+Tarrant,1444,,I,fewer than 10 votes,
+Tarrant,1459,6,I,32,33
+Tarrant,1460,5,I,52,40
+Tarrant,1473,11,I,6,6
+Tarrant,1475,9,I,2,8
+Tarrant,1476,11,I,fewer than 10 votes,
+Tarrant,1477,8 and 11,I,9,11
+Tarrant,1479,11,I,6,6
+Tarrant,1481,9,I,fewer than 10 votes,
+Tarrant,1482,11,I,7,4
+Tarrant,1489,5,I,37,26
+Tarrant,1490,5,I,14,6
+Tarrant,1495,8,I,fewer than 10 votes,
+Tarrant,1518,5,I,7,7
+Tarrant,1543,6 and 8,I,19,3
+Tarrant,1550,11,I,fewer than 10 votes,
+Tarrant,1559,8,I,fewer than 10 votes,
+Tarrant,1576,8,I,fewer than 10 votes,
+Tarrant,1577,8,I,16,10
+Tarrant,1578,8,I,11,9
+Tarrant,1587,11,I,fewer than 10 votes,
+Tarrant,1589,5,I,fewer than 10 votes,
+Tarrant,1597,9,I,6,8
+Tarrant,1608,9,I,67,54
+Tarrant,1610,5,I,fewer than 10 votes,
+Tarrant,1617,11,I,fewer than 10 votes,
+Tarrant,1621,8,I,fewer than 10 votes,
+Tarrant,1639,6,I,22,19
+Tarrant,1641,6,I,79,63
+Tarrant,1642,6 and 8,I,33,26
+Tarrant,1652,9,I,fewer than 10 votes,
+Tarrant,1677,9,I,2,8
+Tarrant,1714,5,I,88,92
+Tarrant,1715,6,I,36,29
+Tarrant,1718,6,I,39,19
+Tarrant,1722,5,I,10,3
+Tarrant,1723,6,I,5,8
+Tarrant,1734,6,I,60,43
+Tarrant,1738,5,I,fewer than 10 votes,
+Tarrant,1831,6,I,65,47
+Tarrant,1848,8,I,27,23
+Tarrant,1856,8,I,fewer than 10 votes,
+Tarrant,1857,6,I,49,55
+Tarrant,2004,9,I,77,72
+Tarrant,2014,6,I,9,12
+Tarrant,2022,9,I,37,35
+Tarrant,2024,8,I,18,7
+Tarrant,2070,6,I,107,50
+Tarrant,2071,6,I,29,17
+Tarrant,2085,9,I,14,4
+Tarrant,2105,6 and 9,I,97,58
+Tarrant,2111,3,I,71,43
+Tarrant,2129,3,I,40,38
+Tarrant,2133,9,I,57,82
+Tarrant,2135,3,I,33,26
+Tarrant,2136,3,I,41,27
+Tarrant,2142,9,I,43,45
+Tarrant,2155,9 and 11,I,26,20
+Tarrant,2165,9,I,7,8
+Tarrant,2167,6 and 9,I,44,52
+Tarrant,2179,3,I,27,24
+Tarrant,2184,5,I,14,5
+Tarrant,2230,3,I,89,82
+Tarrant,2237,9,I,3,8
+Tarrant,2264,9,I,84,59
+Tarrant,2270,5,I,11,9
+Tarrant,2273,9,I,26,18
+Tarrant,2296,3 and 6,I,121,43
+Tarrant,2339,3,I,fewer than 10 votes,
+Tarrant,2342,3,I,95,64
+Tarrant,2345,8,I,fewer than 10 votes,
+Tarrant,2348,6,I,fewer than 10 votes,
+Tarrant,2377,3 and 6,I,140,91
+Tarrant,2423,3,I,140,39
+Tarrant,2431,8,I,fewer than 10 votes,
+Tarrant,2445,9,I,fewer than 10 votes,
+Tarrant,2456,3,I,50,36
+Tarrant,2710,6,I,fewer than 10 votes,
+Tarrant,3175,5,I,28,15
+Tarrant,3197,5,I,29,30
+Tarrant,3199,11,I,33,20
+Tarrant,3240,4 and 10,I,101,60
+Tarrant,3332,4,I,0,0
+Tarrant,3372,10,I,122,64
+Tarrant,3388,5,I,25,14
+Tarrant,3409,5,I,fewer than 10 votes,
+Tarrant,3417,10,I,74,46
+Tarrant,3465,10,I,156,89
+Tarrant,3486,10,I,192,116
+Tarrant,3552,4,I,78,38
+Tarrant,3588,4,I,124,87
+Tarrant,3637,4,I,39,36
+Tarrant,3646,10,I,82,44
+Tarrant,3647,4 and 10,I,190,116
+Tarrant,3648,10,I,193,101
+Tarrant,3695,4,I,99,38
+Tarrant,3696,10,I,193,100
+Tarrant,3698,4,I,139,84
+Tarrant,3701,5,I,10,11
+Tarrant,3709,10,I,48,28
+Tarrant,3729,4,I,10,6
+Tarrant,3842,4 and 10,I,119,60
+Tarrant,3845,5,I,52,35
+Tarrant,4001,9,I,87,53
+Tarrant,4015,3 and 9,I,17,17
+Tarrant,4016,3 and 7,I,69,79
+Tarrant,4017,2,I,9,27
+Tarrant,4044,7,I,46,24
+Tarrant,4045,7,I,96,63
+Tarrant,4048,2,I,fewer than 10 votes,
+Tarrant,4050,2,I,13,13
+Tarrant,4053,7,I,14,23
+Tarrant,4057,9,I,111,62
+Tarrant,4061,8 and 9 and 11,I,7,8
+Tarrant,4067,2,I,9,18
+Tarrant,4068,2,I,15,9
+Tarrant,4069,3,I,74,42
+Tarrant,4073,2,I,11,6
+Tarrant,4076,9,I,82,63
+Tarrant,4081,3,I,18,4
+Tarrant,4086,7,I,161,73
+Tarrant,4087,2,I,5,7
+Tarrant,4092,2,I,11,16
+Tarrant,4093,2,I,18,25
+Tarrant,4094,3,I,29,55
+Tarrant,4095,3 and 9,I,60,41
+Tarrant,4101,11,I,34,22
+Tarrant,4108,9,I,90,81
+Tarrant,4110,2,I,23,23
+Tarrant,4113,7,I,14,8
+Tarrant,4115,3 and 7,I,fewer than 10 votes,
+Tarrant,4116,7,I,119,90
+Tarrant,4117,3,I,103,73
+Tarrant,4118,3,I,35,32
+Tarrant,4120,3 and 6,I,47,93
+Tarrant,4121,2,I,7,6
+Tarrant,4122,2,I,15,15
+Tarrant,4123,2,I,12,17
+Tarrant,4124,9 and 11,I,59,93
+Tarrant,4125,2,I,11,8
+Tarrant,4130,3,I,164,62
+Tarrant,4137,7,I,73,42
+Tarrant,4162,11,I,fewer than 10 votes,
+Tarrant,4163,3,I,65,44
+Tarrant,4178,3,I,107,72
+Tarrant,4182,3,I,163,97
+Tarrant,4192,4 and 10,I,fewer than 10 votes,
+Tarrant,4203,3,I,49,27
+Tarrant,4231,2,I,11,14
+Tarrant,4232,7,I,30,21
+Tarrant,4234,4,I,111,76
+Tarrant,4242,7,I,16,8
+Tarrant,4243,7,I,61,48
+Tarrant,4250,2 and 4,I,56,32
+Tarrant,4252,3,I,46,35
+Tarrant,4253,9,I,10,14
+Tarrant,4261,4,I,44,57
+Tarrant,4272,7,I,21,9
+Tarrant,4276,7,I,85,79
+Tarrant,4285,7,I,10,4
+Tarrant,4298,9,I,95,60
+Tarrant,4343,3,I,107,49
+Tarrant,4344,3 and 7,I,91,34
+Tarrant,4350,7,I,69,52
+Tarrant,4369,7,I,168,110
+Tarrant,4373,7,I,fewer than 10 votes,
+Tarrant,4374,4,I,61,46
+Tarrant,4375,7,I,75,40
+Tarrant,4376,9,I,fewer than 10 votes,
+Tarrant,4397,2,I,14,6
+Tarrant,4408,9,I,fewer than 10 votes,
+Tarrant,4410,4,I,0,0
+Tarrant,4416,9 and 11,I,10,3
+Tarrant,4429,7,I,53,46
+Tarrant,4452,4 and 7,I,79,40
+Tarrant,4454,7,I,20,13
+Tarrant,4472,3,I,28,5
+Tarrant,4480,3,I,26,13
+Tarrant,4485,11,I,fewer than 10 votes,
+Tarrant,4492,9,I,23,30
+Tarrant,4493,9,I,76,44
+Tarrant,4494,2 and 9,I,fewer than 10 votes,
+Tarrant,4496,9,I,16,10
+Tarrant,4497,3,I,20,17
+Tarrant,4498,3,I,35,15
+Tarrant,4499,2,I,20,12
+Tarrant,4503,11,I,13,11
+Tarrant,4508,4,I,96,61
+Tarrant,4528,4,I,81,81
+Tarrant,4532,7,I,23,10
+Tarrant,4534,7,I,102,72
+Tarrant,4540,4,I,71,53
+Tarrant,4551,2,I,53,38
+Tarrant,4565,2,I,fewer than 10 votes,
+Tarrant,4567,10,I,79,38
+Tarrant,4568,2,I,fewer than 10 votes,
+Tarrant,4570,4,I,53,52
+Tarrant,4572,9,I,fewer than 10 votes,
+Tarrant,4591,7 and 10,I,89,70
+Tarrant,4596,11,I,fewer than 10 votes,
+Tarrant,4599,4 and 10,I,59,38
+Tarrant,4622,11,I,fewer than 10 votes,
+Tarrant,4634,9,I,31,15
+Tarrant,4638,10,I,53,15
+Tarrant,4640,9,I,6,10
+Tarrant,4650,2,I,88,60
+Tarrant,4676,3 and 6,I,6,10
+Tarrant,4678,9 and 11,I,fewer than 10 votes,
+Tarrant,4682,11,I,fewer than 10 votes,
+Tarrant,4684,9,I,11,19
+Tarrant,4687,2,I,fewer than 10 votes,
+Tarrant,4689,2,I,fewer than 10 votes,
+Tarrant,4694,7 and 10,I,63,38
+Tarrant,4700,10,I,45,32
+Tarrant,4702,2,I,31,19
+Tarrant,4703,2,I,25,19
+Tarrant,4705,4,I,37,26
+Tarrant,4707,7,I,21,19
+Tarrant,4711,2,I,48,35
+Tarrant,4713,3 and 7,I,94,71
+Tarrant,4730,7 and 10,I,116,58
+Tarrant,4732,7,I,12,7
+Tarrant,4733,4,I,18,16
+Tarrant,4829,7,I,36,36
+Tarrant,4830,7,I,30,16
+Tarrant,4832,7,I,24,27
+Tarrant,4836,2,I,55,28
+Tarrant,4841,10,I,111,49
+Tarrant,4844,7,I,20,12
+Tarrant,4846,2 and 4,I,26,19
+Tarrant,4847,10,I,113,53
+Tarrant,4849,10,I,74,36
+Tarrant,4850,10,I,70,31
+Tarrant,4852,7,I,36,8
+Denton,4215,10,J,93,36
+Denton,4222,10,J,51,39
+Denton,4223,10,J,50,35
+Denton,4233,10,J,41,39
+Tarrant,1005,8,J,18,18
+Tarrant,1006,9,J,8,24
+Tarrant,1008,11,J,4,11
+Tarrant,1010,8,J,5,7
+Tarrant,1011,8 and 11,J,13,10
+Tarrant,1012,5,J,63,60
+Tarrant,1019,11,J,15,17
+Tarrant,1056,8 and 11,J,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,J,6,20
+Tarrant,1060,9,J,68,116
+Tarrant,1062,9,J,fewer than 10 votes,
+Tarrant,1066,8 and 11,J,20,19
+Tarrant,1074,8 and 11,J,7,6
+Tarrant,1075,8 and 11,J,10,8
+Tarrant,1077,9,J,13,16
+Tarrant,1078,8,J,9,10
+Tarrant,1079,8 and 11,J,13,16
+Tarrant,1080,8,J,24,10
+Tarrant,1082,11,J,5,7
+Tarrant,1083,8 and 11,J,9,8
+Tarrant,1088,11,J,9,8
+Tarrant,1089,8,J,23,26
+Tarrant,1090,8,J,19,13
+Tarrant,1096,9,J,46,87
+Tarrant,1097,9 and 11,J,13,18
+Tarrant,1098,5 and 11,J,17,11
+Tarrant,1099,5 and 11,J,7,6
+Tarrant,1104,8,J,67,48
+Tarrant,1106,5 and 11,J,38,17
+Tarrant,1107,8 and 11,J,12,9
+Tarrant,1109,11,J,14,15
+Tarrant,1119,6,J,105,69
+Tarrant,1126,5,J,48,39
+Tarrant,1127,5,J,37,22
+Tarrant,1132,8 and 11,J,22,18
+Tarrant,1146,5 and 11,J,78,83
+Tarrant,1149,11,J,45,24
+Tarrant,1150,8 and 9,J,25,23
+Tarrant,1151,5,J,36,48
+Tarrant,1154,8,J,fewer than 10 votes,
+Tarrant,1170,11,J,76,103
+Tarrant,1186,6,J,90,40
+Tarrant,1188,5,J,10,10
+Tarrant,1195,11,J,23,15
+Tarrant,1201,11,J,16,11
+Tarrant,1207,6 and 9,J,45,62
+Tarrant,1211,5,J,45,26
+Tarrant,1227,5,J,37,26
+Tarrant,1233,9 and 11,J,25,31
+Tarrant,1236,11,J,31,39
+Tarrant,1238,6 and 9,J,90,56
+Tarrant,1251,6 and 8,J,41,37
+Tarrant,1255,6,J,82,65
+Tarrant,1256,9,J,7,6
+Tarrant,1257,6 and 9,J,37,26
+Tarrant,1265,6 and 9,J,87,54
+Tarrant,1277,5,J,76,45
+Tarrant,1278,5,J,54,46
+Tarrant,1279,5,J,49,55
+Tarrant,1288,11,J,fewer than 10 votes,
+Tarrant,1291,8,J,40,47
+Tarrant,1292,6,J,22,18
+Tarrant,1297,5 and 11,J,56,32
+Tarrant,1300,8,J,56,45
+Tarrant,1311,5,J,57,42
+Tarrant,1312,9,J,fewer than 10 votes,
+Tarrant,1329,5,J,6,10
+Tarrant,1346,5,J,21,8
+Tarrant,1347,6,J,95,84
+Tarrant,1378,8,J,53,50
+Tarrant,1404,5,J,27,21
+Tarrant,1407,11,J,fewer than 10 votes,
+Tarrant,1415,5 and 11,J,26,29
+Tarrant,1436,8,J,21,14
+Tarrant,1437,5,J,20,11
+Tarrant,1439,8,J,fewer than 10 votes,
+Tarrant,1440,6 and 8,J,36,30
+Tarrant,1444,,J,fewer than 10 votes,
+Tarrant,1459,6,J,41,25
+Tarrant,1460,5,J,54,38
+Tarrant,1473,11,J,5,7
+Tarrant,1475,9,J,0,10
+Tarrant,1476,11,J,fewer than 10 votes,
+Tarrant,1477,8 and 11,J,12,8
+Tarrant,1479,11,J,6,6
+Tarrant,1481,9,J,fewer than 10 votes,
+Tarrant,1482,11,J,10,1
+Tarrant,1489,5,J,36,28
+Tarrant,1490,5,J,15,5
+Tarrant,1495,8,J,fewer than 10 votes,
+Tarrant,1518,5,J,8,7
+Tarrant,1543,6 and 8,J,15,8
+Tarrant,1550,11,J,fewer than 10 votes,
+Tarrant,1559,8,J,fewer than 10 votes,
+Tarrant,1576,8,J,fewer than 10 votes,
+Tarrant,1577,8,J,14,12
+Tarrant,1578,8,J,12,8
+Tarrant,1587,11,J,fewer than 10 votes,
+Tarrant,1589,5,J,fewer than 10 votes,
+Tarrant,1597,9,J,8,6
+Tarrant,1608,9,J,59,63
+Tarrant,1610,5,J,fewer than 10 votes,
+Tarrant,1617,11,J,fewer than 10 votes,
+Tarrant,1621,8,J,fewer than 10 votes,
+Tarrant,1639,6,J,20,19
+Tarrant,1641,6,J,70,71
+Tarrant,1642,6 and 8,J,28,30
+Tarrant,1652,9,J,fewer than 10 votes,
+Tarrant,1677,9,J,2,8
+Tarrant,1714,5,J,94,88
+Tarrant,1715,6,J,37,30
+Tarrant,1718,6,J,35,24
+Tarrant,1722,5,J,9,4
+Tarrant,1723,6,J,3,10
+Tarrant,1734,6,J,56,49
+Tarrant,1738,5,J,fewer than 10 votes,
+Tarrant,1831,6,J,61,51
+Tarrant,1848,8,J,28,21
+Tarrant,1856,8,J,fewer than 10 votes,
+Tarrant,1857,6,J,52,53
+Tarrant,2004,9,J,83,71
+Tarrant,2014,6,J,8,13
+Tarrant,2022,9,J,35,38
+Tarrant,2024,8,J,20,5
+Tarrant,2070,6,J,107,56
+Tarrant,2071,6,J,32,18
+Tarrant,2085,9,J,8,8
+Tarrant,2105,6 and 9,J,79,73
+Tarrant,2111,3,J,70,44
+Tarrant,2129,3,J,30,46
+Tarrant,2133,9,J,58,82
+Tarrant,2135,3,J,32,28
+Tarrant,2136,3,J,36,30
+Tarrant,2142,9,J,38,50
+Tarrant,2155,9 and 11,J,27,20
+Tarrant,2165,9,J,5,10
+Tarrant,2167,6 and 9,J,34,64
+Tarrant,2179,3,J,28,24
+Tarrant,2184,5,J,14,5
+Tarrant,2230,3,J,91,83
+Tarrant,2237,9,J,1,10
+Tarrant,2264,9,J,76,70
+Tarrant,2270,5,J,11,10
+Tarrant,2273,9,J,26,20
+Tarrant,2296,3 and 6,J,112,59
+Tarrant,2339,3,J,fewer than 10 votes,
+Tarrant,2342,3,J,88,74
+Tarrant,2345,8,J,fewer than 10 votes,
+Tarrant,2348,6,J,fewer than 10 votes,
+Tarrant,2377,3 and 6,J,142,91
+Tarrant,2423,3,J,125,56
+Tarrant,2431,8,J,fewer than 10 votes,
+Tarrant,2445,9,J,fewer than 10 votes,
+Tarrant,2456,3,J,57,32
+Tarrant,2710,6,J,fewer than 10 votes,
+Tarrant,3175,5,J,28,14
+Tarrant,3197,5,J,27,32
+Tarrant,3199,11,J,38,15
+Tarrant,3240,4 and 10,J,106,59
+Tarrant,3332,4,J,0,0
+Tarrant,3372,10,J,114,74
+Tarrant,3388,5,J,29,11
+Tarrant,3409,5,J,fewer than 10 votes,
+Tarrant,3417,10,J,71,46
+Tarrant,3465,10,J,146,101
+Tarrant,3486,10,J,187,122
+Tarrant,3552,4,J,86,32
+Tarrant,3588,4,J,116,97
+Tarrant,3637,4,J,45,29
+Tarrant,3646,10,J,73,57
+Tarrant,3647,4 and 10,J,175,137
+Tarrant,3648,10,J,180,115
+Tarrant,3695,4,J,88,50
+Tarrant,3696,10,J,195,102
+Tarrant,3698,4,J,129,100
+Tarrant,3701,5,J,7,13
+Tarrant,3709,10,J,47,29
+Tarrant,3729,4,J,10,6
+Tarrant,3842,4 and 10,J,107,71
+Tarrant,3845,5,J,52,36
+Tarrant,4001,9,J,85,56
+Tarrant,4015,3 and 9,J,16,17
+Tarrant,4016,3 and 7,J,62,85
+Tarrant,4017,2,J,16,21
+Tarrant,4044,7,J,43,27
+Tarrant,4045,7,J,95,60
+Tarrant,4048,2,J,fewer than 10 votes,
+Tarrant,4050,2,J,16,9
+Tarrant,4053,7,J,15,21
+Tarrant,4057,9,J,98,76
+Tarrant,4061,8 and 9 and 11,J,8,6
+Tarrant,4067,2,J,13,14
+Tarrant,4068,2,J,14,11
+Tarrant,4069,3,J,66,52
+Tarrant,4073,2,J,12,5
+Tarrant,4076,9,J,74,73
+Tarrant,4081,3,J,16,5
+Tarrant,4086,7,J,148,81
+Tarrant,4087,2,J,5,7
+Tarrant,4092,2,J,8,17
+Tarrant,4093,2,J,23,19
+Tarrant,4094,3,J,33,52
+Tarrant,4095,3 and 9,J,49,49
+Tarrant,4101,11,J,33,24
+Tarrant,4108,9,J,84,89
+Tarrant,4110,2,J,27,20
+Tarrant,4113,7,J,12,10
+Tarrant,4115,3 and 7,J,fewer than 10 votes,
+Tarrant,4116,7,J,104,107
+Tarrant,4117,3,J,102,77
+Tarrant,4118,3,J,32,35
+Tarrant,4120,3 and 6,J,49,89
+Tarrant,4121,2,J,6,7
+Tarrant,4122,2,J,16,14
+Tarrant,4123,2,J,13,16
+Tarrant,4124,9 and 11,J,61,96
+Tarrant,4125,2,J,12,7
+Tarrant,4130,3,J,149,76
+Tarrant,4137,7,J,63,50
+Tarrant,4162,11,J,fewer than 10 votes,
+Tarrant,4163,3,J,64,47
+Tarrant,4178,3,J,105,79
+Tarrant,4182,3,J,147,113
+Tarrant,4192,4 and 10,J,fewer than 10 votes,
+Tarrant,4203,3,J,47,31
+Tarrant,4231,2,J,14,12
+Tarrant,4232,7,J,29,22
+Tarrant,4234,4,J,105,85
+Tarrant,4242,7,J,12,10
+Tarrant,4243,7,J,62,48
+Tarrant,4250,2 and 4,J,59,29
+Tarrant,4252,3,J,35,45
+Tarrant,4253,9,J,9,15
+Tarrant,4261,4,J,39,61
+Tarrant,4272,7,J,19,13
+Tarrant,4276,7,J,76,87
+Tarrant,4285,7,J,14,0
+Tarrant,4298,9,J,92,66
+Tarrant,4343,3,J,106,54
+Tarrant,4344,3 and 7,J,80,44
+Tarrant,4350,7,J,69,52
+Tarrant,4369,7,J,158,117
+Tarrant,4373,7,J,fewer than 10 votes,
+Tarrant,4374,4,J,53,56
+Tarrant,4375,7,J,73,41
+Tarrant,4376,9,J,fewer than 10 votes,
+Tarrant,4397,2,J,12,8
+Tarrant,4408,9,J,fewer than 10 votes,
+Tarrant,4410,4,J,0,0
+Tarrant,4416,9 and 11,J,10,3
+Tarrant,4429,7,J,55,43
+Tarrant,4452,4 and 7,J,65,54
+Tarrant,4454,7,J,17,15
+Tarrant,4472,3,J,23,10
+Tarrant,4480,3,J,26,13
+Tarrant,4485,11,J,fewer than 10 votes,
+Tarrant,4492,9,J,26,27
+Tarrant,4493,9,J,70,47
+Tarrant,4494,2 and 9,J,fewer than 10 votes,
+Tarrant,4496,9,J,14,12
+Tarrant,4497,3,J,17,20
+Tarrant,4498,3,J,39,12
+Tarrant,4499,2,J,21,12
+Tarrant,4503,11,J,16,8
+Tarrant,4508,4,J,84,74
+Tarrant,4528,4,J,84,78
+Tarrant,4532,7,J,25,8
+Tarrant,4534,7,J,92,79
+Tarrant,4540,4,J,58,67
+Tarrant,4551,2,J,54,39
+Tarrant,4565,2,J,fewer than 10 votes,
+Tarrant,4567,10,J,76,43
+Tarrant,4568,2,J,fewer than 10 votes,
+Tarrant,4570,4,J,54,53
+Tarrant,4572,9,J,fewer than 10 votes,
+Tarrant,4591,7 and 10,J,82,78
+Tarrant,4596,11,J,fewer than 10 votes,
+Tarrant,4599,4 and 10,J,56,42
+Tarrant,4622,11,J,fewer than 10 votes,
+Tarrant,4634,9,J,26,20
+Tarrant,4638,10,J,46,23
+Tarrant,4640,9,J,7,9
+Tarrant,4650,2,J,82,66
+Tarrant,4676,3 and 6,J,7,9
+Tarrant,4678,9 and 11,J,fewer than 10 votes,
+Tarrant,4682,11,J,fewer than 10 votes,
+Tarrant,4684,9,J,15,15
+Tarrant,4687,2,J,fewer than 10 votes,
+Tarrant,4689,2,J,fewer than 10 votes,
+Tarrant,4694,7 and 10,J,62,40
+Tarrant,4700,10,J,46,33
+Tarrant,4702,2,J,27,23
+Tarrant,4703,2,J,28,17
+Tarrant,4705,4,J,42,23
+Tarrant,4707,7,J,20,20
+Tarrant,4711,2,J,50,36
+Tarrant,4713,3 and 7,J,93,75
+Tarrant,4730,7 and 10,J,110,67
+Tarrant,4732,7,J,16,3
+Tarrant,4733,4,J,16,18
+Tarrant,4829,7,J,35,37
+Tarrant,4830,7,J,29,19
+Tarrant,4832,7,J,22,30
+Tarrant,4836,2,J,56,29
+Tarrant,4841,10,J,99,64
+Tarrant,4844,7,J,20,12
+Tarrant,4846,2 and 4,J,26,19
+Tarrant,4847,10,J,109,57
+Tarrant,4849,10,J,65,48
+Tarrant,4850,10,J,58,44
+Tarrant,4852,7,J,28,17
+Denton,4215,10,K,59,68
+Denton,4222,10,K,45,42
+Denton,4223,10,K,37,50
+Denton,4233,10,K,34,46
+Tarrant,1005,8,K,11,26
+Tarrant,1006,9,K,8,24
+Tarrant,1008,11,K,4,12
+Tarrant,1010,8,K,7,5
+Tarrant,1011,8 and 11,K,6,17
+Tarrant,1012,5,K,50,73
+Tarrant,1019,11,K,12,20
+Tarrant,1056,8 and 11,K,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,K,5,21
+Tarrant,1060,9,K,62,121
+Tarrant,1062,9,K,fewer than 10 votes,
+Tarrant,1066,8 and 11,K,18,21
+Tarrant,1074,8 and 11,K,4,9
+Tarrant,1075,8 and 11,K,8,11
+Tarrant,1077,9,K,12,17
+Tarrant,1078,8,K,8,11
+Tarrant,1079,8 and 11,K,10,19
+Tarrant,1080,8,K,15,19
+Tarrant,1082,11,K,3,10
+Tarrant,1083,8 and 11,K,8,9
+Tarrant,1088,11,K,5,12
+Tarrant,1089,8,K,16,35
+Tarrant,1090,8,K,12,20
+Tarrant,1096,9,K,46,87
+Tarrant,1097,9 and 11,K,8,24
+Tarrant,1098,5 and 11,K,11,17
+Tarrant,1099,5 and 11,K,7,6
+Tarrant,1104,8,K,44,72
+Tarrant,1106,5 and 11,K,32,22
+Tarrant,1107,8 and 11,K,8,14
+Tarrant,1109,11,K,11,18
+Tarrant,1119,6,K,72,104
+Tarrant,1126,5,K,36,54
+Tarrant,1127,5,K,21,40
+Tarrant,1132,8 and 11,K,17,24
+Tarrant,1146,5 and 11,K,64,96
+Tarrant,1149,11,K,31,38
+Tarrant,1150,8 and 9,K,14,34
+Tarrant,1151,5,K,27,59
+Tarrant,1154,8,K,fewer than 10 votes,
+Tarrant,1170,11,K,63,115
+Tarrant,1186,6,K,74,57
+Tarrant,1188,5,K,8,12
+Tarrant,1195,11,K,15,23
+Tarrant,1201,11,K,13,13
+Tarrant,1207,6 and 9,K,36,71
+Tarrant,1211,5,K,36,34
+Tarrant,1227,5,K,25,37
+Tarrant,1233,9 and 11,K,18,38
+Tarrant,1236,11,K,28,43
+Tarrant,1238,6 and 9,K,84,63
+Tarrant,1251,6 and 8,K,30,48
+Tarrant,1255,6,K,60,85
+Tarrant,1256,9,K,6,6
+Tarrant,1257,6 and 9,K,22,41
+Tarrant,1265,6 and 9,K,78,66
+Tarrant,1277,5,K,63,60
+Tarrant,1278,5,K,39,64
+Tarrant,1279,5,K,38,66
+Tarrant,1288,11,K,fewer than 10 votes,
+Tarrant,1291,8,K,31,57
+Tarrant,1292,6,K,16,22
+Tarrant,1297,5 and 11,K,41,48
+Tarrant,1300,8,K,42,59
+Tarrant,1311,5,K,45,53
+Tarrant,1312,9,K,fewer than 10 votes,
+Tarrant,1329,5,K,4,12
+Tarrant,1346,5,K,18,11
+Tarrant,1347,6,K,85,96
+Tarrant,1378,8,K,44,59
+Tarrant,1404,5,K,18,31
+Tarrant,1407,11,K,fewer than 10 votes,
+Tarrant,1415,5 and 11,K,19,35
+Tarrant,1436,8,K,16,19
+Tarrant,1437,5,K,14,17
+Tarrant,1439,8,K,fewer than 10 votes,
+Tarrant,1440,6 and 8,K,22,45
+Tarrant,1444,,K,fewer than 10 votes,
+Tarrant,1459,6,K,24,42
+Tarrant,1460,5,K,39,53
+Tarrant,1473,11,K,2,10
+Tarrant,1475,9,K,fewer than 10 votes,
+Tarrant,1476,11,K,fewer than 10 votes,
+Tarrant,1477,8 and 11,K,10,10
+Tarrant,1479,11,K,5,7
+Tarrant,1481,9,K,fewer than 10 votes,
+Tarrant,1482,11,K,6,5
+Tarrant,1489,5,K,23,41
+Tarrant,1490,5,K,11,9
+Tarrant,1495,8,K,fewer than 10 votes,
+Tarrant,1518,5,K,5,10
+Tarrant,1543,6 and 8,K,12,11
+Tarrant,1550,11,K,fewer than 10 votes,
+Tarrant,1559,8,K,fewer than 10 votes,
+Tarrant,1576,8,K,fewer than 10 votes,
+Tarrant,1577,8,K,13,12
+Tarrant,1578,8,K,11,9
+Tarrant,1587,11,K,fewer than 10 votes,
+Tarrant,1589,5,K,fewer than 10 votes,
+Tarrant,1597,9,K,5,9
+Tarrant,1608,9,K,53,70
+Tarrant,1610,5,K,fewer than 10 votes,
+Tarrant,1617,11,K,fewer than 10 votes,
+Tarrant,1621,8,K,fewer than 10 votes,
+Tarrant,1639,6,K,19,22
+Tarrant,1641,6,K,56,87
+Tarrant,1642,6 and 8,K,21,38
+Tarrant,1652,9,K,fewer than 10 votes,
+Tarrant,1677,9,K,2,8
+Tarrant,1714,5,K,74,112
+Tarrant,1715,6,K,32,35
+Tarrant,1718,6,K,28,31
+Tarrant,1722,5,K,10,3
+Tarrant,1723,6,K,5,8
+Tarrant,1734,6,K,37,73
+Tarrant,1738,5,K,fewer than 10 votes,
+Tarrant,1831,6,K,44,69
+Tarrant,1848,8,K,26,24
+Tarrant,1856,8,K,fewer than 10 votes,
+Tarrant,1857,6,K,27,77
+Tarrant,2004,9,K,70,86
+Tarrant,2014,6,K,6,15
+Tarrant,2022,9,K,28,47
+Tarrant,2024,8,K,17,9
+Tarrant,2070,6,K,96,67
+Tarrant,2071,6,K,30,18
+Tarrant,2085,9,K,6,10
+Tarrant,2105,6 and 9,K,68,86
+Tarrant,2111,3,K,62,51
+Tarrant,2129,3,K,30,48
+Tarrant,2133,9,K,50,92
+Tarrant,2135,3,K,29,31
+Tarrant,2136,3,K,30,38
+Tarrant,2142,9,K,30,60
+Tarrant,2155,9 and 11,K,20,27
+Tarrant,2165,9,K,5,11
+Tarrant,2167,6 and 9,K,35,63
+Tarrant,2179,3,K,24,28
+Tarrant,2184,5,K,10,9
+Tarrant,2230,3,K,69,106
+Tarrant,2237,9,K,3,8
+Tarrant,2264,9,K,62,85
+Tarrant,2270,5,K,9,13
+Tarrant,2273,9,K,14,31
+Tarrant,2296,3 and 6,K,104,69
+Tarrant,2339,3,K,fewer than 10 votes,
+Tarrant,2342,3,K,79,83
+Tarrant,2345,8,K,fewer than 10 votes,
+Tarrant,2348,6,K,fewer than 10 votes,
+Tarrant,2377,3 and 6,K,105,128
+Tarrant,2423,3,K,106,74
+Tarrant,2431,8,K,fewer than 10 votes,
+Tarrant,2445,9,K,fewer than 10 votes,
+Tarrant,2456,3,K,52,35
+Tarrant,2710,6,K,fewer than 10 votes,
+Tarrant,3175,5,K,25,17
+Tarrant,3197,5,K,24,35
+Tarrant,3199,11,K,31,21
+Tarrant,3240,4 and 10,K,77,87
+Tarrant,3332,4,K,0,0
+Tarrant,3372,10,K,95,93
+Tarrant,3388,5,K,15,26
+Tarrant,3409,5,K,fewer than 10 votes,
+Tarrant,3417,10,K,60,60
+Tarrant,3465,10,K,112,136
+Tarrant,3486,10,K,158,151
+Tarrant,3552,4,K,66,52
+Tarrant,3588,4,K,88,125
+Tarrant,3637,4,K,28,46
+Tarrant,3646,10,K,60,70
+Tarrant,3647,4 and 10,K,137,173
+Tarrant,3648,10,K,145,146
+Tarrant,3695,4,K,70,68
+Tarrant,3696,10,K,150,146
+Tarrant,3698,4,K,115,114
+Tarrant,3701,5,K,4,16
+Tarrant,3709,10,K,34,43
+Tarrant,3729,4,K,7,10
+Tarrant,3842,4 and 10,K,83,97
+Tarrant,3845,5,K,41,48
+Tarrant,4001,9,K,75,66
+Tarrant,4015,3 and 9,K,11,22
+Tarrant,4016,3 and 7,K,58,90
+Tarrant,4017,2,K,12,25
+Tarrant,4044,7,K,32,40
+Tarrant,4045,7,K,77,80
+Tarrant,4048,2,K,fewer than 10 votes,
+Tarrant,4050,2,K,11,15
+Tarrant,4053,7,K,10,26
+Tarrant,4057,9,K,93,83
+Tarrant,4061,8 and 9 and 11,K,5,10
+Tarrant,4067,2,K,9,19
+Tarrant,4068,2,K,12,13
+Tarrant,4069,3,K,56,60
+Tarrant,4073,2,K,9,8
+Tarrant,4076,9,K,69,79
+Tarrant,4081,3,K,14,7
+Tarrant,4086,7,K,143,91
+Tarrant,4087,2,K,2,10
+Tarrant,4092,2,K,5,22
+Tarrant,4093,2,K,14,27
+Tarrant,4094,3,K,30,53
+Tarrant,4095,3 and 9,K,60,41
+Tarrant,4101,11,K,25,31
+Tarrant,4108,9,K,87,88
+Tarrant,4110,2,K,19,27
+Tarrant,4113,7,K,10,12
+Tarrant,4115,3 and 7,K,fewer than 10 votes,
+Tarrant,4116,7,K,100,110
+Tarrant,4117,3,K,80,101
+Tarrant,4118,3,K,25,43
+Tarrant,4120,3 and 6,K,28,111
+Tarrant,4121,2,K,6,8
+Tarrant,4122,2,K,10,20
+Tarrant,4123,2,K,6,24
+Tarrant,4124,9 and 11,K,52,104
+Tarrant,4125,2,K,7,12
+Tarrant,4130,3,K,140,87
+Tarrant,4137,7,K,59,54
+Tarrant,4162,11,K,fewer than 10 votes,
+Tarrant,4163,3,K,55,58
+Tarrant,4178,3,K,89,95
+Tarrant,4182,3,K,135,124
+Tarrant,4192,4 and 10,K,fewer than 10 votes,
+Tarrant,4203,3,K,46,33
+Tarrant,4231,2,K,13,11
+Tarrant,4232,7,K,22,29
+Tarrant,4234,4,K,81,111
+Tarrant,4242,7,K,15,8
+Tarrant,4243,7,K,44,69
+Tarrant,4250,2 and 4,K,46,42
+Tarrant,4252,3,K,32,48
+Tarrant,4253,9,K,8,16
+Tarrant,4261,4,K,29,72
+Tarrant,4272,7,K,14,18
+Tarrant,4276,7,K,56,108
+Tarrant,4285,7,K,9,5
+Tarrant,4298,9,K,80,77
+Tarrant,4343,3,K,96,65
+Tarrant,4344,3 and 7,K,74,53
+Tarrant,4350,7,K,59,63
+Tarrant,4369,7,K,131,150
+Tarrant,4373,7,K,fewer than 10 votes,
+Tarrant,4374,4,K,46,63
+Tarrant,4375,7,K,48,64
+Tarrant,4376,9,K,fewer than 10 votes,
+Tarrant,4397,2,K,7,13
+Tarrant,4408,9,K,fewer than 10 votes,
+Tarrant,4410,4,K,0,0
+Tarrant,4416,9 and 11,K,9,4
+Tarrant,4429,7,K,44,54
+Tarrant,4452,4 and 7,K,60,60
+Tarrant,4454,7,K,16,17
+Tarrant,4472,3,K,24,9
+Tarrant,4480,3,K,22,17
+Tarrant,4485,11,K,fewer than 10 votes,
+Tarrant,4492,9,K,18,35
+Tarrant,4493,9,K,64,52
+Tarrant,4494,2 and 9,K,fewer than 10 votes,
+Tarrant,4496,9,K,14,12
+Tarrant,4497,3,K,14,23
+Tarrant,4498,3,K,32,19
+Tarrant,4499,2,K,16,17
+Tarrant,4503,11,K,12,13
+Tarrant,4508,4,K,69,90
+Tarrant,4528,4,K,61,102
+Tarrant,4532,7,K,22,11
+Tarrant,4534,7,K,80,94
+Tarrant,4540,4,K,45,82
+Tarrant,4551,2,K,40,53
+Tarrant,4565,2,K,fewer than 10 votes,
+Tarrant,4567,10,K,63,55
+Tarrant,4568,2,K,fewer than 10 votes,
+Tarrant,4570,4,K,41,66
+Tarrant,4572,9,K,fewer than 10 votes,
+Tarrant,4591,7 and 10,K,65,96
+Tarrant,4596,11,K,fewer than 10 votes,
+Tarrant,4599,4 and 10,K,40,58
+Tarrant,4622,11,K,fewer than 10 votes,
+Tarrant,4634,9,K,29,17
+Tarrant,4638,10,K,38,32
+Tarrant,4640,9,K,4,12
+Tarrant,4650,2,K,69,79
+Tarrant,4676,3 and 6,K,5,11
+Tarrant,4678,9 and 11,K,fewer than 10 votes,
+Tarrant,4682,11,K,fewer than 10 votes,
+Tarrant,4684,9,K,6,24
+Tarrant,4687,2,K,fewer than 10 votes,
+Tarrant,4689,2,K,fewer than 10 votes,
+Tarrant,4694,7 and 10,K,47,55
+Tarrant,4700,10,K,35,46
+Tarrant,4702,2,K,28,22
+Tarrant,4703,2,K,21,24
+Tarrant,4705,4,K,22,43
+Tarrant,4707,7,K,11,29
+Tarrant,4711,2,K,39,46
+Tarrant,4713,3 and 7,K,57,111
+Tarrant,4730,7 and 10,K,98,81
+Tarrant,4732,7,K,10,8
+Tarrant,4733,4,K,14,20
+Tarrant,4829,7,K,34,39
+Tarrant,4830,7,K,26,23
+Tarrant,4832,7,K,17,34
+Tarrant,4836,2,K,39,46
+Tarrant,4841,10,K,85,76
+Tarrant,4844,7,K,18,13
+Tarrant,4846,2 and 4,K,24,21
+Tarrant,4847,10,K,77,88
+Tarrant,4849,10,K,53,60
+Tarrant,4850,10,K,38,65
+Tarrant,4852,7,K,17,28
+Denton,4215,10,L,69,57
+Denton,4222,10,L,40,46
+Denton,4223,10,L,44,40
+Denton,4233,10,L,40,41
+Tarrant,1005,8,L,12,24
+Tarrant,1006,9,L,17,14
+Tarrant,1008,11,L,6,10
+Tarrant,1010,8,L,6,6
+Tarrant,1011,8 and 11,L,5,18
+Tarrant,1012,5,L,50,70
+Tarrant,1019,11,L,19,11
+Tarrant,1056,8 and 11,L,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,L,6,19
+Tarrant,1060,9,L,84,98
+Tarrant,1062,9,L,fewer than 10 votes,
+Tarrant,1066,8 and 11,L,17,22
+Tarrant,1074,8 and 11,L,5,8
+Tarrant,1075,8 and 11,L,10,9
+Tarrant,1077,9,L,17,12
+Tarrant,1078,8,L,8,11
+Tarrant,1079,8 and 11,L,11,18
+Tarrant,1080,8,L,16,17
+Tarrant,1082,11,L,5,7
+Tarrant,1083,8 and 11,L,9,8
+Tarrant,1088,11,L,8,11
+Tarrant,1089,8,L,28,22
+Tarrant,1090,8,L,18,13
+Tarrant,1096,9,L,60,69
+Tarrant,1097,9 and 11,L,15,16
+Tarrant,1098,5 and 11,L,12,16
+Tarrant,1099,5 and 11,L,7,6
+Tarrant,1104,8,L,59,61
+Tarrant,1106,5 and 11,L,27,28
+Tarrant,1107,8 and 11,L,11,11
+Tarrant,1109,11,L,16,12
+Tarrant,1119,6,L,92,85
+Tarrant,1126,5,L,42,47
+Tarrant,1127,5,L,27,33
+Tarrant,1132,8 and 11,L,20,21
+Tarrant,1146,5 and 11,L,80,79
+Tarrant,1149,11,L,35,34
+Tarrant,1150,8 and 9,L,17,30
+Tarrant,1151,5,L,35,51
+Tarrant,1154,8,L,fewer than 10 votes,
+Tarrant,1170,11,L,70,106
+Tarrant,1186,6,L,80,46
+Tarrant,1188,5,L,10,10
+Tarrant,1195,11,L,16,22
+Tarrant,1201,11,L,13,14
+Tarrant,1207,6 and 9,L,42,63
+Tarrant,1211,5,L,38,34
+Tarrant,1227,5,L,27,32
+Tarrant,1233,9 and 11,L,19,37
+Tarrant,1236,11,L,31,39
+Tarrant,1238,6 and 9,L,88,59
+Tarrant,1251,6 and 8,L,34,44
+Tarrant,1255,6,L,58,84
+Tarrant,1256,9,L,4,7
+Tarrant,1257,6 and 9,L,32,30
+Tarrant,1265,6 and 9,L,81,59
+Tarrant,1277,5,L,60,62
+Tarrant,1278,5,L,49,50
+Tarrant,1279,5,L,48,56
+Tarrant,1288,11,L,fewer than 10 votes,
+Tarrant,1291,8,L,31,57
+Tarrant,1292,6,L,22,16
+Tarrant,1297,5 and 11,L,51,42
+Tarrant,1300,8,L,45,52
+Tarrant,1311,5,L,54,45
+Tarrant,1312,9,L,fewer than 10 votes,
+Tarrant,1329,5,L,8,8
+Tarrant,1346,5,L,16,12
+Tarrant,1347,6,L,87,93
+Tarrant,1378,8,L,50,50
+Tarrant,1404,5,L,29,20
+Tarrant,1407,11,L,fewer than 10 votes,
+Tarrant,1415,5 and 11,L,19,35
+Tarrant,1436,8,L,11,24
+Tarrant,1437,5,L,18,13
+Tarrant,1439,8,L,fewer than 10 votes,
+Tarrant,1440,6 and 8,L,25,42
+Tarrant,1444,,L,fewer than 10 votes,
+Tarrant,1459,6,L,27,39
+Tarrant,1460,5,L,46,46
+Tarrant,1473,11,L,4,8
+Tarrant,1475,9,L,fewer than 10 votes,
+Tarrant,1476,11,L,fewer than 10 votes,
+Tarrant,1477,8 and 11,L,11,9
+Tarrant,1479,11,L,5,7
+Tarrant,1481,9,L,fewer than 10 votes,
+Tarrant,1482,11,L,5,6
+Tarrant,1489,5,L,30,32
+Tarrant,1490,5,L,12,8
+Tarrant,1495,8,L,fewer than 10 votes,
+Tarrant,1518,5,L,5,9
+Tarrant,1543,6 and 8,L,14,9
+Tarrant,1550,11,L,fewer than 10 votes,
+Tarrant,1559,8,L,fewer than 10 votes,
+Tarrant,1576,8,L,fewer than 10 votes,
+Tarrant,1577,8,L,12,14
+Tarrant,1578,8,L,10,9
+Tarrant,1587,11,L,fewer than 10 votes,
+Tarrant,1589,5,L,fewer than 10 votes,
+Tarrant,1597,9,L,6,8
+Tarrant,1608,9,L,71,49
+Tarrant,1610,5,L,fewer than 10 votes,
+Tarrant,1617,11,L,fewer than 10 votes,
+Tarrant,1621,8,L,fewer than 10 votes,
+Tarrant,1639,6,L,24,17
+Tarrant,1641,6,L,64,76
+Tarrant,1642,6 and 8,L,27,32
+Tarrant,1652,9,L,fewer than 10 votes,
+Tarrant,1677,9,L,7,3
+Tarrant,1714,5,L,69,115
+Tarrant,1715,6,L,29,34
+Tarrant,1718,6,L,26,32
+Tarrant,1722,5,L,8,5
+Tarrant,1723,6,L,2,11
+Tarrant,1734,6,L,50,57
+Tarrant,1738,5,L,fewer than 10 votes,
+Tarrant,1831,6,L,51,60
+Tarrant,1848,8,L,23,26
+Tarrant,1856,8,L,fewer than 10 votes,
+Tarrant,1857,6,L,43,61
+Tarrant,2004,9,L,71,83
+Tarrant,2014,6,L,9,13
+Tarrant,2022,9,L,34,40
+Tarrant,2024,8,L,15,9
+Tarrant,2070,6,L,101,60
+Tarrant,2071,6,L,26,22
+Tarrant,2085,9,L,8,8
+Tarrant,2105,6 and 9,L,69,82
+Tarrant,2111,3,L,65,47
+Tarrant,2129,3,L,32,44
+Tarrant,2133,9,L,59,80
+Tarrant,2135,3,L,29,30
+Tarrant,2136,3,L,30,35
+Tarrant,2142,9,L,31,58
+Tarrant,2155,9 and 11,L,26,19
+Tarrant,2165,9,L,5,10
+Tarrant,2167,6 and 9,L,46,50
+Tarrant,2179,3,L,25,24
+Tarrant,2184,5,L,9,9
+Tarrant,2230,3,L,88,85
+Tarrant,2237,9,L,3,8
+Tarrant,2264,9,L,72,71
+Tarrant,2270,5,L,8,14
+Tarrant,2273,9,L,24,22
+Tarrant,2296,3 and 6,L,112,57
+Tarrant,2339,3,L,fewer than 10 votes,
+Tarrant,2342,3,L,84,73
+Tarrant,2345,8,L,fewer than 10 votes,
+Tarrant,2348,6,L,fewer than 10 votes,
+Tarrant,2377,3 and 6,L,123,110
+Tarrant,2423,3,L,114,63
+Tarrant,2431,8,L,fewer than 10 votes,
+Tarrant,2445,9,L,fewer than 10 votes,
+Tarrant,2456,3,L,57,30
+Tarrant,2710,6,L,fewer than 10 votes,
+Tarrant,3175,5,L,16,27
+Tarrant,3197,5,L,27,33
+Tarrant,3199,11,L,34,18
+Tarrant,3240,4 and 10,L,78,84
+Tarrant,3332,4,L,0,0
+Tarrant,3372,10,L,100,83
+Tarrant,3388,5,L,20,21
+Tarrant,3409,5,L,fewer than 10 votes,
+Tarrant,3417,10,L,58,59
+Tarrant,3465,10,L,124,119
+Tarrant,3486,10,L,145,159
+Tarrant,3552,4,L,62,54
+Tarrant,3588,4,L,97,113
+Tarrant,3637,4,L,37,34
+Tarrant,3646,10,L,54,74
+Tarrant,3647,4 and 10,L,139,167
+Tarrant,3648,10,L,153,141
+Tarrant,3695,4,L,73,60
+Tarrant,3696,10,L,157,133
+Tarrant,3698,4,L,98,127
+Tarrant,3701,5,L,9,11
+Tarrant,3709,10,L,36,41
+Tarrant,3729,4,L,10,7
+Tarrant,3842,4 and 10,L,93,85
+Tarrant,3845,5,L,38,50
+Tarrant,4001,9,L,77,64
+Tarrant,4015,3 and 9,L,15,17
+Tarrant,4016,3 and 7,L,63,85
+Tarrant,4017,2,L,12,24
+Tarrant,4044,7,L,33,37
+Tarrant,4045,7,L,65,87
+Tarrant,4048,2,L,fewer than 10 votes,
+Tarrant,4050,2,L,15,10
+Tarrant,4053,7,L,12,25
+Tarrant,4057,9,L,95,79
+Tarrant,4061,8 and 9 and 11,L,5,10
+Tarrant,4067,2,L,10,17
+Tarrant,4068,2,L,16,8
+Tarrant,4069,3,L,64,53
+Tarrant,4073,2,L,5,11
+Tarrant,4076,9,L,74,70
+Tarrant,4081,3,L,15,8
+Tarrant,4086,7,L,148,88
+Tarrant,4087,2,L,4,8
+Tarrant,4092,2,L,7,19
+Tarrant,4093,2,L,21,21
+Tarrant,4094,3,L,30,54
+Tarrant,4095,3 and 9,L,53,47
+Tarrant,4101,11,L,32,25
+Tarrant,4108,9,L,89,77
+Tarrant,4110,2,L,22,25
+Tarrant,4113,7,L,10,12
+Tarrant,4115,3 and 7,L,fewer than 10 votes,
+Tarrant,4116,7,L,122,86
+Tarrant,4117,3,L,100,80
+Tarrant,4118,3,L,30,35
+Tarrant,4120,3 and 6,L,42,94
+Tarrant,4121,2,L,8,5
+Tarrant,4122,2,L,11,20
+Tarrant,4123,2,L,6,23
+Tarrant,4124,9 and 11,L,54,95
+Tarrant,4125,2,L,11,8
+Tarrant,4130,3,L,145,78
+Tarrant,4137,7,L,68,44
+Tarrant,4162,11,L,fewer than 10 votes,
+Tarrant,4163,3,L,66,44
+Tarrant,4178,3,L,93,91
+Tarrant,4182,3,L,146,112
+Tarrant,4192,4 and 10,L,fewer than 10 votes,
+Tarrant,4203,3,L,39,41
+Tarrant,4231,2,L,13,13
+Tarrant,4232,7,L,20,31
+Tarrant,4234,4,L,104,85
+Tarrant,4242,7,L,13,10
+Tarrant,4243,7,L,56,53
+Tarrant,4250,2 and 4,L,46,41
+Tarrant,4252,3,L,34,45
+Tarrant,4253,9,L,11,13
+Tarrant,4261,4,L,35,62
+Tarrant,4272,7,L,17,14
+Tarrant,4276,7,L,60,102
+Tarrant,4285,7,L,11,3
+Tarrant,4298,9,L,92,66
+Tarrant,4343,3,L,103,55
+Tarrant,4344,3 and 7,L,77,50
+Tarrant,4350,7,L,69,53
+Tarrant,4369,7,L,128,152
+Tarrant,4373,7,L,fewer than 10 votes,
+Tarrant,4374,4,L,50,55
+Tarrant,4375,7,L,51,60
+Tarrant,4376,9,L,fewer than 10 votes,
+Tarrant,4397,2,L,11,9
+Tarrant,4408,9,L,fewer than 10 votes,
+Tarrant,4410,4,L,0,0
+Tarrant,4416,9 and 11,L,9,4
+Tarrant,4429,7,L,35,61
+Tarrant,4452,4 and 7,L,55,61
+Tarrant,4454,7,L,13,20
+Tarrant,4472,3,L,24,9
+Tarrant,4480,3,L,25,14
+Tarrant,4485,11,L,fewer than 10 votes,
+Tarrant,4492,9,L,27,23
+Tarrant,4493,9,L,68,48
+Tarrant,4494,2 and 9,L,fewer than 10 votes,
+Tarrant,4496,9,L,17,8
+Tarrant,4497,3,L,12,24
+Tarrant,4498,3,L,30,21
+Tarrant,4499,2,L,12,21
+Tarrant,4503,11,L,8,16
+Tarrant,4508,4,L,73,86
+Tarrant,4528,4,L,73,87
+Tarrant,4532,7,L,24,9
+Tarrant,4534,7,L,78,95
+Tarrant,4540,4,L,50,76
+Tarrant,4551,2,L,44,47
+Tarrant,4565,2,L,fewer than 10 votes,
+Tarrant,4567,10,L,61,57
+Tarrant,4568,2,L,fewer than 10 votes,
+Tarrant,4570,4,L,49,57
+Tarrant,4572,9,L,fewer than 10 votes,
+Tarrant,4591,7 and 10,L,74,85
+Tarrant,4596,11,L,fewer than 10 votes,
+Tarrant,4599,4 and 10,L,47,51
+Tarrant,4622,11,L,fewer than 10 votes,
+Tarrant,4634,9,L,25,21
+Tarrant,4638,10,L,43,25
+Tarrant,4640,9,L,6,9
+Tarrant,4650,2,L,71,75
+Tarrant,4676,3 and 6,L,8,8
+Tarrant,4678,9 and 11,L,fewer than 10 votes,
+Tarrant,4682,11,L,fewer than 10 votes,
+Tarrant,4684,9,L,16,14
+Tarrant,4687,2,L,fewer than 10 votes,
+Tarrant,4689,2,L,fewer than 10 votes,
+Tarrant,4694,7 and 10,L,48,54
+Tarrant,4700,10,L,38,42
+Tarrant,4702,2,L,22,28
+Tarrant,4703,2,L,22,22
+Tarrant,4705,4,L,28,35
+Tarrant,4707,7,L,18,21
+Tarrant,4711,2,L,37,47
+Tarrant,4713,3 and 7,L,77,90
+Tarrant,4730,7 and 10,L,88,86
+Tarrant,4732,7,L,8,11
+Tarrant,4733,4,L,14,19
+Tarrant,4829,7,L,33,38
+Tarrant,4830,7,L,24,24
+Tarrant,4832,7,L,15,35
+Tarrant,4836,2,L,37,46
+Tarrant,4841,10,L,74,86
+Tarrant,4844,7,L,19,12
+Tarrant,4846,2 and 4,L,22,23
+Tarrant,4847,10,L,78,80
+Tarrant,4849,10,L,49,61
+Tarrant,4850,10,L,41,64
+Tarrant,4852,7,L,21,22
+Denton,4215,10,M,67,60
+Denton,4222,10,M,42,47
+Denton,4223,10,M,38,47
+Denton,4233,10,M,24,55
+Tarrant,1005,8,M,11,25
+Tarrant,1006,9,M,7,26
+Tarrant,1008,11,M,2,14
+Tarrant,1010,8,M,6,6
+Tarrant,1011,8 and 11,M,4,19
+Tarrant,1012,5,M,46,77
+Tarrant,1019,11,M,11,19
+Tarrant,1056,8 and 11,M,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,M,6,20
+Tarrant,1060,9,M,49,131
+Tarrant,1062,9,M,fewer than 10 votes,
+Tarrant,1066,8 and 11,M,17,21
+Tarrant,1074,8 and 11,M,5,7
+Tarrant,1075,8 and 11,M,6,13
+Tarrant,1077,9,M,7,20
+Tarrant,1078,8,M,6,13
+Tarrant,1079,8 and 11,M,8,21
+Tarrant,1080,8,M,15,19
+Tarrant,1082,11,M,4,9
+Tarrant,1083,8 and 11,M,7,9
+Tarrant,1088,11,M,7,12
+Tarrant,1089,8,M,14,34
+Tarrant,1090,8,M,12,19
+Tarrant,1096,9,M,40,92
+Tarrant,1097,9 and 11,M,7,25
+Tarrant,1098,5 and 11,M,11,17
+Tarrant,1099,5 and 11,M,7,6
+Tarrant,1104,8,M,48,68
+Tarrant,1106,5 and 11,M,21,34
+Tarrant,1107,8 and 11,M,11,11
+Tarrant,1109,11,M,10,19
+Tarrant,1119,6,M,71,104
+Tarrant,1126,5,M,35,52
+Tarrant,1127,5,M,20,40
+Tarrant,1132,8 and 11,M,12,28
+Tarrant,1146,5 and 11,M,52,107
+Tarrant,1149,11,M,27,41
+Tarrant,1150,8 and 9,M,15,32
+Tarrant,1151,5,M,29,56
+Tarrant,1154,8,M,fewer than 10 votes,
+Tarrant,1170,11,M,62,115
+Tarrant,1186,6,M,71,58
+Tarrant,1188,5,M,8,12
+Tarrant,1195,11,M,15,22
+Tarrant,1201,11,M,15,11
+Tarrant,1207,6 and 9,M,45,63
+Tarrant,1211,5,M,35,37
+Tarrant,1227,5,M,21,39
+Tarrant,1233,9 and 11,M,20,36
+Tarrant,1236,11,M,23,49
+Tarrant,1238,6 and 9,M,69,77
+Tarrant,1251,6 and 8,M,29,48
+Tarrant,1255,6,M,50,95
+Tarrant,1256,9,M,4,8
+Tarrant,1257,6 and 9,M,24,37
+Tarrant,1265,6 and 9,M,76,63
+Tarrant,1277,5,M,54,67
+Tarrant,1278,5,M,36,66
+Tarrant,1279,5,M,39,65
+Tarrant,1288,11,M,fewer than 10 votes,
+Tarrant,1291,8,M,34,52
+Tarrant,1292,6,M,14,25
+Tarrant,1297,5 and 11,M,43,46
+Tarrant,1300,8,M,33,67
+Tarrant,1311,5,M,41,57
+Tarrant,1312,9,M,fewer than 10 votes,
+Tarrant,1329,5,M,5,11
+Tarrant,1346,5,M,11,17
+Tarrant,1347,6,M,64,113
+Tarrant,1378,8,M,43,60
+Tarrant,1404,5,M,25,24
+Tarrant,1407,11,M,fewer than 10 votes,
+Tarrant,1415,5 and 11,M,18,34
+Tarrant,1436,8,M,15,20
+Tarrant,1437,5,M,13,18
+Tarrant,1439,8,M,fewer than 10 votes,
+Tarrant,1440,6 and 8,M,23,44
+Tarrant,1444,,M,fewer than 10 votes,
+Tarrant,1459,6,M,25,41
+Tarrant,1460,5,M,36,56
+Tarrant,1473,11,M,1,11
+Tarrant,1475,9,M,fewer than 10 votes,
+Tarrant,1476,11,M,fewer than 10 votes,
+Tarrant,1477,8 and 11,M,10,10
+Tarrant,1479,11,M,3,9
+Tarrant,1481,9,M,fewer than 10 votes,
+Tarrant,1482,11,M,6,5
+Tarrant,1489,5,M,25,39
+Tarrant,1490,5,M,10,10
+Tarrant,1495,8,M,fewer than 10 votes,
+Tarrant,1518,5,M,5,9
+Tarrant,1543,6 and 8,M,11,11
+Tarrant,1550,11,M,fewer than 10 votes,
+Tarrant,1559,8,M,fewer than 10 votes,
+Tarrant,1576,8,M,fewer than 10 votes,
+Tarrant,1577,8,M,9,16
+Tarrant,1578,8,M,8,12
+Tarrant,1587,11,M,fewer than 10 votes,
+Tarrant,1589,5,M,fewer than 10 votes,
+Tarrant,1597,9,M,5,9
+Tarrant,1608,9,M,44,76
+Tarrant,1610,5,M,fewer than 10 votes,
+Tarrant,1617,11,M,fewer than 10 votes,
+Tarrant,1621,8,M,fewer than 10 votes,
+Tarrant,1639,6,M,15,26
+Tarrant,1641,6,M,51,92
+Tarrant,1642,6 and 8,M,26,32
+Tarrant,1652,9,M,fewer than 10 votes,
+Tarrant,1677,9,M,0,10
+Tarrant,1714,5,M,63,120
+Tarrant,1715,6,M,21,43
+Tarrant,1718,6,M,22,36
+Tarrant,1722,5,M,9,4
+Tarrant,1723,6,M,1,12
+Tarrant,1734,6,M,35,71
+Tarrant,1738,5,M,fewer than 10 votes,
+Tarrant,1831,6,M,41,72
+Tarrant,1848,8,M,21,29
+Tarrant,1856,8,M,fewer than 10 votes,
+Tarrant,1857,6,M,33,70
+Tarrant,2004,9,M,52,101
+Tarrant,2014,6,M,9,12
+Tarrant,2022,9,M,32,43
+Tarrant,2024,8,M,18,8
+Tarrant,2070,6,M,89,73
+Tarrant,2071,6,M,20,27
+Tarrant,2085,9,M,6,10
+Tarrant,2105,6 and 9,M,52,99
+Tarrant,2111,3,M,56,57
+Tarrant,2129,3,M,29,47
+Tarrant,2133,9,M,44,97
+Tarrant,2135,3,M,28,31
+Tarrant,2136,3,M,24,41
+Tarrant,2142,9,M,29,60
+Tarrant,2155,9 and 11,M,17,30
+Tarrant,2165,9,M,5,11
+Tarrant,2167,6 and 9,M,33,64
+Tarrant,2179,3,M,22,29
+Tarrant,2184,5,M,5,12
+Tarrant,2230,3,M,75,97
+Tarrant,2237,9,M,1,10
+Tarrant,2264,9,M,60,84
+Tarrant,2270,5,M,9,12
+Tarrant,2273,9,M,19,24
+Tarrant,2296,3 and 6,M,101,71
+Tarrant,2339,3,M,fewer than 10 votes,
+Tarrant,2342,3,M,77,83
+Tarrant,2345,8,M,fewer than 10 votes,
+Tarrant,2348,6,M,fewer than 10 votes,
+Tarrant,2377,3 and 6,M,100,126
+Tarrant,2423,3,M,111,68
+Tarrant,2431,8,M,fewer than 10 votes,
+Tarrant,2445,9,M,fewer than 10 votes,
+Tarrant,2456,3,M,52,33
+Tarrant,2710,6,M,fewer than 10 votes,
+Tarrant,3175,5,M,19,24
+Tarrant,3197,5,M,22,38
+Tarrant,3199,11,M,29,22
+Tarrant,3240,4 and 10,M,74,90
+Tarrant,3332,4,M,0,0
+Tarrant,3372,10,M,90,101
+Tarrant,3388,5,M,17,24
+Tarrant,3409,5,M,fewer than 10 votes,
+Tarrant,3417,10,M,46,71
+Tarrant,3465,10,M,119,131
+Tarrant,3486,10,M,133,170
+Tarrant,3552,4,M,61,55
+Tarrant,3588,4,M,80,130
+Tarrant,3637,4,M,29,44
+Tarrant,3646,10,M,49,77
+Tarrant,3647,4 and 10,M,130,179
+Tarrant,3648,10,M,142,151
+Tarrant,3695,4,M,61,71
+Tarrant,3696,10,M,135,159
+Tarrant,3698,4,M,92,133
+Tarrant,3701,5,M,9,11
+Tarrant,3709,10,M,45,32
+Tarrant,3729,4,M,6,9
+Tarrant,3842,4 and 10,M,77,102
+Tarrant,3845,5,M,32,55
+Tarrant,4001,9,M,65,77
+Tarrant,4015,3 and 9,M,11,22
+Tarrant,4016,3 and 7,M,50,98
+Tarrant,4017,2,M,11,26
+Tarrant,4044,7,M,29,43
+Tarrant,4045,7,M,74,80
+Tarrant,4048,2,M,fewer than 10 votes,
+Tarrant,4050,2,M,11,14
+Tarrant,4053,7,M,6,31
+Tarrant,4057,9,M,96,77
+Tarrant,4061,8 and 9 and 11,M,4,11
+Tarrant,4067,2,M,12,15
+Tarrant,4068,2,M,12,13
+Tarrant,4069,3,M,55,61
+Tarrant,4073,2,M,5,11
+Tarrant,4076,9,M,66,80
+Tarrant,4081,3,M,12,9
+Tarrant,4086,7,M,146,88
+Tarrant,4087,2,M,3,9
+Tarrant,4092,2,M,5,22
+Tarrant,4093,2,M,18,23
+Tarrant,4094,3,M,23,61
+Tarrant,4095,3 and 9,M,50,50
+Tarrant,4101,11,M,27,29
+Tarrant,4108,9,M,73,99
+Tarrant,4110,2,M,21,24
+Tarrant,4113,7,M,8,13
+Tarrant,4115,3 and 7,M,fewer than 10 votes,
+Tarrant,4116,7,M,97,112
+Tarrant,4117,3,M,85,92
+Tarrant,4118,3,M,26,39
+Tarrant,4120,3 and 6,M,25,113
+Tarrant,4121,2,M,5,8
+Tarrant,4122,2,M,12,19
+Tarrant,4123,2,M,6,22
+Tarrant,4124,9 and 11,M,49,105
+Tarrant,4125,2,M,8,11
+Tarrant,4130,3,M,144,81
+Tarrant,4137,7,M,55,56
+Tarrant,4162,11,M,fewer than 10 votes,
+Tarrant,4163,3,M,53,60
+Tarrant,4178,3,M,84,100
+Tarrant,4182,3,M,138,121
+Tarrant,4192,4 and 10,M,fewer than 10 votes,
+Tarrant,4203,3,M,39,38
+Tarrant,4231,2,M,10,15
+Tarrant,4232,7,M,19,32
+Tarrant,4234,4,M,89,99
+Tarrant,4242,7,M,11,12
+Tarrant,4243,7,M,45,65
+Tarrant,4250,2 and 4,M,43,44
+Tarrant,4252,3,M,30,49
+Tarrant,4253,9,M,7,17
+Tarrant,4261,4,M,29,72
+Tarrant,4272,7,M,14,17
+Tarrant,4276,7,M,50,111
+Tarrant,4285,7,M,9,4
+Tarrant,4298,9,M,76,80
+Tarrant,4343,3,M,89,70
+Tarrant,4344,3 and 7,M,76,49
+Tarrant,4350,7,M,51,71
+Tarrant,4369,7,M,108,173
+Tarrant,4373,7,M,fewer than 10 votes,
+Tarrant,4374,4,M,41,68
+Tarrant,4375,7,M,46,65
+Tarrant,4376,9,M,fewer than 10 votes,
+Tarrant,4397,2,M,6,14
+Tarrant,4408,9,M,fewer than 10 votes,
+Tarrant,4410,4,M,0,0
+Tarrant,4416,9 and 11,M,10,3
+Tarrant,4429,7,M,32,66
+Tarrant,4452,4 and 7,M,52,64
+Tarrant,4454,7,M,14,20
+Tarrant,4472,3,M,27,7
+Tarrant,4480,3,M,21,18
+Tarrant,4485,11,M,fewer than 10 votes,
+Tarrant,4492,9,M,19,35
+Tarrant,4493,9,M,53,64
+Tarrant,4494,2 and 9,M,fewer than 10 votes,
+Tarrant,4496,9,M,17,9
+Tarrant,4497,3,M,12,24
+Tarrant,4498,3,M,28,22
+Tarrant,4499,2,M,11,21
+Tarrant,4503,11,M,12,12
+Tarrant,4508,4,M,65,94
+Tarrant,4528,4,M,52,110
+Tarrant,4532,7,M,19,14
+Tarrant,4534,7,M,67,107
+Tarrant,4540,4,M,33,91
+Tarrant,4551,2,M,39,53
+Tarrant,4565,2,M,fewer than 10 votes,
+Tarrant,4567,10,M,61,58
+Tarrant,4568,2,M,fewer than 10 votes,
+Tarrant,4570,4,M,39,68
+Tarrant,4572,9,M,fewer than 10 votes,
+Tarrant,4591,7 and 10,M,65,95
+Tarrant,4596,11,M,fewer than 10 votes,
+Tarrant,4599,4 and 10,M,44,51
+Tarrant,4622,11,M,fewer than 10 votes,
+Tarrant,4634,9,M,18,28
+Tarrant,4638,10,M,36,32
+Tarrant,4640,9,M,5,10
+Tarrant,4650,2,M,65,84
+Tarrant,4676,3 and 6,M,3,13
+Tarrant,4678,9 and 11,M,fewer than 10 votes,
+Tarrant,4682,11,M,fewer than 10 votes,
+Tarrant,4684,9,M,6,24
+Tarrant,4687,2,M,fewer than 10 votes,
+Tarrant,4689,2,M,fewer than 10 votes,
+Tarrant,4694,7 and 10,M,43,58
+Tarrant,4700,10,M,30,49
+Tarrant,4702,2,M,19,31
+Tarrant,4703,2,M,11,31
+Tarrant,4705,4,M,24,40
+Tarrant,4707,7,M,12,28
+Tarrant,4711,2,M,34,50
+Tarrant,4713,3 and 7,M,68,98
+Tarrant,4730,7 and 10,M,78,97
+Tarrant,4732,7,M,9,10
+Tarrant,4733,4,M,17,17
+Tarrant,4829,7,M,24,44
+Tarrant,4830,7,M,19,29
+Tarrant,4832,7,M,12,39
+Tarrant,4836,2,M,42,42
+Tarrant,4841,10,M,77,84
+Tarrant,4844,7,M,21,11
+Tarrant,4846,2 and 4,M,15,27
+Tarrant,4847,10,M,82,79
+Tarrant,4849,10,M,47,66
+Tarrant,4850,10,M,46,57
+Tarrant,4852,7,M,22,22
+Denton,4215,10,N,99,29
+Denton,4222,10,N,68,23
+Denton,4223,10,N,65,22
+Denton,4233,10,N,49,31
+Tarrant,1005,8,N,19,16
+Tarrant,1006,9,N,22,9
+Tarrant,1008,11,N,5,12
+Tarrant,1010,8,N,7,5
+Tarrant,1011,8 and 11,N,6,17
+Tarrant,1012,5,N,73,48
+Tarrant,1019,11,N,18,12
+Tarrant,1056,8 and 11,N,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,N,16,7
+Tarrant,1060,9,N,114,60
+Tarrant,1062,9,N,fewer than 10 votes,
+Tarrant,1066,8 and 11,N,20,18
+Tarrant,1074,8 and 11,N,6,6
+Tarrant,1075,8 and 11,N,12,7
+Tarrant,1077,9,N,20,7
+Tarrant,1078,8,N,7,12
+Tarrant,1079,8 and 11,N,15,12
+Tarrant,1080,8,N,19,15
+Tarrant,1082,11,N,8,6
+Tarrant,1083,8 and 11,N,12,4
+Tarrant,1088,11,N,11,7
+Tarrant,1089,8,N,24,26
+Tarrant,1090,8,N,14,18
+Tarrant,1096,9,N,94,34
+Tarrant,1097,9 and 11,N,20,12
+Tarrant,1098,5 and 11,N,15,13
+Tarrant,1099,5 and 11,N,10,3
+Tarrant,1104,8,N,69,49
+Tarrant,1106,5 and 11,N,32,22
+Tarrant,1107,8 and 11,N,13,8
+Tarrant,1109,11,N,15,11
+Tarrant,1119,6,N,124,53
+Tarrant,1126,5,N,55,32
+Tarrant,1127,5,N,33,24
+Tarrant,1132,8 and 11,N,22,19
+Tarrant,1146,5 and 11,N,105,53
+Tarrant,1149,11,N,42,27
+Tarrant,1150,8 and 9,N,29,19
+Tarrant,1151,5,N,56,29
+Tarrant,1154,8,N,fewer than 10 votes,
+Tarrant,1170,11,N,111,65
+Tarrant,1186,6,N,107,25
+Tarrant,1188,5,N,12,8
+Tarrant,1195,11,N,21,15
+Tarrant,1201,11,N,13,13
+Tarrant,1207,6 and 9,N,72,35
+Tarrant,1211,5,N,45,25
+Tarrant,1227,5,N,40,20
+Tarrant,1233,9 and 11,N,33,23
+Tarrant,1236,11,N,48,21
+Tarrant,1238,6 and 9,N,98,49
+Tarrant,1251,6 and 8,N,52,25
+Tarrant,1255,6,N,88,59
+Tarrant,1256,9,N,7,3
+Tarrant,1257,6 and 9,N,38,23
+Tarrant,1265,6 and 9,N,113,28
+Tarrant,1277,5,N,87,37
+Tarrant,1278,5,N,58,44
+Tarrant,1279,5,N,60,44
+Tarrant,1288,11,N,fewer than 10 votes,
+Tarrant,1291,8,N,50,37
+Tarrant,1292,6,N,20,18
+Tarrant,1297,5 and 11,N,54,34
+Tarrant,1300,8,N,66,34
+Tarrant,1311,5,N,65,33
+Tarrant,1312,9,N,fewer than 10 votes,
+Tarrant,1329,5,N,8,8
+Tarrant,1346,5,N,17,11
+Tarrant,1347,6,N,119,60
+Tarrant,1378,8,N,66,33
+Tarrant,1404,5,N,34,15
+Tarrant,1407,11,N,fewer than 10 votes,
+Tarrant,1415,5 and 11,N,27,28
+Tarrant,1436,8,N,23,12
+Tarrant,1437,5,N,22,7
+Tarrant,1439,8,N,fewer than 10 votes,
+Tarrant,1440,6 and 8,N,39,27
+Tarrant,1444,,N,fewer than 10 votes,
+Tarrant,1459,6,N,45,20
+Tarrant,1460,5,N,60,32
+Tarrant,1473,11,N,7,4
+Tarrant,1475,9,N,fewer than 10 votes,
+Tarrant,1476,11,N,fewer than 10 votes,
+Tarrant,1477,8 and 11,N,13,7
+Tarrant,1479,11,N,6,6
+Tarrant,1481,9,N,fewer than 10 votes,
+Tarrant,1482,11,N,6,5
+Tarrant,1489,5,N,40,22
+Tarrant,1490,5,N,13,7
+Tarrant,1495,8,N,fewer than 10 votes,
+Tarrant,1518,5,N,5,9
+Tarrant,1543,6 and 8,N,15,6
+Tarrant,1550,11,N,fewer than 10 votes,
+Tarrant,1559,8,N,fewer than 10 votes,
+Tarrant,1576,8,N,fewer than 10 votes,
+Tarrant,1577,8,N,12,13
+Tarrant,1578,8,N,8,12
+Tarrant,1587,11,N,fewer than 10 votes,
+Tarrant,1589,5,N,fewer than 10 votes,
+Tarrant,1597,9,N,9,5
+Tarrant,1608,9,N,78,40
+Tarrant,1610,5,N,fewer than 10 votes,
+Tarrant,1617,11,N,fewer than 10 votes,
+Tarrant,1621,8,N,fewer than 10 votes,
+Tarrant,1639,6,N,22,18
+Tarrant,1641,6,N,94,46
+Tarrant,1642,6 and 8,N,35,23
+Tarrant,1652,9,N,fewer than 10 votes,
+Tarrant,1677,9,N,fewer than 10 votes,
+Tarrant,1714,5,N,121,63
+Tarrant,1715,6,N,50,19
+Tarrant,1718,6,N,43,15
+Tarrant,1722,5,N,11,2
+Tarrant,1723,6,N,8,5
+Tarrant,1734,6,N,57,50
+Tarrant,1738,5,N,fewer than 10 votes,
+Tarrant,1831,6,N,74,39
+Tarrant,1848,8,N,34,16
+Tarrant,1856,8,N,fewer than 10 votes,
+Tarrant,1857,6,N,59,43
+Tarrant,2004,9,N,101,53
+Tarrant,2014,6,N,12,9
+Tarrant,2022,9,N,52,19
+Tarrant,2024,8,N,22,4
+Tarrant,2070,6,N,124,39
+Tarrant,2071,6,N,40,10
+Tarrant,2085,9,N,7,9
+Tarrant,2105,6 and 9,N,100,52
+Tarrant,2111,3,N,84,27
+Tarrant,2129,3,N,55,21
+Tarrant,2133,9,N,86,52
+Tarrant,2135,3,N,37,23
+Tarrant,2136,3,N,46,19
+Tarrant,2142,9,N,61,25
+Tarrant,2155,9 and 11,N,29,16
+Tarrant,2165,9,N,8,8
+Tarrant,2167,6 and 9,N,70,26
+Tarrant,2179,3,N,42,11
+Tarrant,2184,5,N,10,8
+Tarrant,2230,3,N,128,47
+Tarrant,2237,9,N,3,8
+Tarrant,2264,9,N,102,41
+Tarrant,2270,5,N,15,5
+Tarrant,2273,9,N,21,22
+Tarrant,2296,3 and 6,N,143,29
+Tarrant,2339,3,N,fewer than 10 votes,
+Tarrant,2342,3,N,133,25
+Tarrant,2345,8,N,fewer than 10 votes,
+Tarrant,2348,6,N,fewer than 10 votes,
+Tarrant,2377,3 and 6,N,167,64
+Tarrant,2423,3,N,145,34
+Tarrant,2431,8,N,fewer than 10 votes,
+Tarrant,2445,9,N,fewer than 10 votes,
+Tarrant,2456,3,N,67,21
+Tarrant,2710,6,N,fewer than 10 votes,
+Tarrant,3175,5,N,33,8
+Tarrant,3197,5,N,45,15
+Tarrant,3199,11,N,38,14
+Tarrant,3240,4 and 10,N,111,50
+Tarrant,3332,4,N,0,0
+Tarrant,3372,10,N,129,61
+Tarrant,3388,5,N,32,8
+Tarrant,3409,5,N,fewer than 10 votes,
+Tarrant,3417,10,N,77,42
+Tarrant,3465,10,N,170,72
+Tarrant,3486,10,N,232,74
+Tarrant,3552,4,N,83,33
+Tarrant,3588,4,N,147,62
+Tarrant,3637,4,N,48,26
+Tarrant,3646,10,N,93,34
+Tarrant,3647,4 and 10,N,219,88
+Tarrant,3648,10,N,205,87
+Tarrant,3695,4,N,100,34
+Tarrant,3696,10,N,219,71
+Tarrant,3698,4,N,164,64
+Tarrant,3701,5,N,15,5
+Tarrant,3709,10,N,54,23
+Tarrant,3729,4,N,10,6
+Tarrant,3842,4 and 10,N,130,48
+Tarrant,3845,5,N,66,23
+Tarrant,4001,9,N,104,37
+Tarrant,4015,3 and 9,N,18,15
+Tarrant,4016,3 and 7,N,115,34
+Tarrant,4017,2,N,25,12
+Tarrant,4044,7,N,47,24
+Tarrant,4045,7,N,106,45
+Tarrant,4048,2,N,fewer than 10 votes,
+Tarrant,4050,2,N,21,5
+Tarrant,4053,7,N,14,23
+Tarrant,4057,9,N,151,27
+Tarrant,4061,8 and 9 and 11,N,8,7
+Tarrant,4067,2,N,16,11
+Tarrant,4068,2,N,14,10
+Tarrant,4069,3,N,81,36
+Tarrant,4073,2,N,12,5
+Tarrant,4076,9,N,113,33
+Tarrant,4081,3,N,17,4
+Tarrant,4086,7,N,186,44
+Tarrant,4087,2,N,6,6
+Tarrant,4092,2,N,15,12
+Tarrant,4093,2,N,26,13
+Tarrant,4094,3,N,56,27
+Tarrant,4095,3 and 9,N,70,28
+Tarrant,4101,11,N,38,19
+Tarrant,4108,9,N,124,46
+Tarrant,4110,2,N,29,17
+Tarrant,4113,7,N,18,4
+Tarrant,4115,3 and 7,N,fewer than 10 votes,
+Tarrant,4116,7,N,146,62
+Tarrant,4117,3,N,142,36
+Tarrant,4118,3,N,45,20
+Tarrant,4120,3 and 6,N,77,58
+Tarrant,4121,2,N,7,6
+Tarrant,4122,2,N,16,14
+Tarrant,4123,2,N,15,12
+Tarrant,4124,9 and 11,N,97,55
+Tarrant,4125,2,N,13,6
+Tarrant,4130,3,N,194,31
+Tarrant,4137,7,N,83,30
+Tarrant,4162,11,N,fewer than 10 votes,
+Tarrant,4163,3,N,87,23
+Tarrant,4178,3,N,149,36
+Tarrant,4182,3,N,203,54
+Tarrant,4192,4 and 10,N,fewer than 10 votes,
+Tarrant,4203,3,N,59,20
+Tarrant,4231,2,N,18,7
+Tarrant,4232,7,N,36,15
+Tarrant,4234,4,N,141,50
+Tarrant,4242,7,N,16,7
+Tarrant,4243,7,N,76,33
+Tarrant,4250,2 and 4,N,69,19
+Tarrant,4252,3,N,57,24
+Tarrant,4253,9,N,17,6
+Tarrant,4261,4,N,60,38
+Tarrant,4272,7,N,22,9
+Tarrant,4276,7,N,89,71
+Tarrant,4285,7,N,11,3
+Tarrant,4298,9,N,117,41
+Tarrant,4343,3,N,128,31
+Tarrant,4344,3 and 7,N,100,25
+Tarrant,4350,7,N,88,32
+Tarrant,4369,7,N,169,111
+Tarrant,4373,7,N,fewer than 10 votes,
+Tarrant,4374,4,N,66,41
+Tarrant,4375,7,N,84,29
+Tarrant,4376,9,N,fewer than 10 votes,
+Tarrant,4397,2,N,13,7
+Tarrant,4408,9,N,fewer than 10 votes,
+Tarrant,4410,4,N,fewer than 10 votes,
+Tarrant,4416,9 and 11,N,13,0
+Tarrant,4429,7,N,64,32
+Tarrant,4452,4 and 7,N,88,31
+Tarrant,4454,7,N,17,16
+Tarrant,4472,3,N,29,5
+Tarrant,4480,3,N,32,6
+Tarrant,4485,11,N,fewer than 10 votes,
+Tarrant,4492,9,N,33,21
+Tarrant,4493,9,N,97,19
+Tarrant,4494,2 and 9,N,fewer than 10 votes,
+Tarrant,4496,9,N,21,5
+Tarrant,4497,3,N,20,17
+Tarrant,4498,3,N,45,6
+Tarrant,4499,2,N,16,17
+Tarrant,4503,11,N,17,6
+Tarrant,4508,4,N,113,46
+Tarrant,4528,4,N,99,64
+Tarrant,4532,7,N,28,5
+Tarrant,4534,7,N,115,58
+Tarrant,4540,4,N,75,47
+Tarrant,4551,2,N,63,28
+Tarrant,4565,2,N,fewer than 10 votes,
+Tarrant,4567,10,N,88,32
+Tarrant,4568,2,N,fewer than 10 votes,
+Tarrant,4570,4,N,69,38
+Tarrant,4572,9,N,fewer than 10 votes,
+Tarrant,4591,7 and 10,N,108,51
+Tarrant,4596,11,N,fewer than 10 votes,
+Tarrant,4599,4 and 10,N,66,29
+Tarrant,4622,11,N,fewer than 10 votes,
+Tarrant,4634,9,N,36,10
+Tarrant,4638,10,N,53,16
+Tarrant,4640,9,N,12,3
+Tarrant,4650,2,N,98,51
+Tarrant,4676,3 and 6,N,7,8
+Tarrant,4678,9 and 11,N,fewer than 10 votes,
+Tarrant,4682,11,N,fewer than 10 votes,
+Tarrant,4684,9,N,17,13
+Tarrant,4687,2,N,fewer than 10 votes,
+Tarrant,4689,2,N,fewer than 10 votes,
+Tarrant,4694,7 and 10,N,62,40
+Tarrant,4700,10,N,51,28
+Tarrant,4702,2,N,33,17
+Tarrant,4703,2,N,25,19
+Tarrant,4705,4,N,36,27
+Tarrant,4707,7,N,27,13
+Tarrant,4711,2,N,58,26
+Tarrant,4713,3 and 7,N,112,53
+Tarrant,4730,7 and 10,N,128,49
+Tarrant,4732,7,N,16,3
+Tarrant,4733,4,N,23,11
+Tarrant,4829,7,N,40,29
+Tarrant,4830,7,N,32,16
+Tarrant,4832,7,N,35,16
+Tarrant,4836,2,N,56,29
+Tarrant,4841,10,N,124,37
+Tarrant,4844,7,N,24,7
+Tarrant,4846,2 and 4,N,24,17
+Tarrant,4847,10,N,125,38
+Tarrant,4849,10,N,78,32
+Tarrant,4850,10,N,65,36
+Tarrant,4852,7,N,28,16
+Denton,4215,10,O,102,24
+Denton,4222,10,O,71,17
+Denton,4223,10,O,67,20
+Denton,4233,10,O,56,22
+Tarrant,1005,8,O,20,14
+Tarrant,1006,9,O,22,9
+Tarrant,1008,11,O,8,8
+Tarrant,1010,8,O,9,3
+Tarrant,1011,8 and 11,O,12,11
+Tarrant,1012,5,O,83,36
+Tarrant,1019,11,O,22,8
+Tarrant,1056,8 and 11,O,fewer than 10 votes,
+Tarrant,1059,8 and 9 and 11,O,17,7
+Tarrant,1060,9,O,125,50
+Tarrant,1062,9,O,fewer than 10 votes,
+Tarrant,1066,8 and 11,O,26,12
+Tarrant,1074,8 and 11,O,7,6
+Tarrant,1075,8 and 11,O,11,7
+Tarrant,1077,9,O,20,6
+Tarrant,1078,8,O,13,6
+Tarrant,1079,8 and 11,O,18,10
+Tarrant,1080,8,O,25,8
+Tarrant,1082,11,O,8,3
+Tarrant,1083,8 and 11,O,13,4
+Tarrant,1088,11,O,9,8
+Tarrant,1089,8,O,29,19
+Tarrant,1090,8,O,20,10
+Tarrant,1096,9,O,100,29
+Tarrant,1097,9 and 11,O,21,11
+Tarrant,1098,5 and 11,O,22,6
+Tarrant,1099,5 and 11,O,9,3
+Tarrant,1104,8,O,81,37
+Tarrant,1106,5 and 11,O,37,16
+Tarrant,1107,8 and 11,O,16,4
+Tarrant,1109,11,O,19,7
+Tarrant,1119,6,O,123,47
+Tarrant,1126,5,O,65,20
+Tarrant,1127,5,O,45,14
+Tarrant,1132,8 and 11,O,28,13
+Tarrant,1146,5 and 11,O,116,44
+Tarrant,1149,11,O,43,22
+Tarrant,1150,8 and 9,O,27,20
+Tarrant,1151,5,O,64,22
+Tarrant,1154,8,O,fewer than 10 votes,
+Tarrant,1170,11,O,125,50
+Tarrant,1186,6,O,108,22
+Tarrant,1188,5,O,14,6
+Tarrant,1195,11,O,26,10
+Tarrant,1201,11,O,18,8
+Tarrant,1207,6 and 9,O,68,35
+Tarrant,1211,5,O,51,19
+Tarrant,1227,5,O,46,14
+Tarrant,1233,9 and 11,O,36,18
+Tarrant,1236,11,O,52,17
+Tarrant,1238,6 and 9,O,119,29
+Tarrant,1251,6 and 8,O,61,17
+Tarrant,1255,6,O,103,39
+Tarrant,1256,9,O,6,5
+Tarrant,1257,6 and 9,O,42,18
+Tarrant,1265,6 and 9,O,110,27
+Tarrant,1277,5,O,104,17
+Tarrant,1278,5,O,75,24
+Tarrant,1279,5,O,78,26
+Tarrant,1288,11,O,fewer than 10 votes,
+Tarrant,1291,8,O,57,27
+Tarrant,1292,6,O,25,14
+Tarrant,1297,5 and 11,O,64,26
+Tarrant,1300,8,O,68,29
+Tarrant,1311,5,O,72,25
+Tarrant,1312,9,O,fewer than 10 votes,
+Tarrant,1329,5,O,12,4
+Tarrant,1346,5,O,18,9
+Tarrant,1347,6,O,128,49
+Tarrant,1378,8,O,78,23
+Tarrant,1404,5,O,42,8
+Tarrant,1407,11,O,fewer than 10 votes,
+Tarrant,1415,5 and 11,O,42,12
+Tarrant,1436,8,O,25,10
+Tarrant,1437,5,O,26,4
+Tarrant,1439,8,O,fewer than 10 votes,
+Tarrant,1440,6 and 8,O,47,19
+Tarrant,1444,,O,fewer than 10 votes,
+Tarrant,1459,6,O,45,20
+Tarrant,1460,5,O,74,16
+Tarrant,1473,11,O,8,3
+Tarrant,1475,9,O,fewer than 10 votes,
+Tarrant,1476,11,O,fewer than 10 votes,
+Tarrant,1477,8 and 11,O,10,10
+Tarrant,1479,11,O,8,3
+Tarrant,1481,9,O,fewer than 10 votes,
+Tarrant,1482,11,O,9,2
+Tarrant,1489,5,O,47,14
+Tarrant,1490,5,O,16,2
+Tarrant,1495,8,O,fewer than 10 votes,
+Tarrant,1518,5,O,10,4
+Tarrant,1543,6 and 8,O,16,5
+Tarrant,1550,11,O,fewer than 10 votes,
+Tarrant,1559,8,O,fewer than 10 votes,
+Tarrant,1576,8,O,fewer than 10 votes,
+Tarrant,1577,8,O,11,14
+Tarrant,1578,8,O,11,8
+Tarrant,1587,11,O,fewer than 10 votes,
+Tarrant,1589,5,O,fewer than 10 votes,
+Tarrant,1597,9,O,10,4
+Tarrant,1608,9,O,87,26
+Tarrant,1610,5,O,fewer than 10 votes,
+Tarrant,1617,11,O,fewer than 10 votes,
+Tarrant,1621,8,O,fewer than 10 votes,
+Tarrant,1639,6,O,31,9
+Tarrant,1641,6,O,104,37
+Tarrant,1642,6 and 8,O,40,15
+Tarrant,1652,9,O,fewer than 10 votes,
+Tarrant,1677,9,O,8,2
+Tarrant,1714,5,O,139,44
+Tarrant,1715,6,O,48,19
+Tarrant,1718,6,O,46,11
+Tarrant,1722,5,O,9,4
+Tarrant,1723,6,O,10,3
+Tarrant,1734,6,O,67,37
+Tarrant,1738,5,O,fewer than 10 votes,
+Tarrant,1831,6,O,90,21
+Tarrant,1848,8,O,34,16
+Tarrant,1856,8,O,fewer than 10 votes,
+Tarrant,1857,6,O,74,30
+Tarrant,2004,9,O,120,33
+Tarrant,2014,6,O,15,6
+Tarrant,2022,9,O,61,12
+Tarrant,2024,8,O,22,1
+Tarrant,2070,6,O,131,30
+Tarrant,2071,6,O,35,7
+Tarrant,2085,9,O,11,4
+Tarrant,2105,6 and 9,O,114,37
+Tarrant,2111,3,O,89,23
+Tarrant,2129,3,O,53,19
+Tarrant,2133,9,O,99,37
+Tarrant,2135,3,O,38,20
+Tarrant,2136,3,O,50,15
+Tarrant,2142,9,O,60,26
+Tarrant,2155,9 and 11,O,27,17
+Tarrant,2165,9,O,11,5
+Tarrant,2167,6 and 9,O,68,27
+Tarrant,2179,3,O,38,11
+Tarrant,2184,5,O,14,3
+Tarrant,2230,3,O,132,39
+Tarrant,2237,9,O,5,6
+Tarrant,2264,9,O,118,24
+Tarrant,2270,5,O,14,7
+Tarrant,2273,9,O,26,16
+Tarrant,2296,3 and 6,O,142,27
+Tarrant,2339,3,O,fewer than 10 votes,
+Tarrant,2342,3,O,135,22
+Tarrant,2345,8,O,fewer than 10 votes,
+Tarrant,2348,6,O,fewer than 10 votes,
+Tarrant,2377,3 and 6,O,174,51
+Tarrant,2423,3,O,151,27
+Tarrant,2431,8,O,fewer than 10 votes,
+Tarrant,2445,9,O,fewer than 10 votes,
+Tarrant,2456,3,O,69,18
+Tarrant,2710,6,O,fewer than 10 votes,
+Tarrant,3175,5,O,31,11
+Tarrant,3197,5,O,49,10
+Tarrant,3199,11,O,43,8
+Tarrant,3240,4 and 10,O,119,42
+Tarrant,3332,4,O,0,0
+Tarrant,3372,10,O,148,40
+Tarrant,3388,5,O,34,5
+Tarrant,3409,5,O,fewer than 10 votes,
+Tarrant,3417,10,O,94,23
+Tarrant,3465,10,O,181,63
+Tarrant,3486,10,O,248,53
+Tarrant,3552,4,O,92,22
+Tarrant,3588,4,O,167,43
+Tarrant,3637,4,O,58,14
+Tarrant,3646,10,O,102,25
+Tarrant,3647,4 and 10,O,252,52
+Tarrant,3648,10,O,229,63
+Tarrant,3695,4,O,108,25
+Tarrant,3696,10,O,229,61
+Tarrant,3698,4,O,164,57
+Tarrant,3701,5,O,15,5
+Tarrant,3709,10,O,61,14
+Tarrant,3729,4,O,14,2
+Tarrant,3842,4 and 10,O,140,33
+Tarrant,3845,5,O,69,18
+Tarrant,4001,9,O,117,22
+Tarrant,4015,3 and 9,O,22,11
+Tarrant,4016,3 and 7,O,119,29
+Tarrant,4017,2,O,28,10
+Tarrant,4044,7,O,58,12
+Tarrant,4045,7,O,110,46
+Tarrant,4048,2,O,fewer than 10 votes,
+Tarrant,4050,2,O,22,4
+Tarrant,4053,7,O,22,14
+Tarrant,4057,9,O,137,25
+Tarrant,4061,8 and 9 and 11,O,11,3
+Tarrant,4067,2,O,19,8
+Tarrant,4068,2,O,21,4
+Tarrant,4069,3,O,97,18
+Tarrant,4073,2,O,14,3
+Tarrant,4076,9,O,111,30
+Tarrant,4081,3,O,17,4
+Tarrant,4086,7,O,192,38
+Tarrant,4087,2,O,8,3
+Tarrant,4092,2,O,21,5
+Tarrant,4093,2,O,26,14
+Tarrant,4094,3,O,55,26
+Tarrant,4095,3 and 9,O,83,16
+Tarrant,4101,11,O,35,19
+Tarrant,4108,9,O,132,35
+Tarrant,4110,2,O,39,7
+Tarrant,4113,7,O,18,3
+Tarrant,4115,3 and 7,O,fewer than 10 votes,
+Tarrant,4116,7,O,163,40
+Tarrant,4117,3,O,137,37
+Tarrant,4118,3,O,50,15
+Tarrant,4120,3 and 6,O,93,39
+Tarrant,4121,2,O,9,4
+Tarrant,4122,2,O,20,11
+Tarrant,4123,2,O,17,11
+Tarrant,4124,9 and 11,O,105,46
+Tarrant,4125,2,O,16,3
+Tarrant,4130,3,O,187,32
+Tarrant,4137,7,O,88,26
+Tarrant,4162,11,O,fewer than 10 votes,
+Tarrant,4163,3,O,85,22
+Tarrant,4178,3,O,139,37
+Tarrant,4182,3,O,206,49
+Tarrant,4192,4 and 10,O,fewer than 10 votes,
+Tarrant,4203,3,O,64,11
+Tarrant,4231,2,O,13,10
+Tarrant,4232,7,O,38,13
+Tarrant,4234,4,O,151,39
+Tarrant,4242,7,O,16,6
+Tarrant,4243,7,O,86,22
+Tarrant,4250,2 and 4,O,64,20
+Tarrant,4252,3,O,57,20
+Tarrant,4253,9,O,17,7
+Tarrant,4261,4,O,72,27
+Tarrant,4272,7,O,28,4
+Tarrant,4276,7,O,99,62
+Tarrant,4285,7,O,11,3
+Tarrant,4298,9,O,114,35
+Tarrant,4343,3,O,136,22
+Tarrant,4344,3 and 7,O,94,25
+Tarrant,4350,7,O,92,28
+Tarrant,4369,7,O,206,72
+Tarrant,4373,7,O,fewer than 10 votes,
+Tarrant,4374,4,O,82,24
+Tarrant,4375,7,O,84,26
+Tarrant,4376,9,O,fewer than 10 votes,
+Tarrant,4397,2,O,14,6
+Tarrant,4408,9,O,fewer than 10 votes,
+Tarrant,4410,4,O,fewer than 10 votes,
+Tarrant,4416,9 and 11,O,11,2
+Tarrant,4429,7,O,65,30
+Tarrant,4452,4 and 7,O,94,26
+Tarrant,4454,7,O,22,11
+Tarrant,4472,3,O,31,1
+Tarrant,4480,3,O,35,3
+Tarrant,4485,11,O,fewer than 10 votes,
+Tarrant,4492,9,O,42,8
+Tarrant,4493,9,O,93,20
+Tarrant,4494,2 and 9,O,fewer than 10 votes,
+Tarrant,4496,9,O,21,5
+Tarrant,4497,3,O,25,11
+Tarrant,4498,3,O,39,12
+Tarrant,4499,2,O,23,9
+Tarrant,4503,11,O,16,7
+Tarrant,4508,4,O,119,39
+Tarrant,4528,4,O,117,43
+Tarrant,4532,7,O,28,4
+Tarrant,4534,7,O,130,39
+Tarrant,4540,4,O,91,33
+Tarrant,4551,2,O,70,20
+Tarrant,4565,2,O,fewer than 10 votes,
+Tarrant,4567,10,O,88,25
+Tarrant,4568,2,O,fewer than 10 votes,
+Tarrant,4570,4,O,70,36
+Tarrant,4572,9,O,fewer than 10 votes,
+Tarrant,4591,7 and 10,O,117,39
+Tarrant,4596,11,O,fewer than 10 votes,
+Tarrant,4599,4 and 10,O,71,22
+Tarrant,4622,11,O,fewer than 10 votes,
+Tarrant,4634,9,O,38,8
+Tarrant,4638,10,O,55,12
+Tarrant,4640,9,O,11,3
+Tarrant,4650,2,O,121,29
+Tarrant,4676,3 and 6,O,9,6
+Tarrant,4678,9 and 11,O,fewer than 10 votes,
+Tarrant,4682,11,O,fewer than 10 votes,
+Tarrant,4684,9,O,19,9
+Tarrant,4687,2,O,fewer than 10 votes,
+Tarrant,4689,2,O,fewer than 10 votes,
+Tarrant,4694,7 and 10,O,75,27
+Tarrant,4700,10,O,57,19
+Tarrant,4702,2,O,34,16
+Tarrant,4703,2,O,33,9
+Tarrant,4705,4,O,40,23
+Tarrant,4707,7,O,25,14
+Tarrant,4711,2,O,62,20
+Tarrant,4713,3 and 7,O,131,36
+Tarrant,4730,7 and 10,O,151,27
+Tarrant,4732,7,O,16,3
+Tarrant,4733,4,O,23,10
+Tarrant,4829,7,O,53,16
+Tarrant,4830,7,O,37,11
+Tarrant,4832,7,O,33,18
+Tarrant,4836,2,O,60,21
+Tarrant,4841,10,O,135,25
+Tarrant,4844,7,O,24,7
+Tarrant,4846,2 and 4,O,39,5
+Tarrant,4847,10,O,124,39
+Tarrant,4849,10,O,81,27
+Tarrant,4850,10,O,71,31
+Tarrant,4852,7,O,33,9

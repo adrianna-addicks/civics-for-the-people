@@ -16,7 +16,7 @@ export const ELECTIONS: Record<string, Election> = {
   'au-25': { id: 'au-25', on: '2025-11-04', also: 'State constitution changes were on the same ballot.', cast: 172327, registered: 906629, count: 'Official count', sources: [s('Austin City Clerk, Nov. 2025 election', 'https://services.austintexas.gov/election/byrecord.cfm?eid=220')] },
   'sa-26': { id: 'sa-26', on: '2026-11-03', also: GOVERNOR, count: 'Official count', sources: [s('San Antonio city archive (search for 2026-11-17-0691)', 'https://webapp9.sanantonio.gov/ArchSearch_mod/')] },
   'hou-26': { id: 'hou-26', on: '2026-11-03', also: GOVERNOR, cast: 630239, count: 'Official count', sources: [s('Houston official results, Ordinance 2026-1018', 'https://houstontx.gov/legal/2026/2026-1018.pdf')] },
-  'dal-26': { id: 'dal-26', on: '2026-11-03', also: GOVERNOR, count: 'Dallas County’s final count, marked unofficial. It leaves out the parts of the city in Collin and Denton counties.', sources: [s('Dallas County final results, Nov. 10, 2026, page 26', 'https://www.dallascountyvotes.org/wp-content/uploads/2026/11/Unofficial-Final.pdf')] },
+  'dal-26': { id: 'dal-26', on: '2026-11-03', also: GOVERNOR, count: 'Final counts from Dallas, Collin and Denton counties, added up by this site. Dallas County marked its count unofficial', sources: [s('Dallas County final results, Nov. 10, 2026, page 26', 'https://www.dallascountyvotes.org/wp-content/uploads/2026/11/Unofficial-Final.pdf'), s('Collin County results, Nov. 2026', 'https://www.collincountytx.gov/Elections/election-results'), s('Denton County results, Nov. 2026', 'https://results.enr.clarityelections.com/TX/Denton/127398/')] },
   'fw-26': { id: 'fw-26', on: '2026-05-02', also: 'District 10 also picked a council member.', count: 'Official count, all four counties', sources: [s('Fort Worth election history', 'https://www.fortworthtexas.gov/departments/citysecretary/elections/election-history')] },
   'ep-24': { id: 'ep-24', on: '2024-11-05', also: 'President and mayor were on the same ballot.', count: 'Official count', sources: [s('El Paso council minutes, Nov. 13, 2024', 'https://elpasotexas.legistar.com/View.ashx?M=M&ID=1243763&GUID=AD930D97-F8A3-4561-AC19-4FB1E1E43A3E')] },
   'cc-26': { id: 'cc-26', on: '2026-11-03', also: 'Governor and mayor were on the same ballot.', cast: 89688, registered: 198756, count: 'Official count', sources: [s('Corpus Christi official results, Nov. 17, 2026 (item 2)', 'https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1438303&GUID=4E547202-50D0-4298-BED3-9A56F486B175')] },
@@ -24,7 +24,7 @@ export const ELECTIONS: Record<string, Election> = {
   'lar-25': { id: 'lar-25', on: '2025-05-03', also: 'The bond was the only thing on the ballot.', cast: 13222, count: 'Webb County’s official precinct report', sources: [s('Webb County results, May 3, 2025', 'https://www.webbcountytx.gov/DocumentCenter/View/2293/05-03-2025-City-Bond-Election-PDF')] },
   'mc-24': { id: 'mc-24', on: '2024-11-05', also: 'President was on the same ballot.', count: 'Official count', sources: [s('McAllen commission minutes, Nov. 18, 2024', 'https://mcallentx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15610,plainText=false)')] },
   'bv-26': { id: 'bv-26', on: '2026-11-03', also: GOVERNOR, cast: 44239, registered: 109386, count: 'Cameron County’s final count, marked unofficial', sources: [s('Cameron County results for Brownsville, Nov. 12, 2026', 'https://cameroncountytx.gov/elections/wp-content/uploads/2026/12/CBR_City_of_Brownsville_Summary.pdf')] },
-  'od-26': { id: 'od-26', on: '2026-11-03', also: GOVERNOR, count: 'Ector County’s official count. It leaves out the part of the city in Midland County. The city’s minutes confirm which ones passed.', sources: [s('Ector County official results, Nov. 2026', 'https://www.ectorcountytx.gov/DocumentCenter/View/3697'), s('Odessa council minutes, Nov. 17, 2026 (find the date in the list)', 'https://docspublished.io/cityofodessa')] },
+  'od-26': { id: 'od-26', on: '2026-11-03', also: GOVERNOR, count: 'Counts from Ector and Midland counties, added up by this site. The city’s minutes confirm which ones passed', sources: [s('Ector County official results, Nov. 2026', 'https://www.ectorcountytx.gov/DocumentCenter/View/3697'), s('Odessa council minutes, Nov. 17, 2026 (find the date in the list)', 'https://docspublished.io/cityofodessa'), s('Midland County results, Nov. 2026', 'https://results.enr.clarityelections.com/TX/Midland/127299/')] },
 }
 
 const BALLOT = 'to put it on the ballot', AUG6 = 'On August 6, council voted 11–0 to put all the charter questions on the ballot.'
@@ -48,7 +48,7 @@ export const QUESTIONS: Question[] = [
 
   { id: 'freedom', city: 'Houston', election: 'hou-26', title: 'Marijuana arrests and no-knock warrants', about: 'Makes small marijuana cases the lowest priority for city police and bans no-knock search warrants.', petition: true, minutes: s('Houston council minutes, Aug. 12, 2026', 'https://www.houstontx.gov/citysec/agenda/2026/20260811.pdf'), did: BALLOT, asks: [{ letter: 'A', name: 'Change the charter', yes: 423244, no: 168961 }] },
 
-  { id: 'safety', city: 'Dallas', election: 'dal-26', title: 'Public safety bond, $443 million', about: 'Would have let the city borrow for a police academy, a 911 center and other public safety buildings.', vote: 'dal-2026-08-12-73', did: BALLOT, asks: [{ letter: 'A', name: 'Borrow $443 million', yes: 150393, no: 193916 }] },
+  { id: 'safety', city: 'Dallas', election: 'dal-26', title: 'Public safety bond, $443 million', about: 'Would have let the city borrow for a police academy, a 911 center and other public safety buildings.', vote: 'dal-2026-08-12-73', did: BALLOT, asks: [{ letter: 'A', name: 'Borrow $443 million', yes: 160460, no: 204383 }] },
 
   { id: 'bond', city: 'Fort Worth', election: 'fw-26', title: 'Bond package, $845 million', about: 'Lets the city borrow for six kinds of projects. Voters decided each one on its own.', council: { yes: 11, no: 0 }, minutes: fwFeb, did: BALLOT, asks: [{ letter: 'A', name: 'Streets, $511.5 million', yes: 13834, no: 9340 }, { letter: 'B', name: 'Parks, $185.1 million', yes: 14107, no: 9060 }, { letter: 'C', name: 'Libraries, $14.6 million', yes: 14516, no: 8659 }, { letter: 'D', name: 'Affordable housing, $10 million', yes: 13321, no: 9835 }, { letter: 'E', name: 'Police, fire and 911, $63.9 million', yes: 14939, no: 8170 }, { letter: 'F', name: 'Animal shelters, $59.9 million', yes: 13667, no: 9458 }] },
   { id: 'pay', city: 'Fort Worth', election: 'fw-26', title: 'Raise council pay', about: 'Pays the mayor $60,000 a year and council members $50,000, starting October 1, 2026.', council: { yes: 11, no: 0 }, minutes: fwFeb, did: 'to put nine charter questions on the ballot', asks: [{ letter: 'G', name: 'Raise the pay', yes: 12736, no: 10298 }] },
@@ -67,24 +67,10 @@ export const QUESTIONS: Question[] = [
 
   { id: 'pay', city: 'Brownsville', election: 'bv-26', title: 'Raise pay for the mayor and commissioners', about: 'Pays $62,500 a year to the mayor and $50,000 to commissioners, but only to people elected for the first time after this.', vote: 'bv-2026-07-07-pay', did: 'to move it ahead', note: 'Two weeks later all seven members agreed to put it on the ballot. Voters passed 14 other charter changes the same day.', asks: [{ letter: 'D', name: 'Raise the pay', yes: 25537, no: 12708 }] },
 
-  { id: 'sports', city: 'Odessa', election: 'od-26', title: 'Hotel tax for the Odessa Sports Complex', about: 'Adds up to 2% to the hotel tax to help pay for the sports complex.', council: { yes: 6, no: 0 }, minutes: odAug, did: BALLOT, asks: [{ letter: 'A', name: 'Add the tax', yes: 10609, no: 9416 }] },
-  { id: 'pay', city: 'Odessa', election: 'od-26', title: 'Pay the mayor and council', about: 'Lets council approve pay of up to $4,000 a month for the mayor and $2,000 for each council member.', council: { yes: 6, no: 0 }, minutes: odAug, did: 'to put 43 charter questions on the ballot', asks: [{ letter: 'AA', name: 'Allow the pay', yes: 10196, no: 6971 }] },
-  { id: 'secretary', city: 'Odessa', election: 'od-26', title: 'Let the city secretary live outside Odessa', about: 'Would have dropped the rule that the city secretary has to live in Odessa.', council: { yes: 6, no: 0 }, minutes: odAug, did: 'to put 43 charter questions on the ballot', note: 'This was the only one of the 43 charter questions voters turned down.', asks: [{ letter: 'II', name: 'Drop the rule', yes: 8309, no: 8554 }] },
+  { id: 'sports', city: 'Odessa', election: 'od-26', title: 'Hotel tax for the Odessa Sports Complex', about: 'Adds up to 2% to the hotel tax to help pay for the sports complex.', council: { yes: 6, no: 0 }, minutes: odAug, did: BALLOT, asks: [{ letter: 'A', name: 'Add the tax', yes: 11366, no: 10099 }] },
+  { id: 'pay', city: 'Odessa', election: 'od-26', title: 'Pay the mayor and council', about: 'Lets council approve pay of up to $4,000 a month for the mayor and $2,000 for each council member.', council: { yes: 6, no: 0 }, minutes: odAug, did: 'to put 43 charter questions on the ballot', asks: [{ letter: 'AA', name: 'Allow the pay', yes: 11038, no: 7405 }] },
+  { id: 'secretary', city: 'Odessa', election: 'od-26', title: 'Let the city secretary live outside Odessa', about: 'Would have dropped the rule that the city secretary has to live in Odessa.', council: { yes: 6, no: 0 }, minutes: odAug, did: 'to put 43 charter questions on the ballot', note: 'This was the only one of the 43 charter questions voters turned down.', asks: [{ letter: 'II', name: 'Drop the rule', yes: 8990, no: 9122 }] },
 ]
-
-/** The public vote added up by council district. `left` is what couldn't be placed in one district. Rows are in district order. */
-interface ByDistrict { turnout: [number, number][]; counts: Record<string, { rows: [number, number][]; left: [number, number] }>; note: string; source: Source }
-export const BY_DISTRICT: Partial<Record<City, ByDistrict>> = {
-  'Corpus Christi': {
-    turnout: [[14038, 36047], [17634, 39282], [15779, 38215], [19700, 41337], [22537, 43875]],
-    counts: {
-      fairwater: { rows: [[8766, 4126], [10955, 5019], [10256, 4249], [11955, 5964], [14539, 6639]], left: [669, 308] },
-      crimetax: { rows: [[9793, 3103], [11998, 3830], [10806, 3663], [13693, 4096], [16406, 4648]], left: [753, 218] },
-    },
-    note: 'This site added these up from the county’s count for each precinct. The same report lists which precincts vote in each council race. Precinct 92 is in both District 2 and District 4, and the county doesn’t say which votes came from which side, so it’s left out of both. Precincts 16 and 72 cross a line too, but almost everyone who voted there lives on one side (762 of 777 people, and 590 of 595), so they’re counted on that side.',
-    source: s('Nueces County official precinct count, attached to item 2, Nov. 17, 2026', 'https://corpuschristi.legistar.com/MeetingDetail.aspx?ID=1438303&GUID=4E547202-50D0-4298-BED3-9A56F486B175'),
-  },
-}
 
 /** Votes where council chose not to send something to voters. */
 const KEPT = ['sa-2026-10-29-separate', 'sa-2026-08-17-ballot', 'cc-2026-07-28-charterlater', 'ep-2026-02-17-charter', 'au-2026-07-30-recall', 'au-2026-07-30-finance']
@@ -108,10 +94,5 @@ for (const q of QUESTIONS) {
   if (q.vote ? v?.city !== q.city : !q.minutes) throw new Error(`ballot.ts: ${q.city} ${q.id} has no council record`)
   if (!ELECTIONS[q.election]?.sources.length) throw new Error(`ballot.ts: ${q.city} ${q.id} has no official count`)
   if (!CITIES.includes(q.city) || QUESTIONS.some((o) => o !== q && o.city === q.city && o.id === q.id)) throw new Error(`ballot.ts: ${q.city} ${q.id} is listed twice`)
-}
-// District rows and what was left out have to add up to the official total.
-for (const [c, d] of Object.entries(BY_DISTRICT)) for (const [id, { rows, left }] of Object.entries(d.counts)) {
-  const ask = QUESTIONS.find((q) => q.city === c && q.id === id)!.asks[0], sum = (i: 0 | 1) => rows.reduce((t, r) => t + r[i], left[i])
-  if (sum(0) !== ask.yes || sum(1) !== ask.no || rows.length !== d.turnout.length) throw new Error(`ballot.ts: ${c} ${id} districts don’t add up to the official count`)
 }
 for (const id of KEPT) if (!data.votes.some((v) => v.id === id)) throw new Error(`ballot.ts: ${id} is not in council.json`)

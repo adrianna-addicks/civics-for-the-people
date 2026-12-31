@@ -1,0 +1,746 @@
+county,precinct,council_district,proposition,yes,no
+Harris,0001,H,A,867,189
+Harris,0002,H,A,2146,473
+Harris,0003,C and H,A,1771,515
+Harris,0004,H,A,1121,261
+Harris,0005,H,A,972,219
+Harris,0007,B,A,253,122
+Harris,0008,J,A,704,238
+Harris,0009,H,A,1152,299
+Harris,0010,H,A,675,206
+Harris,0011,H,A,738,257
+Harris,0014,K,A,1002,307
+Harris,0016,I,A,1358,383
+Harris,0017,K,A,452,175
+Harris,0018,K,A,725,253
+Harris,0019,I,A,845,135
+Harris,0020,D,A,1210,242
+Harris,0021,D,A,685,161
+Harris,0022,K,A,746,271
+Harris,0023,I,A,128,56
+Harris,0024,D,A,719,149
+Harris,0025,D,A,310,110
+Harris,0026,I,A,937,225
+Harris,0027,I,A,1493,376
+Harris,0030,C,A,1548,324
+Harris,0031,D,A,714,293
+Harris,0032,D,A,1390,268
+Harris,0033,C,A,1724,317
+Harris,0034,C,A,1591,268
+Harris,0035,H,A,177,33
+Harris,0036,I,A,907,333
+Harris,0037,C,A,1548,316
+Harris,0038,C,A,1798,410
+Harris,0039,C,A,1913,370
+Harris,0040,C,A,294,105
+Harris,0041,B,A,fewer than 10 votes,
+Harris,0042,B,A,217,143
+Harris,0043,A,A,844,318
+Harris,0044,C and D,A,259,38
+Harris,0046,H,A,1275,410
+Harris,0047,B,A,448,155
+Harris,0048,B,A,369,114
+Harris,0052,C,A,1374,344
+Harris,0053,C,A,1490,311
+Harris,0054,C,A,964,256
+Harris,0055,C,A,1493,350
+Harris,0056,A,A,621,303
+Harris,0057,C,A,1971,522
+Harris,0058,C,A,1456,352
+Harris,0059,C,A,1425,449
+Harris,0060,C,A,1652,244
+Harris,0061,H,A,581,245
+Harris,0062,H,A,615,300
+Harris,0064,I,A,642,284
+Harris,0065,I,A,619,287
+Harris,0066,I,A,297,143
+Harris,0067,I,A,898,372
+Harris,0068,D,A,1216,482
+Harris,0069,I,A,364,139
+Harris,0070,C,A,2095,861
+Harris,0071,C,A,1958,509
+Harris,0072,I,A,738,271
+Harris,0073,H,A,1115,382
+Harris,0075,C,A,1362,336
+Harris,0076,D,A,744,310
+Harris,0078,H,A,549,206
+Harris,0079,H,A,719,361
+Harris,0080,I,A,912,393
+Harris,0081,E,A,fewer than 10 votes,
+Harris,0083,B,A,199,68
+Harris,0085,D,A,707,228
+Harris,0086,C,A,2282,545
+Harris,0092,E,A,1014,477
+Harris,0094,I,A,192,78
+Harris,0095,G,A,1672,767
+Harris,0098,E,A,1110,639
+Harris,0101,B,A,70,36
+Harris,0104,B,A,589,237
+Harris,0105,H,A,704,343
+Harris,0107,H,A,561,299
+Harris,0109,B,A,801,318
+Harris,0110,B,A,58,21
+Harris,0113,B,A,8,2
+Harris,0115,B,A,472,223
+Harris,0117,A,A,638,257
+Harris,0120,A,A,1136,446
+Harris,0122,H,A,545,239
+Harris,0123,C,A,873,174
+Harris,0124,A,A,fewer than 10 votes,
+Harris,0125,B,A,fewer than 10 votes,
+Harris,0129,G,A,1065,708
+Harris,0130,G,A,853,627
+Harris,0131,K,A,423,178
+Harris,0132,D,A,667,264
+Harris,0134,I,A,909,341
+Harris,0135,G,A,1420,847
+Harris,0136,D,A,896,164
+Harris,0138,B,A,416,179
+Harris,0139,C,A,2051,623
+Harris,0140,D,A,1520,318
+Harris,0142,I,A,260,98
+Harris,0143,A,A,96,43
+Harris,0144,B,A,292,112
+Harris,0145,B,A,428,185
+Harris,0146,K,A,1068,289
+Harris,0147,A and B,A,1111,431
+Harris,0148,C,A,1414,407
+Harris,0150,B,A,423,220
+Harris,0151,B,A,206,116
+Harris,0152,B and H,A,772,430
+Harris,0153,H,A,577,273
+Harris,0154,I,A,706,320
+Harris,0155,A,A,fewer than 10 votes,
+Harris,0156,D,A,fewer than 10 votes,
+Harris,0157,B,A,743,306
+Harris,0158,D,A,761,328
+Harris,0159,B,A,683,153
+Harris,0160,B,A,230,89
+Harris,0161,B,A,414,129
+Harris,0162,E,A,340,173
+Harris,0164,I,A,468,203
+Harris,0165,A,A,979,421
+Harris,0166,H,A,804,192
+Harris,0167,H,A,23,8
+Harris,0168,B,A,160,63
+Harris,0169,B,A,838,354
+Harris,0171,H,A,381,177
+Harris,0172,I,A,208,109
+Harris,0175,C,A,1348,578
+Harris,0176,C,A,701,299
+Harris,0177,C and G,A,914,301
+Harris,0178,G,A,921,456
+Harris,0179,A,A,875,404
+Harris,0180,D,A,690,284
+Harris,0181,E,A,637,307
+Harris,0182,C,A,256,85
+Harris,0184,H,A,273,156
+Harris,0185,B and H,A,705,328
+Harris,0186,B,A,208,94
+Harris,0187,H,A,78,44
+Harris,0189,C,A,861,320
+Harris,0192,H,A,668,263
+Harris,0193,D,A,384,89
+Harris,0194,D,A,1416,286
+Harris,0195,H,A,837,246
+Harris,0196,H,A,176,59
+Harris,0197,B,A,752,343
+Harris,0198,D,A,295,69
+Harris,0199,E,A,1152,756
+Harris,0200,C,A,908,311
+Harris,0201,B,A,185,75
+Harris,0202,B,A,422,150
+Harris,0203,I,A,261,103
+Harris,0204,C,A,2056,786
+Harris,0205,B,A,523,221
+Harris,0206,H,A,1722,450
+Harris,0207,H,A,619,152
+Harris,0210,D,A,1413,282
+Harris,0211,I,A,890,395
+Harris,0212,H,A,364,169
+Harris,0216,K,A,658,305
+Harris,0217,G,A,909,629
+Harris,0218,I,A,1208,339
+Harris,0219,D,A,1165,371
+Harris,0221,E,A,1006,405
+Harris,0222,C,A,1509,536
+Harris,0223,K,A,1455,304
+Harris,0224,K,A,1296,399
+Harris,0226,I,A,705,344
+Harris,0227,G,A,645,519
+Harris,0228,D,A,644,115
+Harris,0230,B,A,276,140
+Harris,0231,I,A,725,303
+Harris,0232,C,A,868,421
+Harris,0233,C,A,1501,413
+Harris,0234,G,A,1741,1275
+Harris,0235,D,A,1349,451
+Harris,0236,D,A,496,245
+Harris,0237,D,A,542,227
+Harris,0238,D,A,469,210
+Harris,0239,D,A,475,194
+Harris,0240,D,A,747,337
+Harris,0243,D,A,189,103
+Harris,0244,B,A,fewer than 10 votes,
+Harris,0246,B,A,31,3
+Harris,0247,D,A,322,134
+Harris,0252,B,A,569,267
+Harris,0253,B,A,577,249
+Harris,0254,B,A,13,2
+Harris,0255,K,A,1312,415
+Harris,0256,J,A,1204,436
+Harris,0257,I,A,979,430
+Harris,0258,G,A,1443,1007
+Harris,0259,B,A,693,308
+Harris,0261,H,A,433,196
+Harris,0262,A,A,1564,676
+Harris,0263,B,A,56,24
+Harris,0264,A,A,1057,416
+Harris,0265,G,A,1510,975
+Harris,0266,E,A,770,336
+Harris,0269,G,A,850,708
+Harris,0270,A,A,1579,594
+Harris,0271,D,A,1462,535
+Harris,0272,J,A,717,244
+Harris,0274,A,A,864,523
+Harris,0275,I,A,424,178
+Harris,0276,D,A,612,267
+Harris,0280,E,A,429,215
+Harris,0281,C,A,1289,460
+Harris,0282,F,A,867,430
+Harris,0283,B,A,21,13
+Harris,0284,J,A,1135,479
+Harris,0285,I,A,875,423
+Harris,0286,K,A,1288,488
+Harris,0287,K,A,971,249
+Harris,0288,D,A,596,252
+Harris,0289,E,A,562,240
+Harris,0291,K,A,550,158
+Harris,0292,K,A,461,210
+Harris,0293,K,A,689,212
+Harris,0294,D,A,523,216
+Harris,0295,D,A,288,125
+Harris,0296,J,A,594,263
+Harris,0297,J,A,552,213
+Harris,0298,F,A,825,329
+Harris,0299,A,A,500,192
+Harris,0303,G,A,1222,1071
+Harris,0304,C,A,1007,410
+Harris,0306,E,A,797,448
+Harris,0308,I,A,542,205
+Harris,0309,G,A,1524,1080
+Harris,0310,A,A,1009,413
+Harris,0311,J,A,712,347
+Harris,0312,G,A,983,460
+Harris,0313,C,A,12,9
+Harris,0315,C,A,775,284
+Harris,0316,C,A,746,298
+Harris,0317,C,A,267,101
+Harris,0318,K,A,1390,506
+Harris,0319,K,A,743,306
+Harris,0321,H,A,659,280
+Harris,0322,A,A,320,121
+Harris,0323,A,A,809,244
+Harris,0324,H,A,1266,526
+Harris,0325,H,A,733,284
+Harris,0326,H,A,297,139
+Harris,0327,B,A,727,277
+Harris,0328,E,A,463,177
+Harris,0329,E,A,495,210
+Harris,0330,A,A,1347,422
+Harris,0332,K,A,1417,572
+Harris,0334,B,A,168,94
+Harris,0335,J,A,472,192
+Harris,0336,D,A,982,312
+Harris,0337,K,A,398,176
+Harris,0338,F,A,654,267
+Harris,0339,H,A,134,49
+Harris,0340,E,A,1184,600
+Harris,0341,H,A,421,205
+Harris,0343,I,A,766,312
+Harris,0344,H,A,321,159
+Harris,0345,J,A,565,201
+Harris,0347,E,A,144,70
+Harris,0349,E,A,21,12
+Harris,0350,C,A,1444,347
+Harris,0351,E,A,11,10
+Harris,0354,E and I,A,fewer than 10 votes,
+Harris,0355,D,A,1006,333
+Harris,0356,G,A,1361,599
+Harris,0357,E,A,1327,738
+Harris,0358,B,A,319,154
+Harris,0359,J,A,531,235
+Harris,0360,C,A,1552,535
+Harris,0361,C,A,894,108
+Harris,0364,A,A,824,319
+Harris,0365,B,A,753,193
+Harris,0366,B,A,fewer than 10 votes,
+Harris,0367,H,A,899,231
+Harris,0368,E,A,fewer than 10 votes,
+Harris,0369,H,A,379,87
+Harris,0371,B,A,162,70
+Harris,0372,K,A,462,190
+Harris,0373,B,A,41,21
+Harris,0374,I,A,202,94
+Harris,0375,E,A,fewer than 10 votes,
+Harris,0379,I,A,706,287
+Harris,0380,E,A,2044,891
+Harris,0383,A,A,764,358
+Harris,0384,K,A,887,473
+Harris,0385,G,A,815,626
+Harris,0389,D,A,1395,337
+Harris,0390,D,A,935,213
+Harris,0391,E,A,660,207
+Harris,0392,D,A,381,161
+Harris,0393,E,A,526,157
+Harris,0395,G,A,745,437
+Harris,0396,B,A,1082,420
+Harris,0398,A,A,fewer than 10 votes,
+Harris,0399,B,A,fewer than 10 votes,
+Harris,0401,B,A,573,287
+Harris,0402,D,A,1239,483
+Harris,0403,C,A,854,327
+Harris,0406,B,A,144,63
+Harris,0407,A,A,1777,758
+Harris,0410,B,A,366,180
+Harris,0412,B,A,144,52
+Harris,0416,E,A,1261,375
+Harris,0417,D,A,439,172
+Harris,0418,D,A,1181,585
+Harris,0421,E,A,881,392
+Harris,0422,D,A,1242,490
+Harris,0423,H,A,374,206
+Harris,0424,A,A,602,313
+Harris,0425,J,A,349,142
+Harris,0426,J,A,401,183
+Harris,0427,J,A,382,162
+Harris,0429,J,A,710,315
+Harris,0430,J,A,335,149
+Harris,0431,J,A,943,429
+Harris,0432,J,A,304,118
+Harris,0433,F,A,113,47
+Harris,0434,G,A,816,383
+Harris,0435,G,A,1514,698
+Harris,0436,G,A,1812,691
+Harris,0437,G,A,1052,622
+Harris,0438,G,A,1479,1032
+Harris,0439,G,A,1650,961
+Harris,0442,B,A,fewer than 10 votes,
+Harris,0444,A,A,1315,512
+Harris,0445,A,A,850,373
+Harris,0446,A,A,114,35
+Harris,0448,C,A,1658,691
+Harris,0450,A,A,823,287
+Harris,0453,K,A,503,152
+Harris,0454,B,A,623,274
+Harris,0455,B,A,348,171
+Harris,0458,K,A,825,314
+Harris,0459,E,A,1408,934
+Harris,0460,E,A,fewer than 10 votes,
+Harris,0461,G,A,1960,1073
+Harris,0462,K,A,1173,439
+Harris,0463,A,A,707,256
+Harris,0465,B,A,34,7
+Harris,0468,B,A,fewer than 10 votes,
+Harris,0469,E,A,1158,831
+Harris,0472,C,A,556,163
+Harris,0473,E,A,849,338
+Harris,0475,D,A,474,199
+Harris,0476,D,A,427,182
+Harris,0478,B,A,48,20
+Harris,0479,B,A,8,4
+Harris,0480,A,A,fewer than 10 votes,
+Harris,0481,A,A,44,21
+Harris,0482,B,A,fewer than 10 votes,
+Harris,0483,G,A,1787,706
+Harris,0484,B,A,fewer than 10 votes,
+Harris,0485,B,A,113,49
+Harris,0486,B,A,44,16
+Harris,0487,F,A,882,384
+Harris,0488,F,A,641,257
+Harris,0489,J,A,777,266
+Harris,0490,K,A,841,315
+Harris,0491,G,A,1001,382
+Harris,0492,G,A,787,432
+Harris,0493,B,A,fewer than 10 votes,
+Harris,0494,B,A,18,0
+Harris,0498,A,A,618,255
+Harris,0499,G,A,990,653
+Harris,0500,B,A,35,20
+Harris,0501,C,A,1231,372
+Harris,0504,G,A,1033,477
+Harris,0505,C,A,1705,545
+Harris,0506,K,A,fewer than 10 votes,
+Harris,0507,F and J,A,351,162
+Harris,0508,F,A,1374,541
+Harris,0509,F,A,377,163
+Harris,0510,G,A,1358,594
+Harris,0512,A,A,36,8
+Harris,0513,B,A,fewer than 10 votes,
+Harris,0514,B,A,50,29
+Harris,0515,B,A,fewer than 10 votes,
+Harris,0516,B,A,30,12
+Harris,0517,A,A,fewer than 10 votes,
+Harris,0518,A and B,A,76,20
+Harris,0519,B,A,fewer than 10 votes,
+Harris,0520,B,A,37,20
+Harris,0522,F,A,fewer than 10 votes,
+Harris,0523,A,A,fewer than 10 votes,
+Harris,0525,K,A,1093,498
+Harris,0526,I,A,243,100
+Harris,0530,I,A,335,143
+Harris,0536,D and I,A,1368,591
+Harris,0538,D,A,738,262
+Harris,0540,D,A,1183,266
+Harris,0541,K,A,449,158
+Harris,0542,K,A,906,454
+Harris,0543,H,A,522,216
+Harris,0544,H,A,77,39
+Harris,0545,D,A,9,4
+Harris,0546,E,A,797,811
+Harris,0548,B,A,fewer than 10 votes,
+Harris,0550,B,A,34,17
+Harris,0553,A,A,53,19
+Harris,0554,K,A,443,165
+Harris,0555,J,A,521,231
+Harris,0556,F,A,627,283
+Harris,0557,F,A,842,327
+Harris,0559,F,A,1415,503
+Harris,0560,H,A,309,155
+Harris,0562,B,A,197,79
+Harris,0563,E,A,1185,809
+Harris,0564,D,A,1462,384
+Harris,0565,J,A,283,108
+Harris,0566,F,A,888,307
+Harris,0567,J,A,752,320
+Harris,0568,E,A,1553,680
+Harris,0569,G and J,A,1768,692
+Harris,0570,C,A,667,159
+Harris,0572,G,A,1153,385
+Harris,0573,D,A,388,177
+Harris,0574,B and H,A,115,52
+Harris,0575,B,A,58,20
+Harris,0576,B,A,1403,486
+Harris,0577,A,A,793,376
+Harris,0578,C,A,1039,401
+Harris,0579,H,A,263,119
+Harris,0580,B,A,200,115
+Harris,0581,B,A,272,136
+Harris,0582,B,A,578,282
+Harris,0583,B,A,376,160
+Harris,0584,B,A,816,423
+Harris,0585,B,A,674,340
+Harris,0587,B,A,47,19
+Harris,0589,A,A,59,18
+Harris,0590,E,A,806,561
+Harris,0592,B,A,29,12
+Harris,0594,A,A,739,234
+Harris,0596,B,A,fewer than 10 votes,
+Harris,0597,B,A,fewer than 10 votes,
+Harris,0599,E,A,fewer than 10 votes,
+Harris,0600,F,A,fewer than 10 votes,
+Harris,0601,B,A,fewer than 10 votes,
+Harris,0604,E,A,28,16
+Harris,0606,B,A,223,101
+Harris,0607,D,A,585,217
+Harris,0609,B,A,fewer than 10 votes,
+Harris,0610,A,A,847,348
+Harris,0611,B,A,608,285
+Harris,0612,E,A,1252,693
+Harris,0614,B,A,27,12
+Harris,0617,A,A,25,14
+Harris,0620,F,A,1210,655
+Harris,0621,A,A,359,144
+Harris,0622,A,A,fewer than 10 votes,
+Harris,0623,B,A,65,25
+Harris,0625,G,A,1277,520
+Harris,0626,G,A,1810,759
+Harris,0627,F,A,855,358
+Harris,0628,A,A,617,316
+Harris,0629,B,A,114,41
+Harris,0634,B,A,fewer than 10 votes,
+Harris,0635,E,A,1217,561
+Harris,0637,H,A,1196,388
+Harris,0638,K,A,610,246
+Harris,0640,A,A,44,29
+Harris,0641,A and B,A,42,12
+Harris,0645,G,A,961,374
+Harris,0646,F,A,14,4
+Harris,0647,F,A,fewer than 10 votes,
+Harris,0648,B,A,fewer than 10 votes,
+Harris,0649,F,A,1484,583
+Harris,0652,K,A,1074,432
+Harris,0653,D,A,227,86
+Harris,0654,D,A,17,8
+Harris,0655,E,A,fewer than 10 votes,
+Harris,0659,E,A,20,26
+Harris,0661,B,A,fewer than 10 votes,
+Harris,0663,C,A,364,136
+Harris,0668,B,A,116,50
+Harris,0670,E,A,1153,898
+Harris,0674,E,A,fewer than 10 votes,
+Harris,0676,A,A,fewer than 10 votes,
+Harris,0677,H,A,463,198
+Harris,0680,H,A,79,20
+Harris,0681,H,A,74,21
+Harris,0683,H,A,90,39
+Harris,0685,J,A,105,43
+Harris,0686,F,A,40,24
+Harris,0687,B,A,fewer than 10 votes,
+Harris,0689,A,A,879,358
+Harris,0690,B,A,fewer than 10 votes,
+Harris,0691,B,A,fewer than 10 votes,
+Harris,0693,K,A,292,100
+Harris,0694,B,A,108,35
+Harris,0699,E,A,951,471
+Harris,0702,H,A,181,85
+Harris,0705,B,A,5,5
+Harris,0706,F,A,1059,420
+Harris,0707,A,A,346,206
+Harris,0710,C,A,1363,496
+Harris,0711,G,A,1860,813
+Harris,0713,A,A,10,3
+Harris,0714,B,A,100,87
+Harris,0715,E,A,220,94
+Harris,0718,E,A,1609,802
+Harris,0719,E,A,fewer than 10 votes,
+Harris,0720,A,A,181,75
+Harris,0721,E,A,1276,553
+Harris,0722,K,A,1436,684
+Harris,0724,E,A,477,284
+Harris,0725,E,A,79,22
+Harris,0727,F,A,283,88
+Harris,0728,E,A,323,128
+Harris,0729,C,A,176,44
+Harris,0730,A,A,1036,531
+Harris,0731,A,A,fewer than 10 votes,
+Harris,0732,E,A,808,306
+Harris,0736,C,A,1387,410
+Harris,0738,B,A,110,76
+Harris,0744,E,A,844,390
+Harris,0745,E,A,1064,394
+Harris,0746,E,A,279,65
+Harris,0747,B,A,fewer than 10 votes,
+Harris,0748,E,A,401,132
+Harris,0749,I,A,94,42
+Harris,0751,F,A,135,65
+Harris,0754,K,A,235,97
+Harris,0755,I,A,876,356
+Harris,0758,E,A,839,553
+Harris,0760,E,A,875,703
+Harris,0761,A,A,720,466
+Harris,0763,E,A,395,167
+Harris,0764,E,A,19,22
+Harris,0765,F,A,929,413
+Harris,0766,I,A,161,68
+Harris,0767,B,A,25,12
+Harris,0771,A,A,fewer than 10 votes,
+Harris,0774,D,A,199,70
+Harris,0775,C,A,1589,460
+Harris,0776,E,A,27,13
+Harris,0781,F,A,996,467
+Harris,0782,E,A,56,23
+Harris,0784,B,A,238,117
+Harris,0785,A,A,99,51
+Harris,0787,H,A,195,77
+Harris,0788,B,A,168,68
+Harris,0789,A,A,fewer than 10 votes,
+Harris,0793,E,A,328,139
+Harris,0794,B,A,91,35
+Harris,0795,H,A,387,170
+Harris,0796,A,A,8,4
+Harris,0798,I,A,257,85
+Harris,0799,B,A,fewer than 10 votes,
+Harris,0801,I,A,126,54
+Harris,0803,A,A,fewer than 10 votes,
+Harris,0805,B,A,9,5
+Harris,0807,F,A,382,154
+Harris,0809,A,A,41,18
+Harris,0810,H,A,46,28
+Harris,0811,H,A,80,43
+Harris,0812,B,A,fewer than 10 votes,
+Harris,0813,A,A,fewer than 10 votes,
+Harris,0816,I,A,11,5
+Harris,0818,I,A,153,63
+Harris,0819,C,A,78,36
+Harris,0821,I,A,278,102
+Harris,0822,D,A,383,203
+Harris,0826,J,A,185,70
+Harris,0827,E,A,11,2
+Harris,0829,J and K,A,37,13
+Harris,0830,K,A,86,18
+Harris,0831,C and D,A,507,93
+Harris,0835,H,A,116,49
+Harris,0836,H,A,77,30
+Harris,0837,C and D,A,42,8
+Harris,0839,F,A,341,122
+Harris,0842,D,A,799,304
+Harris,0843,I,A,532,247
+Harris,0845,E,A,169,69
+Harris,0846,H,A,552,179
+Harris,0847,B,A,fewer than 10 votes,
+Harris,0848,A,A,770,272
+Harris,0849,I,A,805,398
+Harris,0850,I,A,90,29
+Harris,0853,B,A,fewer than 10 votes,
+Harris,0854,B,A,56,18
+Harris,0858,D,A,177,41
+Harris,0859,A,A,360,152
+Harris,0860,A,A,948,502
+Harris,0861,A and B,A,fewer than 10 votes,
+Harris,0863,D,A,175,66
+Harris,0865,G,A,864,319
+Harris,0869,J and K,A,73,36
+Harris,0872,E,A,11,6
+Harris,0873,B,A,fewer than 10 votes,
+Harris,0875,A,A,7,4
+Harris,0880,B,A,11,4
+Harris,0881,A,A,fewer than 10 votes,
+Harris,0882,A,A,13,3
+Harris,0883,B,A,44,17
+Harris,0885,E,A,fewer than 10 votes,
+Harris,0886,C and H,A,490,132
+Harris,0887,H,A,222,33
+Harris,0889,B and H,A,76,10
+Harris,0890,H,A,879,224
+Harris,0891,K,A,621,216
+Harris,0892,I,A,703,175
+Harris,0894,B,A,37,20
+Harris,0895,C,A,472,139
+Harris,0896,C,A,1024,242
+Harris,0897,B,A,59,20
+Harris,0898,A,A,fewer than 10 votes,
+Harris,0900,B,A,fewer than 10 votes,
+Harris,0902,C,A,1928,694
+Harris,0905,I,A,283,118
+Harris,0910,H,A,67,24
+Harris,0914,H,A,31,11
+Harris,0918,H,A,fewer than 10 votes,
+Harris,0927,C,A,2178,754
+Harris,0928,G,A,224,128
+Harris,0930,H,A,159,93
+Harris,0931,K,A,72,21
+Harris,0933,K,A,435,154
+Harris,0934,B,A,182,77
+Harris,0935,B,A,fewer than 10 votes,
+Harris,0936,B,A,35,17
+Harris,0937,C,A,1224,366
+Harris,0938,J,A,61,20
+Harris,0941,E,A,124,49
+Harris,0942,B,A,91,50
+Harris,0943,J,A,128,62
+Harris,0946,A,A,238,110
+Harris,0947,K,A,418,118
+Harris,0949,K,A,548,192
+Harris,0951,A,A,10,2
+Harris,0952,A,A,88,22
+Harris,0954,B,A,105,36
+Harris,0961,B,A,fewer than 10 votes,
+Harris,0962,H,A,118,33
+Harris,0964,E,A,723,326
+Harris,0966,A,A,334,118
+Harris,0967,B,A,117,44
+Harris,0968,B,A,fewer than 10 votes,
+Harris,0969,D,A,254,96
+Harris,0970,G,A,29,11
+Harris,0971,K,A,149,51
+Harris,0973,A,A,613,293
+Harris,0975,A,A,116,36
+Harris,0978,A,A,136,58
+Harris,0984,F,A,25,11
+Harris,0985,K,A,144,38
+Harris,0986,K,A,139,61
+Harris,0987,B,A,336,145
+Harris,0994,K,A,1219,310
+Harris,0995,K,A,1039,343
+Harris,0997,B,A,118,47
+Harris,1000,F,A,83,32
+Harris,1001,F,A,474,192
+Harris,1002,J,A,158,103
+Harris,1004,C,A,399,112
+Harris,1006,D,A,707,206
+Harris,1010,D,A,693,268
+Harris,1011,A,A,fewer than 10 votes,
+Harris,1012,B,A,fewer than 10 votes,
+Harris,1016,E,A,35,19
+Harris,1017,I,A,41,14
+Harris,1019,B,A,52,24
+Harris,1020,B,A,48,22
+Harris,1023,I,A,317,137
+Harris,1025,E,A,482,213
+Harris,1026,E,A,fewer than 10 votes,
+Harris,1029,F,A,8,5
+Harris,1030,H,A,120,36
+Harris,1032,E,A,204,43
+Harris,1036,A,A,44,20
+Harris,1040,K,A,225,90
+Harris,1042,A,A,fewer than 10 votes,
+Harris,1044,D,A,22,13
+Harris,1045,D,A,266,138
+Harris,1047,B,A,222,90
+Harris,1049,F,A,11,3
+Harris,1050,B,A,438,181
+Harris,1053,A,A,283,107
+Harris,1054,F,A,34,18
+Harris,1055,A,A,63,34
+Harris,1056,A,A,28,12
+Harris,1057,B,A,59,15
+Harris,1058,B,A,41,7
+Harris,1059,A,A,fewer than 10 votes,
+Harris,1060,B,A,fewer than 10 votes,
+Harris,1061,B,A,fewer than 10 votes,
+Harris,1063,I,A,900,386
+Harris,1065,B,A,140,62
+Harris,1067,F,A,548,218
+Harris,1068,F,A,897,360
+Harris,1070,B,A,97,46
+Harris,1072,A,A,582,221
+Harris,1074,B,A,229,84
+Harris,1076,A,A,69,24
+Harris,1077,E,A,fewer than 10 votes,
+Harris,1078,A,A,44,17
+Harris,1080,A,A,fewer than 10 votes,
+Harris,1087,G,A,1003,418
+Harris,1089,A,A,66,17
+Harris,1092,B,A,fewer than 10 votes,
+Harris,1097,B,A,304,118
+Harris,1099,E,A,fewer than 10 votes,
+Harris,1100,E,A,307,141
+Harris,1101,E,A,663,438
+Harris,1102,A,A,fewer than 10 votes,
+Harris,1106,B,A,254,124
+Harris,1111,F,A,81,34
+Harris,1112,F,A,fewer than 10 votes,
+Harris,1113,E,A,1038,467
+Harris,1114,B,A,15,13
+Harris,1118,F,A,589,245
+Harris,1119,F,A,681,309
+Harris,1122,B,A,262,106
+Harris,1126,F,A,138,74
+Harris,1127,F,A,337,112
+Harris,1128,A,A,16,14
+Harris,1130,D,A,18,6
+Harris,1136,A,A,44,25
+Harris,1138,A,A,41,18
+Harris,1139,B,A,fewer than 10 votes,
+Harris,1147,H,A,651,220
+Harris,1149,E,A,1391,657
+Harris,1167,D,A,1487,531
+Harris,1170,E,A,fewer than 10 votes,
+Harris,1171,E,A,1039,806
+Harris,1175,C,A,1723,612
+Harris,1181,A,A,fewer than 10 votes,
+Harris,1182,A,A,fewer than 10 votes,
+Harris,1188,J,A,39,22
+Harris,1189,A,A,22,11
+Harris,1200,A,A,46,19
+Harris,1203,A,A,8,4
+Harris,1204,,A,24,8
+Harris,1205,A,A,176,60
+Harris,1206,B,A,fewer than 10 votes,
+Harris,1207,A,A,140,60
+Harris,1209,F,A,fewer than 10 votes,
+Harris,1213,B,A,fewer than 10 votes,
+Harris,1216,I,A,100,54
+Harris,1219,B,A,16,2
+Harris,1223,F,A,70,32
