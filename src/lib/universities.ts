@@ -1,6 +1,7 @@
 import raw from '../data/universities.json'
 import { COLLEGES, type School } from './colleges'
 import type { City, Source } from './council'
+import { UT_VOTES, type RegentVote } from './regent-votes'
 
 const s = (label: string, url: string): Source => ({ label, url })
 
@@ -10,13 +11,14 @@ const EXTRA = raw as unknown as Record<string, Extra>
 
 export interface Regent { name: string; role?: string; job: string; from: string; ends: string }
 export type SystemKey = 'ut' | 'am' | 'uh' | 'tsu' | 'unt' | 'tech'
-export interface System { name: string; regents: Regent[]; empty?: string; notes: string[]; meetings: Source; sources: Source[] }
+/** `votes` is only there for boards whose minutes this site has read. */
+export interface System { name: string; votes?: { about: string; list: RegentVote[] }; regents: Regent[]; empty?: string; notes: string[]; meetings: Source; sources: Source[] }
 
 const TAMUS = 'https://hub.tamus.edu/regents/', TSU = 'https://www.tsu.edu/about/board-of-regents/'
 /** The boards that run the state universities in these cities. Each has nine seats. Read January 1, 2027. */
 export const SYSTEMS: Record<SystemKey, System> = {
   ut: {
-    name: 'UT System', notes: [], meetings: s('UT System meetings and how to ask to speak', 'https://www.utsystem.edu/offices/board-of-regents/meetings'),
+    name: 'UT System', notes: [], votes: { about: 'This site read the minutes the UT regents posted from August 2024 to August 2026 and picked the biggest votes. None of them show a regent voting no. A few regents sat out votes because of financial ties or a board they’d served on. The minutes for November and December 2026 aren’t posted yet.', list: UT_VOTES }, meetings: s('UT System meetings and how to ask to speak', 'https://www.utsystem.edu/offices/board-of-regents/meetings'),
     sources: [s('UT System, current regents', 'https://www.utsystem.edu/offices/board-of-regents/current-regents')],
     regents: [
       { name: 'Kevin P. Eltife', role: 'Chair', job: 'Real estate investor and developer', from: 'Tyler', ends: 'February 2027' },
@@ -119,7 +121,7 @@ const TOWN: Partial<Record<City, { boards: SystemKey[]; also?: string }>> = {
   'Fort Worth': { boards: ['ut', 'unt'], also: 'UT Arlington is next door in Arlington. The UNT System also runs UNT Health Fort Worth, which mostly teaches graduate and medical students.' },
   'El Paso': { boards: ['ut', 'tech'], also: 'The Texas Tech System runs Texas Tech Health El Paso, which trains doctors, nurses and dentists.' },
   'Corpus Christi': { boards: ['am'] },
-  Laredo: { boards: ['am'], also: 'The government doesn’t list a cost for Texas A&M International’s lowest-income families.' },
+  Laredo: { boards: ['am', 'ut'], also: 'The UT System also runs a health education center here. The government doesn’t list a cost for Texas A&M International’s lowest-income families.' },
 }
 
 export type University = School & Extra & { board?: SystemKey }

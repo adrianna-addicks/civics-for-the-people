@@ -4,6 +4,7 @@ import { formatDate, type City } from '../lib/council'
 import { money, useNarrow } from '../lib/stats'
 import { SYSTEMS, universities, type SystemKey, type University } from '../lib/universities'
 import { Sources } from './Sources'
+import { VoteCard } from './VoteCard'
 
 const n = (x: number) => x.toLocaleString('en-US'), or = (x: number | null, say: (x: number) => string) => (x === null ? 'Not listed' : say(x))
 const COUNT = ['None', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine']
@@ -29,8 +30,8 @@ function Card({ u }: { u: University }) {
   )
 }
 
-function Regents({ boards, city }: { boards: SystemKey[]; city: City }) {
-  const [on, setOn] = useState(boards[0]), b = SYSTEMS[on], years = Array.from(new Set(b.regents.map((r) => r.ends))), here = b.regents.filter((r) => r.from === city), past = (y: string) => y === 'May 2025'
+function Regents({ boards, city, on, setOn }: { boards: SystemKey[]; city: City; on: SystemKey; setOn: (k: SystemKey) => void }) {
+  const b = SYSTEMS[on], years = Array.from(new Set(b.regents.map((r) => r.ends))), here = b.regents.filter((r) => r.from === city), past = (y: string) => y === 'May 2025'
   return (
     <section aria-labelledby="regents">
       <h2 id="regents">Who runs the state universities</h2>
@@ -49,13 +50,36 @@ function Regents({ boards, city }: { boards: SystemKey[]; city: City }) {
   )
 }
 
-/** The universities part of a city's colleges page: what each one costs, who gets in, who finishes, and who sits on the state boards. */
+/** The big votes by the board picked above: the ones about this city first, then the ones about every school. */
+function RegentVotes({ boards, city, on, setOn }: { boards: SystemKey[]; city: City; on: SystemKey; setOn: (k: SystemKey) => void }) {
+  const { name, votes } = SYSTEMS[on], narrow = useNarrow(760), ready = boards.find((k) => SYSTEMS[k].votes)
+  if (!votes) return (
+    <section aria-labelledby="regent-votes">
+      <h2 id="regent-votes">Big votes by this board</h2>
+      <p className="xc-about">{name} votes aren’t here yet.{ready && ` The ${SYSTEMS[ready].name}’s are.`}</p>
+      {ready && <p className="picks"><button type="button" onClick={() => setOn(ready)}>See the {SYSTEMS[ready].name}’s big votes</button></p>}
+    </section>
+  )
+  const here = votes.list.filter((v) => v.cities?.includes(city)), every = votes.list.filter((v) => !v.cities)
+  return (
+    <section aria-labelledby="regent-votes">
+      <h2 id="regent-votes">Big {name} votes about {city}</h2>
+      <p className="xc-about">{votes.about}</p>
+      <ul className="asked-list">{here.map((v) => <VoteCard key={v.title} v={v} />)}</ul>
+      <details className="every-vote" open={!narrow}><summary>Big votes about every {name.replace(' System', '')} school</summary>
+        <ul className="asked-list">{every.map((v) => <VoteCard key={v.title} v={v} />)}</ul>
+      </details>
+    </section>
+  )
+}
+
+/** The universities part of a city's colleges page: what each one costs, who gets in, who finishes, and who sits on the state boards and what they voted on. */
 export function Universities({ city, read }: { city: City; read: string }) {
-  const t = universities(city)
+  const t = universities(city), [on, setOn] = useState(t.boards[0]), board = { boards: t.boards, city, on, setOn }
   return <>
     <section aria-labelledby="state-unis">
       <h2 id="state-unis">State universities</h2>
-      <p className="xc-about">The state pays for part of these. They don’t charge a property tax. You don’t vote on who runs them. Their names are at the bottom of this page.</p>
+      <p className="xc-about">The state pays for part of these. They don’t charge a property tax. You don’t vote on who runs them. Their names and their big votes are at the bottom of this page.</p>
       <ul className="asked-list unis">{t.state.map((u) => <Card key={u.id} u={u} />)}</ul>
       {t.also && <p className="note">{t.also}</p>}
     </section>
@@ -70,6 +94,7 @@ export function Universities({ city, read }: { city: City; read: string }) {
         <Sources items={[{ label: 'College Scorecard', url: 'https://collegescorecard.ed.gov/' }]} />
       </details>
     </section>
-    <Regents key={city} boards={t.boards} city={city} />
+    <Regents {...board} />
+    <RegentVotes {...board} />
   </>
 }
