@@ -6,6 +6,8 @@ import { CityTop } from '../../components/CityTop'
 import { Layout } from '../../components/Layout'
 import { slug, type City } from '../../lib/council'
 import { usePlace } from '../../lib/place'
+import { PowerChoice } from '../../components/PowerChoice'
+import { POWER, powerTag } from '../../lib/power-company'
 import { COLOR, gap, KINDS, money, ROWS, setAddress, show, stat, STATS, twoPath, useAddress, useNarrow, value, write, type Kind, type Stat } from '../../lib/stats'
 
 const FIRST: Record<Kind, string> = { Bills: 'rent', Homes: 'homevalue', 'Income and jobs': 'income', 'Getting around': 'commute', 'City hall': 'budget', People: 'people' }
@@ -56,11 +58,12 @@ export default function Numbers() {
     <Layout title="City numbers" path="/compare" className="xc" description={`Rent, home values, property tax, salaries, unemployment, city debt, mayor’s pay, age, income and ${STATS.length - 9} more numbers for ${ROWS.length} Texas cities, with where each one came from.`}>
       <CityTop city={city} title={`${city} in numbers`} onPick={choose}>
         <Kinds now={s.group} onPick={(k) => pick(last.current[k])} />
-        <div className={near.length % 5 && near.length !== 6 ? 'facts by-four' : near.length === 6 ? 'facts by-three' : 'facts by-five'} role="group" aria-label={`${s.group} in ${city}`}>{near.map((x) => <button key={x.key} type="button" aria-pressed={x === s} onClick={() => pick(x.key, true)}><b className={value(x, city, home) === null ? 'no-number' : undefined}>{show(x, city, home)}</b><span>{x.name}</span></button>)}</div>
+        <div className={near.length % 5 && near.length !== 6 ? 'facts by-four' : near.length === 6 ? 'facts by-three' : 'facts by-five'} role="group" aria-label={`${s.group} in ${city}`}>{near.map((x) => <button key={x.key} type="button" aria-pressed={x === s} onClick={() => pick(x.key, true)}><b className={value(x, city, home) === null ? 'no-number' : undefined}>{show(x, city, home)}</b><span>{x.name}{x.key === 'electric' && <small className="power-tag">{powerTag(city)}</small>}</span></button>)}</div>
       </CityTop>
       <section aria-labelledby="every" className="every-city" ref={graph}>
         <h2 id="every">{s.key === 'tax' ? 'City property tax' : s.name} in all {ROWS.length} cities</h2>
         <p className="xc-about">{s.about}</p>
+        {key === 'electric' && <PowerChoice city={city} onPick={choose} />}
         {key === 'tax' && <HomeValue home={home} onHome={setHome} onDrag={setDragging}><small>It’s on your appraisal notice, after exemptions.</small></HomeValue>}
         {s.mine && <div className="yours"><label htmlFor="yours">{s.mine}{s.format.startsWith('usd') && ', $'}</label><input id="yours" inputMode="decimal" autoComplete="off" value={typed[key] ?? ''} onChange={(e) => setTyped({ ...typed, [key]: e.target.value })} /><small>Type it in to see it against every city. It isn’t saved or sent anywhere.</small></div>}
         <p className="xc-hint">{mine !== null ? <><i />{s.mine}: {write(s, mine)}</> : key === 'tax' ? 'Drag the home value and watch the cities spread out.' : 'Pick any city to switch to it.'}</p>
@@ -71,7 +74,7 @@ export default function Numbers() {
             return (
               <li key={c} className={on ? 'xc-on' : undefined} style={{ '--c': COLOR[c] } as React.CSSProperties}>
                 <button type="button" className="city-row" aria-pressed={on} onClick={(b) => open(c, b.currentTarget.parentElement!)}>
-                  <span className="nm">{c}</span>
+                  <span className="nm"><span>{c}{key === 'electric' && <small>{POWER[c].pick ? 'You pick' : 'No choice'}</small>}</span></span>
                   <span className="xc-track">
                     {ticks.map((t) => <i key={t} className="tick" style={{ left: `${pos(t)}%` }} />)}
                     {mine !== null && <i className="mine-line" style={{ left: `${Math.min(100, pos(mine))}%` }} />}

@@ -4,6 +4,7 @@ import { CityShape } from '../../components/CityShape'
 import { Layout } from '../../components/Layout'
 import { slug, type City } from '../../lib/council'
 import { usePlace } from '../../lib/place'
+import { powerGap } from '../../lib/power-company'
 import { between, COLOR, ROWS, setAddress, show, STATS, twoPath, useAddress, value, type Kind, type Stat } from '../../lib/stats'
 
 export default function Two() {
@@ -40,7 +41,7 @@ export default function Two() {
             return (
               <li key={s.key}>
                 <button type="button" aria-expanded={on} onClick={() => setOpen(on ? null : s.key)}>
-                  {side(s, a, 'l')}<span className="mid">{s.key === 'tax' ? 'City property tax a year' : s.name}{mid && <small>{mid}</small>}</span>{side(s, b, 'r')}
+                  {side(s, a, 'l')}<span className="mid">{s.key === 'tax' ? 'City property tax a year' : s.name}{mid && <small>{mid}</small>}{s.key === 'electric' && powerGap(a, b) && <small className="power-tag">{powerGap(a, b)}</small>}</span>{side(s, b, 'r')}
                 </button>
                 {on && <div className="two-notes"><p>{s.about}</p>{[a, b].map((c) => <div key={c} style={{ borderColor: COLOR[c] }}><h3>{c}</h3><p>{s.cities[c].note || 'No extra note.'}</p><From entry={s.cities[c]} /><VotesBehind stat={s} city={c} name /></div>)}</div>}
               </li>

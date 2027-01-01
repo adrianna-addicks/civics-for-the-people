@@ -31,3 +31,18 @@ export function FindMember({ phone, children }: { phone?: boolean; children?: Re
     </section>
   )
 }
+
+/** Three steps, right under the headline. */
+export function HowTo({ phone }: { phone?: boolean }) {
+  const id = phone ? 'how-phone' : 'how'
+  return (
+    <section className="how-to" aria-labelledby={id}>
+      <h2 id={id}>How to use this site</h2>
+      <ol>
+        <li><span><b>Pick your city.</b> There are {CITIES.length}.</span></li>
+        <li><span><b>Find your council member.</b> See their votes.</span></li>
+        <li><span><b>Look around.</b> Rent, bills, salaries and more.</span></li>
+      </ol>
+    </section>
+  )
+}

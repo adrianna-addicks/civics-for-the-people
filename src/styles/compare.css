@@ -159,3 +159,21 @@ main.xc > .band:first-child { margin-top: 0; } main > .city-top.sub + * { margin
 @media (max-width: 760px) { .asked-list { gap: 16px; margin-top: 16px; } .asked { padding: 12px 14px; border-width: 3px; border-top-width: 14px; box-shadow: 4px 4px 0 var(--ink); } .ballot .asked h3 { font-size: 24px; } .turned, .ask-sides, .wide .ask-sides { grid-template-columns: minmax(0, 1fr); } .wide .ask-sides { gap: 18px; } .who-said { min-height: 0; margin-bottom: 8px; } .seat-row, .vote-bar { height: 26px; } }
 @media (max-width: 1100px) { .precinct-in { grid-template-columns: minmax(0, 1fr); } .precinct-map svg { max-width: 620px; } }
 @media (max-width: 760px) { .district-rows li { grid-template-columns: minmax(0, 1fr); gap: 8px; } .ballot .picks { flex-wrap: wrap; overflow: visible; } .ballot .picks button { flex: 0 1 auto; max-width: 100%; white-space: normal; text-align: left; } .one-pct select { display: block; width: 100%; margin: 6px 0 0; } }
+
+/* Who can pick their power company */
+.power-tag { display: block; margin-top: 3px; font-size: 14px; font-weight: 600; }
+.xc .every-city .power-choice { max-width: 920px; margin: 22px 0 24px; padding: 18px 22px 20px; border: 4px solid var(--ink); }
+.xc .power-choice > * + * { margin-top: 10px; }
+.power-choice h3 { font: italic 900 25px/1.05 var(--display); }
+.power-choice h4 { font-size: 18px; font-weight: 800; }
+.power-here { font-size: 20px; line-height: 1.35; }
+.power-choice > div { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 28px; }
+.power-choice > div > div { padding-top: 10px; border-top: 5px solid var(--ink); }
+.power-choice ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; margin: 6px 0 0; padding: 0; list-style: none; }
+.power-choice > div > div + div ul { grid-template-columns: 1fr; }
+.power-choice button { display: flex; align-items: center; gap: 9px; width: 100%; min-height: 48px; padding: 3px 6px 3px 2px; font: 700 17px/1.1 Barlow, sans-serif; text-align: left; color: var(--ink); background: none; border: 0; cursor: pointer; }
+.power-choice button:hover { text-decoration: underline; } .power-choice button[aria-pressed='true'] { background: color-mix(in srgb, var(--c) 34%, #fff); }
+.power-choice button svg { flex: none; width: 34px; height: 34px; } .power-choice small { display: block; margin-top: 2px; font-size: 15px; font-weight: 500; }
+.city-row .nm small { display: block; margin-top: 2px; font-size: 14px; font-weight: 500; }
+.power-line { margin-top: 14px; font-size: 18px; max-width: 60ch; }
+@media (max-width: 760px) { .xc .every-city .power-choice { padding: 14px 14px 16px; } .power-choice > div > div + div ul { grid-template-columns: 1fr 1fr; } .power-choice > div { grid-template-columns: 1fr; } .power-here { font-size: 18px; } }

@@ -7,7 +7,7 @@ import { followCount, followUp, beforeJoining, search, shortOf, stageOf, cityPat
 import { LOOKUP, LOOKUP_SAYS, powerPath } from '../lib/links'
 import { COMING } from '../lib/texas'
 import { usePlace } from '../lib/place'
-import { FindMember, Signs } from './FrontDoor'
+import { FindMember, HowTo, Signs } from './FrontDoor'
 import { takeaways } from '../lib/takeaways'
 import { isUp, UP } from '../lib/elections'
 import { TERMS } from '../lib/terms'
@@ -62,6 +62,7 @@ export function PhoneHome({ surprise, front, at }: { surprise: (city: City | nul
         <p className="wordmark"><span>Civics</span> <span className="scrawl">for the People</span></p>
         <p className="line">Oh, you just stumbled in?</p>
         <h1>Your city council voted. You should be informed.</h1>
+        <HowTo phone />
         <FindMember phone />
         <Signs />
         <p className="counted"><b>{data.votes.length} council votes from {CITIES.length} Texas cities.</b> This is a sample, not the whole picture. The goal is to keep going back for past votes and show them in maps and charts, so you have another way to get informed.</p>

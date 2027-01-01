@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { ReactNode } from 'react'
 import { cityClass, cityPath, type City } from '../lib/council'
+import { POWER } from '../lib/power-company'
 import { show, stat } from '../lib/stats'
 import { Sticker } from './Cover'
 import { CitySwitch } from './PickCity'
@@ -23,5 +24,7 @@ export function CityTop({ city, title, onPick, onEvery, main, art, children }: {
 const FACTS = ['people', 'age', 'salary', 'income', 'rent', 'homevalue', 'tax', 'mayorpay', 'jobless']
 /** Nine numbers for one city. Each one opens the graph with all the cities. */
 export function CityFacts({ city }: { city: City }) {
-  return <ul className="facts">{FACTS.map((k) => stat(k)!).map((s) => <li key={s.key}><Link href={`/compare#${s.key}`}><b>{show(s, city, 300000)}</b><span>{s.key === 'tax' ? 'City tax a year on a $300,000 home' : s.key === 'rent' ? 'Typical rent a month' : s.key === 'income' ? 'Household income a year' : s.key === 'mayorpay' ? 'Mayor’s pay a year' : s.key === 'jobless' ? 'Unemployment, November 2026' : s.name}</span></Link></li>)}</ul>
+  const p = POWER[city]
+  return <><ul className="facts">{FACTS.map((k) => stat(k)!).map((s) => <li key={s.key}><Link href={`/compare#${s.key}`}><b>{show(s, city, 300000)}</b><span>{s.key === 'tax' ? 'City tax a year on a $300,000 home' : s.key === 'rent' ? 'Typical rent a month' : s.key === 'income' ? 'Household income a year' : s.key === 'mayorpay' ? 'Mayor’s pay a year' : s.key === 'jobless' ? 'Unemployment, November 2026' : s.name}</span></Link></li>)}</ul>
+    <p className="power-line"><b>Your power company:</b> {p.pick ? 'you get to pick one.' : `${p.name}. You can’t pick another one.`} <Link href="/compare#electric">See electric bills</Link></p></>
 }

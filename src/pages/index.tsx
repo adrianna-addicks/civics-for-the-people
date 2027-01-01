@@ -3,7 +3,7 @@ import { useRouter } from 'next/router'
 import { useEffect, type MouseEvent } from 'react'
 import { CityName } from '../components/CityName'
 import { PhoneHome } from '../components/Phone'
-import { FindMember, Signs } from '../components/FrontDoor'
+import { FindMember, HowTo, Signs } from '../components/FrontDoor'
 import { Layout } from '../components/Layout'
 import { PickCity } from '../components/PickCity'
 import { PairCard } from '../components/PairCard'
@@ -41,6 +41,7 @@ export default function Home() {
       <div className="band cover front">
         <p className="hey">Oh, you just stumbled in?</p>
         <h1>Your city council voted. <span>You should be informed.</span></h1>
+        <HowTo />
         <div className="front-in">
           <FindMember><Link href="/decisions" onClick={surprise}>Just show me a random vote</Link></FindMember>
           <Signs />
