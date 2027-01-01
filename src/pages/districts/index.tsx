@@ -42,7 +42,7 @@ export default function Districts() {
           })}
         </ul>
       {city === 'Corpus Christi' && <p>District 4 looks big because it covers much of Corpus Christi Bay and part of the Gulf.</p>}
-      <p>{city === 'El Paso' ? 'The mayor is elected by the whole city and votes only to break a tie.' : members.some(isAtLarge) ? 'The mayor and at-large members are elected by the whole city. Each has one vote, the same as each district.' : 'The mayor is elected by the whole city and has one vote, the same as each district.'}{city === 'Fort Worth' && ' There is no District 1. The charter gives that number to the mayor’s seat.'}</p>
+      <p>{city === 'El Paso' ? 'The mayor is elected by the whole city and votes only to break a tie.' : members.some(isAtLarge) ? 'The mayor and at-large members are elected by the whole city. Each has one vote, the same as each district.' : 'The mayor is elected by the whole city and has one vote, the same as each district.'}{city === 'Fort Worth' && ' In Fort Worth, number 1 is the mayor’s seat, so districts start at 2.'}</p>
     </Layout>
   )
 }

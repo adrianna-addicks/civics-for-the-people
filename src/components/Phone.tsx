@@ -107,11 +107,12 @@ export function PhoneDistricts() {
   return (
     <div className={cityClass(city)}>
       <h1>{me ? (city === 'McAllen' || city === 'Brownsville' ? 'City commissioners' : 'Council members') : 'Tap your district'}</h1>
-      <p className="tell">{me ? 'Tap anyone to see how they vote.' : 'This phone will remember it. You can look at everyone else after.'}</p>
+      <p className="tell">{me ? 'Tap anyone to see how they vote.' : 'See who speaks for your part of the city and how they vote. You can look at everyone else too.'}</p>
+      <Link className="mayor-row" href={`/members/${slug(mayor.id)}`}>{city === 'Fort Worth' && <b>1</b>} <span>{fullName(mayor)}<small>Elected by the whole city</small></span></Link>
+      {city === 'Fort Worth' && <p className="tell">In Fort Worth, number 1 is the mayor’s seat, so districts start at 2.</p>}
       <div className="numbers">{members.filter((m) => districtNumber(m)).map((m) => <button key={m.id} aria-pressed={m.id === member} onClick={() => go(m.id)}><span className="sr">District </span><b>{districtName(m.city, districtNumber(m))}</b> <span>{called(m.id)}{m.id === member && <small>Yours</small>}</span></button>)}</div>
-      {city === 'Fort Worth' && <p className="tell">There is no District 1. The charter gives that number to the mayor’s seat.</p>}
+      {!me && <p className="tell quiet">Your pick is saved only on your phone, so you don’t have to find it again.</p>}
       <ul className="doors">
-        <li><Link href={`/members/${slug(mayor.id)}`}><span>{fullName(mayor)}<small>Elected by the whole city</small></span></Link></li>
         {members.filter(isAtLarge).map((m) => <li key={m.id}><Link href={`/members/${slug(m.id)}`}><span>{fullName(m)}<small>At-large, elected by the whole city</small></span></Link></li>)}
         <li><a href={LOOKUP[city]} target="_blank" rel="noreferrer"><span>Not sure?<small>{LOOKUP_SAYS(city)}, then come back</small></span></a></li>
         <li><a href="#full"><span>District map</span></a></li>
@@ -179,7 +180,7 @@ function PickHere({ city }: { city: City }) {
   const { setMember } = usePlace()
   return (
     <details className="pick-here"><summary>How did your member vote?</summary>
-      <p className="tell">Tap your district. This phone will remember it. Not sure? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">{LOOKUP_SAYS(city)}</a>, then come back.</p>
+      <p className="tell">Tap your district. Not sure which one? <a href={LOOKUP[city]} target="_blank" rel="noreferrer">{LOOKUP_SAYS(city)}</a>, then come back.</p>
       <div className="numbers">{membersOf(city).filter((m) => districtNumber(m)).map((m) => <button key={m.id} onClick={() => setMember(m.id)}><span className="sr">District </span><b>{districtName(city, districtNumber(m))}</b> <span>{called(m.id)}</span></button>)}</div>
     </details>
   )

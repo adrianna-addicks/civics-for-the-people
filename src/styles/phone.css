@@ -124,3 +124,10 @@ a.report-email { color: var(--ink); }
   .ask .counted { margin-top: 30px; font-size: 18px; line-height: 1.45; } .ask .counted b { font-weight: 800; }
   .ask + .known h2 { margin-top: 34px; font-size: 34px; text-transform: uppercase; }
 }
+
+/* The mayor has a line of their own above the districts */
+@media (max-width: 760px) {
+  .mayor-row { display: flex; align-items: center; gap: 14px; min-height: 68px; margin-top: 18px; padding: 8px 12px 9px; color: #fff; text-decoration: none; background: var(--ink); border: 5px solid var(--ink); }
+  .mayor-row b { flex: none; font: italic 900 27px/1 var(--display); color: var(--city); } .mayor-row span { font-size: 18px; font-weight: 800; line-height: 1.15; } .mayor-row small { display: block; margin-top: 2px; font-size: 15px; font-weight: 500; }
+  .mayor-row + .numbers { margin-top: 10px; } .tell.quiet { margin-top: 12px; font-size: 16px; }
+}
