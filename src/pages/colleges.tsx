@@ -13,10 +13,10 @@ const WORDS = ['none', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'e
 const HERE = Object.keys(COLLEGES).sort() as City[]
 
 function Board({ c }: { c: College }) {
-  const [on, setOn] = useState<number | null>(null), { trustees, map, find, next } = c.board, unit = map ? 'District' : 'Place', some = trustees.some((t) => t.open)
+  const [on, setOn] = useState<number | null>(null), { trustees, map, find, next } = c.board, unit = c.board.unit ?? (map ? 'District' : 'Place'), where = (t: Trustee) => t.seat ?? `${unit} ${t.d}`, wide = trustees.filter((t) => t.seat), some = trustees.some((t) => t.open)
   const pick = (d: number) => setOn(on === d ? null : d), who = trustees.find((t) => t.d === on), narrow = useNarrow(760)
   const years = Array.from(new Set(trustees.map((t) => t.ends))).sort((a, b) => a.slice(-4).localeCompare(b.slice(-4)))
-  const seat = (t: Trustee) => ({ 'aria-pressed': on === t.d, 'aria-label': `${unit} ${t.d}: ${t.open ? 'open seat' : t.name}`, onClick: () => pick(t.d) })
+  const seat = (t: Trustee) => ({ 'aria-pressed': on === t.d, 'aria-label': `${where(t)}: ${t.open ? 'open seat' : t.name}`, onClick: () => pick(t.d) })
   return (
     <section aria-labelledby="board">
       <h2 id="board">Who’s on the {c.name} board</h2>
@@ -28,12 +28,13 @@ function Board({ c }: { c: College }) {
             <g key={t.d} className={`${t.open ? 'nobody' : ''}${on === t.d ? ' on' : ''}`} role="button" tabIndex={0} {...seat(t)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(t.d) } }}><path d={p.shape} /></g>) })}
           {map.districts.map((p, i) => <text key={i} x={p.x} y={p.y + 6} aria-hidden="true">{i + 1}</text>)}
         </svg> : <div className="seat-years">{years.map((y) => <div key={y}><h3>Up in {y}</h3><p>{trustees.filter((t) => t.ends === y).map((t) => <button key={t.d} type="button" {...seat(t)}>{t.d}</button>)}</p></div>)}</div>}
-          <p className="picked-d" aria-live="polite">{who ? <><b>{unit} {who.d}: {who.open ? 'open seat' : who.name}.</b> {narrow ? who.open ?? `${who.before ? `${who.before} ` : ''}Term ends ${who.ends}.` : who.open ? 'Nobody holds it right now.' : `Term ends ${who.ends}.`}{who.area && ` Covers ${who.area}`}</> : some ? 'Striped districts have an open seat.' : `Tap a ${unit.toLowerCase()} to see who it is.`}</p></div>
+          {map && wide.length > 0 && <div className="wide-seats"><h3>Everybody votes on these</h3><p className="picks">{wide.map((t) => <button key={t.d} type="button" {...seat(t)}>{t.name}</button>)}</p></div>}
+          <p className="picked-d" aria-live="polite">{who ? <><b>{where(who)}: {who.open ? 'open seat' : who.name}.</b> {narrow ? who.open ?? `${who.before ? `${who.before} ` : ''}Term ends ${who.ends}.` : who.open ? 'Nobody holds it right now.' : `Term ends ${who.ends}.`}{who.area && ` Covers ${who.area}`}</> : some ? 'Striped districts have an open seat.' : `Tap a ${unit.toLowerCase()} to see who it is.`}</p></div>
         <details className="all-nine" open={!narrow}><summary>See all {WORDS[trustees.length]} seats</summary><ul className="trustees">{trustees.map((t) => (
           <li key={t.d} className={`${t.open ? 'nobody' : ''}${on === t.d ? ' on' : ''}`}>
-            <span className="n" aria-hidden="true">{t.d}</span>
+            <span className={`n${t.seat ? ' all' : ''}`} aria-hidden="true">{t.seat ? 'All' : t.d}</span>
             <div>
-              <h3><span className="sr">{unit} {t.d}: </span>{t.open ? 'Open seat' : t.name}{t.role && <> <small>{t.role}</small></>}</h3>
+              <h3><span className="sr">{where(t)}: </span>{t.open ? 'Open seat' : t.name}{t.role && <> <small>{t.role}</small></>}</h3>
               <p>{t.open ?? t.before ?? t.area}</p>
               <p className="small">{t.since ? `Since ${t.since}. Term ends ${t.ends}.` : `The term runs to ${t.ends}.`} <a href={t.source.url} target="_blank" rel="noreferrer">{t.source.label}</a></p>
             </div>

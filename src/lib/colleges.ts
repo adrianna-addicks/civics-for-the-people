@@ -3,8 +3,8 @@ import type { City, Source } from './council'
 
 const s = (label: string, url: string): Source => ({ label, url })
 
-/** `open` is set when nobody holds the seat. `area` is the part of the map a district covers. */
-export interface Trustee { d: number; name: string; role?: string; before?: string; area?: string; since?: string; ends: string; open?: string; source: Source }
+/** `open` is set when nobody holds the seat. `area` is the part of the map a district covers. `seat` is the name of a seat that isn’t a district on the map, like “At large”. Those go last. */
+export interface Trustee { d: number; seat?: string; name: string; role?: string; before?: string; area?: string; since?: string; ends: string; open?: string; source: Source }
 /** Big votes by the board. `yes` is left out when there's no count, and `uncounted` says what the record does say. `when` is shown in place of the date when the record doesn’t give one. `rounds` is for a question that took more than one vote. */
 export interface BoardVote { on: string; when?: string; title: string; about: string; yes?: number; no?: number; abstain?: number; note?: string; uncounted?: [string, string]; rounds?: { name: string; yes: number; no: number; note: string }[]; public?: { on: string; yes: number; no: number; who?: string }; sources: Source[] }
 export type Kind = 'community' | 'state' | 'private' | 'business'
@@ -18,10 +18,10 @@ export const KINDS: { kind: Kind; name: string; who: string; sources: Source[] }
 ]
 
 interface BoardMap { box: [number, number]; districts: { x: number; y: number; shape: string }[] }
-/** Everything the page says about one city. A board with no `map` is elected by the whole college district, so its seats are places, not districts. */
+/** Everything the page says about one city. A board with no `map` is elected by the whole college district, so its seats are places, not districts. `unit` is for boards that call them something else. */
 export interface College {
   name: string; lead: [string, string]; live: string
-  board: { about: string; find?: Source; trustees: Trustee[]; map?: BoardMap; next: [string, string]; notes: string[]; sources: Source[] }
+  board: { about: string; unit?: string; find?: Source; trustees: Trustee[]; map?: BoardMap; next: [string, string]; notes: string[]; sources: Source[] }
   /** Cents per $100 of taxable value. */
   tax: { now: number; before: number; about: string; note: string; sources: Source[] }
   tuition: { about: string; rows: { who: string; year: number; per: string }[]; notes: string[]; sources: Source[] }
@@ -342,5 +342,141 @@ const FORT_WORTH: College = {
   kinds: { community: 'TCC has campuses in Fort Worth, Arlington and Hurst. The government counts them as one school.', state: 'UT Arlington isn’t in Fort Worth. It’s next door in Arlington. UNT Health Science Center mostly teaches graduate students, so it shows few undergraduates.' },
 }
 
-export const COLLEGES: Partial<Record<City, College>> = { 'San Antonio': SA, Austin: AUSTIN, McAllen: MCALLEN, Brownsville: BROWNSVILLE, Houston: HOUSTON, Dallas: DALLAS, 'Fort Worth': FORT_WORTH }
-for (const [city, { board: { trustees, map } }] of Object.entries(COLLEGES)) if (trustees.some((t, i) => t.d !== i + 1) || (map && map.districts.length !== trustees.length)) throw new Error(`colleges.ts: ${city}’s trustees and seats don’t match`)
+// ---- El Paso: El Paso Community College
+const EP = 'https://www.epcc.edu/Administration/BoardOfTrustees', epcc = (n?: number) => s('EPCC', n ? `${EP}/district-${n}` : EP)
+const EP_PACK = (on: string, file: string) => s(`EPCC board packet, ${on}`, `${EP}/BoardAgenda/${file}_Agenda_Regular.pdf`), EP_SEPT = EP_PACK('Sept. 23, 2026', '09-23-26'), EP_2025 = EP_PACK('Feb. 25, 2026, with the August 2025 minutes', '02-25-26')
+const EP_RESULTS = s('El Paso Matters, May 2025 results', 'https://elpasomatters.org/2025/05/03/el-paso-election-results-epcc-board-trustees-may-3-2025/'), EP_COUNTY = s('El Paso County, 2026 tax rates', 'https://elpaso.countytaxrates.com/')
+const EL_PASO: College = {
+  name: 'El Paso Community College', live: 'El Paso County',
+  lead: ['You elect the board that runs El Paso Community College.', 'It sets a property tax and the tuition for all of El Paso County. You vote for one of its seven seats, the one for your district.'],
+  board: {
+    about: 'The board has seven seats, one for each district. Terms are six years.', find: s('See which voting precincts are in each district', `${EP}/Documents/Precincts_2023.pdf`), map: data['El Paso'].map,
+    trustees: [
+      { d: 1, name: 'John E. Uxer Jr.', before: 'Engineer and teacher. Taught math at EPCC, UTEP and Parkland High School.', area: 'the Westside.', ends: 'May 2029', source: epcc(1) },
+      { d: 2, name: 'Brian Haggerty', role: 'Chair', before: 'Justice of the peace.', area: 'the Northeast.', since: '1995', ends: 'May 2027', source: epcc(2) },
+      { d: 3, name: 'Belen Robles', before: 'Runs a public relations firm. Worked 41 years in immigration and customs, and was national president of LULAC.', area: 'Central El Paso.', ends: 'May 2027', source: epcc(3) },
+      { d: 4, name: 'Jesus Mendez', before: 'Vice president of an investment company.', area: 'Central and South El Paso.', since: '2024', ends: 'May 2031', source: epcc(4) },
+      { d: 5, name: 'Dr. Carmen Olivas Graham', role: 'Secretary', before: 'Works for Socorro ISD.', area: 'the East Side.', ends: 'May 2031', source: epcc(5) },
+      { d: 6, name: 'Diana Mooy', before: 'Works for Ysleta ISD.', area: 'the Southeast.', since: 'May 2025', ends: 'May 2031', source: EP_RESULTS },
+      { d: 7, name: 'Bonnie Soria Najera', role: 'Vice chair', before: 'EPCC’s page doesn’t say what she does for work.', area: 'the Lower Valley.', ends: 'May 2029', source: s('El Paso County Elections', 'https://epcountyvotestx.gov/elected-officials-and-candidate-information/elected-officials/175') },
+    ],
+    next: ['May 1, 2027', 'for Districts 2 and 3. People can sign up to run from January 13 to February 12, 2027.'],
+    notes: ['The map is drawn from the county’s voting precincts and EPCC’s list of which ones are in each district. Lines are simplified, so check the list if you live near one.'],
+    sources: [epcc(), s('EPCC, board elections', `${EP}/board-elections`), s('EPCC precincts by district', `${EP}/Documents/Precincts_2023.pdf`), EP_RESULTS],
+  },
+  tax: { now: 11.0187, before: 10.3563, about: 'If you own a home in El Paso County, part of your property tax goes to El Paso Community College, even if you never take a class. The rate went up in September 2026, from 10.3563 cents to 11.0187 cents per $100.', note: 'EPCC figured the bill on an average home, $239,957, would go from $248.50 to $264.40.', sources: [EP_SEPT, EP_COUNTY] },
+  tuition: {
+    about: 'Everyone who lives in Texas pays the same price. Textbooks aren’t included.',
+    rows: ([['You live in Texas', 136], ['You live outside Texas', 221]] as [string, number][]).map(([who, hour]) => ({ who, year: 30 * hour, per: `$${hour} a credit hour, with a $20 fee counted in` })),
+    notes: ['People who live in Doña Ana and Otero counties in New Mexico may be able to pay the Texas price.', 'Repeating a class more than twice costs $60 more a credit hour.'], sources: [s('EPCC, Texas price', 'https://www.epcc.edu/Admissions/Tuition/resident-fees'), s('EPCC, out-of-state price', 'https://www.epcc.edu/Admissions/Tuition/non-resident-fees'), s('EPCC tuition', 'https://www.epcc.edu/Admissions/Tuition')],
+  },
+  votes: {
+    about: 'This site read the EPCC minutes it could find, from January 2025 to June 2026. They’re tucked inside later meeting packets, and some meetings are missing. They don’t give counts. The only no with a name on it is the credit union vote below.',
+    list: [
+      { on: '2026-09-23', title: 'Raise the college property tax', about: 'From 10.3563 cents to 11.0187 cents per $100 of property value. EPCC expected it to bring in about $6.2 million more.', uncounted: ['It passed.', 'The county lists the new rate. The minutes aren’t posted yet, so there’s no count.'], sources: [EP_SEPT, EP_COUNTY] },
+      { on: '2026-08-26', title: 'Pass the 2026–27 budget', about: 'About $172.7 million. EPCC said it’s getting $8 million less from the state and can’t raise tuition because of the governor’s freeze. The budget freezes jobs that have been empty for two years or more.', uncounted: ['It passed.', 'The minutes aren’t posted yet, so there’s no count.'], sources: [EP_PACK('Aug. 26, 2026', '08-26-26'), EP_SEPT] },
+      { on: '2026-08-03', title: 'Give employees a 2% raise', about: 'For full-time and part-time employees who qualify. It costs about $2.1 million.', yes: 7, no: 0, note: 'The count is from El Paso Matters. The minutes aren’t posted yet.', sources: [s('El Paso Matters, Aug. 2026', 'https://elpasomatters.org/2026/08/07/el-paso-news-benjamin-alire-saenz-funeral-el-paso-electric-animal-services-tthep-epcc/'), EP_PACK('Aug. 26, 2026', '08-26-26')] },
+      { on: '2026-03-30', title: 'Put a credit union on campus', about: 'A deal with evolve Federal Credit Union for a branch in the student services building at Valle Verde.', uncounted: ['It passed. Graham voted no.', 'Haggerty wasn’t there for the vote. The minutes don’t count the rest.'], sources: [EP_PACK('May 27, 2026, with the March minutes', '05-27-26')] },
+      { on: '2025-08-27', title: 'Set the 2025–26 budget and tax rate', about: 'A budget of about $173.9 million and a tax rate of 10.3563 cents per $100. One vote covered both.', uncounted: ['It passed.', 'The minutes don’t give a count or name a no vote.'], sources: [EP_2025] },
+    ],
+  },
+  schools: data['El Paso'].schools, read: data['El Paso'].read,
+  who: 'You elect the board, and the college is paid for partly with your property tax.',
+  kinds: { community: 'EPCC has campuses all over the county. The government counts them as one school.', state: 'Texas Tech Health El Paso trains doctors, nurses and dentists, so it shows few undergraduates.', business: 'The government lists Western Technical College’s two campuses apart.' },
+}
+
+// ---- Corpus Christi: Del Mar College
+const DMC = 'https://delmar.edu', DMB = `${DMC}/regents-and-community/board-of-regents/`, dmc = (x: string) => s('Del Mar College', `${DMB}${x}.html`)
+const DMC_MIN = (on: string, file: string) => s(`Del Mar minutes, ${on}`, `${DMB}_resources/minutes/${file}.pdf`), DMC_FEB26 = DMC_MIN('Feb. 3, 2026', 'regular-meeting-minutes-2-3-26')
+const DMC_NOTICE = s('Del Mar, notice of the approved tax rate, 2026', `${DMC}/public-notices/_resources/notice-of-budget-and-tax-rate-approval-2026-2027-acc.pdf`), DMC_TAX = s('Del Mar, notice of the proposed rate, 2026', `${DMC}/public-notices/_resources/public-notice-on-tax-rate-2027-nctac.pdf`)
+const DMC_2026 = s('Del Mar, regents sworn in, Dec. 2026', 'https://vikingnews.delmar.edu/del-mar-college-re-elected-regents-adame-scott-and-turner-sworn-in-today-prior-to-board-of-regents-regular-meeting/')
+const CORPUS: College = {
+  name: 'Del Mar College', live: 'the Del Mar College district',
+  lead: ['You elect the board that runs Del Mar College.', 'It sets a property tax and the tuition for Corpus Christi and some areas around it. You vote for five of its nine seats: the one for your district and the four that everybody votes on.'],
+  board: {
+    about: 'The board members are called regents. Five have districts. Four are at large, which means everybody in the college district votes on them. Terms are six years.', find: s('See Del Mar’s map of each district', `${DMC}/offices/risk/election-information.html`), map: data['Corpus Christi'].map,
+    trustees: [
+      { d: 1, name: 'Rudy Garza Jr.', role: 'Secretary', before: 'Retired logistics manager. On the Corpus Christi city council for four terms.', since: '2020', ends: 'November 2030', source: dmc('garza') },
+      { d: 2, name: 'David Loeb', role: 'Second vice chair', before: 'Owns a property company. Used to be on the Corpus Christi city council.', since: '2022', ends: 'November 2028', source: dmc('loeb') },
+      { d: 3, name: 'William “Bill” J. Kelly', before: 'Lawyer who handles family cases. On the city council from 2001 to 2009.', since: '2021', ends: 'November 2030', source: dmc('kelly') },
+      { d: 4, name: 'Dr. Laurie Turner', before: 'Works for Gregory-Portland ISD.', since: '2020', ends: 'November 2032', source: dmc('turner') },
+      { d: 5, name: 'Carl E. Crull', before: 'Engineer who owns his own firm. Used to be an assistant city manager for Corpus Christi.', since: '2022', ends: 'November 2028', source: dmc('crull') },
+      { d: 6, seat: 'At large', name: 'Carol A. Scott', role: 'Chair', before: 'Public relations consultant. Used to be on the Corpus Christi ISD board.', since: '2014', ends: 'November 2032', source: dmc('scott') },
+      { d: 7, seat: 'At large', name: 'Dr. Nicholas L. Adame', role: 'First vice chair', before: 'Chiropractor.', since: '2008', ends: 'November 2032', source: dmc('adame') },
+      { d: 8, seat: 'At large', name: 'Libby Averyt', before: 'Retired head of United Way of the Coastal Bend. Used to run the Caller-Times.', since: '2019', ends: 'November 2028', source: dmc('averyt') },
+      { d: 9, seat: 'At large', name: 'Dr. Anantha Babbili', before: 'Retired provost of Texas A&M University–Corpus Christi.', since: '2023', ends: 'November 2030', source: dmc('babbili') },
+    ],
+    next: ['November 2028', 'for Districts 2 and 5 and one at-large seat.'],
+    notes: ['The college district takes in the Corpus Christi, Calallen, Flour Bluff, Tuloso-Midway and West Oso school districts, plus a small piece of San Patricio County.', 'Scott, Adame and Turner were re-elected in November 2026. Del Mar’s announcement names two different people as second vice chair. This page goes by the board’s own page, which says Loeb.', 'The map is traced from Del Mar’s 2022 district maps. A lot of District 4 is water. Lines are simplified, so check the college’s maps if you live near one.'],
+    sources: [s('Del Mar, board of regents', `${DMB}index.html`), DMC_2026, s('Del Mar, district maps', `${DMC}/offices/risk/election-information.html`)],
+  },
+  tax: { now: 27.5903, before: 27.5903, about: 'If you own a home in the Del Mar College district, part of your property tax goes to the college, even if you never take a class. The rate Del Mar proposed for 2026 is 27.5903 cents per $100, the same as last year.', note: 'The college’s notice says the board approved a rate on August 25, 2026, but doesn’t print it, and the minutes aren’t posted yet. Del Mar figured the average homestead’s bill would go from $717.27 to $732.49, because values went up.', sources: [DMC_TAX, DMC_NOTICE, DMC_MIN('Aug. 26, 2025', 'final-called-bor-mtg-minutes-12-30pm-8-26-2025')] },
+  tuition: {
+    about: 'Where you live changes the price. Textbooks aren’t included.',
+    rows: ([['You live in the Del Mar College district', 1750], ['You live somewhere else in Texas', 2500], ['You live outside Texas', 3055]] as [string, number][]).map(([who, semester]) => ({ who, year: 2 * semester, per: `${semester.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 })} a semester for 15 credit hours` })),
+    notes: ['These are spring 2027 prices. The board kept the price the same for all of 2026–27.', 'Labs and some classes cost extra.'], sources: [s('Del Mar tuition and fees', `${DMC}/becoming-a-viking/afford/tuition-and-costs/index.html`), DMC_FEB26],
+  },
+  votes: {
+    about: 'This site read Del Mar’s posted minutes from March 2024 to October 2026. Somebody voted no on something at five meetings. The biggest votes are here.',
+    list: [
+      { on: '2026-10-06', title: 'Borrow up to $46 million to fix buildings', about: 'To renovate the fine arts building, the early learning center, the Barth learning center and the public safety building. It gets paid back through 2046 with property tax and other college money.', yes: 7, no: 0, note: 'Kelly and Turner weren’t there.', sources: [DMC_MIN('Oct. 6, 2026', 'reg-bor-mtg-minutes-10-6-26-final')] },
+      { on: '2026-08-25', title: 'Set the 2026–27 tax rate', about: 'The college’s notice says the rate brings in more for running the college than last year’s did.', uncounted: ['It passed.', 'The minutes aren’t posted yet, so there’s no count.'], sources: [DMC_NOTICE, DMC_TAX] },
+      { on: '2026-02-03', title: 'Turn down a tax deal for the London area', about: 'The city wanted a special tax zone southwest of town, called TIRZ 7. It asked the college to put in up to $6 million of the new tax money from that area over 10 years. A yes vote here was a vote to say no to the city.', yes: 7, no: 2, note: 'Scott and Adame voted no.', sources: [DMC_FEB26] },
+      { on: '2026-02-03', title: 'Keep tuition the same for 2026–27', about: 'No increase in tuition or basic charges.', yes: 9, no: 0, sources: [DMC_FEB26] },
+      { on: '2025-02-04', title: 'Freeze tuition for two years', about: 'Del Mar’s policy raises tuition at least $1 a credit hour each year. In November 2024 the governor told public colleges not to raise it for two years.', rounds: [{ name: 'First vote', yes: 6, no: 3, note: 'Freeze it for 2025–26 and 2026–27. It passed. Averyt, Babbili and Loeb voted no.' }, { name: 'Second vote', yes: 4, no: 5, note: 'Freeze it for 2025–26 only. It failed. Scott, Crull, Kelly, Garza and Turner voted no.' }], sources: [DMC_MIN('Feb. 4, 2025', 'final-2-4-2025-reg-bd-mtg-minutes')] },
+      { on: '2024-08-27', title: 'Pass the 2024–25 budget and tax rate', about: 'Two votes that came out the same way. The rate was 26.174 cents per $100.', yes: 5, no: 2, note: 'Garza and Kelly voted no. Averyt and Turner weren’t there. The minutes call it unanimous, but they list two no votes.', sources: [DMC_MIN('Aug. 27, 2024', 'called-meeting-august-27-2024')] },
+      { on: '2024-04-16', title: 'Join a tax deal for Barisi Village', about: 'Another special tax zone, called TIRZ 6. The college puts in up to $7 million of the new tax money from the development over 10 years.', yes: 7, no: 1, note: 'Loeb voted no.', sources: [DMC_MIN('April 16, 2024', 'regular-board-minutes-4-16-24')] },
+    ],
+  },
+  schools: data['Corpus Christi'].schools, read: data['Corpus Christi'].read,
+  who: 'You elect the board, and the college is paid for partly with your property tax.',
+  kinds: { community: 'Del Mar has more than one campus in Corpus Christi. The government counts them as one school.' },
+}
+
+// ---- Laredo: Laredo College
+const LC = 'https://www.laredo.edu/about', LCB = `${LC}/administration/board-of-trustees/`, lc = s('Laredo College', `${LCB}index.html`)
+const LC_MIN = (on: string, file: string) => s(`Laredo College minutes, ${on}`, `${LCB}_files/${file}.pdf`), LC_AUG = LC_MIN('Aug. 20, 2026', '2026/Agendas/Minutes%20-%20August%2020,%2020261'), LC_OCT = LC_MIN('Oct. 12, 2026', '2026/Minutes/Minutes%20-%20October%2012,%202026')
+const LC_COUNT = s('Laredo College, certified count, Nov. 2026', `${LC}/board-elections/2026-Certified-Elections-Results-for-Website.pdf`), LC_RUNOFF = s('KGNS, runoff count, Dec. 2026', 'https://www.kgns.tv/2026/12/13/final-unofficial-results-show-trevino-ahead-laredo-mayoral-runoff/')
+const LAREDO: College = {
+  name: 'Laredo College', live: 'Laredo',
+  lead: ['You elect the board that runs Laredo College.', 'It sets a property tax and the tuition. Every voter in Laredo votes on all nine seats.'],
+  board: {
+    about: 'The board has nine seats, and there are no districts. The seats are called positions. Terms are six years.', unit: 'Position',
+    trustees: [
+      { d: 1, name: 'Erica Benavides Garcia', before: 'This term started in 2022.', ends: 'November 2028', source: lc },
+      { d: 2, name: 'Cindy Liendo', role: 'Parliamentarian', before: 'This term started in 2022.', ends: 'November 2028', source: lc },
+      { d: 3, name: 'Luis “Louie” Mendoza III', before: 'The board picked him to finish Mercurio Martinez Jr.’s term.', since: 'October 2026', ends: 'November 2028', source: LC_OCT },
+      { d: 4, name: 'Adriana Alexander', before: 'Elected in November 2024.', since: 'December 2024', ends: 'November 2030', source: lc },
+      { d: 5, name: 'Lizzy Newsome', before: 'Elected in November 2024.', since: 'December 2024', ends: 'November 2030', source: lc },
+      { d: 6, name: 'Esteban Rangel', role: 'President', before: 'This term started in 2024.', ends: 'November 2030', source: lc },
+      { d: 7, name: 'JD Delgado', before: 'Elected in November 2026 with 54% of the vote. He was also on the board until 2024.', ends: 'November 2032', source: LC_COUNT },
+      { d: 8, name: 'Andy Garcia', before: 'Elected in November 2026 with 52% of the vote.', ends: 'November 2032', source: LC_COUNT },
+      { d: 9, name: 'Ernestina “Tita” C. Vela', role: 'Vice president', before: 'Won a runoff on December 12, 2026. The unofficial count was 10,754 to 8,146.', ends: 'November 2032', source: LC_RUNOFF },
+    ],
+    next: ['November 2028', 'for Positions 1, 2 and 3.'],
+    notes: ['The college’s page doesn’t say what trustees do for work. It also still shows Vela’s old term.'],
+    sources: [s('Laredo College, board of trustees', `${LCB}index.html`), LC_COUNT, LC_RUNOFF, s('Laredo College, state budget request', `${LC}/administration/administration-and-finance/accounting1/lar-reports1/LC_LAR_FY24-25.pdf`)],
+  },
+  tax: { now: 22.5913, before: 22.9249, about: 'If you own a home in Laredo, part of your property tax goes to Laredo College, even if you never take a class. The rate went down in August 2026, from 22.9249 cents to 22.5913 cents per $100.', note: 'The new rate is meant to bring in about the same money from the same properties as last year. If your home’s value went up, your bill can still go up.', sources: [LC_AUG, LC_MIN('Aug. 20, 2025', '2025/Minutes/Minutes%20-%20August%2020,%202025')] },
+  tuition: {
+    about: 'Where you live changes the price. Textbooks aren’t included.',
+    rows: ([['You live in Laredo', 2040], ['You live somewhere else in Texas', 2790], ['You live outside Texas', 3570]] as [string, number][]).map(([who, semester]) => ({ who, year: 2 * semester, per: `${semester.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 })} a semester for 15 credit hours` })),
+    notes: ['Most of that is fees. For someone who lives in Laredo, tuition is $750 of the $2,040.', 'Online classes cost $20 more a credit hour.'], sources: [s('Laredo College tuition and fees', 'https://catalog.laredo.edu/tuition-fees/schedule/')],
+  },
+  votes: {
+    about: 'This site read Laredo College’s posted minutes from January 2024 to October 2026. Somebody voted no on something at 10 meetings or more. The minutes don’t always give a count. The biggest votes are here.',
+    list: [
+      { on: '2026-10-12', title: 'Fill an empty seat on the board', about: 'Mercurio Martinez Jr. resigned in September after 28 years. The board picked Louie Mendoza for the rest of his term, to 2028.', rounds: [{ name: 'First vote', yes: 7, no: 1, note: 'How to score the people who applied. Newsome voted no.' }, { name: 'Second vote', yes: 7, no: 0, note: 'Pick Mendoza. The minutes don’t say how Newsome voted.' }], sources: [LC_OCT] },
+      { on: '2026-08-22', title: 'Change the board’s own rules', about: 'The board talked with its lawyers in private, then voted on a numbered list. The minutes don’t say what most of the changes do.', uncounted: ['It passed. Newsome voted no on two parts.', 'The minutes don’t give a count. Martinez and Alexander weren’t there.'], sources: [LC_MIN('Aug. 22, 2026', '2026/Agendas/Minutes%20-%20August%2022,%202026')] },
+      { on: '2026-08-20', title: 'Lower the college property tax rate', about: 'From 22.9249 cents to 22.5913 cents per $100 of property value.', yes: 8, no: 0, note: 'Alexander wasn’t there.', sources: [LC_AUG] },
+      { on: '2026-08-20', title: 'Keep the $50-an-hour student fee', about: 'Students pay it on every credit hour. Most of it, about $4.5 million, pays back money the college borrowed for buildings.', yes: 8, no: 0, note: 'Alexander wasn’t there.', sources: [LC_AUG] },
+      { on: '2025-09-25', title: 'Keep the faculty council', about: 'State law now has rules for groups that speak for professors. This vote kept Laredo College’s and set its rules.', uncounted: ['It passed. Newsome voted no.', 'The minutes don’t give a count.'], sources: [LC_MIN('Sept. 25, 2025', '2025/Minutes/Minutes%20-%20September%2025,%202025')] },
+    ],
+  },
+  schools: data.Laredo.schools, read: data.Laredo.read,
+  who: 'You elect the board, and the college is paid for partly with your property tax.',
+  kinds: { community: 'Laredo College has two campuses. The government counts them as one school.', state: 'The $336 cost for Texas A&M International is what the government lists. It’s an average after grants and scholarships, so some students pay more.' },
+}
+
+export const COLLEGES: Partial<Record<City, College>> = { 'San Antonio': SA, Austin: AUSTIN, McAllen: MCALLEN, Brownsville: BROWNSVILLE, Houston: HOUSTON, Dallas: DALLAS, 'Fort Worth': FORT_WORTH, 'El Paso': EL_PASO, 'Corpus Christi': CORPUS, Laredo: LAREDO }
+for (const [city, { board: { trustees, map } }] of Object.entries(COLLEGES)) if (trustees.some((t, i) => t.d !== i + 1) || (map && trustees.some((t, i) => !t.seat !== i < map.districts.length))) throw new Error(`colleges.ts: ${city}’s trustees and seats don’t match`)

@@ -114,9 +114,9 @@ export default function Method() {
 
       <section aria-labelledby="colleges">
         <h2 id="colleges">Colleges</h2>
-        <p>The <Link href="/colleges">Colleges</Link> page covers Austin, Brownsville, Dallas, Fort Worth, Houston, McAllen and San Antonio so far. Who’s on each board, the tax, the tuition and the votes come from the colleges’ own pages and minutes. When a college’s website and its minutes say different things about a vote, this site uses the minutes.</p>
+        <p>The <Link href="/colleges">Colleges</Link> page covers Austin, Brownsville, Corpus Christi, Dallas, El Paso, Fort Worth, Houston, Laredo, McAllen and San Antonio so far. Who’s on each board, the tax, the tuition and the votes come from the colleges’ own pages and minutes. When a college’s website and its minutes say different things about a vote, this site uses the minutes.</p>
         <p>The board’s big votes are listed even when nobody voted no. That’s different from the council pages, where a vote needs at least one no to be listed.</p>
-        <p>Student counts, cost, graduation and pay come from the U.S. Department of Education’s College Scorecard. Every school it lists as open in each of those cities is there, with one exception. The Dallas and Fort Worth lists come from the Scorecard’s search page, which leaves out some schools, like ones that only teach graduate students. Four nearby schools are added: Northeast Lakeview College in Universal City, UTRGV in Edinburg, UT Dallas in Richardson and UT Arlington.</p>
+        <p>Student counts, cost, graduation and pay come from the U.S. Department of Education’s College Scorecard. Every school it lists as open in each of those cities is there, with one exception. The Corpus Christi, Dallas, El Paso, Fort Worth and Laredo lists come from the Scorecard’s search page, which leaves out some schools, like ones that only teach graduate students. Four nearby schools are added: Northeast Lakeview College in Universal City, UTRGV in Edinburg, UT Dallas in Richardson and UT Arlington.</p>
       </section>
 
       <section aria-labelledby="numbers">

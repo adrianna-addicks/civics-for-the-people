@@ -10,7 +10,7 @@ const REST: [string, string, string][] = [
   ['/power', 'Who runs the city', 'What the mayor, council and city manager can do, and council history'],
   ['/elections', 'Who’s up for election', 'Seats on the ballot in 2027, and the dates to know'],
   ['/ballot', 'Council said, voters said', 'City questions that went on the ballot, and how both sides voted'],
-  ['/colleges', 'Colleges', 'Who runs them, what they cost and who graduates. Seven cities so far'],
+  ['/colleges', 'Colleges', 'Who runs them, what they cost and who graduates. Ten cities so far'],
   ['/patterns', 'Related votes', 'Decisions on the same subject, and what happened after'],
   ['/votes', 'Vote maps', 'How each district voted'],
   ['/quiz', 'Quiz', 'Vote on five real items, then see what council did'],
