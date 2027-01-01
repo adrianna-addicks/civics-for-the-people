@@ -22,3 +22,6 @@ export const LOOKUP_SAYS = (city: City) => (city === 'McAllen' ? 'Open the cityâ
 
 /** Each city has its own page of rules. Without a city, the list of all of them. */
 export const powerPath = (city: City | null) => (city ? `/power/${slug(city)}` : '/power')
+
+/** Cities with a colleges page so far. It lives here so other pages donâ€™t load the whole college list. */
+export const HAS_COLLEGES: City[] = ['San Antonio']

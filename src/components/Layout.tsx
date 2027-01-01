@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { data, formatDate, type City } from '../lib/council'
-import { powerPath } from '../lib/links'
+import { HAS_COLLEGES, powerPath } from '../lib/links'
 import { usePlace } from '../lib/place'
 import { PhoneBar, PhoneTabs } from './Phone'
 
@@ -19,13 +19,14 @@ const NAV: { href: string; label: string; ask: string; says: string; also: strin
   { href: '/power', label: 'Who runs the city', ask: 'Who runs the city', says: 'What the mayor, council and city manager do', also: [] },
   { href: '/elections', label: 'Elections', ask: 'Who’s up for election', says: 'Seats on the ballot in 2027, and the dates', also: [] },
   { href: '/ballot', label: 'Council said, voters said', ask: 'Council said, voters said', says: 'City questions on the ballot, and how both sides voted', also: [], under: '/elections' },
+  { href: '/colleges', label: 'Colleges', ask: 'Colleges', says: 'Who runs them, what they cost and who graduates', also: [], under: '/more' },
   { href: '/more', label: 'More', ask: 'More', says: '', also: ['/patterns', '/quiz', '/method', '/report'] },
 ]
 
 /** Big plain choices for the computer pages. `not` leaves out the page you are on. */
 export function Doors({ not, city }: { not?: string; city?: City }) {
   const own = city && powerPath(city)
-  return <ul className="doors in-row">{NAV.filter((n) => n.href !== '/more' && n.href !== not).map((n) => <li key={n.href}><Link href={own && n.href === '/power' ? own : n.href}><span>{n.ask}<small>{city === 'Houston' && n.href === '/power' ? 'What the mayor and council do' : n.says}</small></span></Link></li>)}</ul>
+  return <ul className="doors in-row">{NAV.filter((n) => n.href !== '/more' && n.href !== not && (n.href !== '/colleges' || !city || HAS_COLLEGES.includes(city))).map((n) => <li key={n.href}><Link href={own && n.href === '/power' ? own : n.href}><span>{n.ask}<small>{city === 'Houston' && n.href === '/power' ? 'What the mayor and council do' : n.says}</small></span></Link></li>)}</ul>
 }
 
 interface Props { title: string; description: string; path: string; image?: string; children: ReactNode; className?: string

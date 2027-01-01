@@ -21,6 +21,8 @@ const DOORS = [
   { id: 'choose', name: 'How votes are chosen' },
   { id: 'city-numbers', name: 'Where the city numbers come from' },
   { id: 'followups', name: 'What happened after the vote' },
+  { id: 'ballot', name: 'Council said, voters said' },
+  { id: 'colleges', name: 'Colleges' },
   { id: 'numbers', name: 'How to read the numbers' },
   { id: 'download', name: 'Download the data' },
   { id: 'words', name: 'Glossary' },
@@ -108,6 +110,13 @@ export default function Method() {
         <p>The page also shows how each voting precinct and council district voted. Those come from the counties’ own precinct counts, and they add up to the official totals. Under each map, “How these were counted” says how precincts were matched to districts and what’s left out. The precinct shapes are the Texas Legislative Council’s, simplified and trimmed to the city.</p>
         <p>Dallas and Odessa cross county lines, and no single count covers either one. This site added the counties’ counts together.</p>
         <p>One city record has a typo. Corpus Christi’s ordinance says 9,558 people voted against the crime control tax. The county’s precinct count attached to it says 19,558, which matches the percentage in the ordinance, so this site uses 19,558.</p>
+      </section>
+
+      <section aria-labelledby="colleges">
+        <h2 id="colleges">Colleges</h2>
+        <p>The <Link href="/colleges">Colleges</Link> page covers San Antonio so far. Who’s on the Alamo Colleges board, the tax, the tuition and the votes come from Alamo Colleges’ own pages and minutes. The bond count is Bexar County’s official one.</p>
+        <p>The board’s big votes are listed even when nobody voted no. That’s different from the council pages, where a vote needs at least one no to be listed.</p>
+        <p>Student counts, cost, graduation and pay come from the U.S. Department of Education’s College Scorecard. Every San Antonio school it lists as open is there, plus Northeast Lakeview College in Universal City.</p>
       </section>
 
       <section aria-labelledby="numbers">
