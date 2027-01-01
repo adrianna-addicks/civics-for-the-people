@@ -215,3 +215,4 @@ main.xc > .band:first-child { margin-top: 0; } main > .city-top.sub + * { margin
 @media (max-width: 760px) { .college-parts { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 16px; } .college-parts button { min-height: 44px; padding: 9px 12px 11px; border-width: 3px; } .college-parts b { font-size: 21px; } .terms { grid-template-columns: minmax(0, 1fr); } .uni dd { font-size: 20px; } }
 .every-vote { margin-top: 30px; } .every-vote summary { display: list-item; padding: 10px 0; font: italic 900 30px/1.05 var(--display); letter-spacing: -0.02em; cursor: pointer; }
 @media (max-width: 760px) { .every-vote { margin-top: 18px; } .every-vote summary { font-family: inherit; font-style: normal; font-weight: 800; font-size: 18px; line-height: 1.25; letter-spacing: 0; color: var(--link); text-decoration: underline; } }
+#regent-votes + .picks + .xc-about { margin-top: 16px; }

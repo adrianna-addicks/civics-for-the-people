@@ -52,21 +52,21 @@ function Regents({ boards, city, on, setOn }: { boards: SystemKey[]; city: City;
 
 /** The big votes by the board picked above: the ones about this city first, then the ones about every school. */
 function RegentVotes({ boards, city, on, setOn }: { boards: SystemKey[]; city: City; on: SystemKey; setOn: (k: SystemKey) => void }) {
-  const { name, votes } = SYSTEMS[on], narrow = useNarrow(760), ready = boards.find((k) => SYSTEMS[k].votes)
+  const { name, votes } = SYSTEMS[on], narrow = useNarrow(760), ready = boards.filter((k) => SYSTEMS[k].votes)
+  const pick = boards.length > 1 && <div className="picks" role="group" aria-label="Whose votes">{boards.map((k) => <button key={k} type="button" aria-pressed={k === on} onClick={() => setOn(k)}>{SYSTEMS[k].name}</button>)}</div>
   if (!votes) return (
     <section aria-labelledby="regent-votes">
-      <h2 id="regent-votes">Big votes by this board</h2>
-      <p className="xc-about">{name} votes aren’t here yet.{ready && ` The ${SYSTEMS[ready].name}’s are.`}</p>
-      {ready && <p className="picks"><button type="button" onClick={() => setOn(ready)}>See the {SYSTEMS[ready].name}’s big votes</button></p>}
+      <h2 id="regent-votes">Big votes by this board</h2>{pick}
+      <p className="xc-about" aria-live="polite">{name} votes aren’t here yet.{ready.length > 0 && ` The ${ready.map((k) => SYSTEMS[k].name).join(' and the ')}’s are.`}</p>
     </section>
   )
   const here = votes.list.filter((v) => v.cities?.includes(city)), every = votes.list.filter((v) => !v.cities)
   return (
     <section aria-labelledby="regent-votes">
-      <h2 id="regent-votes">Big {name} votes about {city}</h2>
+      <h2 id="regent-votes">Big {name} votes about {city}</h2>{pick}
       <p className="xc-about">{votes.about}</p>
       <ul className="asked-list">{here.map((v) => <VoteCard key={v.title} v={v} />)}</ul>
-      <details className="every-vote" open={!narrow}><summary>Big votes about every {name.replace(' System', '')} school</summary>
+      <details key={on} className="every-vote" open={!narrow}><summary>Big votes about every {name.replace(' System', '')} school</summary>
         <ul className="asked-list">{every.map((v) => <VoteCard key={v.title} v={v} />)}</ul>
       </details>
     </section>

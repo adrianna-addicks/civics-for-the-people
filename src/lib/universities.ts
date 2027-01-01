@@ -1,7 +1,7 @@
 import raw from '../data/universities.json'
 import { COLLEGES, type School } from './colleges'
 import type { City, Source } from './council'
-import { UT_VOTES, type RegentVote } from './regent-votes'
+import { AM_VOTES, UT_VOTES, type RegentVote } from './regent-votes'
 
 const s = (label: string, url: string): Source => ({ label, url })
 
@@ -33,7 +33,7 @@ export const SYSTEMS: Record<SystemKey, System> = {
     ],
   },
   am: {
-    name: 'Texas A&M System', notes: [], meetings: s('Texas A&M System meeting dates', `${TAMUS}schedule/`),
+    name: 'Texas A&M System', notes: [], votes: { about: 'This site read the minutes the Texas A&M regents posted from August 2024 to September 2026 and picked the biggest votes. Regents voted no only once in those minutes, and that vote is at the bottom. Minutes for meetings after September 2026 aren’t posted yet.', list: AM_VOTES }, meetings: s('Texas A&M System meeting dates', `${TAMUS}schedule/`),
     sources: [s('Texas A&M System, regents', TAMUS), s('Texas A&M System, 2026 financial report', 'https://assets.system.tamus.edu/files/treasury/pdf/FY2026_The_Texas_A&M_University_System_Unaudited_Annual_Financial_Report.pdf')],
     regents: [
       { name: 'Robert L. Albritton', role: 'Chair', job: 'Runs an investment company', from: 'Fort Worth', ends: 'February 2027' },
@@ -118,7 +118,7 @@ const TOWN: Partial<Record<City, { boards: SystemKey[]; also?: string }>> = {
   Brownsville: { boards: ['ut'], also: 'UTRGV has campuses in Brownsville and Edinburg. These numbers cover both.' },
   Houston: { boards: ['uh', 'tsu', 'ut'], also: 'The UT System also runs UTHealth Houston and MD Anderson here. They mostly teach graduate and medical students.' },
   Dallas: { boards: ['ut', 'unt'], also: 'UT Dallas is next door in Richardson. The UT System also runs UT Southwestern, a medical school in Dallas.' },
-  'Fort Worth': { boards: ['ut', 'unt'], also: 'UT Arlington is next door in Arlington. The UNT System also runs UNT Health Fort Worth, which mostly teaches graduate and medical students.' },
+  'Fort Worth': { boards: ['ut', 'unt', 'am'], also: 'Texas A&M has its law school and a research campus downtown. UT Arlington is next door in Arlington. The UNT System also runs UNT Health Fort Worth, which mostly teaches graduate and medical students.' },
   'El Paso': { boards: ['ut', 'tech'], also: 'The Texas Tech System runs Texas Tech Health El Paso, which trains doctors, nurses and dentists.' },
   'Corpus Christi': { boards: ['am'] },
   Laredo: { boards: ['am', 'ut'], also: 'The UT System also runs a health education center here. The government doesn’t list a cost for Texas A&M International’s lowest-income families.' },
