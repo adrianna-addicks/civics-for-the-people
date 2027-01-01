@@ -22,7 +22,7 @@ const DOORS = [
   { id: 'city-numbers', name: 'Where the city numbers come from' },
   { id: 'followups', name: 'What happened after the vote' },
   { id: 'ballot', name: 'Council said, voters said' },
-  { id: 'colleges', name: 'Colleges' },
+  { id: 'colleges', name: 'Colleges and universities' },
   { id: 'numbers', name: 'How to read the numbers' },
   { id: 'download', name: 'Download the data' },
   { id: 'words', name: 'Glossary' },
@@ -113,8 +113,9 @@ export default function Method() {
       </section>
 
       <section aria-labelledby="colleges">
-        <h2 id="colleges">Colleges</h2>
+        <h2 id="colleges">Colleges and universities</h2>
         <p>The <Link href="/colleges">Colleges</Link> page covers Austin, Brownsville, Corpus Christi, Dallas, El Paso, Fort Worth, Houston, Laredo, McAllen and San Antonio so far. Who’s on each board, the tax, the tuition and the votes come from the colleges’ own pages and minutes. When a college’s website and its minutes say different things about a vote, this site uses the minutes.</p>
+        <p>University prices, admissions and costs by family income come from the College Scorecard too. Only universities with at least 500 undergraduates get their own card. The names, jobs and terms of the regents who run the state universities come from each system’s own page, with a few from the governor’s office, the Texas State Directory and news reports. They were read on January 1, 2027.</p>
         <p>The board’s big votes are listed even when nobody voted no. That’s different from the council pages, where a vote needs at least one no to be listed.</p>
         <p>Student counts, cost, graduation and pay come from the U.S. Department of Education’s College Scorecard. Every school it lists as open in each of those cities is there, with one exception. The Corpus Christi, Dallas, El Paso, Fort Worth and Laredo lists come from the Scorecard’s search page, which leaves out some schools, like ones that only teach graduate students. Four nearby schools are added: Northeast Lakeview College in Universal City, UTRGV in Edinburg, UT Dallas in Richardson and UT Arlington.</p>
       </section>

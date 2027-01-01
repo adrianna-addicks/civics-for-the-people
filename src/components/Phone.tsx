@@ -78,7 +78,7 @@ export function PhoneHome({ surprise, front, at }: { surprise: (city: City | nul
           <li><Link href={powerPath(city)}><span>Who runs the city<small>What the mayor and council do</small></span></Link></li>
           <li><Link href="/elections"><span>Who’s up for election<small>{city && UP[city] ? `${UP[city]!.seats} ${city} seats are on the ballot in 2027` : 'Seats on the ballot in 2027, and the dates'}</small></span></Link></li>
           <li><Link href="/ballot"><span>Council said, voters said<small>City questions on the ballot, and how both sides voted</small></span></Link></li>
-          {(!city || HAS_COLLEGES.includes(city)) && <li><Link href="/colleges"><span>Colleges<small>Who runs them, what they cost and who graduates</small></span></Link></li>}
+          {(!city || HAS_COLLEGES.includes(city)) && <li><Link href="/colleges"><span>Colleges and universities<small>Who runs them, what they cost and who graduates</small></span></Link></li>}
         </ul>
         <button className="surprise" onClick={() => surprise(city)}>Show a random vote</button>
         {front && <>

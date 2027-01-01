@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { CityTop } from '../components/CityTop'
 import { Layout } from '../components/Layout'
 import { Sources } from '../components/Sources'
+import { Universities } from '../components/Universities'
 import { COLLEGES, KINDS, SCORECARD, type BoardVote, type College, type Kind, type School, type Trustee } from '../lib/colleges'
 import { CITIES, cityClass, formatDate, slug, type City } from '../lib/council'
 import { usePlace } from '../lib/place'
@@ -128,34 +129,45 @@ function Every({ c, city }: { c: College; city: City }) {
   )
 }
 
-/** Who runs the colleges, what they cost and who graduates. */
+type Part = 'board' | 'universities' | 'every'
+const PARTS: Part[] = ['board', 'universities', 'every']
+
+/** Who runs the colleges and universities, what they cost and who graduates. Three parts, one on the screen at a time. The address remembers which one: #austin/universities. */
 export default function Colleges() {
-  const { city: own, setCity } = usePlace(), city = own ?? 'San Antonio', c = COLLEGES[city]
-  useAddress((h) => { const x = CITIES.find((y) => slug(y) === h); if (x) setCity(x) })
-  const choose = (x: City) => { setCity(x); setAddress(slug(x)) }
+  const { city: own, setCity } = usePlace(), city = own ?? 'San Antonio', c = COLLEGES[city], [part, setPart] = useState<Part>('board')
+  useAddress((h) => { const [a, b] = h.split('/'), x = CITIES.find((y) => slug(y) === a); if (x) setCity(x); setPart(PARTS.find((p) => p === b) ?? 'board') })
+  const go = (x: City, p: Part) => { setCity(x); setPart(p); setAddress(p === 'board' ? slug(x) : `${slug(x)}/${p}`) }, choose = (x: City) => go(x, part)
+  const doors: [Part, string, string][] = c ? [['board', c.name, 'The board you vote on, your tax, tuition and big votes'], ['universities', 'Universities', 'What they cost, who gets in and who runs them'], ['every', 'Every school in town', `All ${WORDS[c.schools.length] ?? c.schools.length} the government lists, side by side`]] : []
   return (
-    <Layout title="Colleges" path="/colleges" className="xc elections ballot colleges" description="Who runs your city’s colleges, what they cost you in taxes and tuition, and how many students graduate.">
+    <Layout title="Colleges and universities" path="/colleges" className="xc elections ballot colleges" description="Who runs your city’s colleges and universities, what they cost in taxes and tuition, and how many students graduate.">
       <CityTop city={city} title={`${city} colleges`} onPick={choose}>
         {c ? <>
-          <p className="xc-about"><b>{c.lead[0]}</b> {c.lead[1]}</p>
-          <dl className="facts dates">
-            <div><dt>College tax a year on a $300,000 home</dt><dd>{money(Math.round(bill(c.tax.now, 300000)))}</dd></div>
-            <div><dt>A year of tuition and fees if you live in {c.live}</dt><dd>{money(c.tuition.rows[0].year)}</dd></div>
-            <div><dt>Next regular board election</dt><dd>{c.board.next[0]}</dd></div>
-          </dl>
+          <div className="college-parts" role="group" aria-label="What to show">{doors.map(([p, name, says]) => <button key={p} type="button" aria-pressed={part === p} onClick={() => go(city, p)}><b>{name}</b><span>{says}</span></button>)}</div>
         </> : <><p className="xc-about"><b>{city}’s colleges aren’t here yet.</b> These cities are.</p><p className="picks">{HERE.map((x) => <button key={x} type="button" onClick={() => choose(x)}>{x}</button>)}</p></>}
       </CityTop>
       {c && <div key={city} className={`college-page ${cityClass(city)}`}>
-        <Board c={c} /><Cost c={c} city={city} />
-        <section aria-labelledby="tuition">
-          <h2 id="tuition">What it costs a student</h2>
-          <p className="xc-about">{c.tuition.about}</p>
-          <ul className="tuition">{c.tuition.rows.map((t) => <li key={t.who}><h3>{t.who}</h3><p><b>{money(t.year)}</b> for a year of full-time classes</p><p className="small">{t.per}</p></li>)}</ul>
-          <p className="note">A year here is 15 credit hours in the fall and 15 in the spring, before any financial aid.</p>
-          {c.tuition.notes.map((x) => <p key={x} className="note">{x}</p>)}
-          <Sources items={c.tuition.sources} />
-        </section>
-        <Votes c={c} /><Every c={c} city={city} />
+        {part === 'board' && <>
+          <section aria-label={c.name}>
+            <p className="xc-about"><b>{c.lead[0]}</b> {c.lead[1]}</p>
+            <dl className="facts dates">
+              <div><dt>College tax a year on a $300,000 home</dt><dd>{money(Math.round(bill(c.tax.now, 300000)))}</dd></div>
+              <div><dt>A year of tuition and fees if you live in {c.live}</dt><dd>{money(c.tuition.rows[0].year)}</dd></div>
+              <div><dt>Next regular board election</dt><dd>{c.board.next[0]}</dd></div>
+            </dl>
+          </section>
+          <Board c={c} /><Cost c={c} city={city} />
+          <section aria-labelledby="tuition">
+            <h2 id="tuition">What it costs a student</h2>
+            <p className="xc-about">{c.tuition.about}</p>
+            <ul className="tuition">{c.tuition.rows.map((t) => <li key={t.who}><h3>{t.who}</h3><p><b>{money(t.year)}</b> for a year of full-time classes</p><p className="small">{t.per}</p></li>)}</ul>
+            <p className="note">A year here is 15 credit hours in the fall and 15 in the spring, before any financial aid.</p>
+            {c.tuition.notes.map((x) => <p key={x} className="note">{x}</p>)}
+            <Sources items={c.tuition.sources} />
+          </section>
+          <Votes c={c} />
+        </>}
+        {part === 'universities' && <Universities city={city} read={c.read} />}
+        {part === 'every' && <Every c={c} city={city} />}
       </div>}
     </Layout>
   )

@@ -19,7 +19,7 @@ const NAV: { href: string; label: string; ask: string; says: string; also: strin
   { href: '/power', label: 'Who runs the city', ask: 'Who runs the city', says: 'What the mayor, council and city manager do', also: [] },
   { href: '/elections', label: 'Elections', ask: 'Who’s up for election', says: 'Seats on the ballot in 2027, and the dates', also: [] },
   { href: '/ballot', label: 'Council said, voters said', ask: 'Council said, voters said', says: 'City questions on the ballot, and how both sides voted', also: [], under: '/elections' },
-  { href: '/colleges', label: 'Colleges', ask: 'Colleges', says: 'Who runs them, what they cost and who graduates', also: [], under: '/more' },
+  { href: '/colleges', label: 'Colleges', ask: 'Colleges and universities', says: 'Who runs them, what they cost and who graduates', also: [], under: '/more' },
   { href: '/more', label: 'More', ask: 'More', says: '', also: ['/patterns', '/quiz', '/method', '/report'] },
 ]
 
