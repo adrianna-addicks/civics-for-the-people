@@ -54,8 +54,7 @@ function card(v) {
 
 mkdirSync(dir, { recursive: true })
 await draw('home', page(SKY,
-  el({ fontFamily: 'Marker', fontWeight: 400, fontSize: 44, transform: 'rotate(-1.5deg)' }, 'Oh, you just stumbled in?'),
-  el({ ...LOUD, flexDirection: 'column', fontSize: 76, lineHeight: 0.95 }, el({}, 'Your city council voted.'), el({}, 'You should be informed.')),
+  el({ ...LOUD, flexDirection: 'column', fontSize: 84, lineHeight: 0.95 }, el({}, 'Your city council voted.'), el({}, 'You should be informed.')),
   el({ alignItems: 'center', gap: 16 }, sign('Voted yes.', 46, '#fff', INK, -2), sign('Voted no.', 46, INK, '#fff', 1.5), sign('Abstained.', 40, INK, '#ffe600', -1.5), sign('Recused.', 40, INK, '#ff5c9e', 2)),
   foot('#ff5c9e')))
 for (const v of votes) await draw(v.id, card(v))

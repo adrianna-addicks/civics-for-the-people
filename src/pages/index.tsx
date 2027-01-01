@@ -3,7 +3,7 @@ import { useRouter } from 'next/router'
 import { useEffect, type MouseEvent } from 'react'
 import { CityName } from '../components/CityName'
 import { PhoneHome } from '../components/Phone'
-import { FindMember, HowTo, Signs } from '../components/FrontDoor'
+import { HowTo, PickFirst, Signs } from '../components/FrontDoor'
 import { Layout } from '../components/Layout'
 import { PickCity } from '../components/PickCity'
 import { PairCard } from '../components/PairCard'
@@ -39,18 +39,17 @@ export default function Home() {
   return (
     <Layout title="Civics for the People" path="/" description="How city councils in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Corpus Christi, Laredo, McAllen, Brownsville, Midland and Odessa vote, who votes together, and how their decisions relate to each other." className="home" phone={<PhoneHome front surprise={(c) => draw(c ? byCity(c) : data.votes)} />}>
       <div className="band cover front">
-        <p className="hey">Oh, you just stumbled in?</p>
         <h1>Your city council voted. <span>You should be informed.</span></h1>
         <HowTo />
         <div className="front-in">
-          <FindMember><Link href="/decisions" onClick={surprise}>Just show me a random vote</Link></FindMember>
+          <PickFirst><Link href="/decisions" onClick={surprise}>Just show me a random vote</Link></PickFirst>
           <Signs />
         </div>
         <p className="aim"><b>{data.votes.length} council votes from {CITIES.length} Texas cities.</b> This is a sample, not the whole picture. The goal is to keep going back for past votes and show them in maps and charts, so you have another way to get informed.</p>
       </div>
 
       <section aria-labelledby="cities" className="all-cities">
-        <h2 id="cities">Pick a city to see everything</h2>
+        <h2 id="cities">The cities on a map</h2>
         <p className="lede">Who’s on council, how each person voted, and what happened next. Or <Link href="/quiz">take the quiz</Link> and vote on five real items yourself.</p>
         <PickCity />
       </section>

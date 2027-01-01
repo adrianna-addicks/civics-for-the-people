@@ -7,7 +7,7 @@ import { followCount, followUp, beforeJoining, search, shortOf, stageOf, cityPat
 import { LOOKUP, LOOKUP_SAYS, powerPath } from '../lib/links'
 import { COMING } from '../lib/texas'
 import { usePlace } from '../lib/place'
-import { FindMember, HowTo, Signs } from './FrontDoor'
+import { HowTo, PickFirst, Signs } from './FrontDoor'
 import { takeaways } from '../lib/takeaways'
 import { isUp, UP } from '../lib/elections'
 import { TERMS } from '../lib/terms'
@@ -60,10 +60,9 @@ export function PhoneHome({ surprise, front, at }: { surprise: (city: City | nul
     <>
       {front && <div className="ask">
         <p className="wordmark"><span>Civics</span> <span className="scrawl">for the People</span></p>
-        <p className="line">Oh, you just stumbled in?</p>
         <h1>Your city council voted. You should be informed.</h1>
         <HowTo phone />
-        <FindMember phone />
+        <PickFirst phone />
         <Signs />
         <p className="counted"><b>{data.votes.length} council votes from {CITIES.length} Texas cities.</b> This is a sample, not the whole picture. The goal is to keep going back for past votes and show them in maps and charts, so you have another way to get informed.</p>
       </div>}
@@ -84,7 +83,7 @@ export function PhoneHome({ surprise, front, at }: { surprise: (city: City | nul
         {front && <>
           <h2>See more</h2>
           <ul className="doors">
-            <li><a href="#cities"><span>Pick a city to see everything<small>Map and all {CITIES.length} cities</small></span></a></li>
+            <li><a href="#cities"><span>See the cities on a map<small>All {CITIES.length}, with how many votes each one has</small></span></a></li>
             <li><a href="#mayors"><span>When it didn’t go the mayor’s way<small>Votes that came out the other way</small></span></a></li>
             <li><a href="#pairs"><span>Related votes<small>Two votes on the same subject, side by side</small></span></a></li>
             <li><Link href="/quiz"><span>Take the quiz<small>Vote on five real items yourself</small></span></Link></li>
