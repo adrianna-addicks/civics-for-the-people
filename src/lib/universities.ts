@@ -1,7 +1,7 @@
 import raw from '../data/universities.json'
 import { COLLEGES, type School } from './colleges'
 import type { City, Source } from './council'
-import { AM_VOTES, TSU_VOTES, UH_VOTES, UT_VOTES, type RegentVote } from './regent-votes'
+import { AM_VOTES, TECH_VOTES, TSU_VOTES, UH_VOTES, UNT_VOTES, UT_VOTES, type RegentVote } from './regent-votes'
 
 const s = (label: string, url: string): Source => ({ label, url })
 
@@ -11,8 +11,7 @@ const EXTRA = raw as unknown as Record<string, Extra>
 
 export interface Regent { name: string; role?: string; job: string; from: string; ends: string }
 export type SystemKey = 'ut' | 'am' | 'uh' | 'tsu' | 'unt' | 'tech'
-/** `votes` is only there for boards whose minutes this site has read. */
-export interface System { name: string; votes?: { about: string; list: RegentVote[] }; regents: Regent[]; empty?: string; notes: string[]; meetings: Source; sources: Source[] }
+export interface System { name: string; votes: { about: string; list: RegentVote[] }; regents: Regent[]; empty?: string; notes: string[]; meetings: Source; sources: Source[] }
 
 const TAMUS = 'https://hub.tamus.edu/regents/', TSU = 'https://www.tsu.edu/about/board-of-regents/'
 /** The boards that run the state universities in these cities. Each has nine seats. Read January 1, 2027. */
@@ -78,7 +77,7 @@ export const SYSTEMS: Record<SystemKey, System> = {
     ],
   },
   unt: {
-    name: 'University of North Texas System', notes: ['Denis’s and Scott’s terms ended in May 2025. Regents stay until the governor picks somebody new and the Senate confirms them.'], meetings: s('UNT System board of regents', 'https://www.untsystem.edu/board-regents/index.php'),
+    name: 'University of North Texas System', votes: { about: 'This site read the minutes the UNT regents posted from November 2024 to October 2026 and picked the biggest votes. They give a count for each vote, and nobody voted no. Minutes for the November 2026 meeting aren’t posted yet.', list: UNT_VOTES }, notes: ['Denis’s and Scott’s terms ended in May 2025. Regents stay until the governor picks somebody new and the Senate confirms them.'], meetings: s('UNT System board of regents', 'https://www.untsystem.edu/board-regents/index.php'),
     sources: [s('UNT System, board of regents', 'https://www.untsystem.edu/board-regents/index.php')],
     regents: [
       { name: 'Melisa Denis', role: 'Vice chair', job: 'Accountant who used to work at KPMG', from: 'Coppell', ends: 'May 2025' },
@@ -93,7 +92,7 @@ export const SYSTEMS: Record<SystemKey, System> = {
     ],
   },
   tech: {
-    name: 'Texas Tech System', empty: 'One seat is empty. Pat Gordon of El Paso resigned in February 2026. The term ends in January 2027.', notes: [], meetings: s('Texas Tech System board of regents and meetings', 'https://www.texastech.edu/board-of-regents/'),
+    name: 'Texas Tech System', votes: { about: 'This site read the minutes the Texas Tech regents posted from August 2024 to August 2026 and picked the biggest votes. None of them show a regent voting no. Minutes for meetings after August 2026 aren’t posted yet.', list: TECH_VOTES }, empty: 'One seat is empty. Pat Gordon of El Paso resigned in February 2026. The term ends in January 2027.', notes: [], meetings: s('Texas Tech System board of regents and meetings', 'https://www.texastech.edu/board-of-regents/'),
     sources: [s('Texas Tech System, board of regents', 'https://www.texastech.edu/board-of-regents/'), s('FOX 34, Nov. 2026', 'https://www.fox34.com/2026/11/04/terms-university-systems-regents-expire-weeks-after-hinojosa-takes-office-texas-governor/')],
     regents: [
       { name: 'Cody Campbell', role: 'Chair', job: 'Runs an oil and gas company', from: 'Fort Worth', ends: 'January 2027' },

@@ -52,14 +52,8 @@ function Regents({ boards, city, on, setOn }: { boards: SystemKey[]; city: City;
 
 /** The big votes by the board picked above: the ones about this city first, then the ones about every school. */
 function RegentVotes({ boards, city, on, setOn }: { boards: SystemKey[]; city: City; on: SystemKey; setOn: (k: SystemKey) => void }) {
-  const { name, votes } = SYSTEMS[on], narrow = useNarrow(760), ready = boards.filter((k) => SYSTEMS[k].votes)
+  const { name, votes } = SYSTEMS[on], narrow = useNarrow(760)
   const pick = boards.length > 1 && <div className="picks" role="group" aria-label="Whose votes">{boards.map((k) => <button key={k} type="button" aria-pressed={k === on} onClick={() => setOn(k)}>{SYSTEMS[k].name}</button>)}</div>
-  if (!votes) return (
-    <section aria-labelledby="regent-votes">
-      <h2 id="regent-votes">Big votes by this board</h2>{pick}
-      <p className="xc-about" aria-live="polite">{name} votes aren’t here yet.{ready.length > 0 && ` The ${ready.map((k) => SYSTEMS[k].name).join(' and the ')}’s are.`}</p>
-    </section>
-  )
   const here = votes.list.filter((v) => v.cities?.includes(city)), every = votes.list.filter((v) => !v.cities)
   return (
     <section aria-labelledby="regent-votes">
