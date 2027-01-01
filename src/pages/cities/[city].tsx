@@ -52,11 +52,11 @@ export default function CityHome({ city }: { city: City }) {
       </section>
 
       <section aria-labelledby="mayor" className="went one">
-        <h2 id="mayor">{tiesOnly(mayor) ? 'Ties the mayor has broken' : 'When it didn’t go the mayor’s way'}</h2>
+        <h2 id="mayor">{tiesOnly(mayor) ? 'Ties the mayor has broken' : 'How often the mayor didn’t get their way'}</h2>
         <p className="lede">{tiesOnly(mayor)
           ? `${called(mayor.id)} votes only when council ties. That happened on ${lost.of} of the ${votes.length} votes here.`
-          : `${called(mayor.id)} said yes or no on ${lost.of} votes here, and ${lost.lost} came out the other way.`}</p>
-        <dl><div><dt><Link href={`/members/${slug(mayor.id)}`}>{called(mayor.id)}</Link></dt><dd>{tiesOnly(mayor) ? `${lost.of} of ${votes.length}` : `${lost.lost} of ${lost.of}`}<small> votes</small></dd></div></dl>
+          : `${called(mayor.id)} said yes or no on ${lost.of} votes here. ${lost.lost === 0 ? 'Every one went the way the mayor voted.' : `${lost.lost === 1 ? 'Once' : lost.lost === 2 ? 'Twice' : `${lost.lost} times`}, the mayor said no and it passed anyway, or said yes and it failed.`}`}</p>
+        <dl><div><dt><Link href={`/members/${slug(mayor.id)}`}>{called(mayor.id)}</Link></dt><dd>{((n) => `${n} ${n === 1 ? 'time' : 'times'}`)(tiesOnly(mayor) ? lost.of : lost.lost)}<small>out of {tiesOnly(mayor) ? votes.length : lost.of} votes</small></dd></div></dl>
         {!tiesOnly(mayor) && <p className="note">Votes the mayor missed or sat out aren’t counted, and neither are votes where the record doesn’t say how the mayor voted.</p>}
         <p><Link href={`${powerPath(city)}#mayor`}>What the mayor can and can’t do</Link></p>
       </section>

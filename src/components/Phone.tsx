@@ -84,7 +84,7 @@ export function PhoneHome({ surprise, front, at }: { surprise: (city: City | nul
           <h2>See more</h2>
           <ul className="doors">
             <li><a href="#cities"><span>See the cities on a map<small>All {CITIES.length}, with how many votes each one has</small></span></a></li>
-            <li><a href="#mayors"><span>When it didn’t go the mayor’s way<small>Votes that came out the other way</small></span></a></li>
+            <li><a href="#mayors"><span>How often the mayor didn’t get their way<small>They said no and it passed, or yes and it failed</small></span></a></li>
             <li><a href="#pairs"><span>Related votes<small>Two votes on the same subject, side by side</small></span></a></li>
             <li><Link href="/quiz"><span>Take the quiz<small>Vote on five real items yourself</small></span></Link></li>
           </ul>

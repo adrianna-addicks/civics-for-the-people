@@ -55,9 +55,9 @@ export default function Home() {
       </section>
 
       <section aria-labelledby="mayors" className="went">
-        <h2 id="mayors">When it didn’t go the mayor’s way</h2>
-        <p className="lede">How many times the mayor voted one way and it came out the other. For example, {called(MAYORS[0].id)} said yes or no on {MAYORS[0].of} votes here, and {MAYORS[0].lost} came out the other way.</p>
-        <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} of {m.of}<small> votes</small></dd></div>)}</dl>
+        <h2 id="mayors">How often the mayor didn’t get their way</h2>
+        <p className="lede">The mayor said no and it passed anyway, or the mayor said yes and it failed.</p>
+        <dl>{MAYORS.map((m) => <div key={m.id}><dt><CityName city={m.city} /> <Link href={`/members/${slug(m.id)}`}>{called(m.id)}</Link></dt><dd>{m.lost} {m.lost === 1 ? 'time' : 'times'}<small>out of {m.of} votes</small></dd></div>)}</dl>
         <p className="note">Votes a mayor missed or sat out aren’t counted. The cities cover different months and subjects, so this is not a ranking. El Paso’s mayor votes only to break a tie, and McAllen’s record rarely says how the mayor voted, so neither is listed.</p>
         <p><Link href="/power">What each mayor can and can’t do</Link></p>
         <p><Link href="/patterns">See which members vote alike</Link></p>
