@@ -5,8 +5,8 @@ const s = (label: string, url: string): Source => ({ label, url })
 
 /** `open` is set when nobody holds the seat. `area` is the part of the map a district covers. */
 export interface Trustee { d: number; name: string; role?: string; before?: string; area?: string; since?: string; ends: string; open?: string; source: Source }
-/** Big votes by the board. `yes` is left out when there's no count, and `uncounted` says what the record does say. `rounds` is for a question that took more than one vote. */
-export interface BoardVote { on: string; title: string; about: string; yes?: number; no?: number; abstain?: number; note?: string; uncounted?: [string, string]; rounds?: { name: string; yes: number; no: number; note: string }[]; public?: { on: string; yes: number; no: number; who?: string }; sources: Source[] }
+/** Big votes by the board. `yes` is left out when there's no count, and `uncounted` says what the record does say. `when` is shown in place of the date when the record doesn’t give one. `rounds` is for a question that took more than one vote. */
+export interface BoardVote { on: string; when?: string; title: string; about: string; yes?: number; no?: number; abstain?: number; note?: string; uncounted?: [string, string]; rounds?: { name: string; yes: number; no: number; note: string }[]; public?: { on: string; yes: number; no: number; who?: string }; sources: Source[] }
 export type Kind = 'community' | 'state' | 'private' | 'business'
 export interface School { id: number; name: string; kind: Kind; students: number | null; cost: number | null; finish: number | null; pay: number | null }
 export const SCORECARD = (x: School) => `https://collegescorecard.ed.gov/school/?${x.id}`
@@ -82,7 +82,8 @@ const acc = (slug: string) => s('ACC', `${ACC}/board-of-trustees/board-members/$
 const ACC_RESULTS = s('ACC, official results, Nov. 3, 2026', `${ACC}/community-and-government-affairs/acc-board-of-trustees-elections/november-3-2026-election-results/`)
 const ACC_SEPT = s('ACC board minutes, Sept. 14, 2026', 'https://drive.google.com/file/d/139jsbC0haN5ur7LLAP4NqFAfVzw5dM21/view'), ACC_APRIL = s('ACC board minutes, April 6, 2026', 'https://drive.google.com/file/d/1jw_bhX-6pRfjPUwdBXgbbFg0Q9q4YGdd/view')
 const ACC_PRICE = s('ACC tuition and costs', 'https://admissions.austincc.edu/tuition-costs/')
-const LOCKED: [string, string] = ['ACC says the vote was unanimous.', 'The minutes for this meeting ask for a Google sign-in, so this site couldn’t check the count.']
+/** ACC prints each meeting’s minutes in a later meeting’s packet. */
+const ACC_PACKET = s('ACC board packet, Sept. 2026, with July and August minutes', 'https://drive.google.com/file/d/11JDYKzM8x6_ihEezLcD9-sL5LUG88oyW/view'), ACC_LAND = s('ACC board packet, April 2026, with March minutes', 'https://drive.google.com/file/d/1ZVDqgnEF7mJ5cHAs-ybeEsKOohH7Cl-j/view')
 const AUSTIN: College = {
   name: 'ACC', live: 'the ACC district',
   lead: ['You elect the board that runs Austin Community College.', 'It sets a property tax and the tuition. Everyone in the college district votes on all nine seats.'],
@@ -111,13 +112,14 @@ const AUSTIN: College = {
     sources: [ACC_PRICE, s('ACC, paying for college', 'https://www.austincc.edu/paying-for-college/')],
   },
   votes: {
-    about: 'These are here because of the money. ACC’s minutes name how each trustee voted, but not all of them are open to the public. This site has read two meetings so far, April 6 and September 14, 2026.',
+    about: 'These are here because of the money. ACC’s minutes name how each trustee voted. This site read the ones from December 2025 to November 2026 and found a no vote at three meetings: March 3, April 6 and July 6.',
     list: [
       { on: '2026-09-14', title: 'Set the college property tax', about: 'At 10.3643 cents per $100 of property value. That’s 9 cents to run the college and the rest to pay off debt.', yes: 7, no: 0, abstain: 1, note: 'Taylor abstained. Nitsch was absent.', sources: [ACC_SEPT] },
-      { on: '2026-08-17', title: 'Ask Pflugerville ISD voters to join', about: 'Put it on the November ballot for the part of Pflugerville ISD that isn’t in the college district. Joining meant paying ACC’s property tax and getting the lower tuition.', uncounted: LOCKED, public: { on: '2026-11-03', yes: 16178, no: 27667, who: 'Then people there voted' }, sources: [s('ACC, Aug. 2026', `${HUB}/08/18/acc-board-approves-pflugerville-isd-annexation-election-key-details-employee-guidelines/`), ACC_RESULTS] },
-      { on: '2026-07-06', title: 'Pass the 2026–27 budget', about: 'A $583 million budget. It gives most employees a 2% raise and a one-time payment.', uncounted: LOCKED, sources: [s('ACC, July 2026', `${HUB}/07/07/acc-board-of-trustees-approves-balanced-fy27-budget-with-employee-compensation-increase/`)] },
+      { on: '2026-08-17', title: 'Ask Pflugerville ISD voters to join', about: 'Put it on the November ballot for the part of Pflugerville ISD that isn’t in the college district. Joining meant paying ACC’s property tax and getting the lower tuition.', yes: 7, no: 0, note: 'Nitsch and Taylor were absent.', public: { on: '2026-11-03', yes: 16178, no: 27667, who: 'Then people there voted' }, sources: [ACC_PACKET, s('ACC, Aug. 2026', `${HUB}/08/18/acc-board-approves-pflugerville-isd-annexation-election-key-details-employee-guidelines/`), ACC_RESULTS] },
+      { on: '2026-07-06', title: 'Pass the 2026–27 budget', about: 'A $583 million budget. The first vote was about raises. Gharakhanian and Nitsch were absent, and five yes votes is a majority of the nine seats.', rounds: [{ name: 'First vote', yes: 4, no: 3, note: 'A 2.5% raise, and wait on a one-time payment. It failed. Hassan, Gonzalez and Jackobs voted no.' }, { name: 'Final vote', yes: 7, no: 0, note: 'The budget, with a 2% raise and a one-time payment for most employees. It passed.' }], sources: [ACC_PACKET, s('ACC, July 2026', `${HUB}/07/07/acc-board-of-trustees-approves-balanced-fy27-budget-with-employee-compensation-increase/`)] },
       { on: '2026-04-06', title: 'Keep tuition the same for 2026–27', about: 'It stays at $85 a credit hour, with fees, for people who live in the district.', yes: 6, no: 1, note: 'Taylor voted no. Gharakhanian and Nitsch were absent.', sources: [ACC_APRIL, ACC_PRICE] },
       { on: '2026-04-06', title: 'Put solar panels on a campus garage', about: 'Let the college work out a contract for solar panels on the roof of a Highland campus parking garage.', yes: 6, no: 1, note: 'Taylor voted no. Gharakhanian and Nitsch were absent.', sources: [ACC_APRIL] },
+      { on: '2026-03-03', title: 'Buy land in southeast Travis County', about: 'Let the college buy property there.', yes: 6, no: 1, note: 'Edwards Bryant voted no. Nitsch and Taylor were absent.', sources: [ACC_LAND] },
     ],
   },
   schools: data.Austin.schools, read: data.Austin.read,
@@ -156,6 +158,7 @@ const MCALLEN: College = {
     about: 'These are here because of the money. This site searched STC’s minutes from January 2025 to October 2026 and found a no vote at five meetings. The biggest ones are here. A few sets of minutes are scanned pictures that can’t be searched.',
     list: [
       { on: '2026-09-22', title: 'Pay off debt early', about: 'Set the debt part of the tax at 2.2 cents per $100. The least it could charge was 1.68 cents. The extra, about $3.4 million, goes toward paying off bonds early. The full 16.2-cent rate passed the same day, but the minutes don’t give a count for that one.', yes: 6, no: 1, note: 'Benavidez voted no.', sources: [PORTAL] },
+      { on: '2026-07-28', title: 'Pass the 2026–27 budget', about: 'It has about $261 million for running the college.', uncounted: ['It passed.', 'The minutes don’t give a count.'], sources: [PORTAL] },
       { on: '2026-03-24', title: 'Set tuition for 2026–27', about: 'Approved in one vote with a group of other items. It’s $164 a credit hour for people who live in Hidalgo or Starr County.', uncounted: ['It passed.', 'The minutes don’t give a count.'], sources: [ARCHIVE, STC_PRICE] },
       { on: '2025-09-23', title: 'Keep the tax rate at 16.2 cents', about: 'This took two votes. A tax vote like this one needs five of the seven trustees. The first try got three. The board went into a closed meeting, came back and voted again.', rounds: [{ name: 'First vote', yes: 3, no: 4, note: 'It failed. Benavidez, Cantú, De Los Rios and Guzman voted no.' }, { name: 'Second vote', yes: 5, no: 2, note: 'It passed. Benavidez and Cantú voted no.' }], sources: [ARCHIVE] },
       { on: '2025-03-25', title: 'Set tuition and fees for 2025–26', about: 'The list of fees raised a parking permit from $25 to $35.', yes: 5, no: 1, note: 'Guzman voted no. He said he was against the parking increase. The minutes don’t list a vote for the chair, Salinas.', sources: [ARCHIVE] },
@@ -195,11 +198,12 @@ const BROWNSVILLE: College = {
     notes: ['Some classes and labs cost extra.'], sources: [s('TSC tuition and fee schedule', `${TSC}/student-resources/student-services/tuition-and-fee-schedule/`)],
   },
   votes: {
-    about: 'These are here because of the money, not because anyone voted no. This site hasn’t found a no vote in the TSC minutes it has read, but it hasn’t read them all. Most are scanned pictures that can’t be searched.',
+    about: 'These are here because of the money, not because anyone voted no. This site read TSC’s posted minutes from January 2025 to November 2026 and didn’t find a no vote in any of them. Most are scanned pictures, so a computer had to read them, and it can miss things.',
     list: [
       { on: '2026-11-19', title: 'Start borrowing for building repairs', about: 'Let the college’s financial advisers get an offer for a loan to fix and improve campus buildings. It would come back to the board before the college borrows.', sources: [TSC_MIN('Nov. 19, 2026', 'Minutes%20-%20Regular%20Meeting%2011.19.26%20SIGNED.pdf')] },
       { on: '2026-08-20', title: 'Lower the college property tax', about: 'From 11.809 cents to 9.9734 cents per $100 of property value.', uncounted: SIX, sources: [TSC_AUG] },
       { on: '2026-08-20', title: 'Pass the 2026–27 budget', about: 'It includes a 2% raise for every employee. The minutes don’t give the total.', uncounted: SIX, sources: [TSC_AUG] },
+      { on: '2026-06-18', title: 'Raise tuition for 2026–27', about: 'From $2,150 to $2,300 a semester, with fees, for someone who lives in the district and takes a regular load.', sources: [TSC_MIN('June 18, 2026', 'Minutes%20-%20Regular%20Meeting%206-18-26%20SIGNED.pdf')] },
     ],
   },
   schools: data.Brownsville.schools, read: data.Brownsville.read,
@@ -207,5 +211,136 @@ const BROWNSVILLE: College = {
   kinds: { community: 'TSC has two locations in Brownsville.', state: 'UTRGV has a campus in Brownsville. Its other main campus is in Edinburg, and these numbers cover both.' },
 }
 
-export const COLLEGES: Partial<Record<City, College>> = { 'San Antonio': SA, Austin: AUSTIN, McAllen: MCALLEN, Brownsville: BROWNSVILLE }
+// ---- Houston: Houston City College
+const HCC = 'https://www.hccs.edu', HB = `${HCC}/about-us/board-of-trustees/`, hcc = (slug: string) => s('HCC', `${HB}${slug}/`)
+const HCC_TAX = s('HCC, tax rate notices, 2026', `${HCC}/policies-procedures-financial-transparency--disclosures/financial-transparency--public-disclosures/truth-in-taxation/`), HCC_BOOK = s('HCC budget book, 2026–27', `${HCC}/media/hccsedu/content-assets/documents/paying-for-college/FY2027-Approved-Budget-remediated.pdf`)
+/** 30 credit hours. Tuition, general and technology fees are by the hour. The activity fee stops at $12 a semester, and the recreation fee is $6 a semester. */
+const hccYear = (hour: number) => 30 * (hour - 1) + 2 * (12 + 6)
+const HOUSTON: College = {
+  name: 'Houston City College', live: 'the HCC district',
+  lead: ['You elect the board that runs Houston City College.', 'It sets a property tax and the tuition. You vote for one of its nine seats, the one for your district. It was called Houston Community College until 2025.'],
+  board: {
+    about: 'The board has nine seats, one for each district. Terms are six years.', find: s('See HCC’s map of each district', `${HB}district-maps/`), map: data.Houston.map,
+    trustees: [
+      { d: 1, name: 'Monica Flores Richart', before: 'Lawyer.', since: 'January 2020', ends: 'December 2031', source: hcc('monica-flores-richart') },
+      { d: 2, name: 'Renee Jefferson Patterson', before: 'Started SaraDonna Designs, a design firm.', since: 'February 2025', ends: 'December 2031', source: hcc('renee-jefferson-patterson') },
+      { d: 3, name: 'Dr. Adriana Tamez', before: 'Educator and former middle school principal. First elected in 2013.', ends: 'December 2027', source: hcc('adriana-tamez-ed-d') },
+      { d: 4, name: 'Laolu Davies-Yemitan', before: 'Runs Five Woods Realty, which builds affordable housing.', since: 'January 2024', ends: 'December 2029', source: hcc('laolu-davies-yemitan') },
+      { d: 5, name: 'Sean Cheben', role: 'Vice chair', before: 'Chemical engineer who went to work for Chevron in 2007.', since: 'January 2024', ends: 'December 2029', source: hcc('sean-cheben') },
+      { d: 6, name: 'Dave Wilson', before: 'Electrical contractor who opened an apprenticeship school. Held the District 2 seat from 2014 to 2019.', since: 'January 2022', ends: 'December 2027', source: hcc('dave-wilson') },
+      { d: 7, name: 'Dr. Cynthia Lenton-Gary', role: 'Secretary', before: 'Former chemist. Used to be on the Fort Bend ISD board.', since: 'January 2020', ends: 'December 2031', source: hcc('cynthia-lenton-gary-phd') },
+      { d: 8, name: 'Eva Loredo', role: 'Chair', before: 'Retired principal of Gallegos Elementary. First elected in 2009.', ends: 'December 2027', source: hcc('eva-l-loredo') },
+      { d: 9, name: 'Dr. Pretta VanDible Stallworth', before: 'Engineer. First elected to this seat in December 2017. Also on the board from 1989 to 1993.', ends: 'December 2029', source: hcc('pretta-vandible-stallworth-phd-pmp') },
+    ],
+    next: ['November 2, 2027', 'for Districts 3, 6 and 8.'],
+    notes: ['Not all of Houston is in this district. HCC’s map shows Lone Star College to the north and San Jacinto College to the east. Those colleges have their own boards and their own taxes.', 'The map is drawn from HCC’s 2023 district map. Lines are simplified, so check HCC’s maps if you live near one.'],
+    sources: [s('HCC, board of trustees', HB), s('HCC, trustee terms and elections', `${HB}board-of-trustee-elections/`), s('HCC, official results, Nov. 4, 2025', `${HCC}/media/hccsedu/content-assets/documents/about-us/leadership/board-of-trustees/trustee-elections/20251117_Order-Canvassing-Returns--Declaring-Results_HCC-Trustee-Elections-(1).pdf`), s('HCC, trustees sworn in, Jan. 2024', 'https://er.hccs.edu/about-hcc/news/articles/three-hcc-board-of-trustees-sworn-into-office-jan-10.html'), s('HCC, trustees sworn in, Jan. 2022', 'https://acp.hccs.edu/about-hcc/news/articles/2021/newly-elected-re-elected-hcc-trustees-sworn-into-office.html'), s('Ballotpedia, Monica Richart', 'https://ballotpedia.org/Monica_Richart'), s('Ballotpedia, Cynthia Lenton-Gary', 'https://ballotpedia.org/Cynthia_Lenton-Gary')],
+  },
+  tax: { now: 9.8802, before: 9.8802, about: 'If you own a home in the college district, part of your property tax goes to Houston City College, even if you never take a class. The rate is 9.8802 cents per $100, the same as last year.', note: 'The same rate can still mean a bigger bill if your home’s value went up. If you live in the home, HCC takes 17% off its value, or $5,000 if that’s more, before it figures the tax.', sources: [HCC_TAX, HCC_BOOK] },
+  tuition: {
+    about: 'Where you live changes the price a lot. Fees are included here. Textbooks aren’t.',
+    rows: ([['You live in the HCC district', 84.5], ['You live somewhere else in Texas', 180.5], ['You live outside Texas', 227]] as [string, number][]).map(([who, hour]) => ({ who, year: hccYear(hour), per: `$${hour.toFixed(2).replace('.00', '')} a credit hour, fees included` })),
+    notes: ['Most online classes cost $42 more each.'], sources: [s('HCC tuition and costs', `${HCC}/paying-for-college/tuition--cost/`)],
+  },
+  votes: {
+    about: 'HCC is moving its board records to a new website, and its old agendas and minutes aren’t posted right now. You have to ask for them. So this list comes from its budget book, its notices and one news report. There could be votes with a no that aren’t here.',
+    list: [
+      { on: '2026-10-07', when: 'Before the October 7, 2026 hearing', title: 'Propose the same tax rate as last year', about: 'This vote put the 9.8802-cent rate up for a public hearing. HCC says the board adopted it, but it hasn’t posted the count for the final vote.', yes: 8, no: 0, note: 'Tamez was absent.', sources: [HCC_TAX] },
+      { on: '2026-08-31', when: 'For the year that started September 1, 2026', title: 'Pass the 2026–27 budget', about: 'A $509.6 million budget to run the college. Tuition stayed the same.', uncounted: ['It passed.', 'HCC’s budget book doesn’t give a date or a count.'], sources: [HCC_BOOK] },
+      { on: '2025-06-18', title: 'Change the name to Houston City College', about: 'The board picked the new name after a study. It had been Houston Community College.', yes: 6, no: 3, note: 'This count is from ABC13. It doesn’t say who voted which way.', sources: [s('ABC13, June 2025', 'https://abc13.com/post/hcc-name-change-houston-community-colleges-board-trustees-votes-rebrand-school-city-college/16790093/')] },
+      { on: '2025-02-05', title: 'Fill the empty District 2 seat', about: 'The board picked Renee Jefferson Patterson. She was on the ballot that November and went to a runoff in December.', uncounted: ['Everyone there voted yes.', 'HCC says the vote was unanimous.'], sources: [s('HCC, Feb. 2025', 'https://acp.hccs.edu/about-hcc/news/articles/renee-jefferson-patterson-joins-hcc-board-representing-district-2.html')] },
+    ],
+  },
+  schools: data.Houston.schools, read: data.Houston.read,
+  who: 'You elect the board, and the college is paid for partly with your property tax.',
+  kinds: { community: 'HCC has campuses all over the city, and the government counts them as one school. San Jacinto College also has campuses here. It has its own board, and only people in its own district vote for it.', state: 'UTHealth Houston and MD Anderson mostly teach graduate and medical students, so they show few undergraduates.' },
+}
+
+// ---- Dallas: Dallas College
+const DC = 'https://www.dallascollege.edu', dc = (slug: string) => s('Dallas College', `${DC}/about/trustees/${slug}/`), PICKED = s('Dallas College, Oct. 2026', `${DC}/news/2026/dallas-college-board-of-trustees-swear-in-new-district-appointments/`)
+const DC_MIN = (on: string, id: string) => s(`Dallas College board minutes, ${on}`, `https://mediaportal.dallascollege.edu/media/${id}`)
+const DC_BOOK = s('Dallas College budget book, 2026–27', `${DC}/media/dallas-college/content-assets/documents/about-dallas-college/financial/reports/approved-budget/Approved-Budget-Book-FY2027_tax-wks.pdf`), DC_PRICE = s('Dallas College cost and tuition', `${DC}/paying-for-college/cost-tuition/`)
+const DALLAS: College = {
+  name: 'Dallas College', live: 'Dallas County',
+  lead: ['You elect the board that runs Dallas College.', 'It sets a property tax and the tuition for all of Dallas County. You vote for one of its seven seats, the one for your district. Three of the seven trustees were picked by the board in October 2026.'],
+  board: {
+    about: 'The board has seven seats, one for each district in Dallas County. Terms are normally six years.', find: s('See Dallas College’s district maps', `${DC}/about/trustees/election/archives/2022/voting-district-map/`), map: data.Dallas.map,
+    trustees: [
+      { d: 1, name: 'Dr. Catalina E. Garcia', before: 'Retired anesthesiologist.', since: 'May 2024', ends: 'November 2031', source: dc('catalina-garcia') },
+      { d: 2, name: 'Elizabeth “Libby” McCabe', before: 'Lawyer who works on education policy. Picked by the board after Philip Ritter stepped down.', since: 'October 2026', ends: 'November 2027', source: PICKED },
+      { d: 3, name: 'Paul Mayer', role: 'Chair', before: 'CEO of the Garland Chamber of Commerce.', since: 'June 2022', ends: 'November 2029', source: dc('paul-mayer') },
+      { d: 4, name: 'Maria Yolisma Garcia', before: 'Works in communications and went to Dallas College. Picked by the board after Monica Lira Bravo stepped down.', since: 'October 2026', ends: 'November 2027', source: PICKED },
+      { d: 5, name: 'Cliff Boyd', role: 'Vice chair', before: 'Started a business finance company. Former mayor of Duncanville.', since: 'December 2020', ends: 'November 2027', source: dc('cliff-boyd') },
+      { d: 6, name: 'Joseph “Joey” Rodriguez', before: 'Former Dallas ISD teacher who trains school boards. Picked by the board to fill an empty seat.', since: 'October 2026', ends: 'November 2027', source: PICKED },
+      { d: 7, name: 'Dr. Kesha N. O’Reilly', before: 'Pharmacist. Director at Gilead Sciences, a drug company.', since: 'May 2024', ends: 'November 2031', source: dc('kesha-nicholas-oreilly') },
+    ],
+    next: ['November 2, 2027', 'for Districts 2, 4, 5 and 6. Districts 2 and 4 are on that ballot because their trustees were picked by the board.'],
+    notes: ['The college district is Dallas County. Small parts of the city of Dallas are in other counties, like Collin and Denton, and those aren’t included.', 'The map is traced from the plan the board adopted in December 2021. Lines are simplified, so check the college’s maps if you live near one.'],
+    sources: [s('Dallas College, board of trustees', `${DC}/about/trustees/`), s('Dallas College, trustee terms', `${DC}/about/trustees/board-terms/`), s('Dallas College, trustee elections', `${DC}/about/trustees/election/`), s('Dallas College, redistricting', `${DC}/about/legal/redistricting/`)],
+  },
+  tax: { now: 10.6575, before: 10.6575, about: 'If you own a home in Dallas County, part of your property tax goes to Dallas College, even if you never take a class. The rate is 10.6575 cents per $100, the same as last year.', note: 'The same rate can still mean a bigger bill. The college figured tax on the average homestead would go up $23.79 because values went up.', sources: [s('Dallas College, adopted tax rate', `${DC}/about/financial/notice-of-adopted-tax-rate/`), s('Dallas College, tax hearing notice, 2026', `${DC}/about/financial/notice-of-public-hearing-on-tax-increase-2026/`), DC_BOOK] },
+  tuition: {
+    about: 'Where you live changes the price a lot.',
+    rows: ([['You live in Dallas County', 99], ['You live somewhere else in Texas', 169], ['You live outside Texas', 250]] as [string, number][]).map(([who, hour]) => ({ who, year: 30 * hour, per: `$${hour} a credit hour` })),
+    notes: ['Taking the same class a third time can cost $50 more a credit hour.'], sources: [DC_PRICE],
+  },
+  votes: {
+    about: 'This site read the minutes of Dallas College’s regular and special meetings from September 2024 to November 2026 and found a no vote at five of them. The biggest votes are here. The October 2025 minutes aren’t posted.',
+    list: [
+      { on: '2026-09-08', title: 'Keep the tax rate at 10.6575 cents', about: 'The same rate brings in about $32 million more than last year, because property in the county is worth more.', yes: 5, no: 1, note: 'O’Reilly voted no. The District 6 seat was empty.', sources: [DC_MIN('Sept. 8, 2026', 'x0WynJ'), DC_BOOK] },
+      { on: '2026-08-11', title: 'Pass the 2026–27 budget', about: 'A $778 million budget to run the college. Three trustees sat out small parts of it because of conflicts of interest.', yes: 7, no: 0, sources: [DC_BOOK, DC_MIN('Aug. 11, 2026', 'vJ3LLj')] },
+      { on: '2025-12-02', title: 'Move trustee elections to November', about: 'Elections were in May of even years. Now they’re in November of odd years. The vote was over what to do with the terms trustees were already serving.', rounds: [{ name: 'First vote', yes: 2, no: 5, note: 'End them about six months early. It failed. Only Bravo and Ritter voted yes.' }, { name: 'Second vote', yes: 5, no: 2, note: 'Make them a year and a half longer. It passed. Bravo and Ritter voted no.' }], sources: [DC_MIN('Dec. 2, 2025', 'XDml20')] },
+      { on: '2025-05-06', title: 'Let the chancellor act on Enterprise Ventures', about: 'Dallas College Enterprise Ventures is a separate corporation. The minutes don’t say what it does. In June 2025 the board approved an operating agreement with it, and Garcia voted no.', yes: 4, no: 3, note: 'Flores, Garcia and O’Reilly voted no. Flores said she needed more information and wasn’t against the idea.', sources: [DC_MIN('May 6, 2025', 'V02oqD'), DC_MIN('June 25, 2025', 'OJ1o30')] },
+      { on: '2024-09-10', title: 'Raise tuition by $20 a credit hour', about: 'From $79 to $99 for people who live in Dallas County, starting in spring 2025.', yes: 4, no: 2, note: 'Garcia and Ritter voted no. O’Reilly was absent.', sources: [DC_MIN('Sept. 10, 2024', 'MDE6ZJ'), s('Dallas College, tuition change', `${DC}/paying-for-college/cost-tuition/tuition-2025/`)] },
+    ],
+  },
+  schools: data.Dallas.schools, read: data.Dallas.read,
+  who: 'You elect the board, and the college is paid for partly with your property tax.',
+  kinds: { community: 'Dallas College has seven campuses around the county. The government counts them as one school.', state: 'UT Dallas isn’t in Dallas. It’s next door in Richardson. Schools that only teach graduate students, like UT Southwestern, aren’t in this list.' },
+}
+
+// ---- Fort Worth: Tarrant County College
+const TCC = 'https://www.tccd.edu', TB = `${TCC}/about/administration/board-of-trustees/`, tcc = s('TCC', `${TB}members-of-the-board/`)
+const TCC_MIN = (on: string, file: string) => s(`TCC board minutes, ${on}`, `${TCC}/documents/about/administration/board-of-trustees/archived-minutes/${file}.pdf`)
+const TCC_TAX = s('TCC taxpayer information', `${TCC}/about/legal/taxpayer-information/`), TCC_AUG = TCC_MIN('Aug. 20, 2026', '2026/2026-08-20-board-meeting-minutes')
+const FORT_WORTH: College = {
+  name: 'Tarrant County College', live: 'Tarrant County',
+  lead: ['You elect the board that runs Tarrant County College.', 'It sets a property tax and the tuition for all of Tarrant County. You vote for one of its seven seats, the one for your district.'],
+  board: {
+    about: 'The board has seven seats, one for each district in Tarrant County. Terms are six years.', find: s('See the county’s map of each district', 'https://www.tarrantcountytx.gov/en/elections/interactive-maps/Tarrant-County-College-District-Maps.html'), map: data['Fort Worth'].map,
+    trustees: [
+      { d: 1, name: 'Teresa Ayala', area: 'Saginaw, Fort Worth’s North Side, downtown, and the Southside west of I-35W.', since: '2015', ends: 'May 2027', source: tcc },
+      { d: 2, name: 'Shannon Wood', role: 'Secretary', area: 'Richland Hills, Bedford, Grapevine, Colleyville, Keller, Southlake, Westlake and parts of Hurst and Euless.', since: '2021', ends: 'May 2027', source: tcc },
+      { d: 3, name: 'Jeannie Deakyne', role: 'President', area: 'Bedford, Pantego, north and central Arlington, and parts of Euless, Hurst, Fort Worth and Grand Prairie.', since: '2021', ends: 'May 2027', source: tcc },
+      { d: 4, name: 'Laura Forkner Pritchett', role: 'Assistant secretary', area: 'Azle, Haslet, Watauga, North Richland Hills, Haltom City, and west Fort Worth north of I-30.', since: '2023', ends: 'May 2029', source: tcc },
+      { d: 5, name: 'Leonard Hornsby', role: 'Vice president', area: 'Mansfield and south Arlington.', since: '2021', ends: 'May 2029', source: tcc },
+      { d: 6, name: 'Dr. Gwendolyn Morrison', area: 'Forest Hill, Everman, east and southeast Fort Worth, and part of southwest Fort Worth.', since: '1976', ends: 'May 2031', source: tcc },
+      { d: 7, name: 'Veronica Chavez Law', area: 'Benbrook, southwest Fort Worth, the TCU area, and west Fort Worth south of I-30.', since: '2025', ends: 'May 2031', source: tcc },
+    ],
+    next: ['May 2027', 'for Districts 1, 2 and 3.'],
+    notes: ['TCC’s page doesn’t say what trustees do for work.', 'The map is drawn from Tarrant County’s voting precinct records. Lines are simplified, so check the county’s maps if you live near one.'],
+    sources: [s('TCC, board of trustees', TB), tcc, s('TCC, trustee elections', `${TB}regular-trustee-election/`), s('Tarrant County, precinct records', 'https://mapit.tarrantcounty.com/arcgis/rest/services/Dynamic/VotingSubPrecincts/MapServer')],
+  },
+  tax: { now: 12, before: 11.228, about: 'If you own a home in Tarrant County, part of your property tax goes to Tarrant County College, even if you never take a class. The rate went up in September 2026, from 11.228 cents to 12 cents per $100.', note: 'TCC figured the average homestead’s bill would go from $404.09 to $409.92. Average values went down, so the bill goes up less than the rate.', sources: [TCC_TAX, TCC_MIN('Sept. 10, 2026', '2026/2026-09-10-special-meeting-ad-valorem-vote-meeting-minutes')] },
+  tuition: {
+    about: 'Where you live changes the price. Textbooks aren’t included.',
+    rows: ([['You live in Tarrant County', 74], ['You live somewhere else in Texas', 136], ['You live outside Texas', 315]] as [string, number][]).map(([who, hour]) => ({ who, year: 30 * hour, per: `$${hour} a credit hour` })),
+    notes: ['Some programs cost more.'], sources: [s('TCC tuition and fees', `${TCC}/services/paying-for-college/tuition-and-fees/`)],
+  },
+  votes: {
+    about: 'This site read TCC’s posted minutes from January 2025 to October 2026. Somebody voted no on something at 11 meetings. The biggest votes are here.',
+    list: [
+      { on: '2026-09-10', title: 'Raise the college property tax', about: 'From 11.228 cents to 12 cents per $100 of property value. Of that, 10.55 cents runs the college and 1.45 cents pays off debt.', yes: 5, no: 1, note: 'Pritchett voted no. Wood wasn’t there.', sources: [TCC_MIN('Sept. 10, 2026', '2026/2026-09-10-special-meeting-ad-valorem-vote-meeting-minutes'), TCC_AUG, s('The Collegian, TCC’s student paper, Sept. 2026', 'https://collegian.tccd.edu/56299/news/board-approves-property-tax-rate-increase/')] },
+      { on: '2026-08-20', title: 'Pass the 2026–27 budget', about: 'About $429 million to run the college, up from $415 million.', yes: 6, no: 1, note: 'The minutes don’t say who voted no.', sources: [TCC_AUG, s('TCC proposed budget, 2026–27', `${TCC}/documents/about/legal/taxpayer-information/proposed-budgets-2026.pdf`)] },
+      { on: '2026-08-20', title: 'Cancel new student fees', about: 'In February the board approved student fees for 2026–27. This vote took back a new general fee, a lab fee and course fees. It passed in a group with other items.', uncounted: ['Everyone there voted yes.', 'All seven trustees were there.'], sources: [TCC_AUG, TCC_MIN('Feb. 26, 2026', '2026/2026-02-26-board-meeting-minutes')] },
+      { on: '2025-06-26', title: 'Lease space for a charter high school', about: 'An agreement with ResponsiveEd to open iSchool High on the Trinity River Campus in downtown Fort Worth.', yes: 6, no: 1, note: 'Pritchett voted no. All seven were there.', sources: [TCC_MIN('June 26, 2025', '2025/2025-06-26%20-board-meeting-minutes')] },
+      { on: '2025-02-20', title: 'Change the board’s policy on its own meetings', about: 'Two trustees asked for this. The minutes don’t say what changed.', rounds: [{ name: 'First vote', yes: 3, no: 4, note: 'Take it off the agenda and keep talking. It failed. Ayala, Barr, Deakyne and Hornsby voted no.' }, { name: 'Second vote', yes: 4, no: 3, note: 'Approve the change. It passed. Morrison, Pritchett and Wood voted no.' }], sources: [TCC_MIN('Feb. 20, 2025', '2025/2025-02-20-board-meeting-minutes')] },
+    ],
+  },
+  schools: data['Fort Worth'].schools, read: data['Fort Worth'].read,
+  who: 'You elect the board, and the college is paid for partly with your property tax.',
+  kinds: { community: 'TCC has campuses in Fort Worth, Arlington and Hurst. The government counts them as one school.', state: 'UT Arlington isn’t in Fort Worth. It’s next door in Arlington. UNT Health Science Center mostly teaches graduate students, so it shows few undergraduates.' },
+}
+
+export const COLLEGES: Partial<Record<City, College>> = { 'San Antonio': SA, Austin: AUSTIN, McAllen: MCALLEN, Brownsville: BROWNSVILLE, Houston: HOUSTON, Dallas: DALLAS, 'Fort Worth': FORT_WORTH }
 for (const [city, { board: { trustees, map } }] of Object.entries(COLLEGES)) if (trustees.some((t, i) => t.d !== i + 1) || (map && map.districts.length !== trustees.length)) throw new Error(`colleges.ts: ${city}’s trustees and seats don’t match`)

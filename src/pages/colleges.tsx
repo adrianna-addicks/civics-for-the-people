@@ -28,13 +28,13 @@ function Board({ c }: { c: College }) {
             <g key={t.d} className={`${t.open ? 'nobody' : ''}${on === t.d ? ' on' : ''}`} role="button" tabIndex={0} {...seat(t)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(t.d) } }}><path d={p.shape} /></g>) })}
           {map.districts.map((p, i) => <text key={i} x={p.x} y={p.y + 6} aria-hidden="true">{i + 1}</text>)}
         </svg> : <div className="seat-years">{years.map((y) => <div key={y}><h3>Up in {y}</h3><p>{trustees.filter((t) => t.ends === y).map((t) => <button key={t.d} type="button" {...seat(t)}>{t.d}</button>)}</p></div>)}</div>}
-          <p className="picked-d" aria-live="polite">{who ? <><b>{unit} {who.d}: {who.open ? 'open seat' : who.name}.</b> {narrow ? who.open ?? `${who.before} Term ends ${who.ends}.` : who.open ? 'Nobody holds it right now.' : `Term ends ${who.ends}.`}{who.area && ` Covers ${who.area}`}</> : some ? 'Striped districts have an open seat.' : `Tap a ${unit.toLowerCase()} to see who it is.`}</p></div>
+          <p className="picked-d" aria-live="polite">{who ? <><b>{unit} {who.d}: {who.open ? 'open seat' : who.name}.</b> {narrow ? who.open ?? `${who.before ? `${who.before} ` : ''}Term ends ${who.ends}.` : who.open ? 'Nobody holds it right now.' : `Term ends ${who.ends}.`}{who.area && ` Covers ${who.area}`}</> : some ? 'Striped districts have an open seat.' : `Tap a ${unit.toLowerCase()} to see who it is.`}</p></div>
         <details className="all-nine" open={!narrow}><summary>See all {WORDS[trustees.length]} seats</summary><ul className="trustees">{trustees.map((t) => (
           <li key={t.d} className={`${t.open ? 'nobody' : ''}${on === t.d ? ' on' : ''}`}>
             <span className="n" aria-hidden="true">{t.d}</span>
             <div>
               <h3><span className="sr">{unit} {t.d}: </span>{t.open ? 'Open seat' : t.name}{t.role && <> <small>{t.role}</small></>}</h3>
-              <p>{t.open ?? t.before}</p>
+              <p>{t.open ?? t.before ?? t.area}</p>
               <p className="small">{t.since ? `Since ${t.since}. Term ends ${t.ends}.` : `The term runs to ${t.ends}.`} <a href={t.source.url} target="_blank" rel="noreferrer">{t.source.label}</a></p>
             </div>
           </li>))}</ul></details>
@@ -79,7 +79,7 @@ function Card({ v }: { v: BoardVote }) {
   return (
     <li className="asked">
       <h3>{v.title}</h3>
-      <p className="when-on">{formatDate(v.on)}</p>
+      <p className="when-on">{v.when ?? formatDate(v.on)}</p>
       <p>{v.about}</p>
       <div className={p || v.rounds ? 'ask-sides' : ''}>
         {v.rounds ? v.rounds.map((x) => <div key={x.name}><p className="who-said">{x.name}</p><Count {...x} /></div>)
