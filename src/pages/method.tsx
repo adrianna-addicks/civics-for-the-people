@@ -114,9 +114,9 @@ export default function Method() {
 
       <section aria-labelledby="colleges">
         <h2 id="colleges">Colleges</h2>
-        <p>The <Link href="/colleges">Colleges</Link> page covers San Antonio so far. Who’s on the Alamo Colleges board, the tax, the tuition and the votes come from Alamo Colleges’ own pages and minutes. The bond count is Bexar County’s official one.</p>
+        <p>The <Link href="/colleges">Colleges</Link> page covers Austin, Brownsville, McAllen and San Antonio so far. Who’s on each board, the tax, the tuition and the votes come from the colleges’ own pages and minutes. When a college’s website and its minutes say different things about a vote, this site uses the minutes.</p>
         <p>The board’s big votes are listed even when nobody voted no. That’s different from the council pages, where a vote needs at least one no to be listed.</p>
-        <p>Student counts, cost, graduation and pay come from the U.S. Department of Education’s College Scorecard. Every San Antonio school it lists as open is there, plus Northeast Lakeview College in Universal City.</p>
+        <p>Student counts, cost, graduation and pay come from the U.S. Department of Education’s College Scorecard. Every school it lists as open in each of those cities is there. Two nearby ones are added: Northeast Lakeview College in Universal City, and UTRGV in Edinburg.</p>
       </section>
 
       <section aria-labelledby="numbers">
