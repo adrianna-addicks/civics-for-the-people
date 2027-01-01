@@ -72,6 +72,8 @@ export function ByPrecinct({ city, picked, onPick }: { city: City; picked: strin
         {close > 0 && <p>“Too close to say” means the district is nearly tied, or the precincts on its edge could change who was ahead.</p>}
         {info.missing && <p>These leave out the {n(c.elsewhere[0] + c.elsewhere[1])} votes from {info.missing}.</p>}
         {c.elsewhere[1] === -1 && <p>The county’s precinct file has one more no vote than the city’s official count.</p>}
+        {eid === 'lub-24n' && <p>The county’s precinct file has three more yes votes and two more no votes than the city’s official count.</p>}
+        {eid === 'lub-24m' && <p>The city’s official count has one more yes vote than the county’s precinct file.</p>}
         <p>Where fewer than 10 people answered, this site doesn’t show how they voted, and those precincts aren’t in the count at the top. <a href={`/precincts/${eid}.csv`} download>Download every precinct’s count</a></p>
         <Sources items={[...info.sources, SHAPES]} />
       </details>

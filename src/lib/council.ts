@@ -1,6 +1,6 @@
 import raw from '../data/council.json'
 
-export type City = 'San Antonio' | 'Austin' | 'Houston' | 'Dallas' | 'Fort Worth' | 'El Paso' | 'Corpus Christi' | 'Laredo' | 'McAllen' | 'Brownsville' | 'Midland' | 'Odessa'
+export type City = 'San Antonio' | 'Austin' | 'Houston' | 'Dallas' | 'Fort Worth' | 'El Paso' | 'Corpus Christi' | 'Laredo' | 'McAllen' | 'Brownsville' | 'Midland' | 'Odessa' | 'Lubbock'
 export type Position = 'yes' | 'no' | 'abstain' | 'absent' | 'recused' | 'on leave' | 'before' | 'unrecorded' | 'no tie'
 export interface Source { label: string; url: string }
 export interface Official { id: string; name: string; city: City; seat: string; status: string | null; statusSource: Source | null }
@@ -41,10 +41,10 @@ export const fullName = (o: Official) => (o.seat === 'Mayor' ? `Mayor ${o.name}`
 export const seatLabel = (o: Official) => (o.seat === 'Mayor' ? 'Elected citywide' : isAtLarge(o) ? `${o.seat.replace('At-Large', 'At-large').replace(' Position', ', position')}, elected citywide` : o.seat)
 export const isAtLarge = (o: Official) => o.seat.startsWith('At-Large')
 
-export const CITIES: City[] = ['San Antonio', 'Austin', 'Houston', 'Dallas', 'Fort Worth', 'El Paso', 'Corpus Christi', 'Laredo', 'McAllen', 'Brownsville', 'Midland', 'Odessa']
+export const CITIES: City[] = ['San Antonio', 'Austin', 'Houston', 'Dallas', 'Fort Worth', 'El Paso', 'Corpus Christi', 'Laredo', 'McAllen', 'Brownsville', 'Midland', 'Odessa', 'Lubbock']
 
 /** Sets the city's color for everything inside. */
-export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Houston: 'city-hou', Dallas: 'city-dal', 'Fort Worth': 'city-ftw', 'El Paso': 'city-elp', 'Corpus Christi': 'city-cc', Laredo: 'city-lar', McAllen: 'city-mca', Brownsville: 'city-bro', Midland: 'city-mid', Odessa: 'city-ode' })[c]
+export const cityClass = (c: City) => ({ 'San Antonio': 'city-sa', Austin: 'city-atx', Houston: 'city-hou', Dallas: 'city-dal', 'Fort Worth': 'city-ftw', 'El Paso': 'city-elp', 'Corpus Christi': 'city-cc', Laredo: 'city-lar', McAllen: 'city-mca', Brownsville: 'city-bro', Midland: 'city-mid', Odessa: 'city-ode', Lubbock: 'city-lub' })[c]
 
 /** A city's own front page. */
 export const cityPath = (c: City) => `/cities/${slug(c)}`
@@ -131,8 +131,8 @@ export const councilPath = (city: City) => (city === 'San Antonio' ? '/districts
 export const firstDistrict = (city: City) => (city === 'Fort Worth' ? 2 : 1)
 export const districtCount = (city: City) => membersOf(city).filter((o) => districtNumber(o)).length
 
-/** Yes votes it took to pass. San Antonio and Austin need six of eleven. Laredo needs five, however many show up. Corpus Christi needs five for a law or resolution, and more yes than no for a motion. Everywhere else it is more than half of those voting. */
-export const needed = (v: Vote) => v.needed ?? (v.city === 'San Antonio' || v.city === 'Austin' ? 6 : v.city === 'Laredo' ? 5 : v.city === 'Corpus Christi' ? (/^(Ordinance|Resolution|Rezoning)$/.test(v.instrument ?? '') ? 5 : Math.floor((v.tally.yes + v.tally.no) / 2) + 1) : Math.floor((v.tally.yes + v.tally.no + v.tally.abstain) / 2) + 1)
+/** Yes votes it took to pass. San Antonio and Austin need six of eleven. Laredo needs five, however many show up. Corpus Christi needs five for a law or resolution, and more yes than no for a motion. Lubbock needs four, however many show up. Everywhere else it is more than half of those voting. */
+export const needed = (v: Vote) => v.needed ?? (v.city === 'San Antonio' || v.city === 'Austin' ? 6 : v.city === 'Laredo' ? 5 : v.city === 'Lubbock' ? 4 : v.city === 'Corpus Christi' ? (/^(Ordinance|Resolution|Rezoning)$/.test(v.instrument ?? '') ? 5 : Math.floor((v.tally.yes + v.tally.no) / 2) + 1) : Math.floor((v.tally.yes + v.tally.no + v.tally.abstain) / 2) + 1)
 /** True when one member switching sides would have changed the result. In El Paso, a switch that makes a tie goes to the mayor, so only a one-vote gap counts. */
 export const byOne = (v: Vote) => (TIES_ONLY.includes(v.city) ? Math.abs(v.tally.yes - v.tally.no) === 1 : v.tally.yes === needed(v) - (v.passed ? 0 : 1))
 /** Said on failed votes that needed more than the usual yes votes, or got more yes than no. */
@@ -188,16 +188,16 @@ export function topicsOf(votes: Vote[]): string[] {
 
 /** How many recorded votes were read to find the ones listed here, and how many had a no. Both are rounded counts from the search.
  *  Update them with the matching paragraph on the methods page. El Paso’s total was not counted. */
-export const SEARCHED: Partial<Record<City, { no: number; of: number; exact?: boolean }>> = {
+export const SEARCHED: Partial<Record<City, { no: number; of: number; exact?: boolean; all?: boolean }>> = {
   'San Antonio': { no: 80, of: 1450 }, Austin: { no: 180, of: 3300 }, Houston: { no: 100, of: 5700 }, Dallas: { no: 140, of: 1850 }, 'Fort Worth': { no: 40, of: 1500 },
-  'Corpus Christi': { no: 200, of: 1200 }, Laredo: { no: 55, of: 1240, exact: true }, McAllen: { no: 35, of: 900 }, Brownsville: { no: 35, of: 1000 }, Midland: { no: 36, of: 700 }, Odessa: { no: 19, of: 770, exact: true },
+  'Corpus Christi': { no: 200, of: 1200 }, Laredo: { no: 55, of: 1240, exact: true }, McAllen: { no: 35, of: 900 }, Brownsville: { no: 35, of: 1000 }, Midland: { no: 36, of: 700 }, Odessa: { no: 19, of: 770, exact: true }, Lubbock: { no: 86, of: 428, exact: true, all: true },
 }
 /** One plain sentence on how many votes had a no, for any page that shows a city’s votes. */
 /** Why Mayor Johnson’s total is 92 when Dallas has 131 votes listed. */
 export const ONLY_CAST = '“Their way” counts only the times they said yes or no, so votes they missed or sat out aren’t in it.'
 export function howCommon(city: City) {
   const s = SEARCHED[city], here = byCity(city).length
-  return s ? `${s.exact ? '' : 'About '}${s.no} of roughly ${s.of.toLocaleString('en-US')} recorded ${city} votes got a no, or about ${Math.round((100 * s.no) / s.of)}%.${s.no - here >= 5 ? ` There are ${here} here, mostly because repeats and votes that go together are listed once.` : ''}` : `Most ${city} votes don’t get a no. The full number was not counted.`
+  return s ? `${s.exact ? '' : 'About '}${s.no} of ${s.all ? '' : 'roughly '}${s.of.toLocaleString('en-US')} recorded ${city} votes got a no, or about ${Math.round((100 * s.no) / s.of)}%.${s.no - here >= 5 ? ` There are ${here} here, mostly because repeats and votes that go together are listed once.` : ''}` : `Most ${city} votes don’t get a no. The full number was not counted.`
 }
 
 /** What the two in-between answers mean, in the words used everywhere on the site. */

@@ -7,7 +7,7 @@ export const POWER: Record<City, { pick: true } | { pick: false; name: string; o
   Brownsville: { pick: false, name: 'Brownsville Public Utilities Board', owner: 'The city owns it.' },
   'El Paso': { pick: false, name: 'El Paso Electric', owner: 'It’s a private company.' },
   Houston: { pick: true }, Dallas: { pick: true }, 'Fort Worth': { pick: true }, 'Corpus Christi': { pick: true },
-  Laredo: { pick: true }, McAllen: { pick: true }, Midland: { pick: true }, Odessa: { pick: true },
+  Laredo: { pick: true }, McAllen: { pick: true }, Midland: { pick: true }, Odessa: { pick: true }, Lubbock: { pick: true },
 }
 export const SHOP = 'https://www.powertochoose.org'
 export const POWER_SOURCES = [

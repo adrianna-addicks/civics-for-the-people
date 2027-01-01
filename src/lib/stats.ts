@@ -22,7 +22,7 @@ export const KINDS: Kind[] = ['Bills', 'Homes', 'Income and jobs', 'Getting arou
 export const stat = (key: string) => STATS.find((s) => s.key === key)
 export const ROWS = Object.keys(STATS[0].cities) as City[]
 export const SHAPES = shapes as unknown as Record<City, { outer: string; lines: string; bounds: number[] }>
-export const COLOR: Record<City, string> = { 'San Antonio': '#ffe600', Austin: '#ff5c9e', Houston: '#b9a2ff', Dallas: '#9ea3ad', 'Fort Worth': '#c9f0ff', 'El Paso': '#bd8449', 'Corpus Christi': '#a9f0b4', Laredo: '#b3b552', McAllen: '#e2b877', Brownsville: '#ff9b8e', Midland: '#6cb8ff', Odessa: '#8fdc4a' }
+export const COLOR: Record<City, string> = { 'San Antonio': '#ffe600', Austin: '#ff5c9e', Houston: '#b9a2ff', Dallas: '#9ea3ad', 'Fort Worth': '#c9f0ff', 'El Paso': '#bd8449', 'Corpus Christi': '#a9f0b4', Laredo: '#b3b552', McAllen: '#e2b877', Brownsville: '#ff9b8e', Midland: '#6cb8ff', Odessa: '#8fdc4a', Lubbock: '#e15aff' }
 
 const n = (x: number, d = 0) => x.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d })
 const FORMAT: Record<string, (x: number) => string> = {

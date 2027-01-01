@@ -94,7 +94,7 @@ export const EVERYONE: Record<Timed, Source[]> = {
 const CANVASS = s('Austin council transcript, official 2026 vote count', 'https://services.austintexas.gov/edims/document.cfm?id=485664')
 export const DIFFER_SOURCES = [CODE, STAFF, ATX2, ATX5, ATX, AUG26, s('Austin charter election ordinance, Aug. 2026', 'https://services.austintexas.gov/edims/document.cfm?id=478849'), CANVASS]
 export const SHELVED = s('Community Impact, Oct. 2026', 'https://communityimpact.com/east-austin/election/what-austin-voters-need-to-know-about-10-ballot-propositions-from-bonds-to-charter-changes/')
-export const CHARTERS: Record<City, string> = { Houston: 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH', Dallas: 'https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-49893', 'Fort Worth': 'https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-8', 'El Paso': 'https://library.municode.com/tx/el_paso/codes/code_of_ordinances?nodeId=CH', 'Corpus Christi': 'https://library.municode.com/tx/corpus_christi/codes/code_of_ordinances?nodeId=PTIC', Laredo: 'https://www.cityoflaredo.com/home/showdocument?id=17662&t=638702937649856554', McAllen: 'https://ecode360.com/43386347', Brownsville: 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH', Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
+export const CHARTERS: Record<City, string> = { Houston: 'https://library.municode.com/tx/houston/codes/code_of_ordinances?nodeId=CH', Dallas: 'https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-49893', 'Fort Worth': 'https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-8', 'El Paso': 'https://library.municode.com/tx/el_paso/codes/code_of_ordinances?nodeId=CH', 'Corpus Christi': 'https://library.municode.com/tx/corpus_christi/codes/code_of_ordinances?nodeId=PTIC', Laredo: 'https://www.cityoflaredo.com/home/showdocument?id=17662&t=638702937649856554', McAllen: 'https://ecode360.com/43386347', Brownsville: 'https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTICH', Midland: 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter', Odessa: 'https://ecode360.com/39848739', Lubbock: 'https://ecode360.com/38879989', 'San Antonio': 'https://library.municode.com/tx/san_antonio/codes/code_of_ordinances?nodeId=PTICH', Austin: ATX2.url }
 
 /** Timelines are grouped so nobody faces one long scroll. Each era starts at the year given. */
 export const ERAS: Record<Timed, { from: string; start?: string; to: string; name: string }[]> = {
@@ -302,6 +302,36 @@ export const VALLEY: { group: string; rows: [question: string, mcallen: string, 
   ] },
 ]
 
+const LUB4 = s('Lubbock charter, Article IV, petitions and recall', 'https://ecode360.com/38880039')
+const LUB9 = s('Lubbock charter, Article IX, council and elections', 'https://ecode360.com/38880065')
+const LUB10 = s('Lubbock charter, Article X, city manager', 'https://ecode360.com/38880097')
+export const LUBBOCK_SOURCES = [LUB9, LUB10, LUB4]
+export const LUBBOCK: { group: string; rows: [question: string, answer: string][] }[] = [
+  { group: 'Your vote', rows: [
+    ['Who sits on council?', 'Six members from districts and a mayor. Everyone in the city votes for the mayor.'],
+    ['How does someone win?', 'With more than half the votes. If nobody gets that, the top two go to a runoff.'],
+    ['How long can someone serve?', 'There’s no limit. The mayor’s term is two years and council terms are four. Elections are in May of even years, with about half of council up each time.'],
+    ['What if someone leaves early?', 'The city holds a special election, and the winner finishes the term.'],
+    ['Can voters remove someone early?', 'Yes. It takes signatures equal to 30% of the people who voted in that district’s last regular city election. Some of them have to say they voted for the person. They have to be collected in 30 days.'],
+    ['Can voters write a law?', 'Yes. Five voters can start a petition. It takes signatures equal to 25% of the people who voted in the last regular city election, collected in 60 days. If council says no, they can make the city put it on the ballot.'],
+  ] },
+  { group: 'The mayor', rows: [
+    ['Does the mayor vote?', 'Yes, on everything, with one vote like everyone else.'],
+    ['Can the mayor veto?', 'No. The charter doesn’t give the mayor a veto.'],
+    ['Who can call a special meeting?', 'The mayor or the mayor pro tem. If they’re both away or say no, any two members can.'],
+    ['What does the job pay?', 'The charter caps it at $900 a year for the mayor and $300 for council members.'],
+  ] },
+  { group: 'Running the city', rows: [
+    ['Who runs the city day to day?', 'A city manager. A majority of council can hire or fire the manager at any time.'],
+    ['Who writes the budget?', 'The city manager, and council votes on it.'],
+    ['Can council give orders to city staff?', 'No. They have to go through the city manager.'],
+    ['How many members have to show up?', 'Four of seven.'],
+    ['How many yes votes does it take?', 'Four, no matter how many people are there. So a 3–3 vote fails.'],
+    ['When does it take more?', 'Six, for some zoning changes that neighbors or the planning commission are against. An emergency ordinance needs everyone.'],
+    ['Can a member sit out a vote?', 'Only if the other six agree, and only one person at a time. Someone who won’t vote gets counted as a yes.'],
+    ['How does an ordinance pass?', 'It has to pass at two meetings. In an emergency, once is enough, if everyone votes yes.'],
+  ] },
+]
 /** Midland and Odessa, side by side. Both also hire a city manager to run the city. */
 export const WEST: { group: string; rows: [question: string, midland: string, odessa: string][] }[] = [
   { group: 'Your district and your vote', rows: [
@@ -338,13 +368,14 @@ export const MAYOR: Record<City, { votes: string; veto: string; runs: string; ca
   McAllen: { votes: 'Yes', veto: 'Yes', runs: 'City manager', can: ['Vote on every item', 'Veto what the commission passes. Five of the six commissioners can undo a veto', DISASTER], cant: ['Hire the city manager, city attorney or police and fire chiefs alone. The commission does that'] },
   Brownsville: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item', 'Call a special meeting', DISASTER], cant: ['Veto what the commission passes', 'Hire the city manager or city attorney alone. The commission does that'] },
   Midland: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item', DISASTER], cant: ['Veto what council passes', 'Hire or fire the city manager alone. Council does that'] },
+  Lubbock: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Run council meetings', 'Vote on every item', 'Call a special meeting', DISASTER], cant: ['Veto what council passes', 'Hire or fire the city manager alone. Council does that'] },
   Odessa: { votes: 'Yes', veto: 'No', runs: 'City manager', can: ['Vote on every item', DISASTER], cant: ['Veto what council passes', 'Hire or fire the city manager alone. Council does that'] },
 }
 
 /** Where each city's list of mayor powers comes from. */
 const STATE = MAYOR_SOURCES[0]
 export const MAYOR_FROM: Record<City, Source[]> = {
-  'San Antonio': [CODE, STAFF, ...MAYOR_SOURCES], Austin: [ATX2, ATX5, STATE], Houston: [...HOUSTON_SOURCES, STATE], Dallas: [...DALLAS_SOURCES, STATE], 'Fort Worth': [...FORT_WORTH_SOURCES, STATE], 'El Paso': [...EL_PASO_SOURCES, STATE], 'Corpus Christi': [...CORPUS_SOURCES, STATE], Laredo: [...LAREDO_SOURCES, STATE], McAllen: [...VALLEY_SOURCES.slice(0, 2), STATE], Brownsville: [...VALLEY_SOURCES.slice(2), STATE], Midland: [WEST_SOURCES[0], STATE], Odessa: [...WEST_SOURCES.slice(1), STATE],
+  'San Antonio': [CODE, STAFF, ...MAYOR_SOURCES], Austin: [ATX2, ATX5, STATE], Houston: [...HOUSTON_SOURCES, STATE], Dallas: [...DALLAS_SOURCES, STATE], 'Fort Worth': [...FORT_WORTH_SOURCES, STATE], 'El Paso': [...EL_PASO_SOURCES, STATE], 'Corpus Christi': [...CORPUS_SOURCES, STATE], Laredo: [...LAREDO_SOURCES, STATE], McAllen: [...VALLEY_SOURCES.slice(0, 2), STATE], Brownsville: [...VALLEY_SOURCES.slice(2), STATE], Midland: [WEST_SOURCES[0], STATE], Odessa: [...WEST_SOURCES.slice(1), STATE], Lubbock: [...LUBBOCK_SOURCES, STATE],
 }
 
 export interface Rules { lede: string; groups: { group: string; rows: [question: string, answer: string][] }[]; sources: Source[]; checked: string[] }
@@ -363,5 +394,6 @@ export const RULES: Record<City, Rules> = {
   McAllen: { lede: 'Here, council is called the city commission, and its members are commissioners. There are seven, counting the mayor. They hire a city manager to run the city.', groups: pick(VALLEY, 1), sources: VALLEY_SOURCES.slice(0, 2), checked: ['This comes from the city’s charter in its online code, read on December 28, 2026. The charter says little about the city manager, so that part comes from the city’s own website.'] },
   Brownsville: { lede: 'Here, council is called the city commission, and its members are commissioners. There are seven, counting the mayor. They hire a city manager to run the city.', groups: pick(VALLEY, 2), sources: VALLEY_SOURCES.slice(2), checked: ['This comes from the city’s charter in its online code, read on December 28, 2026. Voters approved 15 charter changes in November 2026. The ones listed here come from the city’s official vote count, which is still a draft, and the online charter may not show them yet.'] },
   Midland: { lede: 'Seven people are on council, with one vote each. The mayor is one of them. Council hires a city manager to run the city.', groups: pick(WEST, 1), sources: WEST_SOURCES.slice(0, 1), checked: ['This comes from the city’s posted charter, read on December 28, 2026. That copy is marked revised in 1996, so later changes could be missing.'] },
+  Lubbock: { lede: 'Seven people are on council, with one vote each. The mayor is one of them. Council hires a city manager to run the city.', groups: LUBBOCK, sources: LUBBOCK_SOURCES, checked: ['This comes from Articles IV, IX and X of the charter in the city’s online code, read on January 1, 2027.'] },
   Odessa: { lede: 'Seven people are on council, with one vote each. The mayor is one of them. Council hires a city manager to run the city.', groups: pick(WEST, 2), sources: WEST_SOURCES.slice(1), checked: ['This comes from the city’s posted charter, read on December 28, 2026. The changes voters approved in November 2026 come from the city’s own ballot summary and official vote count.'] },
 }

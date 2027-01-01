@@ -12,6 +12,7 @@ export const LOOKUP: Record<City, string> = {
   McAllen: 'https://www.mcallen.net/images/default-source/city-commission/electiondistrictsall.png?sfvrsn=2',
   Brownsville: 'https://www.brownsvilletx.gov/m/newsflash/home/detail/3120',
   Midland: 'https://experience.arcgis.com/experience/51f9828625bf4824860ac33fc1186665',
+  Lubbock: 'https://experience.arcgis.com/experience/51fb652e64b74f7db0fc7d0e0ed81bd3',
   Odessa: 'https://experience.arcgis.com/experience/ae4ab863ee8e49b695c79e892a19d454',
   Austin: 'https://www.austintexas.gov/council/city-council-district-map',
 }

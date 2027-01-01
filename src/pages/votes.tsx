@@ -21,6 +21,7 @@ const PICKED: Record<City, string> = {
   McAllen: 'Votes with at least one no that this site found in the commission’s posted minutes from January 8, 2024 to November 9, 2026, on every subject. That is about 35 of roughly 900 recorded votes. The minutes often do not say how the mayor voted, so some votes are marked “not recorded.”',
   Brownsville: 'Votes with at least one no that this site found in the commission’s posted minutes from January 2, 2024 to November 17, 2026, on every subject. That is about 35 of roughly 1,000 recorded votes.',
   Midland: 'Votes with at least one no that this site found in council’s posted minutes from January 14, 2025 to November 17, 2026, on every subject. That is about 36 of roughly 700 recorded votes.',
+  Lubbock: 'Votes with at least one no that this site found in council’s posted minutes from January 14, 2025 to November 10, 2026, on every subject. That is 86 of 428 recorded votes. One more, from December 10, 2026, comes from news coverage.',
   Odessa: 'Votes with at least one no that this site found in council’s posted minutes from November 26, 2024, when Mayor Hendrick’s council began meeting, to November 24, 2026, on every subject. That is 19 of roughly 770 recorded votes.',
 }
 
@@ -113,7 +114,7 @@ export default function Votes() {
               {city === 'Austin' && <> In 2026, everyone on Austin’s council voted the same way on all but 99 of 1,372 votes, according to <a href="https://austincurrent.org/2026/12/17/austin-council-meeting-consensus-2026-watson-adler/" target="_blank" rel="noreferrer">Austin Current</a>.</>}
             </p>
             <p>Two members match when both vote yes, both vote no or both abstain. Absences do not count. Voting alike does not show that members worked together.</p>
-            <p>{city === 'Laredo' ? 'Votes come from the city’s online voting record and minutes.' : 'Votes come from city minutes and vote sheets.'}{city === 'Corpus Christi' && ' The December 15, 2026 vote comes from news coverage until the city posts its minutes.'}{city === 'San Antonio' && ' The December 17, 2026 votes come from news coverage until the city posts its minutes.'} Statements are paraphrased; follow the source for the full record.</p>
+            <p>{city === 'Laredo' ? 'Votes come from the city’s online voting record and minutes.' : 'Votes come from city minutes and vote sheets.'}{city === 'Corpus Christi' && ' The December 15, 2026 vote comes from news coverage until the city posts its minutes.'}{city === 'Lubbock' && ' The December 10, 2026 vote comes from news coverage until the city posts its minutes.'}{city === 'San Antonio' && ' The December 17, 2026 votes come from news coverage until the city posts its minutes.'} Statements are paraphrased; follow the source for the full record.</p>
             <p>District shapes are simplified from the city’s boundary file.{city === 'Austin' && ' Austin’s file credits Citygate GIS, the Travis County Clerk and the City of Austin.'}</p>
             <p>Updated {formatDate(data.asOf)}. <Link href="/report">Report an error</Link></p>
           </div>

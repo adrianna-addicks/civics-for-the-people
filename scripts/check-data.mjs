@@ -6,7 +6,7 @@ const errors = []
 
 // The only things a vote can say. Keep this the same as Position in src/lib/council.ts.
 const ALLOWED = ['yes', 'no', 'abstain', 'absent', 'recused', 'on leave', 'before', 'unrecorded', 'no tie']
-const PREFIX = { 'San Antonio': 'sa', Austin: 'au', Houston: 'hou', Dallas: 'dal', 'Fort Worth': 'fw', 'El Paso': 'ep', 'Corpus Christi': 'cc', Laredo: 'lar', McAllen: 'mc', Brownsville: 'bv', Midland: 'mi', Odessa: 'od' }
+const PREFIX = { 'San Antonio': 'sa', Austin: 'au', Houston: 'hou', Dallas: 'dal', 'Fort Worth': 'fw', 'El Paso': 'ep', 'Corpus Christi': 'cc', Laredo: 'lar', McAllen: 'mc', Brownsville: 'bv', Midland: 'mi', Odessa: 'od', Lubbock: 'lub' }
 const realDate = (s) => /^\d{4}-\d\d-\d\d$/.test(s) && !Number.isNaN(Date.parse(s)) && new Date(s).toISOString().slice(0, 10) === s
 const repeats = (list) => [...new Set(list.filter((x, i) => list.indexOf(x) !== i))]
 
@@ -78,7 +78,7 @@ for (const t of new Set(data.votes.map((v) => v.topic))) if (!sorted.has(t)) err
 
 // Every decision named on the Patterns page has to exist, in the right city.
 const links = readFileSync(new URL('../src/lib/links-between.ts', import.meta.url), 'utf8')
-for (const [id] of links.matchAll(/\b(sa|au|hou|dal|fw|ep|cc|lar|mc|bv|mi|od)-\d{4}-\d\d-\d\d-[a-z0-9-]+/g)) if (!data.votes.some((v) => v.id === id)) errors.push(`links-between.ts: no vote ${id}`)
+for (const [id] of links.matchAll(/\b(sa|au|hou|dal|fw|ep|cc|lar|mc|bv|mi|od|lub)-\d{4}-\d\d-\d\d-[a-z0-9-]+/g)) if (!data.votes.some((v) => v.id === id)) errors.push(`links-between.ts: no vote ${id}`)
 
 if (errors.length) {
   console.error(errors.join('\n'))

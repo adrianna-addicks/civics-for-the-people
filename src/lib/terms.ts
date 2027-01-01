@@ -7,6 +7,8 @@ const s = (label: string, url: string): Source => ({ label, url })
 const DALCH = s('Dallas charter, Chapter III', 'https://codelibrary.amlegal.com/codes/dallas/latest/dallas_tx/0-0-0-50032')
 const DALEL = s('NBC 5, Nov. 2025', 'https://www.nbcdfw.com/news/local/dallas-moves-city-elections-november-increase-voter-turnout/3944325/')
 const CCCH = s('Corpus Christi charter, Article II', 'https://library.municode.com/tx/corpus_christi/codes/code_of_ordinances?nodeId=PTICH_ARTIICICO')
+const LUBCH = s('Lubbock charter, Article IX', 'https://ecode360.com/38880065')
+const lub = (n: number, who: string) => s(`City of Lubbock, ${who}`, `https://www.mylubbock.us/directory.aspx?EID=${n}`)
 const LACH = s('Laredo charter, Article II', 'https://www.cityoflaredo.com/home/showdocument?id=17662&t=638702937649856554')
 const EPCH = s('El Paso charter, Article II', 'https://library.municode.com/tx/el_paso/codes/code_of_ordinances?nodeId=CH_ARTIINOEL')
 const FWCH = s('Fort Worth charter, Chapter III', 'https://codelibrary.amlegal.com/codes/ftworth/latest/ftworth_tx/0-0-0-78')
@@ -168,6 +170,13 @@ export const TERMS: Record<string, Term> = {
   Poole: { before: 'Worked in banking and in oil and gas.', since: 'Jan. 2022', term: 'Second', ends: 'Jan. 2028', left: '1', note: 'Can run for one more three-year term in a row.', sources: [s('NewsWest 9, July 2019', 'https://www.newswest9.com/article/news/third-candidate-joins-race-for-midland-city-council-district-3/513-15f9cf3e-45ca-4d9e-baea-6e3f19416370'), MID25] },
   Burkholder: { before: 'Worked in retail, then oil and gas. Runs his family’s ranch company. Served on the planning and zoning board.', since: 'Jan. 2025', term: 'First', ends: 'Jan. 2028', left: '2', note: 'Can run for two more three-year terms in a row.', sources: [mid(204), MID25] },
 
+  'McBrayer': { before: 'Attorney. Ran several local businesses for 17 years. Held the District 3 council seat from 2022 to 2024.', since: 'June 2024', term: 'Second', ends: 'May 2028', left: 'No limit', note: 'Won a second two-year term in May 2026. Lubbock has no term limits.', sources: [lub(61, 'Mayor McBrayer'), LUBCH] },
+  'Martinez-Garcia': { before: 'Founder and publisher of Latino Lubbock Magazine. Used to be the city’s public information officer.', since: 'May 2022', term: 'Second', ends: 'May 2030', left: 'No limit', note: 'Won again in May 2026. Lubbock has no term limits.', sources: [lub(63, 'Christy Martinez-Garcia'), LUBCH] },
+  'Harris': { before: 'Assistant administrator in Lubbock ISD’s alternative education program. Basketball referee for 37 years.', since: 'June 2024', term: 'First', ends: 'May 2028', left: 'No limit', note: 'The seat is on the ballot in May 2028. Lubbock has no term limits.', sources: [lub(62, 'Gordon Harris'), LUBCH] },
+  'Bruegel': { before: 'Real estate broker. Former Shallowater alderman and volunteer firefighter.', since: 'May 2026', term: 'First', ends: 'May 2030', left: 'No limit', note: 'Won the seat David Glasheen left in May 2026. Lubbock has no term limits.', sources: [lub(114, 'David Bruegel'), s('KTTZ, April 2026', 'https://radio.kttz.org/2026-04-21/conversations-with-candidates-david-bruegel-candidate-for-lubbocks-city-council-district-3'), LUBCH] },
+  'Green': { before: 'Homebuilder. Former Lubbock firefighter.', since: 'Aug. 2026', term: 'Finishing another member’s', ends: 'May 2028', left: 'No limit', note: 'Won an August 2026 runoff for the seat Brayden Rose left. Lubbock has no term limits.', sources: [lub(214, 'Tim Green'), s('KTTZ, Aug. 2026', 'https://radio.kttz.org/2026-08-03/tim-green-wins-lubbock-city-council-district-4-special-election'), s('Lubbock Lights, 2026', 'https://lubbocklights.com/green-feels-new-calling-is-looking-out-for-citizens-in-district-4-leaning-on-his-homebuilding-firefighting-experience/'), LUBCH] },
+  'Wilson': { before: 'Pediatric hospital doctor. Professor and vice dean at the Texas Tech health sciences center.', since: 'May 2022', term: 'Second', ends: 'May 2030', left: 'No limit', note: 'Mayor pro tem since May 2026, which means filling in when the mayor is away. Won again in May 2026. Lubbock has no term limits.', sources: [lub(66, 'Dr. Jennifer Wilson'), LUBCH] },
+  'Collins': { before: 'Owns Collins Tile and Stone. Led the group behind Buddy Holly Hall.', since: 'May 2024', term: 'First', ends: 'May 2028', left: 'No limit', note: 'The seat is on the ballot in May 2028. Lubbock has no term limits.', sources: [lub(67, 'Tim Collins'), LUBCH] },
   Hendrick: { before: 'Trial attorney and mediator.', since: 'Nov. 2024', term: 'First', ends: 'Nov. 2028', left: '1', note: 'Can run for one more four-year term. The limit is eight years as mayor.', sources: [ode(226), s('Odessa American, Nov. 2024', 'https://www.oaoa.com/local-news/packed-house-welcomes-new-city-council/')] },
   Mitchell: { before: 'Owner of Ed and Tom’s barbecue restaurant.', since: 'Nov. 2024', term: 'First', ends: 'Nov. 2028', left: '1', note: 'Can run for one more four-year term.', sources: [ode(228), OD24] },
   Thompson: { before: 'Ran an insurance consulting business until he retired in 2013.', since: 'Nov. 2020', term: 'Second', ends: 'Nov. 2028', left: '0', note: 'Reaches the eight-year limit for council members in 2028. Time as mayor is counted separately.', sources: [ode(92), OD24] },
@@ -217,6 +226,10 @@ export const LIMITS: Record<City, { text: string; sources: Source[] }> = {
   Midland: {
     text: 'Members can win three three-year terms in a row. The charter does not say whether time on council counts toward time as mayor.',
     sources: [s('Midland city charter', 'https://www.midlandtexas.gov/DocumentCenter/View/201/City-of-Midland-Charter')],
+  },
+  Lubbock: {
+    text: 'There are no term limits. The mayor is up for election every two years and council members every four, in May of even years. The next election is in May 2028, for the mayor and Districts 2, 4 and 6.',
+    sources: [LUBCH],
   },
   Odessa: {
     text: 'Members can serve eight years on council and eight years as mayor, counted separately. Terms are four years. In November 2026, voters also said that time spent filling in for someone who left may not count.',

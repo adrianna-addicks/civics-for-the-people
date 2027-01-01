@@ -45,7 +45,7 @@ function Card({ q, wide, onMap }: { q: Question; wide: boolean; onMap: () => voi
         <div><p className="who-said">Council voted {q.did}</p><Seats q={q} /></div>
         <div><p className="who-said">Then people voted</p><ul className="voters">{q.asks.map((a) => <Voters key={a.letter} ask={a} solo={solo} />)}</ul></div>
       </div>
-      {q.petition && <p className="by-petition">Residents got this on the ballot with a petition, so council’s yes doesn’t mean it was for the idea.</p>}
+      {q.petition && <p className="by-petition">{(councilTally(q)?.yes ?? 1) > 0 ? 'Residents got this on the ballot with a petition, so council’s yes doesn’t mean it was for the idea.' : 'Residents had asked for it with a petition. After council said no, it went to voters.'}</p>}
       {q.note && <p>{q.note}</p>}
       <p className="more-links">{v ? <Link href={`/decisions/${v.id}`}>See how each member voted</Link> : <a href={q.minutes!.url} target="_blank" rel="noreferrer">{q.minutes!.label}</a>}<button type="button" className="text" onClick={onMap}>See it by precinct</button></p>
     </li>

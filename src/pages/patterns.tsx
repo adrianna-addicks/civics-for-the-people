@@ -26,7 +26,7 @@ const DOORS = [
 export default function Patterns() {
   const { city: home } = usePlace(), cities = home ? [home, ...CITIES.filter((c) => c !== home)] : CITIES
   return (
-    <Layout title="Related votes" path="/patterns" image="/share-patterns.png" description="Which council decisions in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Corpus Christi, Laredo, McAllen, Brownsville, Midland and Odessa relate to each other, and what each city did after the vote." doors={DOORS} lead="Votes by the same council on the same subject, and what happened after.">
+    <Layout title="Related votes" path="/patterns" image="/share-patterns.png" description="Which council decisions in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Corpus Christi, Laredo, McAllen, Brownsville, Midland, Odessa and Lubbock relate to each other, and what each city did after the vote." doors={DOORS} lead="Votes by the same council on the same subject, and what happened after.">
       <div className="band">
         <h1><span className="slab">Related votes</span></h1>
         <p className="intro">Votes by the same council on the same subject, what happened after each one, and how San Antonio and Austin compare.</p>
@@ -75,7 +75,7 @@ export default function Patterns() {
 
       <section aria-labelledby="agenda">
         <h2 id="agenda">How items get on the agenda without the mayor</h2>
-        <p className="lede">Council members can add items themselves in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo and Brownsville. In Corpus Christi, items often come from three members at once. McAllen’s charter does not say. Midland’s and Odessa’s rules have not been checked yet.</p>
+        <p className="lede">Council members can add items themselves in San Antonio, Austin, Houston, Dallas, Fort Worth, El Paso, Laredo and Brownsville. In Corpus Christi, items often come from three members at once. McAllen’s charter does not say. Midland’s, Odessa’s and Lubbock’s rules have not been checked yet.</p>
         <div className="two">
           {AGENDA.map((a) => (
             <div key={a.city} className="panel agenda">

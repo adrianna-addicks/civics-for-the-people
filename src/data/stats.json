@@ -110,6 +110,12 @@
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
+    "Lubbock": {
+     "value": 1239,
+     "note": "Rent plus the utility bills renters pay",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
     "McAllen": {
      "value": 1194,
      "note": "Rent plus the utility bills renters pay",
@@ -193,6 +199,12 @@
      "note": "50.608¢ per $100. Last year: 50.609¢.",
      "source": "Notice of Adopted 2026 Tax Rate",
      "url": "https://www.cityoflaredo.com/home/showpublisheddocument/24575/639256763608370000"
+    },
+    "Lubbock": {
+     "value": 50.7349,
+     "note": "50.7349¢ per $100. Last year: 47.2191¢.",
+     "source": "Lubbock council minutes, Sept. 8, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2026&dsp=min&seq=1280"
     },
     "McAllen": {
      "value": 44.8989,
@@ -284,6 +296,13 @@
      "note": "5,000 gallons, added up from posted rates. October 2026 rates.",
      "source": "City code, Sec. 31-92 and 31-138",
      "url": "https://library.municode.com/tx/laredo/codes/code_of_ordinances?nodeId=PTIICOOR_CH31UT_ARTIISESEDI_DIV5RACH_S31-92RACH",
+     "basis": "5k"
+    },
+    "Lubbock": {
+     "value": 72.06,
+     "note": "5,000 gallons, added up from posted rates. Rates since October 2026.",
+     "source": "City code, water and sewer rates",
+     "url": "https://ecode360.com/38870909",
      "basis": "5k"
     },
     "McAllen": {
@@ -382,6 +401,13 @@
      "url": "https://library.municode.com/tx/laredo/codes/code_of_ordinances?nodeId=PTIICOOR_CH31UT_ARTIISESEDI_DIV5RACH_S31-92RACH",
      "basis": "5k"
     },
+    "Lubbock": {
+     "value": 35.96,
+     "note": "5,000 gallons, added up from posted rates. Rates since October 2026.",
+     "source": "City code, water rates",
+     "url": "https://ecode360.com/38870909",
+     "basis": "5k"
+    },
     "McAllen": {
      "value": 29.25,
      "note": "5,000 gallons, added up from posted rates.",
@@ -476,6 +502,13 @@
      "note": "5,000 gallons, added up from posted rates. October 2026 rates.",
      "source": "City code, Sec. 31-92 and 31-138",
      "url": "https://library.municode.com/tx/laredo/codes/code_of_ordinances?nodeId=PTIICOOR_CH31UT_ARTIISESEDI_DIV5RACH_S31-92RACH",
+     "basis": "5k"
+    },
+    "Lubbock": {
+     "value": 36.1,
+     "note": "5,000 gallons, added up from posted rates. Rates since October 2026.",
+     "source": "City code, sewer rates",
+     "url": "https://ecode360.com/38871257",
      "basis": "5k"
     },
     "McAllen": {
@@ -579,6 +612,14 @@
      "note": "The middle home paid $200 to $249. You pick a private company. City council doesn’t set the price.",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464",
+     "basis": "2024",
+     "before": "About "
+    },
+    "Lubbock": {
+     "value": 170,
+     "note": "The middle home paid $150 to $199. You pick a private company. City council doesn’t set the price, but it does set the delivery charge, because the city owns the power lines.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25132&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000",
      "basis": "2024",
      "before": "About "
     },
@@ -690,6 +731,14 @@
      "basis": "2024",
      "before": "About "
     },
+    "Lubbock": {
+     "value": 60,
+     "note": "The middle home paid $50 to $74. 41% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25133&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000",
+     "basis": "2024",
+     "before": "About "
+    },
     "McAllen": {
      "value": 45,
      "note": "The middle home paid $25 to $49. 79% of homes have no gas bill of their own. They don’t use gas, or it’s part of the rent or another bill.",
@@ -790,6 +839,13 @@
      "url": "https://www.cityoflaredo.com/departments/environmental-solid-waste-services/solid-waste-services/services/garbage-collection",
      "basis": "Laredo"
     },
+    "Lubbock": {
+     "value": 22.5,
+     "note": "One home. Sales tax is added. October 2026 rate.",
+     "source": "City trash page",
+     "url": "https://www.mylubbock.us/414/Residential-Service",
+     "basis": "Lubbock"
+    },
     "McAllen": {
      "value": 15.5,
      "note": "One bin",
@@ -878,6 +934,12 @@
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
+    "Lubbock": {
+     "value": 223600,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25077&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
+    },
     "McAllen": {
      "value": 218500,
      "note": "",
@@ -959,6 +1021,12 @@
     "Laredo": {
      "value": 60.5,
      "note": "50,190 homes lived in by their owner",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Lubbock": {
+     "value": 48.9,
+     "note": "54,736 homes lived in by their owner",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
     },
@@ -1046,6 +1114,12 @@
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
+    "Lubbock": {
+     "value": 56.5,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25070&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
+    },
     "McAllen": {
      "value": 54.5,
      "note": "",
@@ -1129,6 +1203,12 @@
      "note": "",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "Lubbock": {
+     "value": 1986,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25035&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
     },
     "McAllen": {
      "value": 1997,
@@ -1214,6 +1294,12 @@
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
+    "Lubbock": {
+     "value": 11.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
+    },
     "McAllen": {
      "value": 12.6,
      "note": "",
@@ -1298,6 +1384,12 @@
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
+    "Lubbock": {
+     "value": 2.36,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B25010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
+    },
     "McAllen": {
      "value": 2.98,
      "note": "",
@@ -1378,6 +1470,12 @@
     },
     "Laredo": {
      "value": 68610,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov"
+    },
+    "Lubbock": {
+     "value": 60420,
      "note": "",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov"
@@ -1466,6 +1564,12 @@
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
+    "Lubbock": {
+     "value": 62500,
+     "note": "About 101,000 full-time workers",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
+    },
     "McAllen": {
      "value": 67600,
      "note": "About 50,000 full-time workers",
@@ -1549,6 +1653,12 @@
      "note": "",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "Lubbock": {
+     "value": 35761,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B20002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
     },
     "McAllen": {
      "value": 35068,
@@ -1634,6 +1744,12 @@
      "source": "Bureau of Labor Statistics, November 2026",
      "url": "https://data.bls.gov/timeseries/LAUCT484146400000003"
     },
+    "Lubbock": {
+     "value": 3.6,
+     "note": "November 2025: 3.5%",
+     "source": "Bureau of Labor Statistics, November 2026",
+     "url": "https://data.bls.gov/timeseries/LAUCT484500000000003"
+    },
     "McAllen": {
      "value": 4.5,
      "note": "November 2025: 4.7%",
@@ -1717,6 +1833,12 @@
      "note": "",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "Lubbock": {
+     "value": 16.9,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B17001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
     },
     "McAllen": {
      "value": 19,
@@ -1802,6 +1924,12 @@
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
+    "Lubbock": {
+     "value": 34.7,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B15003&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
+    },
     "McAllen": {
      "value": 32,
      "note": "",
@@ -1885,6 +2013,12 @@
      "note": "",
      "source": "Census Bureau, 2020–24 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "Lubbock": {
+     "value": 13.6,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B27010&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
     },
     "McAllen": {
      "value": 24.1,
@@ -1970,6 +2104,12 @@
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
+    "Lubbock": {
+     "value": 4.3,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B28002&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
+    },
     "McAllen": {
      "value": 4.5,
      "note": "",
@@ -2053,6 +2193,12 @@
      "note": "",
      "source": "Census Bureau, 2020–24 survey, table DP03",
      "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4841464"
+    },
+    "Lubbock": {
+     "value": 16.3,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, table DP03",
+     "url": "https://data.census.gov/table/ACSDP5Y2024.DP03?g=160XX00US4845000"
     },
     "McAllen": {
      "value": 21.9,
@@ -2138,6 +2284,12 @@
      "source": "Census Bureau, 2020–24 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
+    "Lubbock": {
+     "value": 7.1,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
+    },
     "McAllen": {
      "value": 12.1,
      "note": "",
@@ -2222,6 +2374,12 @@
      "source": "Census Bureau, 2020–24 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
+    "Lubbock": {
+     "value": 0.7,
+     "note": "",
+     "source": "Census Bureau, 2020–24 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08301&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
+    },
     "McAllen": {
      "value": 0.6,
      "note": "",
@@ -2305,6 +2463,12 @@
      "note": "",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "Lubbock": {
+     "value": 6.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B08201&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
     },
     "McAllen": {
      "value": 8.2,
@@ -2398,6 +2562,13 @@
      "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
      "basis": "all"
     },
+    "Lubbock": {
+     "value": 3593,
+     "note": "$981.1 million in all, in the proposed budget",
+     "source": "2026–27 proposed budget",
+     "url": "https://www.mylubbock.us/DocumentCenter/View/10425/FY-2026-27-Proposed-Operating-Budget-and-Capital-Program-Vol-I",
+     "basis": "proposed"
+    },
     "McAllen": {
      "value": 4296,
      "note": "$647 million in all",
@@ -2485,6 +2656,12 @@
      "note": "$328.9 million paid back with taxes. $982.7 million counting all other city debt.",
      "source": "Texas Bond Review Board, 2025",
      "url": "https://data.brb.texas.gov/local/city/2125.html"
+    },
+    "Lubbock": {
+     "value": 2181,
+     "note": "$595.5 million paid back with taxes. $1.34 billion counting all other city debt.",
+     "source": "Texas Bond Review Board, 2025",
+     "url": "https://data.brb.texas.gov/local/city/2242.html"
     },
     "McAllen": {
      "value": 536,
@@ -2577,6 +2754,13 @@
      "source": "2026–27 adopted budget",
      "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
      "basis": "budget"
+    },
+    "Lubbock": {
+     "value": 371,
+     "note": "$101.3 million in the proposed budget, 35% of the General Fund",
+     "source": "2026–27 proposed budget",
+     "url": "https://www.mylubbock.us/DocumentCenter/View/10425/FY-2026-27-Proposed-Operating-Budget-and-Capital-Program-Vol-I",
+     "basis": "proposed"
     },
     "McAllen": {
      "value": 332,
@@ -2674,6 +2858,13 @@
      "url": "https://www.cityoflaredo.com/home/showpublisheddocument/25475/639336151255532577",
      "basis": "budget"
     },
+    "Lubbock": {
+     "value": 283,
+     "note": "$77.4 million in the proposed budget, 26% of the General Fund",
+     "source": "2026–27 proposed budget",
+     "url": "https://www.mylubbock.us/DocumentCenter/View/10425/FY-2026-27-Proposed-Operating-Budget-and-Capital-Program-Vol-I",
+     "basis": "proposed"
+    },
     "McAllen": {
      "value": 201,
      "note": "$30.3 million, 17% of the General Fund",
@@ -2769,6 +2960,13 @@
      "source": "",
      "url": "",
      "basis": "budget"
+    },
+    "Lubbock": {
+     "value": 1.66,
+     "note": "454 officer positions in the proposed budget",
+     "source": "2026–27 proposed budget",
+     "url": "https://www.mylubbock.us/DocumentCenter/View/10425/FY-2026-27-Proposed-Operating-Budget-and-Capital-Program-Vol-I",
+     "basis": "proposed"
     },
     "McAllen": {
      "value": null,
@@ -2866,6 +3064,13 @@
      "url": "",
      "basis": "pay"
     },
+    "Lubbock": {
+     "value": 900,
+     "note": "$75 a month. The charter caps it at $900 a year.",
+     "source": "City council page",
+     "url": "https://www.mylubbock.us/170/City-Council-Mayor",
+     "basis": "pay"
+    },
     "McAllen": {
      "value": 600,
      "note": "From the city charter",
@@ -2961,6 +3166,13 @@
      "note": "No city record found yet",
      "source": "",
      "url": "",
+     "basis": "pay"
+    },
+    "Lubbock": {
+     "value": 300,
+     "note": "$25 a month. The charter caps it at $300 a year.",
+     "source": "City council page",
+     "url": "https://www.mylubbock.us/170/City-Council-Mayor",
      "basis": "pay"
     },
     "McAllen": {
@@ -3061,6 +3273,13 @@
      "url": "https://www.webbcountytx.gov/867/Official-Results-2026",
      "basis": "Laredo"
     },
+    "Lubbock": {
+     "value": 6.1,
+     "note": "May 2026 city election, with mayor on the ballot. 9,877 of 162,164 voters.",
+     "source": "Lubbock County results, May 2026",
+     "url": "https://votelubbock.gov/wp-content/uploads/Verity-Count-City-of-Lubbock-Cumulative-Results-3.pdf",
+     "basis": "Lubbock"
+    },
     "McAllen": {
      "value": null,
      "note": "No official count found yet",
@@ -3149,6 +3368,12 @@
      "source": "Census Bureau, July 2025 estimate, divided by districts",
      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
     },
+    "Lubbock": {
+     "value": 45512,
+     "note": "6 council members, one per district. This is the average.",
+     "source": "Census Bureau, July 2025 estimate, divided by districts",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
     "McAllen": {
      "value": 25107,
      "note": "6 commissioners, one per district. This is the average.",
@@ -3233,6 +3458,12 @@
      "source": "Census Bureau, 2024 maps, on Census Reporter",
      "url": "https://censusreporter.org/profiles/16000US4841464/"
     },
+    "Lubbock": {
+     "value": 143,
+     "note": "",
+     "source": "Census Bureau, 2024 maps, on Census Reporter",
+     "url": "https://censusreporter.org/profiles/16000US4845000/"
+    },
     "McAllen": {
      "value": 62,
      "note": "",
@@ -3314,6 +3545,12 @@
     "Laredo": {
      "value": 269515,
      "note": "255,212 in 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
+    "Lubbock": {
+     "value": 273071,
+     "note": "257,240 in 2020",
      "source": "Census Bureau, July 2025 estimate",
      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
     },
@@ -3401,6 +3638,12 @@
      "source": "Census Bureau, July 2025 estimate",
      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
     },
+    "Lubbock": {
+     "value": 6.2,
+     "note": "15,831 more people than in April 2020",
+     "source": "Census Bureau, July 2025 estimate",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv"
+    },
     "McAllen": {
      "value": 5.9,
      "note": "8,452 more people than in April 2020",
@@ -3484,6 +3727,12 @@
      "note": "269,515 people on 109 square miles",
      "source": "Census Bureau, 2025 count and 2024 maps",
      "url": "https://censusreporter.org/profiles/16000US4841464/"
+    },
+    "Lubbock": {
+     "value": 1910,
+     "note": "273,071 people on 143 square miles",
+     "source": "Census Bureau, 2025 count and 2024 maps",
+     "url": "https://censusreporter.org/profiles/16000US4845000/"
     },
     "McAllen": {
      "value": 2415,
@@ -3577,6 +3826,13 @@
      "url": "https://data.census.gov",
      "basis": "2025"
     },
+    "Lubbock": {
+     "value": 31.6,
+     "note": "",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
     "McAllen": {
      "value": 33.9,
      "note": "",
@@ -3665,6 +3921,12 @@
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
+    "Lubbock": {
+     "value": 21.9,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
+    },
     "McAllen": {
      "value": 28.2,
      "note": "",
@@ -3749,6 +4011,12 @@
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
     },
+    "Lubbock": {
+     "value": 13.4,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B01001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
+    },
     "McAllen": {
      "value": 13.6,
      "note": "",
@@ -3832,6 +4100,12 @@
      "note": "",
      "source": "Census Bureau, 2024 survey, on Census Reporter",
      "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4841464"
+    },
+    "Lubbock": {
+     "value": 4.8,
+     "note": "",
+     "source": "Census Bureau, 2024 survey, on Census Reporter",
+     "url": "https://censusreporter.org/data/table/?table=B21001&geo_ids=16000US4805000,16000US4810768,16000US4817000,16000US4819000,16000US4824000,16000US4827000,16000US4835000,16000US4841464,16000US4845000,16000US4845384,16000US4848072,16000US4853388,16000US4865000&primary_geo_id=16000US4845000"
     },
     "McAllen": {
      "value": 2.9,
@@ -3921,6 +4195,13 @@
     "Laredo": {
      "value": 85.4,
      "note": "208,406 people age 5 and up",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Lubbock": {
+     "value": 14.4,
+     "note": "37,014 people age 5 and up",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov",
      "basis": "2025"
@@ -4021,6 +4302,13 @@
      "url": "https://data.census.gov",
      "basis": "2025"
     },
+    "Lubbock": {
+     "value": 38.7,
+     "note": "105,546 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
     "McAllen": {
      "value": 85.4,
      "note": "128,624 people",
@@ -4113,6 +4401,13 @@
     "Laredo": {
      "value": 4.1,
      "note": "10,900 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Lubbock": {
+     "value": 45.1,
+     "note": "123,156 people",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov",
      "basis": "2025"
@@ -4213,6 +4508,13 @@
      "url": "https://data.census.gov",
      "basis": "2025"
     },
+    "Lubbock": {
+     "value": 8.1,
+     "note": "22,254 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
     "McAllen": {
      "value": 2.6,
      "note": "3,847 people",
@@ -4305,6 +4607,13 @@
     "Laredo": {
      "value": 0.5,
      "note": "1,381 people",
+     "source": "Census Bureau, 2025 survey",
+     "url": "https://data.census.gov",
+     "basis": "2025"
+    },
+    "Lubbock": {
+     "value": 3.4,
+     "note": "9,275 people",
      "source": "Census Bureau, 2025 survey",
      "url": "https://data.census.gov",
      "basis": "2025"

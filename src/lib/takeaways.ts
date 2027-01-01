@@ -72,6 +72,13 @@ export const BIG: Record<City, [id: string, name: string, about: string][]> = {
     ['mi-2025-08-12-mdc', 'Development corporation budget', 'the development corporation’s 2025-26 budget'],
     ['mi-2026-10-13-drilling', 'Twelve more oil and gas wells', 'twelve more oil and gas wells near Loop 250'],
   ],
+  Lubbock: [
+    ['lub-2026-09-08-taxrate27', '2026–27 property tax rate', 'the 2026–27 property tax rate'],
+    ['lub-2025-09-09-budget26', '2025–26 budget', 'the 2025–26 budget'],
+    ['lub-2026-09-22-pausestart', 'Starting a pause on data centers', 'starting a 90-day pause on big data centers'],
+    ['lub-2025-08-18-impactfees', 'Road impact fees', 'dropping road impact fees to zero'],
+    ['lub-2026-09-08-deliveryrates', 'Electric delivery rates', 'new delivery rates for the city’s power lines'],
+  ],
   Odessa: [
     ['od-2025-09-23-tax', '2025-26 property tax rate', 'the 2025-26 property tax rate'],
     ['od-2026-10-13-rates', 'Higher water, sewer and trash rates', 'raising water, sewer and trash rates'],

@@ -16,6 +16,7 @@ export const PINS: { city: City; x: number; y: number; tag: [number, number]; en
   { city: 'McAllen', x: 252.6, y: 364, tag: [-31, 9], end: true },
   { city: 'Brownsville', x: 276.8, y: 374.5, tag: [20, 6] },
   { city: 'Midland', x: 139.4, y: 160.5, tag: [9, -6] },
+  { city: 'Lubbock', x: 144.9, y: 106.7, tag: [10, 5] },
   { city: 'Odessa', x: 130.7, y: 165.8, tag: [-8, 17], end: true },
 ]
 

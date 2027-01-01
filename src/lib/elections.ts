@@ -20,7 +20,7 @@ export const UP: Partial<Record<City, Vote2027>> = {
   Midland: { on: NOV, ends: 'Jan. 2028', seats: 4, what: 'Districts 1 and 2 and both at-large seats', page: s('City of Midland, January 2026', 'https://www.midlandtexas.gov/m/newsflash/home/detail/1843'), sources: [STATE] },
 }
 /** Cities with no regular council election in 2027. */
-export const LATER: Partial<Record<City, string>> = { Austin: 'November 2028', 'El Paso': 'November 2028', 'Corpus Christi': 'November 2028', Laredo: 'November 2028', Odessa: 'November 2028', 'San Antonio': 'November 2029' }
+export const LATER: Partial<Record<City, string>> = { Lubbock: 'May 2028', Austin: 'November 2028', 'El Paso': 'November 2028', 'Corpus Christi': 'November 2028', Laredo: 'November 2028', Odessa: 'November 2028', 'San Antonio': 'November 2029' }
 export const laterSources = (c: City) => LIMITS[c].sources
 
 export const seatsUp = (c: City): Official[] => { const u = UP[c]; return u ? membersOf(c).filter((m) => TERMS[m.id].ends === u.ends) : [] }

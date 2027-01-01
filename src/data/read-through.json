@@ -10,5 +10,6 @@
   "McAllen": { "through": "2026-11-09", "also": "Minutes for four earlier meetings aren’t posted." },
   "Brownsville": { "through": "2026-11-17", "also": "The November 17, 2026 votes come from draft minutes." },
   "Midland": { "through": "2026-11-17" },
-  "Odessa": { "through": "2026-11-24" }
+  "Odessa": { "through": "2026-11-24" },
+  "Lubbock": { "through": "2026-11-10", "also": "One vote from December 10, 2026 comes from news coverage." }
 }

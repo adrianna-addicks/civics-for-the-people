@@ -19,6 +19,7 @@ const SHOWN: Partial<Record<City, ReactNode>> = {
   'El Paso': <>Ties come up often. Mayor Johnson has broken {ties} of them on this site, such as <Link href="/decisions/ep-2025-12-01-gas">turning down a gas rate settlement</Link>.</>,
   'Corpus Christi': <>The veto matters. Council voted 5–4 in December 2026 to <Link href="/decisions/cc-2026-12-15-evangelinepay">pay $113 million for groundwater</Link>, and Mayor Guajardo vetoed it six days later.</>,
   Laredo: <>Four yes votes are not enough, even when they win. A <Link href="/decisions/lar-2026-06-26-electionrules">vote on election rules</Link> went 4–2 in June 2026 and failed.</>,
+  Lubbock: <>The six-vote rule has decided votes. <Link href="/decisions/lub-2026-01-27-quaker">Industrial zoning on North Quaker and North MLK</Link> went 5–1 and still failed.</>,
   McAllen: <>The planning board rule has decided votes. <Link href="/decisions/mc-2024-09-09-buddyowens">Business zoning on Buddy Owens Boulevard</Link> got five of seven votes and still failed.</>,
 }
 /** Cities with a side-by-side table. */

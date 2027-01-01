@@ -29,6 +29,8 @@ export const PRECINCTS: Record<string, { how: string; missing?: string; turnout?
   'lar-25': { how: MAP, sources: [s('Webb County precinct results, May 2025', 'https://www.webbcountytx.gov/DocumentCenter/View/2293/05-03-2025-City-Bond-Election-PDF')] },
   'mc-24': { how: `${MAP} The city posts its district map as a picture, so this site lined it up with the city limits. Precincts right on a line could be placed wrong.`, sources: [s('Hidalgo County precinct results, Nov. 2024', `${CLARITY}Hidalgo/122498/`)] },
   'bv-26': { how: MAP, sources: [s('Cameron County precinct results for Brownsville, Nov. 2026', 'https://cameroncountytx.gov/elections/wp-content/uploads/2026/12/CBR_City_of_Brownsville_PCTxPCT.pdf')] },
+  'lub-24n': { how: MAP, sources: [s('Lubbock County precinct results, Nov. 2024', `${CLARITY}Lubbock/122846/`)] },
+  'lub-24m': { how: MAP, sources: [s('Lubbock County official precinct results, May 2024', 'https://votelubbock.gov/wp-content/uploads/City-of-Lubbock-Precinct-Results-With-OU-05.10.24.pdf')] },
   'od-26': { how: 'Ector County splits its precinct count along council district lines, so every vote lands in one district. The map shows whole precincts.', sources: [s('Ector County official precinct results, Nov. 2026', 'https://www.ectorcountytx.gov/DocumentCenter/View/3718'), s('Midland County precinct results, Nov. 2026', `${CLARITY}Midland/127299/`)] },
 }
 export const SHAPES = s('Precinct map: Texas Legislative Council', 'https://data.capitol.texas.gov/dataset/precincts')

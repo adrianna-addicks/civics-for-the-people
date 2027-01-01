@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29",
+ "asOf": "2027-01-01",
  "officials": [
   {
    "id": "Jones",
@@ -1002,6 +1002,62 @@
     "label": "KIII, Dec. 2026",
     "url": "https://www.kiiitv.com/article/news/politics/seven-new-members-set-join-corpus-christi-city-council-after-runoff-elections-southtexas-inner-harbor-desalination/503-93979334-e726-4ac5-aa20-a9d9295e653c"
    }
+  },
+  {
+   "id": "McBrayer",
+   "name": "Mark McBrayer",
+   "city": "Lubbock",
+   "seat": "Mayor",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Martinez-Garcia",
+   "name": "Christy Martinez-Garcia",
+   "city": "Lubbock",
+   "seat": "District 1",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Harris",
+   "name": "Gordon Harris",
+   "city": "Lubbock",
+   "seat": "District 2",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Bruegel",
+   "name": "David Bruegel",
+   "city": "Lubbock",
+   "seat": "District 3",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Green",
+   "name": "Tim Green",
+   "city": "Lubbock",
+   "seat": "District 4",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Wilson",
+   "name": "Jennifer Wilson",
+   "city": "Lubbock",
+   "seat": "District 5",
+   "status": null,
+   "statusSource": null
+  },
+  {
+   "id": "Collins",
+   "name": "Tim Collins",
+   "city": "Lubbock",
+   "seat": "District 6",
+   "status": null,
+   "statusSource": null
   }
  ],
  "votes": [
@@ -47992,6 +48048,3535 @@
      "url": "https://www.yahoo.com/news/politics/articles/corpus-christi-mayor-vetoes-113-212850162.html"
     }
    ]
+  },
+  {
+   "id": "lub-2025-01-14-lobbying",
+   "city": "Lubbock",
+   "date": "2025-01-14",
+   "title": "Hire a lobbying firm for the airport",
+   "description": "Hires O’Keeffe Shahmoradi Strategies to lobby the federal government for Lubbock Preston Smith International Airport. The minutes don’t give the price.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Jan. 14, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=1&get_year=2025&dsp=min&seq=1199"
+    }
+   ],
+   "topic": "City contracts",
+   "said": [],
+   "short": "Airport lobbying contract",
+   "instrument": "Resolution",
+   "number": "Resolution 2025-R0032",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-01-14-milwaukee",
+   "city": "Lubbock",
+   "date": "2025-01-14",
+   "title": "Allow heavy commercial use on 35 acres at 130th and Milwaukee",
+   "description": "Changes the zoning from single-family homes to heavy commercial on about 35 acres at the southwest corner.",
+   "outcome": "Passed the first of two votes.",
+   "note": "Council first voted 5–2 to drop a required buffer on the east side of the land. Martinez-Garcia and Collins voted no on that.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Jan. 14, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=1&get_year=2025&dsp=min&seq=1199"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "130th and Milwaukee",
+   "instrument": "Ordinance",
+   "number": "Ordinance 2025-O0018",
+   "didNot": null,
+   "next": "It passed its second vote 6–0 on January 28, 2025.",
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-01-14-healthplan",
+   "city": "Lubbock",
+   "date": "2025-01-14",
+   "title": "Accept a plan for improving public health",
+   "description": "Accepts the city’s Community Health Improvement Plan and the study behind it. Council also set a meeting, by March 25, 2025, to talk through which health services the city should focus on.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Jan. 14, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=1&get_year=2025&dsp=min&seq=1199"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Public health plan",
+   "instrument": "Resolution",
+   "number": "Resolution 2025-R0033",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-01-14-animalbudget",
+   "city": "Lubbock",
+   "date": "2025-01-14",
+   "title": "Change the 2024–25 animal control budget",
+   "description": "Would have changed the animal control part of that year’s budget. The minutes don’t say by how much.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Jan. 14, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=1&get_year=2025&dsp=min&seq=1199"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Animal control budget",
+   "instrument": "Ordinance",
+   "number": "Item 6.13",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-01-28-breeding",
+   "city": "Lubbock",
+   "date": "2025-01-28",
+   "title": "Require a permit to breed dogs or cats",
+   "description": "Would have required a permit to breed dogs or cats, and changed how much liability insurance the owner of a dangerous dog has to carry.",
+   "outcome": "Failed on a tie.",
+   "note": "It passed its first vote 4–3 on January 14, 2025. The same three people voted no. Rose voted yes then and was absent for this one. Limits on how many dogs or cats a home can have were taken out before the first vote.",
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Jan. 28, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=1&get_year=2025&dsp=min&seq=1202"
+    },
+    {
+     "label": "Lubbock council minutes, Jan. 14, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=1&get_year=2025&dsp=min&seq=1199"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Breeding permits",
+   "instrument": "Ordinance",
+   "number": "Ordinance 2025-O0020",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "absent"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-02-11-luckymart",
+   "city": "Lubbock",
+   "date": "2025-02-11",
+   "title": "Waive the 300-foot alcohol rule for a store on 34th Street",
+   "description": "Lucky Mart 1, at 1550 34th Street, asked for an exception to the city rule that sets a 300-foot minimum distance for places that sell alcohol.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 0,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "absent"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Feb. 11, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=2&get_year=2025&dsp=min&seq=1203"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Lucky Mart 1",
+   "instrument": "Variance",
+   "number": "Item 6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-02-25-broadway",
+   "city": "Lubbock",
+   "date": "2025-02-25",
+   "title": "Allow a manufactured home subdivision on East Broadway",
+   "description": "Lets the land at 2909 East Broadway be used for a manufactured home subdivision.",
+   "outcome": "Passed the first of two votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Feb. 25, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=2&get_year=2025&dsp=min&seq=1204"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "2909 East Broadway",
+   "instrument": "Rezoning",
+   "number": "Ordinance 2025-O0033",
+   "didNot": null,
+   "next": "It passed its second vote 7–0 on March 11, 2025.",
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-02-25-114th",
+   "city": "Lubbock",
+   "date": "2025-02-25",
+   "title": "Allow heavy commercial use on 10 acres on 114th Street",
+   "description": "Changes the zoning at 2415 114th Street, east of University Avenue, from single-family homes to heavy commercial.",
+   "outcome": "Passed the first of two votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Feb. 25, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=2&get_year=2025&dsp=min&seq=1204"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "2415 114th Street",
+   "instrument": "Rezoning",
+   "number": "Ordinance 2025-O0034",
+   "didNot": null,
+   "next": "It passed its second vote 7–0 on March 11, 2025.",
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-02-25-upland",
+   "city": "Lubbock",
+   "date": "2025-02-25",
+   "title": "Allow neighborhood shops at 8310 and 8314 Upland Avenue",
+   "description": "Changes the zoning south of 82nd Street from industrial park to neighborhood commercial.",
+   "outcome": "Passed the first of two votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Feb. 25, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=2&get_year=2025&dsp=min&seq=1204"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "8310 Upland Avenue",
+   "instrument": "Rezoning",
+   "number": "Ordinance 2025-O0036",
+   "didNot": null,
+   "next": "It passed its second vote 7–0 on March 11, 2025.",
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-03-11-96th",
+   "city": "Lubbock",
+   "date": "2025-03-11",
+   "title": "Allow commercial use at 3417 96th Street",
+   "description": "Changes the zoning on a little over an acre that Community Christian Church asked about, from apartments to commercial.",
+   "outcome": "Passed its second vote.",
+   "note": "The first vote, on February 25, 2025, was also 6–1, with Rose voting no. Two people spoke against it at that hearing.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, March 11, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=3&get_year=2025&dsp=min&seq=1207"
+    },
+    {
+     "label": "Lubbock council minutes, Feb. 25, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=2&get_year=2025&dsp=min&seq=1204"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "3417 96th Street",
+   "instrument": "Rezoning",
+   "number": "Ordinance 2025-O0035",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-03-25-vaccines",
+   "city": "Lubbock",
+   "date": "2025-03-25",
+   "title": "Change a state contract for vaccine work",
+   "description": "Changes a state health contract that pays for work to prevent and control diseases that vaccines protect against, in children and adults.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "absent",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, March 25, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=3&get_year=2025&dsp=min&seq=1208"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "State vaccine contract",
+   "instrument": "Resolution",
+   "number": "Resolution 2025-R0152",
+   "didNot": "Glasheen asked to put it off to April 8. Nobody seconded that.",
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-03-25-clinic",
+   "city": "Lubbock",
+   "date": "2025-03-25",
+   "title": "Hire Texas Tech’s health sciences center for a city clinic",
+   "description": "Pays the Texas Tech University Health Sciences Center to treat infectious diseases at the city health department’s clinic.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "absent",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, March 25, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=3&get_year=2025&dsp=min&seq=1208"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "City health clinic",
+   "instrument": "Agreement",
+   "number": "Resolution 2025-R0153",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-04-08-auditseats",
+   "city": "Lubbock",
+   "date": "2025-04-08",
+   "title": "Fill three seats on the Audit and Investment Committee",
+   "description": "Keeps Brandon Kidd and Edwin Schulz and adds Cooper Cunningham in place of Brad O’Dell.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, April 8, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=4&get_year=2025&dsp=min&seq=1209"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Audit committee seats",
+   "instrument": "Motion",
+   "number": "Board appointments, item 1",
+   "didNot": "Martinez-Garcia asked for Gilbert Quintero instead of Cunningham. Nobody seconded that.",
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-05-27-endzone",
+   "city": "Lubbock",
+   "date": "2025-05-27",
+   "title": "Waive the 300-foot alcohol rule for a store on 19th Street",
+   "description": "Endzone Liquor Beer Wine, at 1905 19th Street, asked for an exception to the city rule that sets a 300-foot minimum distance for places that sell alcohol.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 0,
+    "no": 7,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, May 27, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=5&get_year=2025&dsp=min&seq=1217"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Endzone Liquor",
+   "instrument": "Variance",
+   "number": "Item 2",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-06-24-banners",
+   "city": "Lubbock",
+   "date": "2025-06-24",
+   "title": "Allow banners on streetlights near University Avenue",
+   "description": "Gives CBC Centre Suites a license to hang banners on streetlights along parts of Glenna Goodacre Boulevard, Mac Davis Lane and Avenue X.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, June 24, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=6&get_year=2025&dsp=min&seq=1219"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Streetlight banners",
+   "instrument": "Resolution",
+   "number": "Resolution 2025-R0292",
+   "didNot": "Waiting until July 22 failed 3–4. Mayor McBrayer, Rose and Collins voted to wait.",
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-06-24-pub55",
+   "city": "Lubbock",
+   "date": "2025-06-24",
+   "title": "Waive the 300-foot alcohol rule for Pub 55",
+   "description": "Lets Pub 55, at 3135 34th Street, get an alcohol permit inside the 300-foot minimum distance the city sets.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, June 24, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=6&get_year=2025&dsp=min&seq=1219"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Pub 55",
+   "instrument": "Variance",
+   "number": "Resolution 2025-R0294",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-07-08-civicboard",
+   "city": "Lubbock",
+   "date": "2025-07-08",
+   "title": "Fill three seats on the Civic Lubbock board",
+   "description": "Keeps Christi Cage and adds Alice Lozada and Claire Leavell, in place of Sammie Prather and James Eppler.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, July 8, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=7&get_year=2025&dsp=min&seq=1225"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Civic Lubbock seats",
+   "instrument": "Motion",
+   "number": "Board appointments, item 1",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-07-08-stevens",
+   "city": "Lubbock",
+   "date": "2025-07-08",
+   "title": "Put Mike Stevens on the Electric Utility Board",
+   "description": "He replaces Lewis Harvill on the board of Lubbock Power & Light, the electric company the city owns.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, July 8, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=7&get_year=2025&dsp=min&seq=1225"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Mike Stevens, utility board",
+   "instrument": "Motion",
+   "number": "Board appointments, item 2",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-08-12-healthworkers",
+   "city": "Lubbock",
+   "date": "2025-08-12",
+   "title": "Take a state grant for community health workers",
+   "description": "Pays for community health workers who help people with substance use disorders get treatment, mental health care and medical care, and stay in it.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Aug. 12, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=8&get_year=2025&dsp=min&seq=1227"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Health worker grant",
+   "instrument": "Resolution",
+   "number": "Resolution 2025-R0367",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-08-12-sportscenter",
+   "city": "Lubbock",
+   "date": "2025-08-12",
+   "title": "Commit 20 acres of McAlister Park to a sports center",
+   "description": "An agreement with Lubbock Game Changers, a nonprofit, to build a multi-sport event center on land the city owns.",
+   "outcome": "Approved.",
+   "note": "Council first voted 5–2 that money from the city, or from groups tied to it, doesn’t count toward the nonprofit’s 85% fundraising goal. Rose and Wilson voted no on that.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Aug. 12, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=8&get_year=2025&dsp=min&seq=1227"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "McAlister Park sports center",
+   "instrument": "Agreement",
+   "number": "Resolution 2025-R0368",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-08-12-annex146",
+   "city": "Lubbock",
+   "date": "2025-08-12",
+   "title": "Annex 8.8 acres south of 146th Street",
+   "description": "Brings land next to Frankford Avenue into the city. Betenbough Homes and Starlight Development asked for it.",
+   "outcome": "Passed the first of two votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Aug. 12, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=8&get_year=2025&dsp=min&seq=1227"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "146th Street annexation",
+   "instrument": "Ordinance",
+   "number": "Ordinance 2025-O0094",
+   "didNot": null,
+   "next": "It passed its second vote 6–0 on August 26, 2025.",
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-08-12-wallsigns",
+   "city": "Lubbock",
+   "date": "2025-08-12",
+   "title": "Allow wall signs on tall buildings along freeways",
+   "description": "Council voted on two versions. One covered buildings at least 100 feet tall. The other covered parking garages at least 50 feet tall, with signs on up to 35% of each side.",
+   "outcome": "Both versions failed.",
+   "note": "Both votes had the same names, so they appear once. The planning commission had recommended against the change.",
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Aug. 12, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=8&get_year=2025&dsp=min&seq=1227"
+    }
+   ],
+   "topic": "Business rules",
+   "said": [],
+   "short": "Freeway wall signs",
+   "instrument": "Ordinance",
+   "number": "Item 13B",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-08-12-maxtax26",
+   "city": "Lubbock",
+   "date": "2025-08-12",
+   "title": "Set the highest property tax rate council could adopt",
+   "description": "Set a ceiling of 47.9365 cents per $100 of property value and a date for the public hearing. Council can still adopt a lower rate.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Aug. 12, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=8&get_year=2025&dsp=min&seq=1227"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2025–26 tax rate ceiling",
+   "instrument": "Resolution",
+   "number": "Resolution 2025-R0370",
+   "didNot": null,
+   "next": "Council adopted a lower rate, 47.2191 cents, on September 9, 2025.",
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-08-18-impactfees",
+   "city": "Lubbock",
+   "date": "2025-08-18",
+   "title": "Drop road impact fees to zero",
+   "description": "Sets the fee builders pay the city for roads at zero dollars in every part of the city.",
+   "outcome": "Passed its second vote.",
+   "note": "The first vote, on August 12, 2025, was 4–3. Harris voted no then and yes this time. A change to set the fees at zero also passed 4–3 that day, with the same names.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Aug. 18, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=8&get_year=2025&dsp=min&seq=1233"
+    },
+    {
+     "label": "Lubbock council minutes, Aug. 12, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=8&get_year=2025&dsp=min&seq=1227"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [],
+   "short": "Road impact fees",
+   "instrument": "Ordinance",
+   "number": "Ordinance 2025-O0096",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-09-02-mayorcuts",
+   "city": "Lubbock",
+   "date": "2025-09-02",
+   "title": "Rework the 2025–26 budget with Mayor McBrayer’s changes",
+   "description": "Would have moved $2.3 million from street bond and debt money into the general fund, cut about $1.1 million from departments other than police and fire, and trimmed council’s budget and some salaries.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 2, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2025&dsp=min&seq=1239"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Mayor’s budget changes",
+   "instrument": "Motion to amend",
+   "number": "Ordinance 2025-O0112",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-09-02-streetmoney",
+   "city": "Lubbock",
+   "date": "2025-09-02",
+   "title": "Move $1.7 million set aside for street bonds into the general fund",
+   "description": "Takes $1.7 million from a $2 million backup fund for street bonds and cuts council’s own budget by $15,000.",
+   "outcome": "Approved.",
+   "note": "It first included a $100,000 cut to Market Lubbock. Council took that out 5–2, with Mayor McBrayer and Glasheen voting no.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 2, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2025&dsp=min&seq=1239"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "$1.7 million street bond money",
+   "instrument": "Motion to amend",
+   "number": "Ordinance 2025-O0112",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-09-09-smallcuts",
+   "city": "Lubbock",
+   "date": "2025-09-09",
+   "title": "Cut $671,000 from the 2025–26 budget",
+   "description": "Mayor McBrayer’s change would have cut $556,000 from departments other than police and fire, $100,000 from Market Lubbock and $15,000 from council’s budget.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 9, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2025&dsp=min&seq=1238"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "$671,000 in cuts",
+   "instrument": "Motion to amend",
+   "number": "Ordinance 2025-O0112",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-09-09-budget26",
+   "city": "Lubbock",
+   "date": "2025-09-09",
+   "title": "Pass the 2025–26 budget",
+   "description": "Sets city spending for the year that started October 1, 2025.",
+   "outcome": "Passed its second vote.",
+   "note": "The first vote, on September 2, 2025, was also 5–2, with the same names.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 9, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2025&dsp=min&seq=1238"
+    },
+    {
+     "label": "Lubbock council minutes, Sept. 2, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2025&dsp=min&seq=1239"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2025–26 budget",
+   "instrument": "Ordinance",
+   "number": "Ordinance 2025-O0112",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-09-09-taxrate26",
+   "city": "Lubbock",
+   "date": "2025-09-09",
+   "title": "Raise the property tax rate to 47.2191 cents",
+   "description": "The rate is per $100 of property value. It was 47.012 cents the year before. The motion called it effectively a 2.22% increase.",
+   "outcome": "Passed its second vote.",
+   "note": "The first vote, on September 2, 2025, was also 5–2, with the same names. So was a separate vote on September 9 to accept that the budget brings in more property tax than the year before.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 9, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2025&dsp=min&seq=1238"
+    },
+    {
+     "label": "Lubbock council minutes, Sept. 2, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2025&dsp=min&seq=1239"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2025–26 tax rate",
+   "instrument": "Ordinance",
+   "number": "Ordinance 2025-O0113",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-09-09-hoteltax26",
+   "city": "Lubbock",
+   "date": "2025-09-09",
+   "title": "Change how the hotel tax is divided",
+   "description": "Changes how the city splits up the money from its hotel tax for the year.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 9, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2025&dsp=min&seq=1238"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2025–26 hotel tax",
+   "instrument": "Resolution",
+   "number": "Resolution 2025-R0410",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-10-14-contracts75",
+   "city": "Lubbock",
+   "date": "2025-10-14",
+   "title": "Let the city manager sign routine contracts up to $75,000",
+   "description": "The city manager, or someone the manager picks, can approve routine contracts of $75,000 or less without a council vote. The item had asked for $100,000.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Oct. 14, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=10&get_year=2025&dsp=min&seq=1241"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "Contracts up to $75,000",
+   "instrument": "Resolution",
+   "number": "Resolution 2025-R0465",
+   "didNot": "Glasheen first asked to turn it down. Nobody seconded that.",
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-10-28-infertility",
+   "city": "Lubbock",
+   "date": "2025-10-28",
+   "title": "Join the Texas Infertility Prevention Project",
+   "description": "An agreement with the state health department and a group called Cardea that spells out how they’ll work together on the project.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "absent",
+    "Martinez-Garcia": "yes",
+    "Harris": "absent",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Oct. 28, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=10&get_year=2025&dsp=min&seq=1242"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Infertility prevention",
+   "instrument": "Agreement",
+   "number": "Resolution 2025-R0503",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-10-28-youthgrant",
+   "city": "Lubbock",
+   "date": "2025-10-28",
+   "title": "Take a youth grant through UT Austin",
+   "description": "The money comes from a state health program for youth, passed through the University of Texas at Austin. The minutes don’t give the amount.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "absent",
+    "Martinez-Garcia": "yes",
+    "Harris": "absent",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Oct. 28, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=10&get_year=2025&dsp=min&seq=1242"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "UT Austin youth grant",
+   "instrument": "Agreement",
+   "number": "Resolution 2025-R0504",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-11-11-rogers",
+   "city": "Lubbock",
+   "date": "2025-11-11",
+   "title": "Put Stacey Rogers on the planning commission",
+   "description": "She replaces Brandon Hardaway on the Planning and Zoning Commission.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Nov. 11, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=11&get_year=2025&dsp=min&seq=1244"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Stacey Rogers, planning",
+   "instrument": "Motion",
+   "number": "Item 7.1",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-11-11-doginsurance",
+   "city": "Lubbock",
+   "date": "2025-11-11",
+   "title": "Lower the insurance owners of dangerous dogs must carry",
+   "description": "Would have cut the amount in new dangerous dog rules from $1 million to $250,000.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Nov. 11, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=11&get_year=2025&dsp=min&seq=1244"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Dangerous dog insurance",
+   "instrument": "Motion to amend",
+   "number": "Ordinance 2025-O0135",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2025-12-02-dogs",
+   "city": "Lubbock",
+   "date": "2025-12-02",
+   "title": "Pass new rules for dangerous dogs",
+   "description": "Gives dangerous dogs their own section of the city code. Council added a muzzle rule before passing it.",
+   "outcome": "Passed its second vote.",
+   "note": "The first vote, on November 11, 2025, was 6–1, before the muzzle rule was added. Only Glasheen voted no then.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Dec. 2, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=12&get_year=2025&dsp=min&seq=1246"
+    },
+    {
+     "label": "Lubbock council minutes, Nov. 11, 2025",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=11&get_year=2025&dsp=min&seq=1244"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Dangerous dog rules",
+   "instrument": "Ordinance",
+   "number": "Ordinance 2025-O0135",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-01-13-turffields",
+   "city": "Lubbock",
+   "date": "2026-01-13",
+   "title": "Undo a fee increase at the Berl Huffman turf fields",
+   "description": "Would have put the fees for using the fields back to what they were in 2024–25.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Jan. 13, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=1&get_year=2026&dsp=min&seq=1249"
+    }
+   ],
+   "topic": "Parks and animals",
+   "said": [],
+   "short": "Berl Huffman turf fees",
+   "instrument": "Ordinance",
+   "number": "Item 6.6",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-01-27-quaker",
+   "city": "Lubbock",
+   "date": "2026-01-27",
+   "title": "Allow industrial use on North Quaker and North MLK",
+   "description": "Would have changed the zoning on about 36 acres from homes and commercial to industrial. Most of it, 33 acres, is on North Martin Luther King Jr. Boulevard.",
+   "outcome": "It got more yes votes than no, but this one needed six.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "absent",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Jan. 27, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=1&get_year=2026&dsp=min&seq=1250"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "North Quaker and MLK",
+   "instrument": "Rezoning",
+   "number": "Zone Case 3540",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ],
+   "needed": 6
+  },
+  {
+   "id": "lub-2026-01-27-east4th",
+   "city": "Lubbock",
+   "date": "2026-01-27",
+   "title": "Allow industrial use on 111 acres on East 4th Street",
+   "description": "Would have changed the zoning at 4501 and 4609 East 4th Street from single-family homes to industrial.",
+   "outcome": "Failed.",
+   "note": "The request was for general industrial. Collins suggested the industrial park category, and that’s what council voted on.",
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "absent",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Jan. 27, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=1&get_year=2026&dsp=min&seq=1250"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "East 4th Street",
+   "instrument": "Rezoning",
+   "number": "Zone Case 3540",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-02-10-incentives",
+   "city": "Lubbock",
+   "date": "2026-02-10",
+   "title": "Approve incentives for three business projects",
+   "description": "Money from the Lubbock Economic Development Alliance for Leprino Foods, for Industrial Molding Company, and for Hidden 8 and Suncrest Holdings. The minutes don’t give the amounts.",
+   "outcome": "All passed.",
+   "note": "These were three votes with the same names, so they appear once.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Feb. 10, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=2&get_year=2026&dsp=min&seq=1251"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Three business incentives",
+   "instrument": "Resolution",
+   "number": "Resolutions 2026-R0071, R0072 and R0073",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-02-10-serenitywait",
+   "city": "Lubbock",
+   "date": "2026-02-10",
+   "title": "Wait a month on the Plainview Serenity Center agreement",
+   "description": "Puts off an agreement between the city health department and a center that treats substance use and mental health.",
+   "outcome": "Put off to March 10, 2026.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Feb. 10, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=2&get_year=2026&dsp=min&seq=1251"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Serenity Center, February",
+   "instrument": "Motion to postpone",
+   "number": "Consent item 8",
+   "didNot": null,
+   "next": "Council approved the agreement on March 10, 2026.",
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-02-24-frankford",
+   "city": "Lubbock",
+   "date": "2026-02-24",
+   "title": "Allow heavy commercial use on 35.5 acres off Frankford",
+   "description": "Changes the zoning at 14612 Frankford Avenue from single-family homes to heavy commercial. Starlight Development asked for it.",
+   "outcome": "Passed its second vote.",
+   "note": "The first vote, on February 10, 2026, was also 4–3, with the same names. Eight people spoke against it that day.",
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Feb. 24, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=2&get_year=2026&dsp=min&seq=1252"
+    },
+    {
+     "label": "Lubbock council minutes, Feb. 10, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=2&get_year=2026&dsp=min&seq=1251"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "14612 Frankford Avenue",
+   "instrument": "Rezoning",
+   "number": "Ordinance 2026-O0019",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-02-24-briercroft",
+   "city": "Lubbock",
+   "date": "2026-02-24",
+   "title": "Zone part of Briercroft Office Park for offices",
+   "description": "Would have changed 10 Briercroft Office Park from neighborhood shops to offices. The city asked for the change.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "yes",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Feb. 24, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=2&get_year=2026&dsp=min&seq=1252"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "10 Briercroft Office Park",
+   "instrument": "Rezoning",
+   "number": "Zone Case 3541",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-03-10-serenity",
+   "city": "Lubbock",
+   "date": "2026-03-10",
+   "title": "Work with the Plainview Serenity Center",
+   "description": "The city health department and the center will send people to each other for help with substance use and mental health.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, March 10, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=3&get_year=2026&dsp=min&seq=1257"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Serenity Center, March",
+   "instrument": "Agreement",
+   "number": "Resolution 2026-R0110",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-03-24-22nd",
+   "city": "Lubbock",
+   "date": "2026-03-24",
+   "title": "Zone lots on 22nd Street for offices",
+   "description": "Would have changed the lots from apartments and neighborhood shops to offices.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 0,
+    "no": 7,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, March 24, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=3&get_year=2026&dsp=min&seq=1258"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "3801 to 3821 22nd Street",
+   "instrument": "Rezoning",
+   "number": "Zone Case 3542",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-03-24-upland98",
+   "city": "Lubbock",
+   "date": "2026-03-24",
+   "title": "Allow neighborhood shops at 9901 Upland Avenue",
+   "description": "Would have changed 1.6 acres from offices to neighborhood shops. Four people spoke against it.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 1,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, March 24, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=3&get_year=2026&dsp=min&seq=1258"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "9901 Upland Avenue",
+   "instrument": "Rezoning",
+   "number": "Zone Case 3016-G",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "yes"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-05-12-114th116th",
+   "city": "Lubbock",
+   "date": "2026-05-12",
+   "title": "Allow commercial use on 28 acres along 114th and 116th",
+   "description": "Would have changed land at 2802 and 3102 114th Street and 3219 116th Street from homes and industrial park to commercial.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, May 12, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=5&get_year=2026&dsp=min&seq=1262"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "114th and 116th streets",
+   "instrument": "Rezoning",
+   "number": "Zone Case 3543, part 2",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-05-12-slide",
+   "city": "Lubbock",
+   "date": "2026-05-12",
+   "title": "Allow commercial use at 12118 Slide Road",
+   "description": "Would have changed three-quarters of an acre from single-family homes to commercial.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "before",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, May 12, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=5&get_year=2026&dsp=min&seq=1262"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "12118 Slide Road",
+   "instrument": "Rezoning",
+   "number": "Zone Case 3543, part 3",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Glasheen",
+     "name": "David Glasheen",
+     "seat": "District 3",
+     "holds": "Bruegel",
+     "vote": "no"
+    },
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-05-26-19th",
+   "city": "Lubbock",
+   "date": "2026-05-26",
+   "title": "Change the zoning at 7501 19th Street",
+   "description": "This 2.35-acre piece was pulled out of a larger set of zoning changes in District 6, which passed 7–0 without it. The minutes don’t say what it would have changed to.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "no",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, May 26, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=5&get_year=2026&dsp=min&seq=1263"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "7501 19th Street",
+   "instrument": "Rezoning",
+   "number": "Zone Case 3545",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-05-26-wayne",
+   "city": "Lubbock",
+   "date": "2026-05-26",
+   "title": "Allow neighborhood shops at 10909 Wayne Avenue",
+   "description": "Would have changed the zoning east of Slide Road from offices to neighborhood shops.",
+   "outcome": "Failed on its second vote.",
+   "note": "It passed its first vote 5–2 on May 12, 2026, with Mayor McBrayer and Martinez-Garcia voting no. Harris and Collins voted yes that time.",
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "yes",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, May 26, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=5&get_year=2026&dsp=min&seq=1263"
+    },
+    {
+     "label": "Lubbock council minutes, May 12, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=5&get_year=2026&dsp=min&seq=1262"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "10909 Wayne Avenue",
+   "instrument": "Rezoning",
+   "number": "Ordinance 2026-O0061",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-06-09-alleys",
+   "city": "Lubbock",
+   "date": "2026-06-09",
+   "title": "Let neighbors petition to have an alley paved",
+   "description": "Would have set up a way for owners to ask the city to pave a dirt alley and share the bill. The city could put a lien on a property that didn’t pay.",
+   "outcome": "Failed on its second vote.",
+   "note": "It passed its first vote 7–0 on April 28, 2026.",
+   "passed": false,
+   "tally": {
+    "yes": 1,
+    "no": 6,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "no",
+    "Green": "before",
+    "Wilson": "no",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, June 9, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=6&get_year=2026&dsp=min&seq=1267"
+    }
+   ],
+   "topic": "Streets",
+   "said": [],
+   "short": "Alley paving petitions",
+   "instrument": "Ordinance",
+   "number": "Ordinance 2026-O0052",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "no"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-07-28-annex792",
+   "city": "Lubbock",
+   "date": "2026-07-28",
+   "title": "Annex 7.9 acres west of Interstate 27",
+   "description": "Brings land south of Drew Street into the city. The Lubbock Economic Development Alliance asked for it. Eight people spoke against it.",
+   "outcome": "Passed the first of two votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "absent",
+    "Martinez-Garcia": "yes",
+    "Harris": "no",
+    "Bruegel": "yes",
+    "Green": "before",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, July 28, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=7&get_year=2026&dsp=min&seq=1270"
+    }
+   ],
+   "topic": "Development",
+   "said": [],
+   "short": "Annexation by Interstate 27",
+   "instrument": "Ordinance",
+   "number": "Ordinance 2026-O0096",
+   "didNot": null,
+   "next": "It passed its second vote 7–0 on August 11, 2026.",
+   "conflict": null,
+   "checked": "2027-01-01",
+   "former": [
+    {
+     "id": "Rose",
+     "name": "Brayden Rose",
+     "seat": "District 4",
+     "holds": "Green",
+     "vote": "yes"
+    }
+   ]
+  },
+  {
+   "id": "lub-2026-08-11-i27",
+   "city": "Lubbock",
+   "date": "2026-08-11",
+   "title": "Allow industrial use on 52 acres west of Interstate 27",
+   "description": "Changes the zoning north of Keuka Street from single-family homes to general industrial. The Lubbock Economic Development Alliance asked for it.",
+   "outcome": "Passed its second vote.",
+   "note": "The first vote, on July 28, 2026, was 4–2, after more than an hour of public comment. Harris and Martinez-Garcia voted no, and Mayor McBrayer was absent.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "yes",
+    "Bruegel": "yes",
+    "Green": "yes",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Aug. 11, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=8&get_year=2026&dsp=min&seq=1271"
+    },
+    {
+     "label": "Lubbock council minutes, July 28, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=7&get_year=2026&dsp=min&seq=1270"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "52 acres by Interstate 27",
+   "instrument": "Rezoning",
+   "number": "Ordinance 2026-O0095",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-08-25-batchplant",
+   "city": "Lubbock",
+   "date": "2026-08-25",
+   "title": "Wait until October on a batch plant at 1501 Marshall Street",
+   "description": "Puts off a request to run a permanent batch plant on 4.4 acres north of Grinnell Street. Six people spoke against the plant.",
+   "outcome": "Put off to October 27, 2026.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "yes",
+    "Green": "yes",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Aug. 25, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=8&get_year=2026&dsp=min&seq=1279"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "Marshall Street batch plant",
+   "instrument": "Motion to postpone",
+   "number": "Zone Case 0470-A",
+   "didNot": null,
+   "next": "The October 27, 2026 meeting was canceled. The request isn’t in the minutes of the two November meetings posted so far.",
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-08-25-104th",
+   "city": "Lubbock",
+   "date": "2026-08-25",
+   "title": "Allow commercial use on 15.5 acres near 104th and Milwaukee",
+   "description": "Would have changed the zoning at 6714 104th Street from single-family homes to commercial. PlainsCapital Bank asked for it.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "no",
+    "Harris": "yes",
+    "Bruegel": "yes",
+    "Green": "no",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Aug. 25, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=8&get_year=2026&dsp=min&seq=1279"
+    }
+   ],
+   "topic": "Land use",
+   "said": [],
+   "short": "6714 104th Street",
+   "instrument": "Rezoning",
+   "number": "Zone Case 3557",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-09-01-marketlubbock",
+   "city": "Lubbock",
+   "date": "2026-09-01",
+   "title": "Cut $100,000 more from Market Lubbock",
+   "description": "Would have taken it out of what the 2026–27 budget gives Market Lubbock.",
+   "outcome": "Failed.",
+   "note": "The budget itself passed 7–0 right after.",
+   "passed": false,
+   "tally": {
+    "yes": 2,
+    "no": 5,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "yes",
+    "Green": "no",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 1, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2026&dsp=min&seq=1287"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "Market Lubbock cut",
+   "instrument": "Motion to amend",
+   "number": "Ordinance 2026-O0115",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-09-08-taxrate27",
+   "city": "Lubbock",
+   "date": "2026-09-08",
+   "title": "Raise the property tax rate to 50.7349 cents",
+   "description": "The rate is per $100 of property value. It was 47.2191 cents the year before. The motion called it effectively a 6.78% increase.",
+   "outcome": "Passed its second vote.",
+   "note": "The first vote, on September 1, 2026, was also 6–1, with Bruegel voting no.",
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "no",
+    "Green": "yes",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 8, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2026&dsp=min&seq=1280"
+    },
+    {
+     "label": "Lubbock council minutes, Sept. 1, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2026&dsp=min&seq=1287"
+    }
+   ],
+   "topic": "Budget",
+   "said": [],
+   "short": "2026–27 tax rate",
+   "instrument": "Ordinance",
+   "number": "Ordinance 2026-O0116",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-09-08-deliveryrates",
+   "city": "Lubbock",
+   "date": "2026-09-08",
+   "title": "Set new delivery rates for Lubbock Power & Light",
+   "description": "The city owns the power lines. Whichever company you pick, you pay a delivery charge for using them. The new rates started November 1, 2026. The minutes don’t say how much they changed.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "yes",
+    "Harris": "no",
+    "Bruegel": "yes",
+    "Green": "yes",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 8, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2026&dsp=min&seq=1280"
+    }
+   ],
+   "topic": "Gas and electric",
+   "said": [],
+   "short": "Electric delivery rates",
+   "instrument": "Resolution",
+   "number": "Resolution 2026-R0330",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-09-08-legislative",
+   "city": "Lubbock",
+   "date": "2026-09-08",
+   "title": "Approve the city’s list of requests for state lawmakers",
+   "description": "Says where the city stands on state and federal issues, and puts Mayor McBrayer, Wilson and Bruegel on the committee that works on them.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "no",
+    "Harris": "no",
+    "Bruegel": "yes",
+    "Green": "yes",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 8, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2026&dsp=min&seq=1280"
+    }
+   ],
+   "topic": "Council rules",
+   "said": [],
+   "short": "2027–28 legislative agenda",
+   "instrument": "Resolution",
+   "number": "Resolution 2026-R0333",
+   "didNot": "A version with Martinez-Garcia on the committee instead of Bruegel failed 2–5. She and Harris voted for it.",
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-09-22-impactreport",
+   "city": "Lubbock",
+   "date": "2026-09-22",
+   "title": "Accept a report on road impact fees",
+   "description": "A twice-a-year report from the committee that watches the fee program.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "no",
+    "Bruegel": "yes",
+    "Green": "yes",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 22, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2026&dsp=min&seq=1289"
+    }
+   ],
+   "topic": "Streets and fees",
+   "said": [],
+   "short": "Impact fee report",
+   "instrument": "Resolution",
+   "number": "Resolution 2026-R0357",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-09-22-workerhub",
+   "city": "Lubbock",
+   "date": "2026-09-22",
+   "title": "Work with the CDC Foundation on a health worker program",
+   "description": "The foundation will help the city start a regional center for community health workers.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "no",
+    "Bruegel": "yes",
+    "Green": "yes",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 22, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2026&dsp=min&seq=1289"
+    }
+   ],
+   "topic": "Health and services",
+   "said": [],
+   "short": "Health worker hub",
+   "instrument": "Agreement",
+   "number": "Resolution 2026-R0358",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-09-22-shelter",
+   "city": "Lubbock",
+   "date": "2026-09-22",
+   "title": "Change the shelter agreement with Serve Lubbock",
+   "description": "Changes an agreement that uses federal housing money for shelters where people have their own space. The minutes don’t say what changed.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "no",
+    "Bruegel": "yes",
+    "Green": "yes",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 22, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2026&dsp=min&seq=1289"
+    }
+   ],
+   "topic": "Homelessness",
+   "said": [],
+   "short": "Serve Lubbock shelter",
+   "instrument": "Agreement",
+   "number": "Resolution 2026-R0359",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-09-22-seals",
+   "city": "Lubbock",
+   "date": "2026-09-22",
+   "title": "Give an incentive to Seals Commercial Holdings",
+   "description": "A grant from the Lubbock Economic Development Alliance for building a project and extending a road. The minutes don’t give the amount.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 6,
+    "no": 1,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "no",
+    "Bruegel": "yes",
+    "Green": "yes",
+    "Wilson": "yes",
+    "Collins": "yes"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 22, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2026&dsp=min&seq=1289"
+    }
+   ],
+   "topic": "Business deals",
+   "said": [],
+   "short": "Seals Commercial Holdings",
+   "instrument": "Resolution",
+   "number": "Resolution 2026-R0360",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-09-22-pausestart",
+   "city": "Lubbock",
+   "date": "2026-09-22",
+   "title": "Start the process for a 90-day pause on big data centers",
+   "description": "Tells the city manager to take the steps state law requires before the city can stop taking requests for rezoning, building permits and annexation for large data centers.",
+   "outcome": "Approved.",
+   "note": "A petition had asked for an 18-month pause. Harris asked to approve that one the same day, and nobody seconded it.",
+   "passed": true,
+   "tally": {
+    "yes": 5,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "yes",
+    "Green": "no",
+    "Wilson": "yes",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Sept. 22, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=9&get_year=2026&dsp=min&seq=1289"
+    }
+   ],
+   "topic": "Data centers",
+   "said": [],
+   "short": "Data center pause, September",
+   "instrument": "Resolution",
+   "number": "Resolution 2026-R0363",
+   "didNot": null,
+   "next": "The pause passed its first vote on December 10, 2026.",
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-10-13-tycooke",
+   "city": "Lubbock",
+   "date": "2026-10-13",
+   "title": "Change the deal to sell the Ty Cooke power plant",
+   "description": "Council had approved selling the gas plant to Adakon Energy in June 2026. This would have changed that agreement. The minutes don’t say how.",
+   "outcome": "Failed.",
+   "note": null,
+   "passed": false,
+   "tally": {
+    "yes": 3,
+    "no": 4,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "no",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "no",
+    "Green": "yes",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Oct. 13, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=10&get_year=2026&dsp=min&seq=1290"
+    }
+   ],
+   "topic": "Gas and electric",
+   "said": [],
+   "short": "Ty Cooke plant sale",
+   "instrument": "Resolution",
+   "number": "Consent item 17",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-10-13-castro",
+   "city": "Lubbock",
+   "date": "2026-10-13",
+   "title": "Put Dr. Sonya Castro-Quirino on the Electric Utility Board",
+   "description": "She replaces Gwen Stafford on the board of Lubbock Power & Light, the electric company the city owns.",
+   "outcome": "Approved.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 3,
+    "abstain": 0
+   },
+   "official": true,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "yes",
+    "Green": "no",
+    "Wilson": "no",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "Lubbock council minutes, Oct. 13, 2026",
+     "url": "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=10&get_year=2026&dsp=min&seq=1290"
+    }
+   ],
+   "topic": "Board seats",
+   "said": [],
+   "short": "Castro-Quirino, utility board",
+   "instrument": "Motion",
+   "number": "Item 7.1",
+   "didNot": null,
+   "next": null,
+   "conflict": null,
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "lub-2026-12-10-pause",
+   "city": "Lubbock",
+   "date": "2026-12-10",
+   "title": "Pause new applications for big data centers for 90 days",
+   "description": "Would stop the city from taking new requests for rezoning, permits and annexation for large data centers for 90 days.",
+   "outcome": "Passed the first of two votes.",
+   "note": null,
+   "passed": true,
+   "tally": {
+    "yes": 4,
+    "no": 2,
+    "abstain": 0
+   },
+   "official": false,
+   "votes": {
+    "McBrayer": "yes",
+    "Martinez-Garcia": "yes",
+    "Harris": "yes",
+    "Bruegel": "yes",
+    "Green": "no",
+    "Wilson": "absent",
+    "Collins": "no"
+   },
+   "sources": [
+    {
+     "label": "KCBD, Dec. 11, 2026",
+     "url": "https://www.kcbd.com/2026/12/11/lubbock-city-council-first-vote-data-center-moratorium-passes-4-2/"
+    },
+    {
+     "label": "Fox 34, Dec. 11, 2026",
+     "url": "https://www.fox34.com/2026/12/11/lubbock-city-council-first-vote-data-center-moratorium-passes-4-2/"
+    }
+   ],
+   "topic": "Data centers",
+   "said": [],
+   "short": "Data center pause, December",
+   "instrument": "Ordinance",
+   "number": null,
+   "didNot": null,
+   "next": "The second vote is set for January 12, 2027. It needs six of seven votes.",
+   "conflict": null,
+   "checked": null
   }
  ]
 }
