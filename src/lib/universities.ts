@@ -108,7 +108,7 @@ export const SYSTEMS: Record<SystemKey, System> = {
 }
 
 /** Which board runs each state university. */
-const RUN_BY: Record<number, SystemKey> = { 229027: 'ut', 459949: 'am', 228778: 'ut', 227368: 'ut', 225511: 'uh', 225432: 'uh', 225414: 'uh', 229063: 'tsu', 228787: 'ut', 484905: 'unt', 228769: 'ut', 228796: 'ut', 224147: 'am', 226152: 'am' }
+const RUN_BY: Record<number, SystemKey> = { 229027: 'ut', 459949: 'am', 228778: 'ut', 227368: 'ut', 225511: 'uh', 225432: 'uh', 225414: 'uh', 229063: 'tsu', 228787: 'ut', 484905: 'unt', 228769: 'ut', 228796: 'ut', 224147: 'am', 226152: 'am', 229018: 'ut', 229115: 'tech' }
 /** Boards in each city, in the order to show them, and state schools that mostly teach graduate students. */
 const TOWN: Partial<Record<City, { boards: SystemKey[]; also?: string }>> = {
   'San Antonio': { boards: ['ut', 'am'], also: 'UT San Antonio also has a health campus that trains doctors, nurses and dentists. Most of its students are graduate students.' },
@@ -121,6 +121,9 @@ const TOWN: Partial<Record<City, { boards: SystemKey[]; also?: string }>> = {
   'El Paso': { boards: ['ut', 'tech'], also: 'The Texas Tech System runs Texas Tech Health El Paso, which trains doctors, nurses and dentists.' },
   'Corpus Christi': { boards: ['am'] },
   Laredo: { boards: ['am', 'ut'], also: 'The UT System also runs a health education center here. The government doesn’t list a cost for Texas A&M International’s lowest-income families.' },
+  Midland: { boards: ['ut', 'tech'], also: 'UT Permian Basin is next door in Odessa, with a smaller campus in Midland. The Texas Tech System’s health school also has a campus here, where it trains physician assistants.' },
+  Odessa: { boards: ['ut', 'tech'], also: 'The Texas Tech System’s health school also has a campus here. The government doesn’t list a cost for UT Permian Basin’s highest-income families.' },
+  Lubbock: { boards: ['tech'], also: 'The Texas Tech System also runs Texas Tech University Health Sciences Center here. It trains doctors, nurses and pharmacists, and most of its students are graduate students.' },
 }
 
 export type University = School & Extra & { board?: SystemKey }

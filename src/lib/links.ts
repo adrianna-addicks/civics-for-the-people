@@ -24,4 +24,4 @@ export const LOOKUP_SAYS = (city: City) => (city === 'McAllen' ? 'Open the cityâ
 export const powerPath = (city: City | null) => (city ? `/power/${slug(city)}` : '/power')
 
 /** Cities with a colleges page so far. It lives here so other pages donâ€™t load the whole college list. */
-export const HAS_COLLEGES: City[] = ['Austin', 'Brownsville', 'Corpus Christi', 'Dallas', 'El Paso', 'Fort Worth', 'Houston', 'Laredo', 'McAllen', 'San Antonio']
+export const HAS_COLLEGES: City[] = ['Austin', 'Brownsville', 'Corpus Christi', 'Dallas', 'El Paso', 'Fort Worth', 'Houston', 'Laredo', 'Lubbock', 'McAllen', 'Midland', 'Odessa', 'San Antonio']

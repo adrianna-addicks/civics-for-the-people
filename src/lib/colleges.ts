@@ -21,14 +21,21 @@ interface BoardMap { box: [number, number]; districts: { x: number; y: number; s
 /** Everything the page says about one city. A board with no `map` is elected by the whole college district, so its seats are places, not districts. `unit` is for boards that call them something else. */
 export interface College {
   name: string; lead: [string, string]; live: string
-  board: { about: string; unit?: string; find?: Source; trustees: Trustee[]; map?: BoardMap; next: [string, string]; notes: string[]; sources: Source[] }
-  /** Cents per $100 of taxable value. */
-  tax: { now: number; before: number; about: string; note: string; sources: Source[] }
+  /** Where the college is based, when people in this city don’t vote on its board or pay its tax. */
+  away?: string
+  /** `wide` is the heading over the `seat` buttons, when not everybody votes on those. */
+  board: { about: string; unit?: string; wide?: string; find?: Source; trustees: Trustee[]; map?: BoardMap; next: [string, string]; notes: string[]; sources: Source[] }
+  /** Cents per $100 of taxable value. `proposed` is set when this site couldn’t confirm the final vote on the new rate. */
+  tax: { now: number; before: number; proposed?: boolean; about: string; note: string; sources: Source[] }
   tuition: { about: string; rows: { who: string; year: number; per: string }[]; notes: string[]; sources: Source[] }
   votes: { about: string; list: BoardVote[] }
   schools: School[]; read: string; kinds: Partial<Record<Kind, string>>; who: string
 }
 const data = raw as unknown as Record<string, { read: string; map?: BoardMap; schools: School[] }>
+/** Tuition when a college lists its price by the semester. */
+const semesters = ([who, semester]: [string, number]) => ({ who, year: 2 * semester, per: `$${semester.toLocaleString('en-US')} a semester for 15 credit hours` })
+/** What to say when the minutes don’t count the votes. */
+const MC_ALL: [string, string] = ['Everyone there voted yes.', 'The minutes don’t give a count.'], SPC_ALL = MC_ALL
 
 // ---- San Antonio: Alamo Colleges
 const AC = 'https://www.alamo.edu', BOOK = s('Board agendas and minutes', 'https://meetings.boardbook.org/Public/Organization/679')
@@ -478,5 +485,137 @@ const LAREDO: College = {
   kinds: { community: 'Laredo College has two campuses. The government counts them as one school.', state: 'The $336 cost for Texas A&M International is what the government lists. It’s an average after grants and scholarships, so some students pay more.' },
 }
 
-export const COLLEGES: Partial<Record<City, College>> = { 'San Antonio': SA, Austin: AUSTIN, McAllen: MCALLEN, Brownsville: BROWNSVILLE, Houston: HOUSTON, Dallas: DALLAS, 'Fort Worth': FORT_WORTH, 'El Paso': EL_PASO, 'Corpus Christi': CORPUS, Laredo: LAREDO }
+// ---- Midland: Midland College
+const MC = 'https://www.midland.edu/about', mcp = (on: string, file: string, p: number) => s(`Midland College minutes, ${on}, PDF page ${p}`, `${MC}/media/documents/board-agendas/2026/${file}.pdf#page=${p}`)
+const mc = s('Midland College', `${MC}/guidance-vision/board-trustees.php`), MC_2024 = s('Midland College, 2024 election', `${MC}/media/documents/board-agendas/2024/2024-order-of-cancellation.pdf`), MC_2026 = s('Midland College, 2026 election', `${MC}/media/documents/notice-cancelled-election-2026.pdf`)
+const PERMIAN_PRESS = s('Permian Press, March 2026', 'https://www.permianpress.com/college-trustees-35m-oil-gas-deal/'), SIX_YEARS = s('Texas Education Code, college trustees', 'https://statutes.capitol.texas.gov/Docs/ED/htm/ED.130.htm')
+const MIDLAND: College = {
+  name: 'Midland College', live: 'Midland County',
+  lead: ['You elect the board that runs Midland College.', 'It sets a property tax and the tuition. Every voter in the college district votes on all nine seats.'],
+  board: {
+    about: 'The board has nine seats, and there are no districts. The seats are called places. Terms are six years.',
+    trustees: [
+      { d: 1, name: 'Steven “Steve” Kiser', role: 'Chair', before: 'This seat wasn’t on the ballot in 2024 or 2026.', ends: 'November 2028', source: mc },
+      { d: 2, name: 'Linda J. Cowden', before: 'This seat wasn’t on the ballot in 2024 or 2026.', ends: 'November 2028', source: mc },
+      { d: 3, name: 'Jacobe Kendrick', before: 'Real estate broker and Air Force veteran. The board picked him to finish Larry Lawrence’s term, and nobody ran against him in 2026.', since: 'March 2026', ends: 'November 2028', source: s('Midland College, March 2026', 'https://www.midland.edu/news/march-2026/jacobe-kendrick.php') },
+      { d: 4, name: 'Mike Oestmann', before: 'Nobody ran against him in 2024.', since: 'December 2024', ends: 'November 2030', source: MC_2024 },
+      { d: 5, name: 'Christine Foreman', before: 'Nobody ran against her in 2024.', since: 'December 2024', ends: 'November 2030', source: MC_2024 },
+      { d: 6, name: 'Charlene R. McBride', role: 'Vice chair', before: 'Nobody ran against her in 2024.', ends: 'November 2030', source: MC_2024 },
+      { d: 7, name: 'Adrian Carrasco', role: 'Secretary', before: 'Nobody ran against him in 2026.', since: '2022', ends: 'November 2032', source: MC_2026 },
+      { d: 8, name: 'Scott Lynch', before: 'Nobody ran against him in 2026.', ends: 'November 2032', source: MC_2026 },
+      { d: 9, name: 'Kelsie Rasure', before: 'Real estate broker. Nobody ran against her in 2026. The college’s page still lists Scott Kidwell, who had this seat before.', ends: 'November 2032', source: MC_2026 },
+    ],
+    next: ['November 2028', 'for Places 1, 2 and 3. If only one person files for a seat, there’s no vote. That happened with every seat in 2024 and 2026.'],
+    notes: ['The college’s page doesn’t say when terms end. This page worked it out from which seats were on the ballot in 2024 and 2026.', 'The board picked officers on December 15, 2026, and those minutes aren’t posted yet. The chair, vice chair and secretary here may have changed.'],
+    sources: [s('Midland College, board of trustees', `${MC}/guidance-vision/board-trustees.php`), MC_2024, MC_2026, SIX_YEARS, PERMIAN_PRESS],
+  },
+  tax: { now: 9.8102, before: 8.2, about: 'If you own a home in Midland, part of your property tax goes to Midland College, even if you never take a class. The rate went up in September 2026, from 8.2 cents to 9.8102 cents per $100.', note: 'The new rate is meant to bring in about the same money from the same properties as last year. If your home’s value didn’t go down, your bill still goes up.', sources: [mcp('Sept. 15, 2026', '10-20-bot-packet', 4), s('Midland College packet, Aug. 18, 2026, PDF page 2', `${MC}/media/documents/board-agendas/2026/8-18-bot-packet.pdf#page=2`)] },
+  tuition: {
+    about: 'Where you live changes the price. Textbooks aren’t included.',
+    rows: ([['You live in Midland County', 1590], ['You live somewhere else in Texas', 2460], ['You live outside Texas', 3090]] as [string, number][]).map(semesters),
+    notes: ['Labs cost extra.'], sources: [s('Midland College tuition and fees, 2026–27', 'https://catalog.midland.edu/content.php?catoid=21&navoid=4608')],
+  },
+  votes: {
+    about: 'This site read Midland College’s minutes from August 2025 to November 2026. They’re printed in the packet for the next meeting. Nobody voted no in any of them. The biggest votes are here.',
+    list: [
+      { on: '2026-11-17', title: 'Buy the Boneyard from Midland ISD', about: 'The Boneyard is property the school district owned. The price is $10.74 million.', yes: 8, no: 0, sources: [mcp('Nov. 17, 2026', '12-15-26-packet', 4)] },
+      { on: '2026-09-15', title: 'Raise the college property tax rate', about: 'From 8.2 cents to 9.8102 cents per $100 of property value. None of it pays off debt.', yes: 9, no: 0, sources: [mcp('Sept. 15, 2026', '10-20-bot-packet', 4)] },
+      { on: '2026-08-18', title: 'Pass the 2026–27 budget', about: 'It gives employees a 5% raise. The minutes don’t give the total.', uncounted: MC_ALL, sources: [mcp('Aug. 18, 2026', '9-15-board-packet', 4)] },
+      { on: '2026-06-23', title: 'Hire an architect for a new job training complex', about: 'Gensler is designing the Applied Technology complex. Building it is expected to cost $47.4 million to $53.7 million, and the college plans to use its oil and gas money.', uncounted: MC_ALL, sources: [mcp('June 23, 2026', '8-18-bot-packet', 6)] },
+      { on: '2026-03-17', when: 'March 2 and 17, 2026', title: 'Lease college land for oil and gas', about: 'The company is Midland-Petro D.C. It agreed to pay the college at least $35 million up front.', uncounted: MC_ALL, sources: [mcp('March 17, 2026', '4-21-packet', 8), PERMIAN_PRESS] },
+      { on: '2026-03-17', title: 'Keep tuition the same for 2026–27', about: 'The board also approved lab fees and raised dorm prices that night.', uncounted: MC_ALL, sources: [mcp('March 17, 2026', '4-21-packet', 8)] },
+      { on: '2025-05-03', when: 'On the ballot May 3, 2025', title: 'Ask voters for $450 million', about: 'It was a bond for college buildings, paid back with property taxes. Voters turned it down. The count is unofficial.', uncounted: ['The board put it on the ballot.', 'The minutes from that meeting aren’t posted, so there’s no count.'], public: { on: '2025-05-03', yes: 3809, no: 7284 }, sources: [s('Marfa Public Radio, May 2025', 'https://www.marfapublicradio.org/news/2025-05-05/may-2025-local-election-results-in-west-texas')] },
+    ],
+  },
+  schools: data.Midland.schools, read: data.Midland.read,
+  who: 'You elect the board, and the college is paid for partly with your property tax.',
+  kinds: { state: 'UT Permian Basin isn’t in Midland. It’s next door in Odessa, with a smaller campus here.' },
+}
+
+// ---- Odessa: Odessa College
+const OC = 'https://www.odessa.edu/about', oc = s('Odessa College', `${OC}/board-of-trustees.html`), OC_MAP = s('Odessa College district map', `${OC}/_files/board-of-trustees/20220622-Board-of-Trustees-Placement-Map.pdf`)
+const OC_HALVES = s('Odessa College, map of Places 8 and 9', `${OC}/_files/board-of-trustees/board-meetings/2022/1/Board-Packet-5-24-2022.pdf#page=24`), OC_TAX = s('Odessa College tax notice, Sept. 2026', `${OC}/_files/board-of-trustees/board-meetings/2026/2026-Notice-of-Public-Hearing-on-Tax-Increase-2.pdf`)
+const OC_BOOK = s('Odessa College meeting agendas', 'https://meetings.boardbook.org/Public/Organization/2234'), OC_BONDS = s('Odessa American, July 2025', 'https://www.oaoa.com/local-news/oc-board-votes-to-issue-bonds-after-voters-turn-it-down-twice/')
+const ODESSA: College = {
+  name: 'Odessa College', live: 'Ector County',
+  lead: ['You elect the board that runs Odessa College.', 'It sets a property tax and the tuition for all of Ector County. You vote for two of its nine seats.'],
+  board: {
+    about: 'The board has nine seats, called places. Places 1 to 7 each cover a district. Places 8 and 9 each cover about half of the county’s people. You vote for one of each. Terms are six years.', unit: 'Place', wide: 'These two split the county', map: data.Odessa.map,
+    trustees: [
+      { d: 1, name: 'Lennerd Byrd', before: 'Took over from Bruce Shearer. The board had filling this seat on its agenda on October 27, 2026.', ends: 'May 2029', source: oc },
+      { d: 2, name: 'Hortencia Del Bosque', before: 'Nobody ran against her in 2023.', ends: 'May 2029', source: oc },
+      { d: 3, name: 'Trudy Lewis', role: 'Secretary', before: 'Nobody ran against her in 2025.', ends: 'May 2031', source: oc },
+      { d: 4, name: 'Randy Wilson', before: 'This seat is on the ballot in May 2027.', ends: 'May 2027', source: oc },
+      { d: 5, name: 'Tom Byford', before: 'This seat is on the ballot in May 2027.', ends: 'May 2027', source: oc },
+      { d: 6, name: 'Montie Garner', before: 'Nobody ran against her in 2025.', ends: 'May 2031', source: oc },
+      { d: 7, name: 'Gary S. Johnson', role: 'Chair', before: 'This seat is on the ballot in May 2027.', ends: 'May 2027', source: oc },
+      { d: 8, seat: 'Place 8', name: 'Dr. Tara Deaver', role: 'Vice chair', before: 'Podiatrist. Her half is the south side of the county, including Pleasant Farms.', ends: 'May 2029', source: oc },
+      { d: 9, seat: 'Place 9', name: 'Laci Harris', before: 'Her half is the north and west sides of the county, including Goldsmith and Gardendale.', ends: 'May 2031', source: oc },
+    ],
+    next: ['May 2027', 'for Places 4, 5 and 7. People can sign up to run from January 13 to February 12. The college’s notice says 2026, which looks like a typo, since it’s from December 2026.'],
+    notes: ['The map is traced from the college’s 2022 map. It’s cut off at the edges, and Places 1, 2 and 5 keep going to the county line. Lines are simplified, so check the college’s map if you live near one.', 'The college’s page doesn’t say what most trustees do for work.'],
+    sources: [s('Odessa College, board of trustees', `${OC}/board-of-trustees.html`), OC_MAP, OC_HALVES, OC_BOOK, s('Odessa College, 2027 filing notice', `${OC}/_files/board-of-trustees/Notice-of-Deadline-to-File-an-Application-12-14-26.pdf`)],
+  },
+  tax: { now: 17.6859, before: 17.6887, proposed: true, about: 'If you own a home in Ector County, part of your property tax goes to Odessa College, even if you never take a class. The board proposed 17.6859 cents per $100 for 2026, almost the same as last year’s 17.6887 cents.', note: 'This is the proposed rate. The board had the final vote on its September 29, 2026 agenda, but the minutes don’t say what happened. Home values went up, so the college figured the bill on an average home would go from $328.68 to $347.23.', sources: [OC_TAX, OC_BOOK] },
+  tuition: {
+    about: 'Where you live changes the price. Textbooks aren’t included.',
+    rows: ([['You live in Ector County', 1680], ['You live somewhere else in Texas', 2520], ['You live outside Texas', 3135]] as [string, number][]).map(semesters),
+    notes: ['Some programs cost $5 to $30 more a credit hour.', 'Odessa College has a scholarship called First Class Free that covers your first 3 credit hours.'], sources: [s('Odessa College tuition and fees, 2026–27', 'https://www.odessa.edu/enrollment-aid/tuition-fees/index.html')],
+  },
+  votes: {
+    about: 'Odessa College’s posted minutes list what the board talked about, but not how anybody voted. So these votes come from a tax notice and news reports, and there are only a few. That doesn’t mean nobody voted no on something else.',
+    list: [
+      { on: '2026-08-25', when: 'On the agenda Aug. 25, 2026', title: 'Propose the 2026 property tax rate', about: 'It’s 17.6859 cents per $100 of property value. That brings in about 5% more money than last year, mostly because property values went up.', yes: 7, no: 0, note: 'Harris was absent. The notice doesn’t list anybody for Place 1.', sources: [OC_TAX, OC_BOOK] },
+      { on: '2025-07-10', title: 'Borrow $15 million for campus buildings', about: 'It pays to fix up the old Health Sciences Building for two high schools on campus, tear down Deaderick Hall and build a loop road. The college pays it back mostly with tuition and fees, not property taxes, so it didn’t need an election.', uncounted: ['Everyone there voted yes.', 'This is from the Odessa American. The minutes don’t give a count.'], sources: [OC_BONDS] },
+      { on: '2025-02-14', title: 'Ask voters for $325 million', about: 'The bond was for new buildings and repairs, paid back with property taxes. Voters had turned down $355 million in November 2024, 20,542 to 19,137. Both counts are unofficial.', uncounted: ['Everyone there voted yes.', 'This is from the Odessa American. The minutes don’t give a count.'], public: { on: '2025-05-03', yes: 1883, no: 3869 }, sources: [s('Odessa American, Feb. 2025', 'https://www.yahoo.com/news/oc-board-calls-may-bond-010400785.html'), OC_BONDS] },
+    ],
+  },
+  schools: data.Odessa.schools, read: data.Odessa.read,
+  who: 'You elect the board, and the college is paid for partly with your property tax.',
+  kinds: {},
+}
+
+// ---- Lubbock: South Plains College, which most people in Lubbock don’t vote on or pay a tax to
+const SPC = 'https://www.southplainscollege.edu/about/board_of_regents/', spc = s('South Plains College', `${SPC}boardofregents.php`), SPC_MIN = (on: string, file: string) => s(`South Plains College minutes, ${on}`, `${SPC}${file}.pdf`)
+const LUBBOCK: College = {
+  name: 'South Plains College', live: 'Lubbock', away: 'Levelland',
+  lead: ['If you live in Lubbock, you don’t vote on this board or pay its tax.', 'South Plains College is based in Levelland, but it has campuses in Lubbock. Only voters in Hockley County and the Whiteface school district pick its board. People in Lubbock pay higher tuition instead.'],
+  board: {
+    about: 'The board has seven seats, and there are no districts. The members are called regents, and the seats are called positions. Terms are six years.', unit: 'Position',
+    trustees: [
+      { d: 1, name: 'Jim Mara', before: 'Retired manager of the United Supermarkets in Levelland.', since: 'November 2020', ends: 'May 2032', source: spc },
+      { d: 2, name: 'Pete Stracener', before: 'Taught welding at the college and led its industrial technology department. The board picked him to fill an empty seat.', since: 'April 2025', ends: 'May 2032', source: spc },
+      { d: 3, name: 'Mike Box', role: 'Chair', before: 'Funeral director and retired banker.', since: 'May 1986', ends: 'May 2028', source: spc },
+      { d: 4, name: 'Ronny Alexander', role: 'Vice chair', before: 'Owns Ag Products, a farm supply business in Levelland.', since: 'May 2012', ends: 'May 2028', source: spc },
+      { d: 5, name: 'Chris Edens', before: 'Works in gift and estate planning for Hillsdale College.', since: 'June 2021', ends: 'May 2030', source: spc },
+      { d: 6, name: 'Joe Tubb', before: 'Retired coach who ran the college’s athletics.', since: 'November 2020', ends: 'May 2030', source: spc },
+      { d: 7, name: 'Richard Ellis', role: 'Secretary', before: 'Investor who started out as an accountant and ran a trucking company.', since: 'May 2018', ends: 'May 2030', source: spc },
+    ],
+    next: ['May 2028', 'for Positions 3 and 4. People in Lubbock can’t vote in it. In May 2026, nobody ran against Mara or Stracener, so there was no vote.'],
+    notes: [], sources: [s('South Plains College, board of regents', `${SPC}boardofregents.php`), SPC_MIN('April 10, 2025', 'BoardMinutes250410')],
+  },
+  tax: { now: 37.1082, before: 33.3677, about: 'South Plains College has a property tax, but only in Hockley County and the Whiteface school district. If your home is in Lubbock, you don’t pay it. The rate there went up in August 2026, from 33.3677 cents to 37.1082 cents per $100.', note: 'County and school taxes are separate.', sources: [SPC_MIN('Aug. 24, 2026', 'SpecialMtg-August2426'), s('South Plains College, 2025 tax rate', `${SPC}Resolution-to-Adopt-Tax-Rate-2025.pdf`)] },
+  tuition: {
+    about: 'The price depends on where you live and which campus you use. Textbooks aren’t included.',
+    rows: ([['You live in Lubbock and go to a Lubbock campus', 3268], ['You live in Lubbock and go to Levelland', 2663], ['You live in Hockley County and go to a Lubbock campus', 1993], ['You live outside Texas and go to a Lubbock campus', 3508]] as [string, number][]).map(semesters),
+    notes: ['Lubbock campuses cost more because one of the fees is $100 a credit hour there and $58 in Levelland.', 'Online classes cost $40 more a credit hour.'], sources: [s('South Plains College cost chart', 'https://www.southplainscollege.edu/tuition-chart-27.png'), s('South Plains College tuition and residency rules', 'https://www.southplainscollege.edu/admission-aid/paying-for-school/tuitionfees.php')],
+  },
+  votes: {
+    about: 'This site read the minutes the college posted from November 2023 to October 2026 and picked the biggest votes, starting with the ones that affect Lubbock. Somebody voted no at two of those meetings, and both are here.',
+    list: [
+      { on: '2025-11-13', title: 'Make room for more welders in Lubbock', about: 'The Lubbock Career and Technical Center goes from 16 welding bays to 48, and its heating and air conditioning program gets more space. The city’s economic development group, LEDA, is helping in 2026 and 2027.', uncounted: SPC_ALL, sources: [SPC_MIN('Nov. 13, 2025', 'Minutes-Nov1325')] },
+      { on: '2025-06-12', title: 'Offer more college classes at two high schools', about: 'Students at Lubbock-Cooper High and Liberty High can earn at least half of an associate degree there.', uncounted: SPC_ALL, sources: [SPC_MIN('June 12, 2025', 'Regular-Mtg-June-12')] },
+      { on: '2026-05-07', title: 'Fix the parking lots at two Lubbock campuses', about: 'They’re at the Career and Technical Center and the Downtown Center. The minutes don’t give the cost.', uncounted: SPC_ALL, sources: [SPC_MIN('May 7, 2026', 'RegMtgMinutes-May72026')] },
+      { on: '2026-08-24', title: 'Pass the 2026–27 budget and raise the tax rate', about: 'The budget is about $73 million, almost the same as last year. The tax rate went from 33.3677 cents to 37.1082 cents per $100, in Hockley County and the Whiteface school district only. These were two votes.', yes: 7, no: 0, note: 'Both votes came out the same.', sources: [SPC_MIN('Aug. 24, 2026', 'SpecialMtg-August2426'), s('South Plains College budget, 2026–27', 'https://www.southplainscollege.edu/newsroom/Final-Budget-2027.pdf')] },
+      { on: '2026-02-12', when: 'Oct. 9, 2025 and Feb. 12, 2026', title: 'Close the Plainview Center, then keep it open', about: 'It was losing money, so the board voted to close it by August 2026 unless something changed. Four months later, the board made a deal with Plainview ISD.', uncounted: SPC_ALL, sources: [SPC_MIN('Oct. 9, 2025', 'BoardMinutes100925'), SPC_MIN('Feb. 12, 2026', 'RegMtgMinutes-Feb1226')] },
+      { on: '2024-09-12', title: 'Pick somebody for an empty seat', about: 'Dr. Ty Gregory resigned in August 2024. This vote was to have the board choose the next person instead of holding an election. It picked Pete Stracener in April 2025.', yes: 4, no: 1, abstain: 1, note: 'Ellis voted no. Box abstained.', sources: [SPC_MIN('Sept. 12, 2024', 'BoardMinutes240912'), SPC_MIN('April 10, 2025', 'BoardMinutes250410')] },
+      { on: '2024-04-11', title: 'Get prices to redo the pool in Levelland', about: 'Two people spoke in favor of fixing the college’s Natatorium before the vote.', yes: 5, no: 1, note: 'Gregory voted no.', sources: [SPC_MIN('April 11, 2024', 'BoardMinutes240411')] },
+    ],
+  },
+  schools: data.Lubbock.schools, read: data.Lubbock.read,
+  who: 'Voters in Hockley County and the Whiteface school district elect the board, and they pay its property tax. People in Lubbock don’t do either one.',
+  kinds: { community: 'South Plains College is based in Levelland and has campuses in Lubbock and Plainview. The government counts them as one school.', state: 'Texas Tech University Health Sciences Center trains doctors, nurses and pharmacists. Most of its students are graduate students, and the government doesn’t list its cost.' },
+}
+
+export const COLLEGES: Partial<Record<City, College>> = { 'San Antonio': SA, Austin: AUSTIN, McAllen: MCALLEN, Brownsville: BROWNSVILLE, Houston: HOUSTON, Dallas: DALLAS, 'Fort Worth': FORT_WORTH, 'El Paso': EL_PASO, 'Corpus Christi': CORPUS, Laredo: LAREDO, Midland: MIDLAND, Odessa: ODESSA, Lubbock: LUBBOCK }
 for (const [city, { board: { trustees, map } }] of Object.entries(COLLEGES)) if (trustees.some((t, i) => t.d !== i + 1) || (map && trustees.some((t, i) => !t.seat !== i < map.districts.length))) throw new Error(`colleges.ts: ${city}’s trustees and seats don’t match`)
