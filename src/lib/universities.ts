@@ -1,7 +1,7 @@
 import raw from '../data/universities.json'
 import { COLLEGES, type School } from './colleges'
 import type { City, Source } from './council'
-import { AM_VOTES, UT_VOTES, type RegentVote } from './regent-votes'
+import { AM_VOTES, TSU_VOTES, UH_VOTES, UT_VOTES, type RegentVote } from './regent-votes'
 
 const s = (label: string, url: string): Source => ({ label, url })
 
@@ -48,7 +48,7 @@ export const SYSTEMS: Record<SystemKey, System> = {
     ],
   },
   uh: {
-    name: 'University of Houston System', notes: [], meetings: s('UH System meetings', 'https://uhsystem.edu/board-of-regents/meetings/'),
+    name: 'University of Houston System', votes: { about: 'This site read the minutes the UH regents posted from August 2024 to May 2026 and picked the biggest votes. None of them show a regent voting no. Minutes for meetings after May 2026 aren’t posted yet, so the August 2026 vote comes from news reports.', list: UH_VOTES }, notes: [], meetings: s('UH System meetings', 'https://uhsystem.edu/board-of-regents/meetings/'),
     sources: [s('UH System, board members', 'https://uhsystem.edu/board-of-regents/board-members/index.php'), s('Texas State Directory', 'https://www.txdirectory.com/online/abc/detail.php?id=121')],
     regents: [
       { name: 'Beth Madison', job: 'Insurance executive', from: 'Houston', ends: 'August 2027' },
@@ -63,7 +63,7 @@ export const SYSTEMS: Record<SystemKey, System> = {
     ],
   },
   tsu: {
-    name: 'Texas Southern University', empty: 'One seat is empty. Its term ends in February 2027.', meetings: s('Texas Southern agendas and meetings', 'https://meetings.boardbook.org/Public/Organization/2066'),
+    name: 'Texas Southern University', votes: { about: 'This site read the minutes Texas Southern’s regents posted from August 2024 to September 2026 and picked the biggest votes. Somebody voted no at five of those meetings. Minutes for November and December 2026 aren’t posted yet.', list: TSU_VOTES }, empty: 'One seat is empty. Its term ends in February 2027.', meetings: s('Texas Southern agendas and meetings', 'https://meetings.boardbook.org/Public/Organization/2066'),
     notes: ['Texas Southern isn’t part of a bigger system, so it has its own board.', 'The university’s page says Ahmadi’s term ends in 2032. The governor’s office says 2029, so this page uses 2029.'],
     sources: [s('Texas Southern, board of regents', TSU), s('Texas State Directory', 'https://www.txdirectory.com/online/abc/detail.php?id=168'), s('Governor’s office, Ahmadi', 'https://gov.texas.gov/news/post/governor-abbott-appoints-ahmadi-to-texas-southern-university-board-of-regents')],
     regents: [

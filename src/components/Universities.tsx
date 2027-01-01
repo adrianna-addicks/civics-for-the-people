@@ -66,9 +66,9 @@ function RegentVotes({ boards, city, on, setOn }: { boards: SystemKey[]; city: C
       <h2 id="regent-votes">Big {name} votes about {city}</h2>{pick}
       <p className="xc-about">{votes.about}</p>
       <ul className="asked-list">{here.map((v) => <VoteCard key={v.title} v={v} />)}</ul>
-      <details key={on} className="every-vote" open={!narrow}><summary>Big votes about every {name.replace(' System', '')} school</summary>
+      {every.length > 0 && <details key={on} className="every-vote" open={!narrow}><summary>Big votes about every {name.replace(' System', '')} school</summary>
         <ul className="asked-list">{every.map((v) => <VoteCard key={v.title} v={v} />)}</ul>
-      </details>
+      </details>}
     </section>
   )
 }
